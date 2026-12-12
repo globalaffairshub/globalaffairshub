@@ -59,5 +59,9 @@ def collect(http: Http, orgs: Orgs) -> list:
         raise ValueError("no CSV resource in the dataset")
     res.sort(key=lambda r: r.get("last_modified") or r.get("created_at") or "", reverse=True)
     r = http.get(res[0]["url"], check_robots=False, tag="csp_csv")
-    r.encoding = r.encoding or "utf-8"
-    return parse_csv(r.text, orgs)
+    raw = r.content
+    try:
+        text = raw.decode("utf-8-sig")                     # the file is UTF-8 even when the server says otherwise
+    except UnicodeDecodeError:
+        text = raw.decode("cp1252", errors="replace")
+    return parse_csv(text, orgs)

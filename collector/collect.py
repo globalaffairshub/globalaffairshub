@@ -88,6 +88,33 @@ def not_expired(job: dict, now: datetime) -> bool:
 US_STATES = {"AL","AK","AZ","AR","CA","CO","CT","DE","DC","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN",
              "MS","MO","MT","NE","NV","NH","NJ","NM","NY","NC","ND","OH","OK","OR","PA","RI","SC","SD","TN","TX","UT","VT","VA","WA",
              "WV","WI","WY"}
+CITY_COUNTRY = {"Singapore": "Singapore", "Dubai": "United Arab Emirates", "Abu Dhabi": "United Arab Emirates", "Rabat": "Morocco",
+    "Santiago": "Chile", "Tortola": "British Virgin Islands", "Quito": "Ecuador", "Dhaka": "Bangladesh", "Bangalore": "India",
+    "Bengaluru": "India", "New Delhi": "India", "Mumbai": "India", "Vilnius": "Lithuania", "Panama City": "Panama",
+    "Sao Paulo": "Brazil", "São Paulo": "Brazil", "Brasilia": "Brazil", "Manila": "Philippines", "Amman": "Jordan",
+    "Reykjavik": "Iceland", "Reykjavík": "Iceland", "Geneva": "Switzerland", "Bern": "Switzerland", "Suva": "Fiji",
+    "Nairobi": "Kenya", "Addis Ababa": "Ethiopia", "Accra": "Ghana", "Lagos": "Nigeria", "Abuja": "Nigeria", "Pretoria": "South Africa",
+    "Johannesburg": "South Africa", "Cairo": "Egypt", "Beirut": "Lebanon", "Baghdad": "Iraq", "Riyadh": "Saudi Arabia", "Doha": "Qatar",
+    "Kuwait City": "Kuwait", "Muscat": "Oman", "Ankara": "Türkiye", "Istanbul": "Türkiye", "Tbilisi": "Georgia", "Yerevan": "Armenia",
+    "Baku": "Azerbaijan", "Kyiv": "Ukraine", "Warsaw": "Poland", "Prague": "Czechia", "Bratislava": "Slovakia", "Budapest": "Hungary",
+    "Bucharest": "Romania", "Sofia": "Bulgaria", "Belgrade": "Serbia", "Zagreb": "Croatia", "Ljubljana": "Slovenia", "Athens": "Greece",
+    "Nicosia": "Cyprus", "Valletta": "Malta", "Rome": "Italy", "Madrid": "Spain", "Lisbon": "Portugal", "Paris": "France",
+    "Brussels": "Belgium", "The Hague": "Netherlands", "Amsterdam": "Netherlands", "Luxembourg": "Luxembourg", "Berlin": "Germany",
+    "Vienna": "Austria", "Copenhagen": "Denmark", "Stockholm": "Sweden", "Oslo": "Norway", "Helsinki": "Finland", "Tallinn": "Estonia",
+    "Riga": "Latvia", "Dublin": "Ireland", "London": "United Kingdom", "Edinburgh": "United Kingdom", "Ottawa": "Canada",
+    "Toronto": "Canada", "Washington DC": "United States", "New York": "United States", "Mexico City": "Mexico", "Bogota": "Colombia",
+    "Bogotá": "Colombia", "Lima": "Peru", "Buenos Aires": "Argentina", "Montevideo": "Uruguay", "Tokyo": "Japan", "Seoul": "South Korea",
+    "Beijing": "China", "Shanghai": "China", "Hong Kong": "Hong Kong", "Hanoi": "Vietnam", "Bangkok": "Thailand", "Jakarta": "Indonesia",
+    "Kuala Lumpur": "Malaysia", "Canberra": "Australia", "Sydney": "Australia", "Wellington": "New Zealand", "Islamabad": "Pakistan",
+    "Kathmandu": "Nepal", "Colombo": "Sri Lanka", "Tashkent": "Uzbekistan", "Astana": "Kazakhstan", "Dushanbe": "Tajikistan",
+    "Bishkek": "Kyrgyzstan", "Pristina": "Kosovo", "Sarajevo": "Bosnia and Herzegovina", "Skopje": "North Macedonia", "Tirana": "Albania",
+    "Podgorica": "Montenegro", "Chisinau": "Moldova", "Ramallah": "Palestine", "Jerusalem": "Israel", "Tel Aviv": "Israel"}
+try:
+    ORG_PLACE = {o["code"]: (o.get("city", ""), o.get("country", ""))
+                 for o in json.loads((Path(__file__).resolve().parent / "orgs.json").read_text(encoding="utf-8"))
+                 if o.get("country") and o.get("city") not in ("", "Worldwide")}
+except (OSError, ValueError):
+    ORG_PLACE = {}
 CAPITALS = {"Helsinki": "Finland", "Brussels": "Belgium", "Geneva": "Switzerland", "Vienna": "Austria", "Paris": "France", "London": "United Kingdom"}
 COUNTRY_FIX = {"Czech Republic": "Czechia", "The Netherlands": "Netherlands", "Turkey": "Türkiye", "Hong Kong and Macao": "Hong Kong",
                "World Trade Organization": "Switzerland"}
@@ -111,13 +138,40 @@ def clean_location(job: dict) -> dict:
     if country in CAPITALS:
         city, country = city or country, CAPITALS[country]
     country = COUNTRY_FIX.get(country, country)
+    if not country or country in ("Worldwide", "See notice"):
+        for name, ctry in CITY_COUNTRY.items():            # e.g. city "Panama City" or "UK Mission to the United Nations, Geneva"
+            if re.search(r"\b" + re.escape(name) + r"\b", city or "") or re.search(r"\b" + re.escape(name) + r"\b", job.get("title", "")):
+                city, country = (name if not city or len(city) > 30 or city in ("Worldwide", "See notice") else city), ctry
+                break
+    for k in ("title", "org_name"):                        # repair text that was decoded with the wrong character set
+        v = job.get(k) or ""
+        if "Ã" in v or "â€" in v:
+            try:
+                import ftfy                                # repairs mojibake such as "ChargÃ©" -> "Chargé"
+                job[k] = ftfy.fix_text(v.replace("Ã ", "Ã\xa0 "))
+            except ImportError:
+                pass
     if city in ("Washington, DC", "Washington D.C.", "Washington, D.C.") or (city == "Washington" and country == "United States"):
         city = "Washington DC"
+    if not country and job.get("org") in ORG_PLACE and city in ("", "See notice", "Worldwide"):
+        city, country = ORG_PLACE[job["org"]]              # e.g. an EU agency's own seat
+    if city == "Remote":
+        city = "Remote"
     job["city"], job["country"] = city, country
     return job
 
 
 def dedupe(jobs: list[dict]) -> list[dict]:
+    jobs = [j for j in jobs if "other-jobs-matching" not in j.get("url", "")]   # 'more jobs like this' links, not vacancies
+    seen_slug = set()
+    keep = []
+    for j in jobs:                                         # same job posted twice, e.g. /job/x and /job/x-2
+        k = (j.get("org"), j.get("title", "").lower(), re.sub(r"-\d+/?$", "", j.get("url", "")))
+        if k in seen_slug:
+            continue
+        seen_slug.add(k)
+        keep.append(j)
+    jobs = keep
     jobs = sorted(jobs, key=lambda j: (PRIORITY.get(j["source"], 5), -sum(bool(j.get(k)) for k in
                                                                           ("deadline", "grade", "city", "contract"))))
     # same address + same title = same posting; same organisation + title + closing day seen from a

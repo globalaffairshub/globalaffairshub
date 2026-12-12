@@ -120,6 +120,13 @@ nav.tabs button[aria-selected=true]{color:#fff;border-color:var(--acc)}
 .mapinfo .btn{min-height:40px;padding:0 14px;font-size:14px}
 .mapinfo .btn.o{color:#fff;border-color:rgba(255,255,255,.35)}
 @media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){
+ .hero .wrap>div:first-child{display:contents}
+ .hero .motto{order:1;margin:0}.hero h1{order:2;font-size:34px}.hero .hs{order:3}
+ .hero .stats{order:4;display:grid;grid-template-columns:repeat(4,auto);gap:6px 14px;margin-top:4px;font-size:12px}.hero .stats b{font-size:22px}
+ .hero .lead{order:5;font-size:16px;margin:0}.hero .mapbox{order:6}
+ body .ck{font-size:13px;padding:10px 12px;bottom:10px;inset-inline:10px}body .ck .btn{min-height:36px}
+}
 @media(max-width:560px){.mapinfo{grid-template-columns:minmax(0,1fr)}}
 </style>
 <div id="pJobs">

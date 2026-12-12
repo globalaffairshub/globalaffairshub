@@ -1,0 +1,186 @@
+"""Daily collector for GlobalAffairs.
+
+    python -m collector.collect                 # run every enabled source, write site/jobs.json
+    python -m collector.collect --only euan     # run one source
+    python -m collector.collect --save-raw      # also save fetched pages to collector/debug/ (for fixing parsers)
+    python -m collector.collect --dry-run       # print a summary, write nothing
+
+If a source fails, or suddenly returns nothing, its jobs from the previous run are kept (minus expired
+ones) and the failure is recorded in jobs.json, so one broken site never empties the board.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+import traceback
+from datetime import datetime
+from pathlib import Path
+
+import yaml
+
+from .common import HERE, Http, Job, Orgs, SourceSkipped, norm_title, norm_url, utcnow
+from .sources import adzuna, ats, datagouv_csp, epso, euan, feeds, links, reliefweb, usajobs, workday
+
+ROOT = HERE.parent
+OUT = ROOT / "site" / "jobs.json"
+# when the same vacancy appears twice, keep the copy from the more official source
+PRIORITY = {"euan": 0, "epso": 1, "usajobs": 1, "france_csp": 1, "smartrecruiters": 2, "greenhouse": 2, "lever": 2, "workable": 2,
+            "workday": 2, "unicef": 2, "osce": 2, "pac_brussels": 4, "pac_dc": 4, "pac_international": 4,
+            "reliefweb": 8, "adzuna": 9}
+
+
+def run_sources(cfg: dict, http: Http, orgs: Orgs, only: set[str] | None):
+    """Yield (name, jobs, error) for every enabled source."""
+    def want(name):
+        return (only is None or name in only) and (cfg.get(name) or {}).get("enabled", False)
+
+    if want("euan"):
+        yield "euan", lambda: euan.collect(http, orgs, cfg["euan"].get("max_pages", 25))
+    if want("epso"):
+        yield "epso", lambda: epso.collect(http, orgs, cfg["epso"].get("max_pages", 30))
+    if want("reliefweb"):
+        yield "reliefweb", lambda: reliefweb.collect(http, orgs, cfg["reliefweb"].get("max_items", 3000))
+    if want("ats"):
+        yield "ats", lambda: ats.collect(http, orgs, cfg["ats"].get("employers", []), ats_errors)
+    if want("usajobs"):
+        yield "usajobs", lambda: usajobs.collect(http, orgs, cfg["usajobs"].get("keywords", []))
+    if want("workday"):
+        yield "workday", lambda: workday.collect(http, orgs, cfg["workday"].get("companies") or [],
+                                                 cfg["workday"].get("keywords", []), ats_errors)
+    if want("france_csp"):
+        yield "france_csp", lambda: datagouv_csp.collect(http, orgs)
+    if (cfg.get("feeds") or {}).get("enabled"):
+        for f in cfg["feeds"].get("list") or []:
+            if only is None or f["name"] in only or "feeds" in only:
+                yield f["name"], (lambda f=f: feeds.collect(http, orgs, f))
+    if want("adzuna"):
+        a = cfg["adzuna"]
+        yield "adzuna", lambda: adzuna.collect(http, orgs, a.get("countries", []), a.get("queries", []),
+                                               a.get("max_days_old", 30), a.get("pages", 2))
+    if (cfg.get("links") or {}).get("enabled"):
+        for site in cfg["links"].get("sites", []):
+            if only is None or site["name"] in only or "links" in only:
+                yield site["name"], (lambda s=site: links.collect(http, orgs, s))
+
+
+ats_errors: list[str] = []
+
+
+def load_previous() -> dict:
+    try:
+        return json.loads(OUT.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {"jobs": [], "sources": []}
+
+
+def not_expired(job: dict, now: datetime) -> bool:
+    d = job.get("deadline")
+    if not d:
+        return True
+    try:
+        return datetime.fromisoformat(d) > now
+    except ValueError:
+        return True
+
+
+def dedupe(jobs: list[dict]) -> list[dict]:
+    jobs = sorted(jobs, key=lambda j: (PRIORITY.get(j["source"], 5), -sum(bool(j.get(k)) for k in
+                                                                          ("deadline", "grade", "city", "contract"))))
+    # same address + same title = same posting; same organisation + title + closing day seen from a
+    # *different* source = the same job re-posted (one source can list two posts with one title)
+    seen_url, seen_key, out = set(), {}, []
+    for j in jobs:
+        u = (norm_url(j["url"]), norm_title(j["title"]))
+        k = (j["org"].lower(), norm_title(j["title"]), (j.get("deadline") or "")[:10])
+        if u in seen_url or (k in seen_key and seen_key[k] != j["source"]):
+            continue
+        seen_url.add(u)
+        seen_key.setdefault(k, j["source"])
+        out.append(j)
+    return out
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", nargs="*", help="source names to run (euan epso reliefweb ats usajobs workday adzuna unicef osce pac_brussels pac_dc pac_international links)")
+    ap.add_argument("--save-raw", action="store_true")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--delay", type=float, default=1.0, help="seconds between requests to be polite")
+    a = ap.parse_args(argv)
+
+    cfg = yaml.safe_load((HERE / "config.yaml").read_text(encoding="utf-8"))
+    orgs, http, now = Orgs(), Http(delay=a.delay, save_raw=a.save_raw), utcnow()
+    prev = load_previous()
+    prev_by_source: dict[str, list[dict]] = {}
+    for j in prev.get("jobs", []):
+        prev_by_source.setdefault(j.get("source_group", j["source"]), []).append(j)
+    first_seen = {norm_url(j["url"]): j.get("first_seen") for j in prev.get("jobs", []) if j.get("first_seen")}
+
+    all_jobs, status = [], []
+    ran = set()
+    for name, fn in run_sources(cfg, http, orgs, set(a.only) if a.only else None):
+        ran.add(name)
+        entry = {"name": name, "ok": True, "count": 0, "error": ""}
+        try:
+            got: list[Job] = fn()
+            dicts = []
+            for j in got:
+                d = j.as_dict()
+                d["source_group"] = name
+                dicts.append(d)
+            old = [j for j in prev_by_source.get(name, []) if not_expired(j, now)]
+            if not dicts and len(old) >= 5:
+                raise RuntimeError(f"returned 0 jobs (had {len(old)}); page layout may have changed")
+            entry["count"] = len(dicts)
+            if name in ("ats", "workday") and ats_errors:
+                entry["error"] = "; ".join(ats_errors)[:500]
+            all_jobs += dicts
+        except SourceSkipped as e:
+            entry.update(ok=False, error=f"skipped: {e}")
+        except Exception as e:
+            entry.update(ok=False, error=f"{type(e).__name__}: {e}"[:500])
+            traceback.print_exc(file=sys.stderr)
+        if not entry["ok"]:
+            kept = [j for j in prev_by_source.get(name, []) if not_expired(j, now)]
+            entry["kept_from_previous"] = len(kept)
+            all_jobs += kept
+        status.append(entry)
+        print(f"{name:12} {'ok ' if entry['ok'] else 'FAIL'} {entry['count']:5} {entry['error']}", file=sys.stderr)
+
+    # sources not run this time (e.g. --only) keep their previous jobs
+    for name, js in prev_by_source.items():
+        if name not in ran:
+            all_jobs += [j for j in js if not_expired(j, now)]
+
+    jobs = [j for j in all_jobs if j.get("title") and j.get("url") and not_expired(j, now)]
+    jobs = dedupe(jobs)
+    stamp = now.isoformat(timespec="minutes")
+    for j in jobs:
+        j["first_seen"] = first_seen.get(norm_url(j["url"])) or j.get("first_seen") or stamp
+    jobs.sort(key=lambda j: (j.get("deadline") is None, j.get("deadline") or ""))
+
+    out = {"updated": stamp, "count": len(jobs), "sources": status, "jobs": jobs}
+    # countries with jobs but no written hub guide yet (the site builds an automatic page for them)
+    try:
+        import re as _re
+        html = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
+        guides = json.loads(_re.search(r"const GUIDES=(\{.*?\});\nconst LAND=", html, _re.S).group(1))
+        covered = {g.get("country") for g in guides.values()}
+        out["countries_without_guide"] = sorted({j["country"] for j in jobs if j.get("country")} - covered)
+        if out["countries_without_guide"]:
+            print("countries without a written guide: " + ", ".join(out["countries_without_guide"]), file=sys.stderr)
+    except (OSError, AttributeError, ValueError):
+        pass
+    print(f"total {len(jobs)} jobs from {len(status)} sources", file=sys.stderr)
+    if a.dry_run:
+        return 0
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    tmp = OUT.with_suffix(".tmp")
+    tmp.write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding="utf-8")
+    tmp.replace(OUT)
+    return 0 if any(s["ok"] for s in status) or not status else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

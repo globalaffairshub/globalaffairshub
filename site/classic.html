@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlobalAffairs</title>
+<meta name="claude:search" content="GlobalAffairs is a job board for public affairs and international careers: vacancies from EU agencies, the UN system, development banks, other international organisations, think tanks, NGOs and consultancies in one searchable list with deadline countdowns. A Cities tab compares the main hubs on rent and income tax. Looks like a clean recruitment portal in deep blue and yellow, similar to EuroBrussels or Devex.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1230);--ink:light-dark(#0d1530,#eef1fb);--mut:light-dark(#4f5873,#a9b2cf);--line:light-dark(#dfe3ee,#243058);--card:light-dark(#f5f7fc,#111b42);--blue:#003399;--yel:#ffcc00;--hot:light-dark(#c4320a,#ff8a65)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button,input,select{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+header .wrap{position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:10px;font-family:Archivo;font-weight:700;font-size:18px;margin-bottom:clamp(20px,4vw,40px)}
+.brand svg{width:34px;height:34px}
+header h1{font-size:clamp(34px,5.5vw,52px);font-weight:800;max-width:15ch}
+header p{color:#d6def5;max-width:60ch;margin:14px 0 22px;font-size:17px}
+.stats{display:flex;flex-wrap:wrap;gap:12px 36px}
+.stats div{font-size:14px;color:#d6def5}
+.stats b{display:block;font-family:Archivo;font-size:clamp(28px,4vw,40px);color:var(--yel);line-height:1.1}
+.stars{position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:min(460px,70vw);opacity:.9;pointer-events:none}
+@media(max-width:1100px){.stars{opacity:.18}}
+nav.tabs{display:flex;gap:4px;margin-top:28px}
+nav.tabs button{background:transparent;color:#fff;border:0;border-bottom:3px solid transparent;padding:10px 14px;min-height:44px;cursor:pointer;font-weight:600}
+nav.tabs button[aria-selected=true]{border-color:var(--yel)}
+</style>
+<header class="band">
+ <svg class="stars" viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="#ffcc00" stroke-width="1.6"><circle cx="100" cy="100" r="78"/><ellipse cx="100" cy="100" rx="30" ry="78"/><ellipse cx="100" cy="100" rx="58" ry="78"/><path d="M22 100h156M32 62h136M32 138h136"/><g fill="#ffcc00" stroke="none" id="ring"></g></svg>
+ <div class="wrap">
+  <div class="brand"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="7" fill="#ffcc00"/><path d="M9 11h16M9 17h12M9 23h16" stroke="#003399" stroke-width="3.2" stroke-linecap="round"/></svg>GlobalAffairs</div>
+  <h1>Public affairs careers, every hub, one board</h1>
+  <p>International organisations, think tanks, NGOs and consultancies from Brussels and Geneva to Washington, Singapore, Addis Ababa and Santiago. Find the job, then see what the city really costs.</p>
+  <div class="stats">
+   <div><b id="sOpen"></b>open vacancies</div>
+   <div><b id="sWeek"></b>closing within 7 days</div>
+   <div><b id="sAg"></b>organisations tracked</div>
+   <div><b id="sCo"></b>countries with open jobs</div>
+  </div>
+  <nav class="tabs" role="tablist">
+   <button id="tabJobs" role="tab" aria-selected="true">Vacancies</button>
+   <button id="tabCi" role="tab" aria-selected="false">Cities</button>
+   <button id="tabAg" role="tab" aria-selected="false">Organisations</button>
+  </nav>
+ </div>
+</header>
+
+<style>
+.filters{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:10px;margin-bottom:18px}
+@media(max-width:760px){.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.filters #q{grid-column:1/-1}}
+.filters input,.filters select{width:100%;min-height:46px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:var(--mut);font-size:14px;margin-bottom:10px}
+.meta button{background:none;border:0;color:var(--blue);font-weight:600;cursor:pointer;min-height:44px;padding:0}
+:root[data-theme=dark] .meta button{color:var(--yel)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .meta button{color:var(--yel)}}
+.job{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:10px}
+.job h3{font-size:17px;font-weight:700}
+.job h3 a{text-decoration:none}.job h3 a:hover{text-decoration:underline}
+.tags{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mut);font-size:14px;margin-top:6px}
+.tags .ag{color:var(--ink);font-weight:600}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;background:var(--blue);color:#fff;font-size:13px;font-weight:600}
+.dl{text-align:right;font-size:14px;color:var(--mut);white-space:nowrap}
+.dl b{display:block;font-family:Archivo;font-size:22px;color:var(--ink);line-height:1.1}
+.dl.soon b{color:var(--hot)}
+.apply{grid-column:2;justify-self:end;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--yel);color:#0d1530;font-weight:700;text-decoration:none;font-size:15px}
+@media(max-width:560px){.job{grid-template-columns:minmax(0,1fr)}.dl{text-align:left;display:flex;gap:8px;align-items:baseline}.dl b{display:inline;font-size:18px}.apply{grid-column:1;justify-self:start}}
+.empty{padding:40px;text-align:center;color:var(--mut);border:1.5px dashed var(--line);border-radius:12px}
+.note{font-size:13px;color:var(--mut);margin-top:6px}
+</style>
+<main class="band" id="pJobs">
+ <div class="wrap">
+  <div class="filters">
+   <input id="q" type="search" placeholder="Search title, organisation or city" aria-label="Search">
+   <select id="fSec" aria-label="Sector"><option value="">All sectors</option></select>
+   <select id="fAg" aria-label="Organisation"><option value="">All organisations</option></select>
+   <select id="fCt" aria-label="Contract type"><option value="">All contract types</option></select>
+   <select id="fCity" aria-label="Country"><option value="">All countries</option></select>
+  </div>
+  <div class="meta"><span id="count"></span><button id="reset" type="button">Clear filters</button></div>
+  <div id="list"></div>
+  <p class="note" id="dataNote">Sample of real vacancies collected 12 December 2026 from the EU Agencies Network portal and the UNICEF, OECD, NATO and OSCE careers sites; the live version refreshes daily from every source. For EU agencies the location is the agency's seat; check each notice for the exact place of work.</p>
+ </div>
+</main>
+
+<style>
+#pCi[hidden]{display:none}
+.ci-intro{max-width:70ch;color:var(--mut);margin:0 0 18px}
+.ci-sort{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.ci-sort button{min-height:44px;padding:0 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-weight:600;cursor:pointer}
+.ci-sort button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.city{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) minmax(0,1.1fr) 140px;gap:8px 20px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.city h3{font-size:19px}.city .cc{font-size:14px;color:var(--mut)}
+.bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--blue)}
+:root[data-theme=dark] .bar i{background:var(--yel)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bar i{background:var(--yel)}}
+.rv{font-family:Archivo;font-weight:700;font-size:18px;margin-bottom:4px}
+.rv small{font-family:Inter;font-weight:400;font-size:13px;color:var(--mut)}
+.tx b{font-family:Archivo;font-size:18px}.tx div{font-size:13px;color:var(--mut)}
+.city button{width:100%;min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;cursor:pointer;white-space:nowrap}
+.city button:disabled{opacity:.5;cursor:default}
+@media(max-width:700px){.city{grid-template-columns:minmax(0,1fr) 140px}.city .rent{grid-column:1/-1;grid-row:2}}
+.ci-notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:26px;font-size:14px;color:var(--mut)}
+.ci-notes b{color:var(--ink)}
+</style>
+<section class="band" id="pCi" hidden>
+ <div class="wrap">
+  <p class="ci-intro">28 hubs on five continents. Monthly rent for a one-bedroom flat in the city centre, and the top income tax rate a private-sector employee faces there. Staff of the EU and of most international organisations generally pay their organisation's internal tax instead of national income tax.</p>
+  <div class="ci-sort" role="group" aria-label="Region" id="ciReg"></div>
+  <div class="ci-sort" role="group" aria-label="Sort cities"><button id="sRent" aria-pressed="true">Sort by rent</button><button id="sTax" aria-pressed="false">Sort by tax</button><button id="sJobs" aria-pressed="false">Sort by open jobs</button></div>
+  <div id="ciList"></div>
+  <div class="ci-notes">
+   <div><b>Rent.</b> Numbeo crowdsourced averages. Western European cities as published in October 2026 (Brussels from Numbeo's current Europe table); Washington DC, New York and Frankfurt from Numbeo in US dollars; Nairobi from Numbeo in Kenyan shillings; Vienna, Luxembourg, Warsaw and all cities outside Europe and the US from Wise's Numbeo-based city pages in US dollars, autumn 2026. Dollar figures converted at about $1.085 per euro. Athens is from Deutsche Bank's 2025 Mapping the World's Prices report. Treat them as rough comparisons, not quotes.</div>
+   <div><b>Tax.</b> Top statutory personal income tax rate for 2026 including regional and local taxes, from the Tax Foundation; Washington DC is the 37% federal rate plus DC's 10.75%. Cities outside Europe and the US use PwC Worldwide Tax Summaries headline rates (2026), which generally exclude local taxes. Social security contributions are not included, and the top rate applies only to income in the highest bracket.</div>
+   <div><b>International staff.</b> EU staff pay an EU tax of 8% to 45% collected by the institutions, and their pay is adjusted by a city correction coefficient. UN and other organisations' packages differ; check each vacancy notice.</div>
+  </div>
+ </div>
+</section>
+
+<style>
+#pAg[hidden],#pJobs[hidden]{display:none}
+.agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.agc{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--card);display:flex;flex-direction:column;gap:4px}
+.agc h3{font-size:16px}
+.agc .nm{font-size:14px;color:var(--mut)}
+.agc .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:8px;font-size:14px}
+.agc .n{font-weight:700;color:var(--blue)}
+:root[data-theme=dark] .agc .n{color:var(--yel)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .agc .n{color:var(--yel)}}
+.agc .n.zero{color:var(--mut)!important;font-weight:500}
+.agc a{font-weight:600}
+.grp{margin:26px 0 12px;font-size:22px}
+.agbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px}
+.agbar input{flex:1 1 260px;min-height:46px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+</style>
+<section class="band" id="pAg" hidden>
+ <div class="wrap">
+  <div class="agbar"><input id="aq" type="search" placeholder="Find an organisation by name, acronym, city or country" aria-label="Find an organisation"></div>
+  <div id="agList"></div>
+ </div>
+</section>
+
+<style>
+footer{background:var(--blue);color:#d6def5;font-size:14px}
+footer h2{color:#fff;font-size:20px;margin-bottom:8px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+footer a{color:#fff}
+</style>
+<footer class="band">
+ <div class="wrap cols">
+  <div><h2>Where the jobs come from</h2>The official careers sites of each organisation, plus central portals such as the EU Agencies Network and EPSO. Every button goes to the official vacancy notice.</div>
+  <div><h2>Before you apply</h2>Eligibility rules (degree, experience, languages, nationality) are set in each notice and must be met by the closing date. Countdowns use each notice's own time zone.</div>
+  <div><h2>Independent service</h2>This is an independent service. Applications are handled only by the recruiting organisation.</div>
+ </div>
+</footer>
+
+<script>
+{
+const S={EUI:"EU institutions",EUA:"EU agencies and bodies",UN:"UN system",IFI:"Development banks",IGO:"Other international organisations",TT:"Think tanks",NGO:"NGOs and advocacy",CONS:"Public affairs consultancies",REG:"Regional organisations"};
+const ORG=[
+// code, name, city, country, sector, website
+["European Commission","European Commission","Brussels","Belgium",S.EUI,"https://commission.europa.eu"],
+["European Parliament","European Parliament","Brussels / Strasbourg / Luxembourg","Belgium",S.EUI,"https://www.europarl.europa.eu"],
+["Council of the EU","Council of the European Union","Brussels","Belgium",S.EUI,"https://www.consilium.europa.eu"],
+["EEAS","European External Action Service","Brussels","Belgium",S.EUI,"https://www.eeas.europa.eu"],
+["CJEU","Court of Justice of the European Union","Luxembourg","Luxembourg",S.EUI,"https://curia.europa.eu"],
+["ECA","European Court of Auditors","Luxembourg","Luxembourg",S.EUI,"https://www.eca.europa.eu"],
+["ECB","European Central Bank","Frankfurt","Germany",S.EUI,"https://www.ecb.europa.eu"],
+["ACER","Agency for the Cooperation of Energy Regulators","Ljubljana","Slovenia","EU agencies and bodies","https://www.acer.europa.eu"],
+["AMLA","Anti-Money Laundering Authority","Frankfurt","Germany","EU agencies and bodies","https://www.amla.europa.eu"],
+["BEREC Office","Agency for Support for BEREC","Riga","Latvia","EU agencies and bodies","https://www.berec.europa.eu"],
+["CdT","Translation Centre for the Bodies of the EU","Luxembourg","Luxembourg","EU agencies and bodies","https://cdt.europa.eu"],
+["CEDEFOP","European Centre for the Development of Vocational Training","Thessaloniki","Greece","EU agencies and bodies","https://www.cedefop.europa.eu"],
+["CEPOL","EU Agency for Law Enforcement Training","Budapest","Hungary","EU agencies and bodies","https://www.cepol.europa.eu"],
+["CPVO","Community Plant Variety Office","Angers","France","EU agencies and bodies","https://cpvo.europa.eu"],
+["EASA","EU Aviation Safety Agency","Cologne","Germany","EU agencies and bodies","https://www.easa.europa.eu"],
+["EBA","European Banking Authority","Paris","France","EU agencies and bodies","https://www.eba.europa.eu"],
+["ECDC","European Centre for Disease Prevention and Control","Stockholm","Sweden","EU agencies and bodies","https://www.ecdc.europa.eu"],
+["ECHA","European Chemicals Agency","Helsinki","Finland","EU agencies and bodies","https://echa.europa.eu"],
+["EEA","European Environment Agency","Copenhagen","Denmark","EU agencies and bodies","https://www.eea.europa.eu"],
+["EFCA","European Fisheries Control Agency","Vigo","Spain","EU agencies and bodies","https://www.efca.europa.eu"],
+["EFSA","European Food Safety Authority","Parma","Italy","EU agencies and bodies","https://www.efsa.europa.eu"],
+["EIGE","European Institute for Gender Equality","Vilnius","Lithuania","EU agencies and bodies","https://eige.europa.eu"],
+["EIOPA","European Insurance and Occupational Pensions Authority","Frankfurt","Germany","EU agencies and bodies","https://www.eiopa.europa.eu"],
+["ELA","European Labour Authority","Bratislava","Slovakia","EU agencies and bodies","https://www.ela.europa.eu"],
+["EMA","European Medicines Agency","Amsterdam","Netherlands","EU agencies and bodies","https://www.ema.europa.eu"],
+["EMSA","European Maritime Safety Agency","Lisbon","Portugal","EU agencies and bodies","https://www.emsa.europa.eu"],
+["ENISA","EU Agency for Cybersecurity","Athens","Greece","EU agencies and bodies","https://www.enisa.europa.eu"],
+["EPPO","European Public Prosecutor's Office","Luxembourg","Luxembourg","EU agencies and bodies","https://www.eppo.europa.eu"],
+["ERA","EU Agency for Railways","Valenciennes","France","EU agencies and bodies","https://www.era.europa.eu"],
+["ESMA","European Securities and Markets Authority","Paris","France","EU agencies and bodies","https://www.esma.europa.eu"],
+["ETF","European Training Foundation","Turin","Italy","EU agencies and bodies","https://www.etf.europa.eu"],
+["EUAA","EU Agency for Asylum","Valletta","Malta","EU agencies and bodies","https://euaa.europa.eu"],
+["EUDA","EU Drugs Agency","Lisbon","Portugal","EU agencies and bodies","https://www.euda.europa.eu"],
+["EU-OSHA","European Agency for Safety and Health at Work","Bilbao","Spain","EU agencies and bodies","https://osha.europa.eu"],
+["EUIPO","EU Intellectual Property Office","Alicante","Spain","EU agencies and bodies","https://www.euipo.europa.eu"],
+["eu-LISA","EU Agency for Large-Scale IT Systems","Tallinn","Estonia","EU agencies and bodies","https://www.eulisa.europa.eu"],
+["EUSPA","EU Agency for the Space Programme","Prague","Czechia","EU agencies and bodies","https://www.euspa.europa.eu"],
+["EUROFOUND","European Foundation for the Improvement of Living and Working Conditions","Dublin","Ireland","EU agencies and bodies","https://www.eurofound.europa.eu"],
+["EUROJUST","EU Agency for Criminal Justice Cooperation","The Hague","Netherlands","EU agencies and bodies","https://www.eurojust.europa.eu"],
+["EUROPOL","EU Agency for Law Enforcement Cooperation","The Hague","Netherlands","EU agencies and bodies","https://www.europol.europa.eu"],
+["FRA","EU Agency for Fundamental Rights","Vienna","Austria","EU agencies and bodies","https://fra.europa.eu"],
+["FRONTEX","European Border and Coast Guard Agency","Warsaw","Poland","EU agencies and bodies","https://www.frontex.europa.eu"],
+["SRB","Single Resolution Board","Brussels","Belgium","EU agencies and bodies","https://www.srb.europa.eu"],
+["EDA","European Defence Agency","Brussels","Belgium","EU agencies and bodies","https://eda.europa.eu"],
+["SatCen","EU Satellite Centre","Torrejón de Ardoz","Spain","EU agencies and bodies","https://www.satcen.europa.eu"],
+["EUISS","EU Institute for Security Studies","Paris","France","EU agencies and bodies","https://www.iss.europa.eu"],
+["ESA","Euratom Supply Agency","Luxembourg","Luxembourg","EU agencies and bodies","https://euratom-supply.ec.europa.eu"],
+["EIT","European Institute of Innovation and Technology","Budapest","Hungary","EU agencies and bodies","https://eit.europa.eu"],
+["ECCC","European Cybersecurity Competence Centre","Bucharest","Romania","EU agencies and bodies","https://cybersecurity-centre.europa.eu"],
+["CINEA","European Climate, Infrastructure and Environment Executive Agency","Brussels","Belgium","EU agencies and bodies","https://cinea.ec.europa.eu"],
+["EACEA","European Education and Culture Executive Agency","Brussels","Belgium","EU agencies and bodies","https://www.eacea.ec.europa.eu"],
+["EISMEA","European Innovation Council and SMEs Executive Agency","Brussels","Belgium","EU agencies and bodies","https://eismea.ec.europa.eu"],
+["ERCEA","European Research Council Executive Agency","Brussels","Belgium","EU agencies and bodies","https://erc.europa.eu"],
+["HaDEA","European Health and Digital Executive Agency","Brussels","Belgium","EU agencies and bodies","https://hadea.ec.europa.eu"],
+["REA","European Research Executive Agency","Brussels","Belgium","EU agencies and bodies","https://rea.ec.europa.eu"],
+["CBE JU","Circular Bio-based Europe Joint Undertaking","Brussels","Belgium","EU agencies and bodies","https://www.cbe.europa.eu"],
+["Chips JU","Chips Joint Undertaking","Brussels","Belgium","EU agencies and bodies","https://www.chips-ju.europa.eu"],
+["Clean Aviation","Clean Aviation Joint Undertaking","Brussels","Belgium","EU agencies and bodies","https://www.clean-aviation.eu"],
+["Clean Hydrogen","Clean Hydrogen Partnership","Brussels","Belgium","EU agencies and bodies","https://www.clean-hydrogen.europa.eu"],
+["EU-Rail","Europe's Rail Joint Undertaking","Brussels","Belgium","EU agencies and bodies","https://rail-research.europa.eu"],
+["EuroHPC","European High Performance Computing Joint Undertaking","Luxembourg","Luxembourg","EU agencies and bodies","https://eurohpc-ju.europa.eu"],
+["F4E","Fusion for Energy","Barcelona","Spain","EU agencies and bodies","https://fusionforenergy.europa.eu"],
+["GH EDCTP3","Global Health EDCTP3 Joint Undertaking","Brussels","Belgium","EU agencies and bodies","https://www.global-health-edctp3.europa.eu"],
+["IHI JU","Innovative Health Initiative Joint Undertaking","Brussels","Belgium","EU agencies and bodies","https://www.ihi.europa.eu"],
+["SESAR 3 JU","SESAR 3 Joint Undertaking","Brussels","Belgium","EU agencies and bodies","https://www.sesarju.eu"],
+["SNS JU","Smart Networks and Services Joint Undertaking","Brussels","Belgium","EU agencies and bodies","https://smart-networks.europa.eu"],
+["UN Secretariat","United Nations Secretariat","New York","United States",S.UN,"https://careers.un.org"],
+["UNDP","UN Development Programme","New York","United States",S.UN,"https://www.undp.org"],
+["UNICEF","UN Children's Fund","New York","United States",S.UN,"https://jobs.unicef.org"],
+["UNHCR","UN Refugee Agency","Geneva","Switzerland",S.UN,"https://www.unhcr.org"],
+["WFP","World Food Programme","Rome","Italy",S.UN,"https://www.wfp.org"],
+["WHO","World Health Organization","Geneva","Switzerland",S.UN,"https://www.who.int"],
+["FAO","Food and Agriculture Organization","Rome","Italy",S.UN,"https://www.fao.org"],
+["UNESCO","UN Educational, Scientific and Cultural Organization","Paris","France",S.UN,"https://www.unesco.org"],
+["ILO","International Labour Organization","Geneva","Switzerland",S.UN,"https://www.ilo.org"],
+["IOM","International Organization for Migration","Geneva","Switzerland",S.UN,"https://www.iom.int"],
+["UNFPA","UN Population Fund","New York","United States",S.UN,"https://www.unfpa.org"],
+["UN Women","UN Entity for Gender Equality","New York","United States",S.UN,"https://www.unwomen.org"],
+["UNEP","UN Environment Programme","Nairobi","Kenya",S.UN,"https://www.unep.org"],
+["UNOPS","UN Office for Project Services","Copenhagen","Denmark",S.UN,"https://www.unops.org"],
+["IAEA","International Atomic Energy Agency","Vienna","Austria",S.UN,"https://www.iaea.org"],
+["ICAO","International Civil Aviation Organization","Montreal","Canada",S.UN,"https://www.icao.int"],
+["ITU","International Telecommunication Union","Geneva","Switzerland",S.UN,"https://www.itu.int"],
+["WIPO","World Intellectual Property Organization","Geneva","Switzerland",S.UN,"https://www.wipo.int"],
+["World Bank","World Bank Group","Washington DC","United States",S.IFI,"https://www.worldbank.org"],
+["IMF","International Monetary Fund","Washington DC","United States",S.IFI,"https://www.imf.org"],
+["EIB","European Investment Bank","Luxembourg","Luxembourg",S.IFI,"https://www.eib.org"],
+["EBRD","European Bank for Reconstruction and Development","London","United Kingdom",S.IFI,"https://www.ebrd.com"],
+["ADB","Asian Development Bank","Manila","Philippines",S.IFI,"https://www.adb.org"],
+["AfDB","African Development Bank","Abidjan","Côte d'Ivoire",S.IFI,"https://www.afdb.org"],
+["IDB","Inter-American Development Bank","Washington DC","United States",S.IFI,"https://www.iadb.org"],
+["AIIB","Asian Infrastructure Investment Bank","Beijing","China",S.IFI,"https://www.aiib.org"],
+["CEB","Council of Europe Development Bank","Paris","France",S.IFI,"https://coebank.org"],
+["OECD","Organisation for Economic Co-operation and Development","Paris","France",S.IGO,"https://www.oecd.org"],
+["NATO","North Atlantic Treaty Organization","Brussels","Belgium",S.IGO,"https://www.nato.int"],
+["OSCE","Organization for Security and Co-operation in Europe","Vienna","Austria",S.IGO,"https://www.osce.org"],
+["Council of Europe","Council of Europe","Strasbourg","France",S.IGO,"https://www.coe.int"],
+["WTO","World Trade Organization","Geneva","Switzerland",S.IGO,"https://www.wto.org"],
+["CERN","European Organization for Nuclear Research","Geneva","Switzerland",S.IGO,"https://home.cern"],
+["ESA (space)","European Space Agency","Paris","France",S.IGO,"https://www.esa.int"],
+["ICRC","International Committee of the Red Cross","Geneva","Switzerland",S.IGO,"https://www.icrc.org"],
+["UNESCAP","UN Economic and Social Commission for Asia and the Pacific","Bangkok","Thailand",S.UN,"https://www.unescap.org"],
+["UNECA","UN Economic Commission for Africa","Addis Ababa","Ethiopia",S.UN,"https://www.uneca.org"],
+["ECLAC","UN Economic Commission for Latin America and the Caribbean","Santiago","Chile",S.UN,"https://www.cepal.org"],
+["ESCWA","UN Economic and Social Commission for Western Asia","Beirut","Lebanon",S.UN,"https://www.unescwa.org"],
+["UN-Habitat","UN Human Settlements Programme","Nairobi","Kenya",S.UN,"https://unhabitat.org"],
+["UNIDO","UN Industrial Development Organization","Vienna","Austria",S.UN,"https://www.unido.org"],
+["UNU","United Nations University","Tokyo","Japan",S.UN,"https://unu.edu"],
+["IsDB","Islamic Development Bank","Jeddah","Saudi Arabia",S.IFI,"https://www.isdb.org"],
+["NDB","New Development Bank","Shanghai","China",S.IFI,"https://www.ndb.int"],
+["CAF","CAF – Development Bank of Latin America and the Caribbean","Caracas","Venezuela",S.IFI,"https://www.caf.com"],
+["Afreximbank","African Export-Import Bank","Cairo","Egypt",S.IFI,"https://www.afreximbank.com"],
+["African Union","African Union Commission","Addis Ababa","Ethiopia",S.REG,"https://au.int"],
+["ASEAN","ASEAN Secretariat","Jakarta","Indonesia",S.REG,"https://asean.org"],
+["APEC","APEC Secretariat","Singapore","Singapore",S.REG,"https://www.apec.org"],
+["OAS","Organization of American States","Washington DC","United States",S.REG,"https://www.oas.org"],
+["GCC","Gulf Cooperation Council Secretariat","Riyadh","Saudi Arabia",S.REG,"https://www.gcc-sg.org"],
+["ECOWAS","ECOWAS Commission","Abuja","Nigeria",S.REG,"https://www.ecowas.int"],
+["CARICOM","CARICOM Secretariat","Georgetown","Guyana",S.REG,"https://caricom.org"],
+["Commonwealth","Commonwealth Secretariat","London","United Kingdom",S.REG,"https://thecommonwealth.org"],
+["OIF","Organisation internationale de la Francophonie","Paris","France",S.REG,"https://www.francophonie.org"],
+["ORF","Observer Research Foundation","New Delhi","India",S.TT,"https://www.orfonline.org"],
+["Lowy Institute","Lowy Institute","Sydney","Australia",S.TT,"https://www.lowyinstitute.org"],
+["ISEAS","ISEAS – Yusof Ishak Institute","Singapore","Singapore",S.TT,"https://www.iseas.edu.sg"],
+["SAIIA","South African Institute of International Affairs","Johannesburg","South Africa",S.TT,"https://saiia.org.za"],
+["MSF","Médecins Sans Frontières International","Geneva","Switzerland",S.NGO,"https://www.msf.org"],
+["IRC","International Rescue Committee","New York","United States",S.NGO,"https://www.rescue.org"],
+["Save the Children","Save the Children International","London","United Kingdom",S.NGO,"https://www.savethechildren.net"],
+["BRAC","BRAC","Dhaka","Bangladesh",S.NGO,"https://www.brac.net"],
+["Global Fund","The Global Fund","Geneva","Switzerland",S.NGO,"https://www.theglobalfund.org"],
+["Gavi","Gavi, the Vaccine Alliance","Geneva","Switzerland",S.NGO,"https://www.gavi.org"],
+["Teneo","Teneo","New York","United States",S.CONS,"https://www.teneo.com"],
+["Weber Shandwick","Weber Shandwick","New York","United States",S.CONS,"https://webershandwick.com"],
+["Bruegel","Bruegel","Brussels","Belgium",S.TT,"https://www.bruegel.org"],
+["CEPS","Centre for European Policy Studies","Brussels","Belgium",S.TT,"https://www.ceps.eu"],
+["ECFR","European Council on Foreign Relations","Berlin","Germany",S.TT,"https://ecfr.eu"],
+["Chatham House","Royal Institute of International Affairs","London","United Kingdom",S.TT,"https://www.chathamhouse.org"],
+["Brookings","Brookings Institution","Washington DC","United States",S.TT,"https://www.brookings.edu"],
+["Carnegie","Carnegie Endowment for International Peace","Washington DC","United States",S.TT,"https://carnegieendowment.org"],
+["CSIS","Center for Strategic and International Studies","Washington DC","United States",S.TT,"https://www.csis.org"],
+["Amnesty International","Amnesty International","London","United Kingdom",S.NGO,"https://www.amnesty.org"],
+["Human Rights Watch","Human Rights Watch","New York","United States",S.NGO,"https://www.hrw.org"],
+["Oxfam","Oxfam International","Nairobi","Kenya",S.NGO,"https://www.oxfam.org"],
+["Transparency International","Transparency International","Berlin","Germany",S.NGO,"https://www.transparency.org"],
+["WWF","WWF International","Gland","Switzerland",S.NGO,"https://wwf.panda.org"],
+["APCO Worldwide","APCO Worldwide","Washington DC","United States",S.CONS,"https://apcoworldwide.com"],
+["Brunswick","Brunswick Group","London","United Kingdom",S.CONS,"https://www.brunswickgroup.com"],
+["FleishmanHillard","FleishmanHillard","St. Louis","United States",S.CONS,"https://fleishmanhillard.com"],
+["FTI Consulting","FTI Consulting","Washington DC","United States",S.CONS,"https://www.fticonsulting.com"],
+["Kreab","Kreab","Stockholm","Sweden",S.CONS,"https://www.kreab.com"]
+];
+// city, country, rent EUR/month, rent note, top tax %, tax note, region
+const CITIES=[
+["London","United Kingdom",2546,"","45.0","","Europe"],
+["Geneva","Switzerland",2493,"","39.7","national average incl. cantonal; Geneva's own rate differs","Europe"],
+["Amsterdam","Netherlands",2336,"","49.5","","Europe"],
+["Copenhagen","Denmark",1770,"","60.5","","Europe"],
+["Lisbon","Portugal",1425,"","53.0","","Europe"],
+["Paris","France",1410,"","55.4","","Europe"],
+["Brussels","Belgium",1230,"","53.5","","Europe"],
+["Frankfurt","Germany",1236,"$1,342","47.5","","Europe"],
+["Rome","Italy",1080,"","47.2","","Europe"],
+["Athens","Greece",595,"Deutsche Bank, 2025","44.0","","Europe"],
+["Washington DC","United States",2580,"$2,800","47.8","37% federal + 10.75% DC","Americas"],
+["New York","United States",3962,"$4,299","51.8","federal + state + city","Americas"],
+["Nairobi","Kenya",415,"KSh 58,478","35.0","","Africa"],
+["Vienna","Austria",1195,"$1,297","55.0","","Europe"],
+["Luxembourg","Luxembourg",2098,"$2,277","45.8","","Europe"],
+["Warsaw","Poland",1128,"$1,224","36.0","","Europe"],
+["Montreal","Canada",1151,"$1,249","33.0","federal rate only; Quebec provincial tax comes on top","Americas"],
+["Panama City","Panama",1217,"$1,320","25.0","","Americas"],
+["Santiago","Chile",586,"$636","40.0","","Americas"],
+["Singapore","Singapore",2467,"$2,676","24.0","","Asia-Pacific"],
+["Tokyo","Japan",1153,"$1,251","45.9","45% plus 2.1% surtax; local inhabitant tax extra","Asia-Pacific"],
+["Bangkok","Thailand",617,"$669","35.0","","Asia-Pacific"],
+["Manila","Philippines",516,"$560","35.0","","Asia-Pacific"],
+["Jakarta","Indonesia",333,"$362","35.0","","Asia-Pacific"],
+["New Delhi","India",235,"$255","39.0","new regime: 30% + surcharge + cess","Asia-Pacific"],
+["Dubai","United Arab Emirates",2158,"$2,341","0","no personal income tax","Middle East"],
+["Doha","Qatar",1923,"$2,087","0","no personal income tax","Middle East"],
+["Addis Ababa","Ethiopia",652,"$707","35.0","","Africa"]
+];
+const E="https://agencies-network.europa.eu/",U="https://jobs.unicef.org/jobs/",NT="https://nato.taleo.net/careersection/2/jobsearch.ftl?lang=en",OS="https://vacancies.osce.org/jobs/";
+// title, org, contract, grade, deadline (ISO with offset, or ""), url, [city, country]
+const JOBS=[
+["European Border and Coast Guard Officer – Member of the Team","FRONTEX","Temporary agent","AST4","2026-12-14T12:00+01:00",E+"european-border-and-coast-guard-officer-member-team-ast4_en"],
+["European Border and Coast Guard Officer – Member of the Team","FRONTEX","Contract agent","FG III","2026-12-14T12:00+01:00",E+"european-border-and-coast-guard-officer-member-team-fgiii_en"],
+["Facility Officer","EUSPA","Temporary agent","","2026-12-15T11:59+01:00",E+"facility-officer_en"],
+["Secured Satellite Telecommunications Service Manager","EUSPA","Temporary agent","","2026-12-15T11:59+01:00",E+"secured-satellite-telecommunications-service-manager_en"],
+["Trainees in Prudential Regulation and Supervisory Policy Department","EBA","Traineeship","","2026-12-15T12:00+01:00",E+"trainees-prudential-regulation-and-supervisory-policy-department_en"],
+["Head of Situational Assessment Sector","FRONTEX","Temporary agent","","2026-12-17T12:00+01:00",E+"head-situational-assessment-sector_en"],
+["Senior AI and Digital Services Officer (ELA/AD/2026/11)","ELA","Temporary agent","AD","2026-12-18T12:00+01:00",E+"senior-ai-and-digital-services-officer-elaad202611_en"],
+["Campaign and Communication Expert (Cedefop/2026/07/AD)","CEDEFOP","Temporary agent","AD","2026-12-22T12:00+01:00",E+"cedefop202607ad-campaign-and-communication-expert_en"],
+["AML Expert (AMLA/CA/2026/38)","AMLA","Contract agent","","2026-12-22T23:59+01:00",E+"aml-expert-amlaca202638_en"],
+["Head of Sector Budget Coordination and Support","EUROJUST","Temporary agent","","2026-12-23T11:59+01:00",E+"head-sector-budget-coordination-and-support_en"],
+["Team Leader – IT Operations & Digital Workplace","ACER","Temporary agent","","2026-12-23T14:00+01:00",E+"team-leader-it-operations-digital-workplace_en"],
+["Senior Policy Expert – PRSP SRRR (TA-56-2026)","EBA","Temporary agent","","2026-12-23T23:59+01:00",E+"senior-policy-expert-prsp-srrr-ta-56-2026_en"],
+["Seconded National Experts (ENISA-SNE-2025-01)","ENISA","Seconded national expert","","2026-12-31T22:59+01:00",E+"seconded-national-experts-snes-enisa-sne-2025-01_en"],
+["Head of Operations Unit (GHEDCTP3/2026/TA/06)","GH EDCTP3","Temporary agent","","2027-01-01T22:59+01:00",E+"head-operations-unit-ghedctp32026ta06_en"],
+["Training Design Specialist","CEPOL","Contract agent","","2027-01-03T23:55+01:00","https://cepol.tal.net/vx/lang-en-GB/mobile-0/channel-1/appcentre-1/brand-2/xf-7b6f59ecb4cc/wid-1/candidate/so/pm/4/pl/1/opp/105-2026-CA-05-Training-Design-Specialist/en-GB"],
+["Head of Unit Resilience and Support (196a)","EDA","Temporary agent","","2027-01-05T23:59+01:00",E+"196a-head-unit-resilience-and-support_en"],
+["Project Officer Airworthiness (084c)","EDA","Temporary agent","","2027-01-05T23:59+01:00",E+"084c-project-officer-airworthiness_en"],
+["Security Officer (eu-LISA/26/TA/AD10/21.1)","eu-LISA","Temporary agent","AD10","2027-01-06T11:59+01:00",E+"security-officer-ad10-ref-eu-lisa26taad10211_en"],
+["Project Officer Information (202a)","EDA","Seconded national expert","","2027-01-07T23:59+01:00",E+"202a-project-officer-information_en"],
+["Project Officer Maritime (201a)","EDA","Seconded national expert","","2027-01-07T23:59+01:00",E+"201a-project-officer-maritime_en"],
+["Project Officer Space (112g)","EDA","Seconded national expert","","2027-01-07T23:59+01:00",E+"112g-project-officer-space_en"],
+["Impact Evaluation Specialist, Evaluation Office","UNICEF","Fixed term","P-4","2026-12-25T23:55+03:00",U+"impact-evaluation-specialist-p-4-ft-00139065-evaluation-office-outposted-to-nairobi-kenya-kenya","Nairobi","Kenya"],
+["Emergency Specialist, Latin America and Caribbean Regional Office","UNICEF","Fixed term","P-3","2026-12-20T23:55-05:00",U+"emergency-specialist-p-3-fixed-term-00118604-panama-city-panama-lacro-panama-panama","Panama City","Panama"],
+["Programme Assistant (364 days)","UNICEF","Temporary","G-5","2026-12-15T23:55-04:00",U+"programme-assistant-g-5-temporary-364-days-00139702-santo-domingo-dominican-republic-lacr-dominican-republic","Santo Domingo","Dominican Republic"],
+["Chief Education","UNICEF","Fixed term","P-4","2026-12-12T23:55+00:00",U+"chief-education-p-4-ft-10430-accra-ghana-wcar-ghana","Accra","Ghana"],
+["Finance Assistants, Global Shared Services Centre (batch recruitment)","UNICEF","Fixed term","G-5","2026-12-18T23:55+01:00",U+"batch-recruitment-finance-assistants-gs-5-ft-finance-section-post-95545-95506-95457-95463-global-shared-services-centre-gssc-open-to-eu-citizens-valid-hungarian-work-permit-holders-hungary","Budapest","Hungary"],
+["Economist/Policy Analyst – Digital Policy, Connectivity Services and Infrastructures","OECD","Fixed term (13 months)","","2027-01-03T23:59+01:00","https://jobs.smartrecruiters.com/OECD/744000164260919-economist-policy-analyst-digital-policy-connectivity-services-and-infrastructures-","Paris","France"],
+["Head, Business Management Systems (vacancy 261886)","NATO","Staff","G17 / A3","2027-01-07T23:59+01:00","https://www.nato.int/en/work-with-us/careers/vacancies","Brussels","Belgium"],
+["Staff Officer (Contracting), SOFCOM – temporary post (job 261774)","NATO","Temporary","G15","2027-01-03T16:59+01:00",NT,"Mons","Belgium"],
+["Temporary Staff, DIANA (job 250739)","NATO","Temporary","TEMP","2026-12-31T16:59+01:00",NT,"London / Tallinn / Halifax","United Kingdom"],
+["Temporary Staff pool, NATO HQ (job 261428)","NATO","Temporary","TEMP","2027-09-05T16:59+02:00",NT,"Brussels","Belgium"],
+["Associate Programme Officer, Roma and Sinti Issues (ODIHR)","OSCE","Secondment","","",OS+"associate-programme-officer-roma-and-sinti-issues-s-5187","Warsaw","Poland"],
+["ICT Assistant, Programme Office in Dushanbe","OSCE","Staff","","",OS+"ict-assistant-5174","Dushanbe","Tajikistan"],
+["Finance and Budget Associate, Programme Office in Dushanbe","OSCE","Staff","G6","",OS+"finance-and-budget-associate-g6-5157","Dushanbe","Tajikistan"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const OM=Object.fromEntries(ORG.map(a=>[a[0],a]));
+const now=new Date();
+const SV=Object.values(S);
+// one job record from the embedded snapshot (array) or from jobs.json (object)
+function mk(j){
+ if(Array.isArray(j))j={title:j[0],org:j[1],contract:j[2],grade:j[3],deadline:j[4],url:j[5],city:j[6],country:j[7]};
+ const o=OM[j.org]||[j.org,j.org_name||j.org,"","",SV.includes(j.sector)?j.sector:S.IGO,""];
+ const d=j.deadline?new Date(j.deadline):null,ok=d&&!isNaN(d);
+ return{t:String(j.title||''),ag:String(j.org||''),agn:String(j.org_name||o[1]),sec:SV.includes(j.sector)?j.sector:o[4],city:String(j.city||o[2]||''),country:String(j.country||o[3]||''),ct:String(j.contract||'See notice'),gr:String(j.grade||''),d:ok?d:null,url:String(j.url||''),days:ok?Math.ceil((d-now)/864e5):null,hrs:ok?(d-now)/36e5:null};
+}
+let jobs=[],cnt={},ccnt={};
+const $=id=>document.getElementById(id);
+$('sAg').textContent=ORG.length;
+const uniq=k=>[...new Set(jobs.map(j=>j[k]))].sort((a,b)=>a.localeCompare(b));
+const fill=(id,vals)=>$(id).insertAdjacentHTML('beforeend',vals.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join(''));
+const fmt=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:d.getFullYear()!==now.getFullYear()?'numeric':undefined})+', '+d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})+' your time';
+const left=j=>j.hrs<24?(j.hrs<1?'under 1 hour':Math.floor(j.hrs)+(Math.floor(j.hrs)===1?' hour':' hours')):j.days+' days';
+const F=['q','fSec','fAg','fCt','fCity'];
+let st={};try{st=JSON.parse(localStorage.getItem('gpj-f')||'{}')}catch(e){}
+function render(){
+ const v=Object.fromEntries(F.map(k=>[k,$(k).value]));const q=v.q.trim().toLowerCase();
+ try{localStorage.setItem('gpj-f',JSON.stringify(v))}catch(e){}
+ const r=jobs.filter(j=>(!v.fSec||j.sec===v.fSec)&&(!v.fAg||j.ag===v.fAg)&&(!v.fCt||j.ct===v.fCt)&&(!v.fCity||j.country===v.fCity)&&(!q||(j.t+' '+j.ag+' '+j.agn+' '+j.city+' '+j.country+' '+j.gr).toLowerCase().includes(q)));
+ $('count').textContent=r.length+' of '+jobs.length+' vacancies, soonest deadline first';
+ $('list').innerHTML=r.length?r.map(j=>`<article class="job"><div><h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.t)}</a></h3><div class="tags"><span class="ag">${esc(j.ag)}</span><span>${esc(j.city)}, ${esc(j.country)}</span><span class="pill">${esc(j.ct)}</span>${j.gr?`<span>${esc(j.gr)}</span>`:''}</div></div>${j.d?`<div class="dl${j.days<=7?' soon':''}"><b>${left(j)}</b>closes ${esc(fmt(j.d))}</div>`:`<div class="dl"><b>Open</b>deadline in notice</div>`}<a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">View notice</a></article>`).join(''):'<div class="empty">No vacancies match these filters.</div>';
+}
+F.forEach(k=>$(k).addEventListener('input',render));
+$('reset').addEventListener('click',()=>{F.forEach(k=>$(k).value='');render()});
+function renderAg(){
+ const q=$('aq').value.trim().toLowerCase();
+ $('agList').innerHTML=Object.values(S).map(g=>{const a=ORG.filter(x=>x[4]===g&&(!q||(x[0]+' '+x[1]+' '+x[2]+' '+x[3]).toLowerCase().includes(q)));if(!a.length)return'';return `<h2 class="grp">${esc(g)} <span style="color:var(--mut);font-weight:500;font-size:16px">${a.length}</span></h2><div class="agrid">${a.map(x=>{const n=cnt[x[0]]||0;return `<div class="agc"><h3>${esc(x[0])}</h3><div class="nm">${esc(x[1])}</div><div class="nm">${esc(x[2])}, ${esc(x[3])}</div><div class="row"><span class="n${n?'':' zero'}">${n?n+' open':'Not yet collected'}</span><a href="${esc(x[5])}" target="_blank" rel="noopener">Website</a></div></div>`}).join('')}</div>`}).join('')||'<div class="empty">No organisation matches.</div>';
+}
+$('aq').addEventListener('input',renderAg);
+const ct2=c=>CITIES.filter(x=>x[1]===c).length;
+let ciSort='rent',ciReg='All regions';const maxR=Math.max(...CITIES.map(c=>c[2]));
+const RG=['All regions','Europe','Americas','Asia-Pacific','Middle East','Africa'];
+$('ciReg').innerHTML=RG.map(r=>`<button type="button" data-r="${r}" aria-pressed="${r===ciReg}">${r}</button>`).join('');
+$('ciReg').addEventListener('click',e=>{const b=e.target.closest('button[data-r]');if(!b)return;ciReg=b.dataset.r;[...$('ciReg').children].forEach(x=>x.setAttribute('aria-pressed',x===b));renderCi()});
+function renderCi(){
+ const L=CITIES.filter(c=>ciReg==='All regions'||c[6]===ciReg).sort((a,b)=>ciSort==='rent'?b[2]-a[2]:ciSort==='tax'?b[4]-a[4]:(ccnt[b[1]]||0)-(ccnt[a[1]]||0));
+ $('ciList').innerHTML=L.map(c=>{const n=ccnt[c[1]]||0;return `<div class="city"><div><h3>${esc(c[0])}</h3><div class="cc">${esc(c[1])}</div></div><div class="rent"><div class="rv">€${c[2].toLocaleString('en-GB')} <small>a month${c[3]?' · '+esc(c[3]):''}</small></div><div class="bar"><i style="width:${(c[2]/maxR*100).toFixed(1)}%"></i></div></div><div class="tx"><b>${c[4]==='0'?'0%':esc(c[4])+'%'}</b><div>top income tax${c[5]?' · '+esc(c[5]):''}</div></div><button type="button" data-c="${esc(c[1])}" ${n?'':'disabled'}>${n?n+(n===1?' job':' jobs')+(ct2(c[1])>1?' in '+esc(c[1]):''):'No jobs yet'}</button></div>`}).join('');
+}
+['sRent','sTax','sJobs'].forEach(id=>$(id).addEventListener('click',()=>{ciSort=id==='sRent'?'rent':id==='sTax'?'tax':'jobs';['sRent','sTax','sJobs'].forEach(k=>$(k).setAttribute('aria-pressed',k===id));renderCi()}));
+$('ciList').addEventListener('click',e=>{const b=e.target.closest('button[data-c]');if(!b)return;F.forEach(k=>$(k).value='');$('fCity').value=b.dataset.c;render();show('jobs');scrollTo({top:0})});
+const P={jobs:['pJobs','tabJobs','#vacancies'],ci:['pCi','tabCi','#cities'],ag:['pAg','tabAg','#organisations']};
+function show(v){for(const k in P){$(P[k][0]).hidden=k!==v;$(P[k][1]).setAttribute('aria-selected',k===v)}if(location.hash!==P[v][2])history.replaceState(null,'',P[v][2])}
+$('tabJobs').addEventListener('click',()=>show('jobs'));
+$('tabCi').addEventListener('click',()=>show('ci'));
+$('tabAg').addEventListener('click',()=>show('ag'));
+show(location.hash==='#organisations'?'ag':location.hash==='#cities'?'ci':'jobs');
+function setJobs(list){
+ jobs=list.map(mk).filter(j=>j.t&&j.url&&(!j.d||j.d>now)).sort((a,b)=>(a.d?a.d:Infinity)-(b.d?b.d:Infinity));
+ $('sOpen').textContent=jobs.length;
+ $('sWeek').textContent=jobs.filter(j=>j.days!==null&&j.days<=7).length;
+ $('sCo').textContent=new Set(jobs.map(j=>j.country).filter(Boolean)).size;
+ const keep=Object.fromEntries(F.map(k=>[k,$(k).value||st[k]||'']));
+ ['fSec','fAg','fCt','fCity'].forEach(id=>{const el=$(id);while(el.options.length>1)el.remove(1)});
+ fill('fSec',SV.filter(v=>jobs.some(j=>j.sec===v)));fill('fAg',uniq('ag'));fill('fCt',uniq('ct'));fill('fCity',uniq('country').filter(Boolean));
+ F.forEach(k=>{const v=keep[k];if(v&&(k==='q'||[...$(k).options].some(o=>o.value===v)))$(k).value=v});
+ cnt={};ccnt={};jobs.forEach(j=>{cnt[j.ag]=(cnt[j.ag]||0)+1;ccnt[j.country]=(ccnt[j.country]||0)+1});
+ render();renderAg();renderCi();
+}
+setJobs(JOBS);
+// live data written daily by the collector; the embedded snapshot stays if it is missing
+fetch('jobs.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{
+ if(!d||!Array.isArray(d.jobs)||!d.jobs.length)return;
+ setJobs(d.jobs);
+ const u=d.updated?new Date(d.updated):null;
+ $('dataNote').textContent='Live data from '+(Array.isArray(d.sources)?d.sources.length+(d.sources.length===1?' source':' sources'):'official careers sites')+(u&&!isNaN(u)?', updated '+u.toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'')+'. Every button goes to the official notice; check it for the exact place of work and eligibility.';
+}).catch(()=>{});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1642 @@
+[
+ {
+  "code": "European Commission",
+  "name": "European Commission",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU institutions",
+  "website": "https://commission.europa.eu"
+ },
+ {
+  "code": "European Parliament",
+  "name": "European Parliament",
+  "city": "Brussels / Strasbourg / Luxembourg",
+  "country": "Belgium",
+  "sector": "EU institutions",
+  "website": "https://www.europarl.europa.eu"
+ },
+ {
+  "code": "Council of the EU",
+  "name": "Council of the European Union",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU institutions",
+  "website": "https://www.consilium.europa.eu"
+ },
+ {
+  "code": "EEAS",
+  "name": "European External Action Service",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU institutions",
+  "website": "https://www.eeas.europa.eu"
+ },
+ {
+  "code": "CJEU",
+  "name": "Court of Justice of the European Union",
+  "city": "Luxembourg",
+  "country": "Luxembourg",
+  "sector": "EU institutions",
+  "website": "https://curia.europa.eu"
+ },
+ {
+  "code": "ECA",
+  "name": "European Court of Auditors",
+  "city": "Luxembourg",
+  "country": "Luxembourg",
+  "sector": "EU institutions",
+  "website": "https://www.eca.europa.eu"
+ },
+ {
+  "code": "ECB",
+  "name": "European Central Bank",
+  "city": "Frankfurt",
+  "country": "Germany",
+  "sector": "EU institutions",
+  "website": "https://www.ecb.europa.eu"
+ },
+ {
+  "code": "ACER",
+  "name": "Agency for the Cooperation of Energy Regulators",
+  "city": "Ljubljana",
+  "country": "Slovenia",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.acer.europa.eu"
+ },
+ {
+  "code": "AMLA",
+  "name": "Anti-Money Laundering Authority",
+  "city": "Frankfurt",
+  "country": "Germany",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.amla.europa.eu"
+ },
+ {
+  "code": "BEREC Office",
+  "name": "Agency for Support for BEREC",
+  "city": "Riga",
+  "country": "Latvia",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.berec.europa.eu"
+ },
+ {
+  "code": "CdT",
+  "name": "Translation Centre for the Bodies of the EU",
+  "city": "Luxembourg",
+  "country": "Luxembourg",
+  "sector": "EU agencies and bodies",
+  "website": "https://cdt.europa.eu"
+ },
+ {
+  "code": "CEDEFOP",
+  "name": "European Centre for the Development of Vocational Training",
+  "city": "Thessaloniki",
+  "country": "Greece",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.cedefop.europa.eu"
+ },
+ {
+  "code": "CEPOL",
+  "name": "EU Agency for Law Enforcement Training",
+  "city": "Budapest",
+  "country": "Hungary",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.cepol.europa.eu"
+ },
+ {
+  "code": "CPVO",
+  "name": "Community Plant Variety Office",
+  "city": "Angers",
+  "country": "France",
+  "sector": "EU agencies and bodies",
+  "website": "https://cpvo.europa.eu"
+ },
+ {
+  "code": "EASA",
+  "name": "EU Aviation Safety Agency",
+  "city": "Cologne",
+  "country": "Germany",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.easa.europa.eu"
+ },
+ {
+  "code": "EBA",
+  "name": "European Banking Authority",
+  "city": "Paris",
+  "country": "France",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.eba.europa.eu"
+ },
+ {
+  "code": "ECDC",
+  "name": "European Centre for Disease Prevention and Control",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.ecdc.europa.eu"
+ },
+ {
+  "code": "ECHA",
+  "name": "European Chemicals Agency",
+  "city": "Helsinki",
+  "country": "Finland",
+  "sector": "EU agencies and bodies",
+  "website": "https://echa.europa.eu"
+ },
+ {
+  "code": "EEA",
+  "name": "European Environment Agency",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.eea.europa.eu"
+ },
+ {
+  "code": "EFCA",
+  "name": "European Fisheries Control Agency",
+  "city": "Vigo",
+  "country": "Spain",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.efca.europa.eu"
+ },
+ {
+  "code": "EFSA",
+  "name": "European Food Safety Authority",
+  "city": "Parma",
+  "country": "Italy",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.efsa.europa.eu"
+ },
+ {
+  "code": "EIGE",
+  "name": "European Institute for Gender Equality",
+  "city": "Vilnius",
+  "country": "Lithuania",
+  "sector": "EU agencies and bodies",
+  "website": "https://eige.europa.eu"
+ },
+ {
+  "code": "EIOPA",
+  "name": "European Insurance and Occupational Pensions Authority",
+  "city": "Frankfurt",
+  "country": "Germany",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.eiopa.europa.eu"
+ },
+ {
+  "code": "ELA",
+  "name": "European Labour Authority",
+  "city": "Bratislava",
+  "country": "Slovakia",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.ela.europa.eu"
+ },
+ {
+  "code": "EMA",
+  "name": "European Medicines Agency",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.ema.europa.eu"
+ },
+ {
+  "code": "EMSA",
+  "name": "European Maritime Safety Agency",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.emsa.europa.eu"
+ },
+ {
+  "code": "ENISA",
+  "name": "EU Agency for Cybersecurity",
+  "city": "Athens",
+  "country": "Greece",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.enisa.europa.eu"
+ },
+ {
+  "code": "EPPO",
+  "name": "European Public Prosecutor's Office",
+  "city": "Luxembourg",
+  "country": "Luxembourg",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.eppo.europa.eu"
+ },
+ {
+  "code": "ERA",
+  "name": "EU Agency for Railways",
+  "city": "Valenciennes",
+  "country": "France",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.era.europa.eu"
+ },
+ {
+  "code": "ESMA",
+  "name": "European Securities and Markets Authority",
+  "city": "Paris",
+  "country": "France",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.esma.europa.eu"
+ },
+ {
+  "code": "ETF",
+  "name": "European Training Foundation",
+  "city": "Turin",
+  "country": "Italy",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.etf.europa.eu"
+ },
+ {
+  "code": "EUAA",
+  "name": "EU Agency for Asylum",
+  "city": "Valletta",
+  "country": "Malta",
+  "sector": "EU agencies and bodies",
+  "website": "https://euaa.europa.eu"
+ },
+ {
+  "code": "EUDA",
+  "name": "EU Drugs Agency",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.euda.europa.eu"
+ },
+ {
+  "code": "EU-OSHA",
+  "name": "European Agency for Safety and Health at Work",
+  "city": "Bilbao",
+  "country": "Spain",
+  "sector": "EU agencies and bodies",
+  "website": "https://osha.europa.eu"
+ },
+ {
+  "code": "EUIPO",
+  "name": "EU Intellectual Property Office",
+  "city": "Alicante",
+  "country": "Spain",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.euipo.europa.eu"
+ },
+ {
+  "code": "eu-LISA",
+  "name": "EU Agency for Large-Scale IT Systems",
+  "city": "Tallinn",
+  "country": "Estonia",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.eulisa.europa.eu"
+ },
+ {
+  "code": "EUSPA",
+  "name": "EU Agency for the Space Programme",
+  "city": "Prague",
+  "country": "Czechia",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.euspa.europa.eu"
+ },
+ {
+  "code": "EUROFOUND",
+  "name": "European Foundation for the Improvement of Living and Working Conditions",
+  "city": "Dublin",
+  "country": "Ireland",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.eurofound.europa.eu"
+ },
+ {
+  "code": "EUROJUST",
+  "name": "EU Agency for Criminal Justice Cooperation",
+  "city": "The Hague",
+  "country": "Netherlands",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.eurojust.europa.eu"
+ },
+ {
+  "code": "EUROPOL",
+  "name": "EU Agency for Law Enforcement Cooperation",
+  "city": "The Hague",
+  "country": "Netherlands",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.europol.europa.eu"
+ },
+ {
+  "code": "FRA",
+  "name": "EU Agency for Fundamental Rights",
+  "city": "Vienna",
+  "country": "Austria",
+  "sector": "EU agencies and bodies",
+  "website": "https://fra.europa.eu"
+ },
+ {
+  "code": "FRONTEX",
+  "name": "European Border and Coast Guard Agency",
+  "city": "Warsaw",
+  "country": "Poland",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.frontex.europa.eu"
+ },
+ {
+  "code": "SRB",
+  "name": "Single Resolution Board",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.srb.europa.eu"
+ },
+ {
+  "code": "EDA",
+  "name": "European Defence Agency",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://eda.europa.eu"
+ },
+ {
+  "code": "SatCen",
+  "name": "EU Satellite Centre",
+  "city": "Torrejón de Ardoz",
+  "country": "Spain",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.satcen.europa.eu"
+ },
+ {
+  "code": "EUISS",
+  "name": "EU Institute for Security Studies",
+  "city": "Paris",
+  "country": "France",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.iss.europa.eu"
+ },
+ {
+  "code": "ESA",
+  "name": "Euratom Supply Agency",
+  "city": "Luxembourg",
+  "country": "Luxembourg",
+  "sector": "EU agencies and bodies",
+  "website": "https://euratom-supply.ec.europa.eu"
+ },
+ {
+  "code": "EIT",
+  "name": "European Institute of Innovation and Technology",
+  "city": "Budapest",
+  "country": "Hungary",
+  "sector": "EU agencies and bodies",
+  "website": "https://eit.europa.eu"
+ },
+ {
+  "code": "ECCC",
+  "name": "European Cybersecurity Competence Centre",
+  "city": "Bucharest",
+  "country": "Romania",
+  "sector": "EU agencies and bodies",
+  "website": "https://cybersecurity-centre.europa.eu"
+ },
+ {
+  "code": "CINEA",
+  "name": "European Climate, Infrastructure and Environment Executive Agency",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://cinea.ec.europa.eu"
+ },
+ {
+  "code": "EACEA",
+  "name": "European Education and Culture Executive Agency",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.eacea.ec.europa.eu"
+ },
+ {
+  "code": "EISMEA",
+  "name": "European Innovation Council and SMEs Executive Agency",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://eismea.ec.europa.eu"
+ },
+ {
+  "code": "ERCEA",
+  "name": "European Research Council Executive Agency",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://erc.europa.eu"
+ },
+ {
+  "code": "HaDEA",
+  "name": "European Health and Digital Executive Agency",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://hadea.ec.europa.eu"
+ },
+ {
+  "code": "REA",
+  "name": "European Research Executive Agency",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://rea.ec.europa.eu"
+ },
+ {
+  "code": "CBE JU",
+  "name": "Circular Bio-based Europe Joint Undertaking",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.cbe.europa.eu"
+ },
+ {
+  "code": "Chips JU",
+  "name": "Chips Joint Undertaking",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.chips-ju.europa.eu"
+ },
+ {
+  "code": "Clean Aviation",
+  "name": "Clean Aviation Joint Undertaking",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.clean-aviation.eu"
+ },
+ {
+  "code": "Clean Hydrogen",
+  "name": "Clean Hydrogen Partnership",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.clean-hydrogen.europa.eu"
+ },
+ {
+  "code": "EU-Rail",
+  "name": "Europe's Rail Joint Undertaking",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://rail-research.europa.eu"
+ },
+ {
+  "code": "EuroHPC",
+  "name": "European High Performance Computing Joint Undertaking",
+  "city": "Luxembourg",
+  "country": "Luxembourg",
+  "sector": "EU agencies and bodies",
+  "website": "https://eurohpc-ju.europa.eu"
+ },
+ {
+  "code": "F4E",
+  "name": "Fusion for Energy",
+  "city": "Barcelona",
+  "country": "Spain",
+  "sector": "EU agencies and bodies",
+  "website": "https://fusionforenergy.europa.eu"
+ },
+ {
+  "code": "GH EDCTP3",
+  "name": "Global Health EDCTP3 Joint Undertaking",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.global-health-edctp3.europa.eu"
+ },
+ {
+  "code": "IHI JU",
+  "name": "Innovative Health Initiative Joint Undertaking",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.ihi.europa.eu"
+ },
+ {
+  "code": "SESAR 3 JU",
+  "name": "SESAR 3 Joint Undertaking",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://www.sesarju.eu"
+ },
+ {
+  "code": "SNS JU",
+  "name": "Smart Networks and Services Joint Undertaking",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "EU agencies and bodies",
+  "website": "https://smart-networks.europa.eu"
+ },
+ {
+  "code": "UN Secretariat",
+  "name": "United Nations Secretariat",
+  "city": "New York",
+  "country": "United States",
+  "sector": "UN system",
+  "website": "https://careers.un.org"
+ },
+ {
+  "code": "UNDP",
+  "name": "UN Development Programme",
+  "city": "New York",
+  "country": "United States",
+  "sector": "UN system",
+  "website": "https://www.undp.org"
+ },
+ {
+  "code": "UNICEF",
+  "name": "UN Children's Fund",
+  "city": "New York",
+  "country": "United States",
+  "sector": "UN system",
+  "website": "https://jobs.unicef.org"
+ },
+ {
+  "code": "UNHCR",
+  "name": "UN Refugee Agency",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "UN system",
+  "website": "https://www.unhcr.org"
+ },
+ {
+  "code": "WFP",
+  "name": "World Food Programme",
+  "city": "Rome",
+  "country": "Italy",
+  "sector": "UN system",
+  "website": "https://www.wfp.org"
+ },
+ {
+  "code": "WHO",
+  "name": "World Health Organization",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "UN system",
+  "website": "https://www.who.int"
+ },
+ {
+  "code": "FAO",
+  "name": "Food and Agriculture Organization",
+  "city": "Rome",
+  "country": "Italy",
+  "sector": "UN system",
+  "website": "https://www.fao.org"
+ },
+ {
+  "code": "UNESCO",
+  "name": "UN Educational, Scientific and Cultural Organization",
+  "city": "Paris",
+  "country": "France",
+  "sector": "UN system",
+  "website": "https://www.unesco.org"
+ },
+ {
+  "code": "ILO",
+  "name": "International Labour Organization",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "UN system",
+  "website": "https://www.ilo.org"
+ },
+ {
+  "code": "IOM",
+  "name": "International Organization for Migration",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "UN system",
+  "website": "https://www.iom.int"
+ },
+ {
+  "code": "UNFPA",
+  "name": "UN Population Fund",
+  "city": "New York",
+  "country": "United States",
+  "sector": "UN system",
+  "website": "https://www.unfpa.org"
+ },
+ {
+  "code": "UN Women",
+  "name": "UN Entity for Gender Equality",
+  "city": "New York",
+  "country": "United States",
+  "sector": "UN system",
+  "website": "https://www.unwomen.org"
+ },
+ {
+  "code": "UNEP",
+  "name": "UN Environment Programme",
+  "city": "Nairobi",
+  "country": "Kenya",
+  "sector": "UN system",
+  "website": "https://www.unep.org"
+ },
+ {
+  "code": "UNOPS",
+  "name": "UN Office for Project Services",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "sector": "UN system",
+  "website": "https://www.unops.org"
+ },
+ {
+  "code": "IAEA",
+  "name": "International Atomic Energy Agency",
+  "city": "Vienna",
+  "country": "Austria",
+  "sector": "UN system",
+  "website": "https://www.iaea.org"
+ },
+ {
+  "code": "ICAO",
+  "name": "International Civil Aviation Organization",
+  "city": "Montreal",
+  "country": "Canada",
+  "sector": "UN system",
+  "website": "https://www.icao.int"
+ },
+ {
+  "code": "ITU",
+  "name": "International Telecommunication Union",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "UN system",
+  "website": "https://www.itu.int"
+ },
+ {
+  "code": "WIPO",
+  "name": "World Intellectual Property Organization",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "UN system",
+  "website": "https://www.wipo.int"
+ },
+ {
+  "code": "World Bank",
+  "name": "World Bank Group",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Development banks",
+  "website": "https://www.worldbank.org"
+ },
+ {
+  "code": "IMF",
+  "name": "International Monetary Fund",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Development banks",
+  "website": "https://www.imf.org"
+ },
+ {
+  "code": "EIB",
+  "name": "European Investment Bank",
+  "city": "Luxembourg",
+  "country": "Luxembourg",
+  "sector": "Development banks",
+  "website": "https://www.eib.org"
+ },
+ {
+  "code": "EBRD",
+  "name": "European Bank for Reconstruction and Development",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "Development banks",
+  "website": "https://www.ebrd.com"
+ },
+ {
+  "code": "ADB",
+  "name": "Asian Development Bank",
+  "city": "Manila",
+  "country": "Philippines",
+  "sector": "Development banks",
+  "website": "https://www.adb.org"
+ },
+ {
+  "code": "AfDB",
+  "name": "African Development Bank",
+  "city": "Abidjan",
+  "country": "Côte d'Ivoire",
+  "sector": "Development banks",
+  "website": "https://www.afdb.org"
+ },
+ {
+  "code": "IDB",
+  "name": "Inter-American Development Bank",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Development banks",
+  "website": "https://www.iadb.org"
+ },
+ {
+  "code": "AIIB",
+  "name": "Asian Infrastructure Investment Bank",
+  "city": "Beijing",
+  "country": "China",
+  "sector": "Development banks",
+  "website": "https://www.aiib.org"
+ },
+ {
+  "code": "CEB",
+  "name": "Council of Europe Development Bank",
+  "city": "Paris",
+  "country": "France",
+  "sector": "Development banks",
+  "website": "https://coebank.org"
+ },
+ {
+  "code": "OECD",
+  "name": "Organisation for Economic Co-operation and Development",
+  "city": "Paris",
+  "country": "France",
+  "sector": "Other international organisations",
+  "website": "https://www.oecd.org"
+ },
+ {
+  "code": "NATO",
+  "name": "North Atlantic Treaty Organization",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "Other international organisations",
+  "website": "https://www.nato.int"
+ },
+ {
+  "code": "OSCE",
+  "name": "Organization for Security and Co-operation in Europe",
+  "city": "Vienna",
+  "country": "Austria",
+  "sector": "Other international organisations",
+  "website": "https://www.osce.org"
+ },
+ {
+  "code": "Council of Europe",
+  "name": "Council of Europe",
+  "city": "Strasbourg",
+  "country": "France",
+  "sector": "Other international organisations",
+  "website": "https://www.coe.int"
+ },
+ {
+  "code": "WTO",
+  "name": "World Trade Organization",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "Other international organisations",
+  "website": "https://www.wto.org"
+ },
+ {
+  "code": "CERN",
+  "name": "European Organization for Nuclear Research",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "Other international organisations",
+  "website": "https://home.cern"
+ },
+ {
+  "code": "ESA (space)",
+  "name": "European Space Agency",
+  "city": "Paris",
+  "country": "France",
+  "sector": "Other international organisations",
+  "website": "https://www.esa.int"
+ },
+ {
+  "code": "ICRC",
+  "name": "International Committee of the Red Cross",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "Other international organisations",
+  "website": "https://www.icrc.org"
+ },
+ {
+  "code": "UNESCAP",
+  "name": "UN Economic and Social Commission for Asia and the Pacific",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "sector": "UN system",
+  "website": "https://www.unescap.org"
+ },
+ {
+  "code": "UNECA",
+  "name": "UN Economic Commission for Africa",
+  "city": "Addis Ababa",
+  "country": "Ethiopia",
+  "sector": "UN system",
+  "website": "https://www.uneca.org"
+ },
+ {
+  "code": "ECLAC",
+  "name": "UN Economic Commission for Latin America and the Caribbean",
+  "city": "Santiago",
+  "country": "Chile",
+  "sector": "UN system",
+  "website": "https://www.cepal.org"
+ },
+ {
+  "code": "ESCWA",
+  "name": "UN Economic and Social Commission for Western Asia",
+  "city": "Beirut",
+  "country": "Lebanon",
+  "sector": "UN system",
+  "website": "https://www.unescwa.org"
+ },
+ {
+  "code": "UN-Habitat",
+  "name": "UN Human Settlements Programme",
+  "city": "Nairobi",
+  "country": "Kenya",
+  "sector": "UN system",
+  "website": "https://unhabitat.org"
+ },
+ {
+  "code": "UNIDO",
+  "name": "UN Industrial Development Organization",
+  "city": "Vienna",
+  "country": "Austria",
+  "sector": "UN system",
+  "website": "https://www.unido.org"
+ },
+ {
+  "code": "UNU",
+  "name": "United Nations University",
+  "city": "Tokyo",
+  "country": "Japan",
+  "sector": "UN system",
+  "website": "https://unu.edu"
+ },
+ {
+  "code": "IsDB",
+  "name": "Islamic Development Bank",
+  "city": "Jeddah",
+  "country": "Saudi Arabia",
+  "sector": "Development banks",
+  "website": "https://www.isdb.org"
+ },
+ {
+  "code": "NDB",
+  "name": "New Development Bank",
+  "city": "Shanghai",
+  "country": "China",
+  "sector": "Development banks",
+  "website": "https://www.ndb.int"
+ },
+ {
+  "code": "CAF",
+  "name": "CAF – Development Bank of Latin America and the Caribbean",
+  "city": "Caracas",
+  "country": "Venezuela",
+  "sector": "Development banks",
+  "website": "https://www.caf.com"
+ },
+ {
+  "code": "Afreximbank",
+  "name": "African Export-Import Bank",
+  "city": "Cairo",
+  "country": "Egypt",
+  "sector": "Development banks",
+  "website": "https://www.afreximbank.com"
+ },
+ {
+  "code": "African Union",
+  "name": "African Union Commission",
+  "city": "Addis Ababa",
+  "country": "Ethiopia",
+  "sector": "Regional organisations",
+  "website": "https://au.int"
+ },
+ {
+  "code": "ASEAN",
+  "name": "ASEAN Secretariat",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "sector": "Regional organisations",
+  "website": "https://asean.org"
+ },
+ {
+  "code": "APEC",
+  "name": "APEC Secretariat",
+  "city": "Singapore",
+  "country": "Singapore",
+  "sector": "Regional organisations",
+  "website": "https://www.apec.org"
+ },
+ {
+  "code": "OAS",
+  "name": "Organization of American States",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Regional organisations",
+  "website": "https://www.oas.org"
+ },
+ {
+  "code": "GCC",
+  "name": "Gulf Cooperation Council Secretariat",
+  "city": "Riyadh",
+  "country": "Saudi Arabia",
+  "sector": "Regional organisations",
+  "website": "https://www.gcc-sg.org"
+ },
+ {
+  "code": "ECOWAS",
+  "name": "ECOWAS Commission",
+  "city": "Abuja",
+  "country": "Nigeria",
+  "sector": "Regional organisations",
+  "website": "https://www.ecowas.int"
+ },
+ {
+  "code": "CARICOM",
+  "name": "CARICOM Secretariat",
+  "city": "Georgetown",
+  "country": "Guyana",
+  "sector": "Regional organisations",
+  "website": "https://caricom.org"
+ },
+ {
+  "code": "Commonwealth",
+  "name": "Commonwealth Secretariat",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "Regional organisations",
+  "website": "https://thecommonwealth.org"
+ },
+ {
+  "code": "OIF",
+  "name": "Organisation internationale de la Francophonie",
+  "city": "Paris",
+  "country": "France",
+  "sector": "Regional organisations",
+  "website": "https://www.francophonie.org"
+ },
+ {
+  "code": "ORF",
+  "name": "Observer Research Foundation",
+  "city": "New Delhi",
+  "country": "India",
+  "sector": "Think tanks",
+  "website": "https://www.orfonline.org"
+ },
+ {
+  "code": "Lowy Institute",
+  "name": "Lowy Institute",
+  "city": "Sydney",
+  "country": "Australia",
+  "sector": "Think tanks",
+  "website": "https://www.lowyinstitute.org"
+ },
+ {
+  "code": "ISEAS",
+  "name": "ISEAS – Yusof Ishak Institute",
+  "city": "Singapore",
+  "country": "Singapore",
+  "sector": "Think tanks",
+  "website": "https://www.iseas.edu.sg"
+ },
+ {
+  "code": "SAIIA",
+  "name": "South African Institute of International Affairs",
+  "city": "Johannesburg",
+  "country": "South Africa",
+  "sector": "Think tanks",
+  "website": "https://saiia.org.za"
+ },
+ {
+  "code": "MSF",
+  "name": "Médecins Sans Frontières International",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "NGOs and advocacy",
+  "website": "https://www.msf.org"
+ },
+ {
+  "code": "IRC",
+  "name": "International Rescue Committee",
+  "city": "New York",
+  "country": "United States",
+  "sector": "NGOs and advocacy",
+  "website": "https://www.rescue.org"
+ },
+ {
+  "code": "Save the Children",
+  "name": "Save the Children International",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "NGOs and advocacy",
+  "website": "https://www.savethechildren.net"
+ },
+ {
+  "code": "BRAC",
+  "name": "BRAC",
+  "city": "Dhaka",
+  "country": "Bangladesh",
+  "sector": "NGOs and advocacy",
+  "website": "https://www.brac.net"
+ },
+ {
+  "code": "Global Fund",
+  "name": "The Global Fund",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "NGOs and advocacy",
+  "website": "https://www.theglobalfund.org"
+ },
+ {
+  "code": "Gavi",
+  "name": "Gavi, the Vaccine Alliance",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "NGOs and advocacy",
+  "website": "https://www.gavi.org"
+ },
+ {
+  "code": "Teneo",
+  "name": "Teneo",
+  "city": "New York",
+  "country": "United States",
+  "sector": "Public affairs consultancies",
+  "website": "https://www.teneo.com"
+ },
+ {
+  "code": "Weber Shandwick",
+  "name": "Weber Shandwick",
+  "city": "New York",
+  "country": "United States",
+  "sector": "Public affairs consultancies",
+  "website": "https://webershandwick.com"
+ },
+ {
+  "code": "Bruegel",
+  "name": "Bruegel",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "Think tanks",
+  "website": "https://www.bruegel.org"
+ },
+ {
+  "code": "CEPS",
+  "name": "Centre for European Policy Studies",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "Think tanks",
+  "website": "https://www.ceps.eu"
+ },
+ {
+  "code": "ECFR",
+  "name": "European Council on Foreign Relations",
+  "city": "Berlin",
+  "country": "Germany",
+  "sector": "Think tanks",
+  "website": "https://ecfr.eu"
+ },
+ {
+  "code": "Chatham House",
+  "name": "Royal Institute of International Affairs",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "Think tanks",
+  "website": "https://www.chathamhouse.org"
+ },
+ {
+  "code": "Brookings",
+  "name": "Brookings Institution",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Think tanks",
+  "website": "https://www.brookings.edu"
+ },
+ {
+  "code": "Carnegie",
+  "name": "Carnegie Endowment for International Peace",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Think tanks",
+  "website": "https://carnegieendowment.org"
+ },
+ {
+  "code": "CSIS",
+  "name": "Center for Strategic and International Studies",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Think tanks",
+  "website": "https://www.csis.org"
+ },
+ {
+  "code": "Amnesty International",
+  "name": "Amnesty International",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "NGOs and advocacy",
+  "website": "https://www.amnesty.org"
+ },
+ {
+  "code": "Human Rights Watch",
+  "name": "Human Rights Watch",
+  "city": "New York",
+  "country": "United States",
+  "sector": "NGOs and advocacy",
+  "website": "https://www.hrw.org"
+ },
+ {
+  "code": "Oxfam",
+  "name": "Oxfam International",
+  "city": "Nairobi",
+  "country": "Kenya",
+  "sector": "NGOs and advocacy",
+  "website": "https://www.oxfam.org"
+ },
+ {
+  "code": "Transparency International",
+  "name": "Transparency International",
+  "city": "Berlin",
+  "country": "Germany",
+  "sector": "NGOs and advocacy",
+  "website": "https://www.transparency.org"
+ },
+ {
+  "code": "WWF",
+  "name": "WWF International",
+  "city": "Gland",
+  "country": "Switzerland",
+  "sector": "NGOs and advocacy",
+  "website": "https://wwf.panda.org"
+ },
+ {
+  "code": "APCO Worldwide",
+  "name": "APCO Worldwide",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Public affairs consultancies",
+  "website": "https://apcoworldwide.com"
+ },
+ {
+  "code": "Brunswick",
+  "name": "Brunswick Group",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "Public affairs consultancies",
+  "website": "https://www.brunswickgroup.com"
+ },
+ {
+  "code": "FleishmanHillard",
+  "name": "FleishmanHillard",
+  "city": "St. Louis",
+  "country": "United States",
+  "sector": "Public affairs consultancies",
+  "website": "https://fleishmanhillard.com"
+ },
+ {
+  "code": "FTI Consulting",
+  "name": "FTI Consulting",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Public affairs consultancies",
+  "website": "https://www.fticonsulting.com"
+ },
+ {
+  "code": "Kreab",
+  "name": "Kreab",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "sector": "Public affairs consultancies",
+  "website": "https://www.kreab.com"
+ },
+ {
+  "code": "JTI",
+  "name": "Japan Tobacco International",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "Companies and trade associations",
+  "website": "https://www.jti.com"
+ },
+ {
+  "code": "Vodafone",
+  "name": "Vodafone Group",
+  "city": "Newbury",
+  "country": "United Kingdom",
+  "sector": "Companies and trade associations",
+  "website": "https://www.vodafone.com"
+ },
+ {
+  "code": "PMI",
+  "name": "Philip Morris International",
+  "city": "Lausanne",
+  "country": "Switzerland",
+  "sector": "Companies and trade associations",
+  "website": "https://www.pmi.com"
+ },
+ {
+  "code": "BAT",
+  "name": "British American Tobacco",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "Companies and trade associations",
+  "website": "https://www.bat.com"
+ },
+ {
+  "code": "Microsoft",
+  "name": "Microsoft",
+  "city": "Redmond",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.microsoft.com"
+ },
+ {
+  "code": "Google",
+  "name": "Google",
+  "city": "Mountain View",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.google.com"
+ },
+ {
+  "code": "Meta",
+  "name": "Meta",
+  "city": "Menlo Park",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.meta.com"
+ },
+ {
+  "code": "Amazon",
+  "name": "Amazon",
+  "city": "Seattle",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.amazon.jobs"
+ },
+ {
+  "code": "Apple",
+  "name": "Apple",
+  "city": "Cupertino",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.apple.com"
+ },
+ {
+  "code": "TikTok",
+  "name": "TikTok",
+  "city": "Singapore",
+  "country": "Singapore",
+  "sector": "Companies and trade associations",
+  "website": "https://www.tiktok.com"
+ },
+ {
+  "code": "Shopify",
+  "name": "Shopify",
+  "city": "Ottawa",
+  "country": "Canada",
+  "sector": "Companies and trade associations",
+  "website": "https://www.shopify.com"
+ },
+ {
+  "code": "Salesforce",
+  "name": "Salesforce",
+  "city": "San Francisco",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.salesforce.com"
+ },
+ {
+  "code": "Cisco",
+  "name": "Cisco",
+  "city": "San Jose",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.cisco.com"
+ },
+ {
+  "code": "Lilly",
+  "name": "Eli Lilly and Company",
+  "city": "Indianapolis",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.lilly.com"
+ },
+ {
+  "code": "Novartis",
+  "name": "Novartis",
+  "city": "Basel",
+  "country": "Switzerland",
+  "sector": "Companies and trade associations",
+  "website": "https://www.novartis.com"
+ },
+ {
+  "code": "Roche",
+  "name": "Roche",
+  "city": "Basel",
+  "country": "Switzerland",
+  "sector": "Companies and trade associations",
+  "website": "https://www.roche.com"
+ },
+ {
+  "code": "Pfizer",
+  "name": "Pfizer",
+  "city": "New York",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.pfizer.com"
+ },
+ {
+  "code": "Shell",
+  "name": "Shell",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "Companies and trade associations",
+  "website": "https://www.shell.com"
+ },
+ {
+  "code": "TotalEnergies",
+  "name": "TotalEnergies",
+  "city": "Paris",
+  "country": "France",
+  "sector": "Companies and trade associations",
+  "website": "https://totalenergies.com"
+ },
+ {
+  "code": "Airbus",
+  "name": "Airbus",
+  "city": "Toulouse",
+  "country": "France",
+  "sector": "Companies and trade associations",
+  "website": "https://www.airbus.com"
+ },
+ {
+  "code": "Siemens",
+  "name": "Siemens",
+  "city": "Munich",
+  "country": "Germany",
+  "sector": "Companies and trade associations",
+  "website": "https://www.siemens.com"
+ },
+ {
+  "code": "Nestlé",
+  "name": "Nestlé",
+  "city": "Vevey",
+  "country": "Switzerland",
+  "sector": "Companies and trade associations",
+  "website": "https://www.nestle.com"
+ },
+ {
+  "code": "Deutsche Telekom",
+  "name": "Deutsche Telekom",
+  "city": "Bonn",
+  "country": "Germany",
+  "sector": "Companies and trade associations",
+  "website": "https://www.telekom.com"
+ },
+ {
+  "code": "Orange",
+  "name": "Orange",
+  "city": "Paris",
+  "country": "France",
+  "sector": "Companies and trade associations",
+  "website": "https://www.orange.com"
+ },
+ {
+  "code": "Revolut",
+  "name": "Revolut",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "Companies and trade associations",
+  "website": "https://www.revolut.com"
+ },
+ {
+  "code": "S&P Global",
+  "name": "S&P Global",
+  "city": "New York",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.spglobal.com"
+ },
+ {
+  "code": "Wise",
+  "name": "Wise",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "Companies and trade associations",
+  "website": "https://wise.com"
+ },
+ {
+  "code": "Charles River",
+  "name": "Charles River Laboratories",
+  "city": "Wilmington",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.criver.com"
+ },
+ {
+  "code": "EdgeConneX",
+  "name": "EdgeConneX",
+  "city": "Herndon",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.edgeconnex.com"
+ },
+ {
+  "code": "Cefic",
+  "name": "European Chemical Industry Council",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "Companies and trade associations",
+  "website": "https://cefic.org"
+ },
+ {
+  "code": "CCIA Europe",
+  "name": "Computer & Communications Industry Association Europe",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "Companies and trade associations",
+  "website": "https://ccianet.org"
+ },
+ {
+  "code": "BusinessEurope",
+  "name": "BusinessEurope",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "Companies and trade associations",
+  "website": "https://www.businesseurope.eu"
+ },
+ {
+  "code": "DIGITALEUROPE",
+  "name": "DIGITALEUROPE",
+  "city": "Brussels",
+  "country": "Belgium",
+  "sector": "Companies and trade associations",
+  "website": "https://www.digitaleurope.org"
+ },
+ {
+  "code": "IRU",
+  "name": "International Road Transport Union",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "sector": "Companies and trade associations",
+  "website": "https://www.iru.org"
+ },
+ {
+  "code": "IIF",
+  "name": "Institute of International Finance",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.iif.com"
+ },
+ {
+  "code": "Investment Company Institute",
+  "name": "Investment Company Institute",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Companies and trade associations",
+  "website": "https://www.ici.org"
+ },
+ {
+  "code": "DGA Group",
+  "name": "DGA Group",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Public affairs consultancies",
+  "website": "https://www.dgagroup.com"
+ },
+ {
+  "code": "ICF",
+  "name": "ICF",
+  "city": "Fairfax",
+  "country": "United States",
+  "sector": "Public affairs consultancies",
+  "website": "https://www.icf.com"
+ },
+ {
+  "code": "Flint Global",
+  "name": "Flint Global",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "Public affairs consultancies",
+  "website": "https://flint-global.com"
+ },
+ {
+  "code": "ITIF",
+  "name": "Information Technology and Innovation Foundation",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Think tanks",
+  "website": "https://itif.org"
+ },
+ {
+  "code": "GRI",
+  "name": "Global Reporting Initiative",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "sector": "NGOs and advocacy",
+  "website": "https://www.globalreporting.org"
+ },
+ {
+  "code": "Common Sense Media",
+  "name": "Common Sense Media",
+  "city": "San Francisco",
+  "country": "United States",
+  "sector": "NGOs and advocacy",
+  "website": "https://www.commonsensemedia.org"
+ },
+ {
+  "code": "White House",
+  "name": "Executive Office of the President",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Governments and parliaments",
+  "website": "https://www.whitehouse.gov"
+ },
+ {
+  "code": "US Federal Government",
+  "name": "US federal government (USAJOBS)",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Governments and parliaments",
+  "website": "https://www.usajobs.gov"
+ },
+ {
+  "code": "UK Civil Service",
+  "name": "UK Civil Service",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "Governments and parliaments",
+  "website": "https://www.civilservicejobs.service.gov.uk"
+ },
+ {
+  "code": "Government of Canada",
+  "name": "Government of Canada",
+  "city": "Ottawa",
+  "country": "Canada",
+  "sector": "Governments and parliaments",
+  "website": "https://www.canada.ca/en/services/jobs/opportunities/government.html"
+ },
+ {
+  "code": "Australian Public Service",
+  "name": "Australian Public Service",
+  "city": "Canberra",
+  "country": "Australia",
+  "sector": "Governments and parliaments",
+  "website": "https://www.apsjobs.gov.au"
+ },
+ {
+  "code": "Singapore Public Service",
+  "name": "Singapore Public Service",
+  "city": "Singapore",
+  "country": "Singapore",
+  "sector": "Governments and parliaments",
+  "website": "https://www.careers.gov.sg"
+ },
+ {
+  "code": "Arnold & Porter",
+  "name": "Arnold & Porter",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Law firms",
+  "website": "https://www.arnoldporter.com"
+ },
+ {
+  "code": "A&O Shearman",
+  "name": "A&O Shearman",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "Law firms",
+  "website": "https://www.aoshearman.com"
+ },
+ {
+  "code": "Covington & Burling",
+  "name": "Covington & Burling",
+  "city": "Washington DC",
+  "country": "United States",
+  "sector": "Law firms",
+  "website": "https://www.cov.com"
+ },
+ {
+  "code": "Hogan Lovells",
+  "name": "Hogan Lovells",
+  "city": "London",
+  "country": "United Kingdom",
+  "sector": "Law firms",
+  "website": "https://www.hoganlovells.com"
+ },
+ {
+  "code": "Sidley Austin",
+  "name": "Sidley Austin",
+  "city": "Chicago",
+  "country": "United States",
+  "sector": "Law firms",
+  "website": "https://www.sidley.com"
+ },
+ {
+  "code": "EU Delegations",
+  "name": "EU delegations and offices worldwide (EEAS)",
+  "city": "Worldwide",
+  "country": "",
+  "sector": "Embassies and diplomatic missions",
+  "website": "https://www.eeas.europa.eu/eeas/vacancies_en"
+ },
+ {
+  "code": "UK Embassies",
+  "name": "British embassies and high commissions (FCDO)",
+  "city": "Worldwide",
+  "country": "",
+  "sector": "Embassies and diplomatic missions",
+  "website": "https://fcdo.tal.net/vx/appcentre-ext/candidate/jobboard/vacancy/1/adv/"
+ }
+]

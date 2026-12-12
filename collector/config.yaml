@@ -1,0 +1,159 @@
+# Which sources the daily collector runs. Turn one off with `enabled: false`.
+
+euan:        # EU Agencies Network: all EU agencies and joint undertakings
+  enabled: true
+  max_pages: 25
+
+epso:        # EPSO EU Careers: temporary and contract staff in EU institutions and agencies
+  enabled: true
+  max_pages: 30
+
+reliefweb:   # UN, NGO and humanitarian jobs worldwide. Needs RELIEFWEB_APPNAME (see README)
+  enabled: true
+  max_items: 3000
+
+# Employers whose careers pages run on a system with a public jobs API.
+# type: smartrecruiters | greenhouse | lever | workable
+# id:   the board name in the careers page address, e.g. jobs.smartrecruiters.com/OECD -> OECD
+#       boards.greenhouse.io/<id>, jobs.lever.co/<id>, apply.workable.com/<id>
+# org:  the organisation's code or name as it appears in orgs.json
+ats:
+  enabled: true
+  employers:
+    - {org: OECD, type: smartrecruiters, id: OECD}
+    # Add more as you confirm each board id, for example:
+    # - {org: Brookings, type: greenhouse, id: <board id>}
+    # - {org: Teneo, type: lever, id: <board id>}
+
+# Careers pages without an API, read link by link.
+links:
+  enabled: true
+  sites:
+    - name: unicef
+      org: UNICEF
+      url: https://jobs.unicef.org/en-us/listing/
+      page_url: https://jobs.unicef.org/en-us/listing/?page={page}
+      page_start: 1
+      pages: 10
+      link_pattern: "jobs\\.unicef\\.org/jobs/"
+      # UNICEF titles end with "..., Accra, Ghana-WCAR" or "Panama City – Panama, LACRO"
+      location_from_title_tail: true
+      tz: 0
+    - name: osce
+      org: OSCE
+      url: https://vacancies.osce.org/
+      link_pattern: "vacancies\\.osce\\.org/jobs/"
+      tz: 1
+
+    # EU delegations worldwide and EEAS headquarters (EU diplomatic service)
+    - name: eeas
+      org: EEAS
+      org_by_url: {"/delegations/": "EU Delegations"}
+      url: https://www.eeas.europa.eu/eeas/vacancies_en
+      page_url: https://www.eeas.europa.eu/eeas/vacancies_en?page={page}
+      page_start: 1
+      pages: 6
+      link_pattern: "eeas\\.europa\\.eu/(delegations/[^/]+|eeas|eu[a-z-]+)/[a-z0-9-]{25,}"
+      require_deadline: true
+      location_from_title_regex: "EU (?:Delegation|Office|Permanent Mission) to (?:the )?(?P<country>[A-Z][A-Za-z .'()-]+?)(?:\\s*\\(|$|,)"
+      tz: 1
+    # British embassies and high commissions: local staff vacancies (FCDO)
+    - name: fcdo_embassies
+      org: UK Embassies
+      url: https://fcdo.tal.net/vx/appcentre-ext/candidate/jobboard/vacancy/1/adv/
+      link_pattern: "tal\\.net/vx/.*opp/"
+      location_next_cell: true
+      tz: 0
+    # Public Affairs Council job board: corporate, association and consultancy public affairs roles.
+    # One entry per listing page; each vacancy page is opened to read its organisation and location.
+    - name: pac_brussels
+      url: https://pac.org/job_location/brussels
+      page_url: https://pac.org/job_location/brussels/page/{page}
+      page_start: 1
+      pages: 4
+      link_pattern: "pac\\.org/job/"
+      filter_public_affairs: false   # everything on a public affairs board belongs to the field
+      max_age_days: 75
+      default_country: Belgium
+      detail: {org_regex: "Organization:\\s*(.+?)\\s+Location:", location_regex: "Location:\\s*(.+?)\\s+Date Posted", posted_regex: "Date Posted:\\s*([0-9/]+)"}
+    - name: pac_dc
+      url: https://pac.org/job_location/dc-area
+      page_url: https://pac.org/job_location/dc-area/page/{page}
+      page_start: 1
+      pages: 6
+      link_pattern: "pac\\.org/job/"
+      filter_public_affairs: false   # everything on a public affairs board belongs to the field
+      max_age_days: 75
+      default_country: United States
+      detail: {org_regex: "Organization:\\s*(.+?)\\s+Location:", location_regex: "Location:\\s*(.+?)\\s+Date Posted", posted_regex: "Date Posted:\\s*([0-9/]+)"}
+    - name: pac_international
+      url: https://pac.org/job_category/international
+      page_url: https://pac.org/job_category/international/page/{page}
+      page_start: 1
+      pages: 6
+      link_pattern: "pac\\.org/job/"
+      filter_public_affairs: false   # everything on a public affairs board belongs to the field
+      max_age_days: 75
+      detail: {org_regex: "Organization:\\s*(.+?)\\s+Location:", location_regex: "Location:\\s*(.+?)\\s+Date Posted", posted_regex: "Date Posted:\\s*([0-9/]+)"}
+
+# Public affairs roles at companies, associations and agencies in ~18 countries (free key, see README)
+adzuna:
+  enabled: true
+  countries: [gb, us, de, fr, nl, be, at, ch, it, es, pl, sg, in, au, ca, br, mx, za, nz]
+  queries: ["affairs", "government relations", "public policy"]
+  max_days_old: 30
+  pages: 2
+
+# US federal government (official API, free key, see README)
+usajobs:
+  enabled: true
+  keywords: ["public affairs", "legislative affairs", "congressional affairs", "policy analyst", "international affairs", "foreign affairs"]
+
+# Companies whose careers site runs on Workday: https://<host>/<site>
+# Confirm the address on the company's careers page, then add it here.
+workday:
+  enabled: true
+  keywords: ["public affairs", "government affairs", "public policy", "corporate affairs", "external affairs"]
+  companies:
+    # - {org: Vodafone, host: <tenant>.wd3.myworkdayjobs.com, site: <site>}
+
+# France: all civil service vacancies (open data, weekly), filtered to public affairs titles
+france_csp:
+  enabled: true
+
+# Any official RSS/Atom vacancy feed (a ministry, a parliament, a national portal). Example:
+#   - {name: auswaertiges_amt, url: <feed address>, org: German Federal Foreign Office,
+#      country: Germany, city: Berlin, sector: Governments and parliaments, filter_public_affairs: false}
+feeds:
+  enabled: true
+  list: []
+
+# ---------------------------------------------------------------- news headlines (collector/news.py)
+# Official sources only. Headlines, dates and links are stored; readers click through to the publisher.
+news:
+  - name: ec_press
+    label: European Commission
+    region: Europe
+    type: rss
+    url: https://ec.europa.eu/commission/presscorner/api/rss?language=en
+    skip: ["^Daily News", "^Weekly meeting"]
+  - name: council_press
+    label: Council of the EU
+    region: Europe
+    type: links
+    url: https://www.consilium.europa.eu/en/press/press-releases/
+    link_pattern: "consilium\\.europa\\.eu/en/press/press-releases/\\d{4}/\\d{2}/\\d{2}/[a-z0-9-]+/?$"
+    date_from_url: true
+    skip: ["^Weekly schedule", "^Media advisory", "^Forward look"]
+  - name: eeas_press
+    label: EU External Action Service
+    region: Global
+    type: links
+    url: https://www.eeas.europa.eu/eeas/press-material_en
+    link_pattern: "eeas\\.europa\\.eu/(eeas|delegations/[^/]+|eu[a-z-]+|node)/[a-z0-9-]{8,}_en$"
+  - name: who_news
+    label: World Health Organization
+    region: Global
+    type: links
+    url: https://www.who.int/news
+    link_pattern: "who\\.int/(news/item|publications/i/item)/"

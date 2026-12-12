@@ -347,3 +347,10 @@ def test_ecb_rates():
     from collector import rates
     d = rates.parse((FX / "ecb.xml").read_text())
     assert d["date"] == "2026-12-11" and d["rates"]["USD"] == 1.082 and d["rates"]["GBP"] == 0.83505
+
+
+def test_country_news_parse():
+    from collector import country_news as CNW
+    items = CNW.parse((FX / "gdelt.json").read_text(), 10)
+    assert [i["source"] for i in items] == ["athensvoice.gr", "efsyn.gr"]      # duplicate and too-short titles dropped
+    assert items[0]["date"] == "2026-12-12T08:30+00:00" and items[0]["lang"] == "Greek"

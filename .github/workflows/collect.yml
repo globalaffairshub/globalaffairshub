@@ -19,9 +19,9 @@ concurrency:
 
 jobs:
   collect:
-    if: github.event_name != 'push'
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[collect]')
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -47,12 +47,17 @@ jobs:
       - name: Collect news headlines
         run: python -m collector.news
         continue-on-error: true
+      - name: Collect news for every country
+        run: python -m collector.country_news
+        continue-on-error: true
+        timeout-minutes: 35
       - name: Commit jobs.json
         run: |
           git config user.name "globalaffairs-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add site/jobs.json site/news.json site/rates.json
+          git add site/jobs.json site/news.json site/rates.json site/news
           git diff --cached --quiet || git commit -m "Update jobs $(date -u +%F)"
+          git pull --rebase --autostash || true
           git push
 
   deploy:

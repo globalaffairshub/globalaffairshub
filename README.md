@@ -1,5 +1,7 @@
 # Global Affairs Hub
 
+© 2026 Global Affairs Hub. All rights reserved. See LICENSE.
+
 A job board and talent network for public affairs and international careers: EU agencies and institutions, the UN system,
 development banks, regional organisations, think tanks, NGOs and consultancies, plus a city guide with
 rent and tax for 28 hubs.

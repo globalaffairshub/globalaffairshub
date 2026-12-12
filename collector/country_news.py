@@ -83,20 +83,38 @@ def parse(text: str, limit: int) -> list[dict]:
 
 
 def fetch(http: Http, query: str, n: int) -> list[dict]:
-    r = http.get(API.format(q=quote(query), n=n * 2), tag="gdelt")
-    return parse(r.text, n)
+    url = API.format(q=quote(query), n=n * 2)
+    for attempt in range(3):
+        try:
+            return parse(http.get(url, tag="gdelt").text, n)
+        except Exception as e:  # GDELT answers 429 when busy: wait and try again
+            if "429" not in str(e) or attempt == 2:
+                raise
+            time.sleep(30 * (attempt + 1))
+    return []
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--per", type=int, default=12)
+    ap.add_argument("--minutes", type=float, default=25, help="stop after this many minutes; the rest are done next run")
     a = ap.parse_args(argv)
-    http = Http(delay=5.5)  # GDELT asks for no more than one request every 5 seconds
+    http = Http(delay=10)  # GDELT asks for no more than one request every 5 seconds; stay well below
     OUT.mkdir(parents=True, exist_ok=True)
     codes = [c for c in COUNTRIES if not a.only or c in a.only]
+    def age(c):  # countries updated longest ago go first, so every country is refreshed in turn
+        try:
+            return json.loads((OUT / f"{c}.json").read_text(encoding="utf-8")).get("updated", "")
+        except (OSError, ValueError):
+            return ""
+    codes.sort(key=age)
+    start = time.monotonic()
     index, now = {}, datetime.now(timezone.utc).isoformat(timespec="minutes")
     for code in codes:
+        if time.monotonic() - start > a.minutes * 60:
+            print(f"time budget reached; {len(codes) - len(index)} countries left for the next run", file=sys.stderr)
+            break
         name, src = COUNTRIES[code]
         path = OUT / f"{code}.json"
         try:

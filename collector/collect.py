@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import traceback
 from datetime import datetime
@@ -84,6 +85,38 @@ def not_expired(job: dict, now: datetime) -> bool:
         return True
 
 
+US_STATES = {"AL","AK","AZ","AR","CA","CO","CT","DE","DC","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN",
+             "MS","MO","MT","NE","NV","NH","NJ","NM","NY","NC","ND","OH","OK","OR","PA","RI","SC","SD","TN","TX","UT","VT","VA","WA",
+             "WV","WI","WY"}
+CAPITALS = {"Helsinki": "Finland", "Brussels": "Belgium", "Geneva": "Switzerland", "Vienna": "Austria", "Paris": "France", "London": "United Kingdom"}
+COUNTRY_FIX = {"Czech Republic": "Czechia", "The Netherlands": "Netherlands", "Turkey": "Türkiye", "Hong Kong and Macao": "Hong Kong",
+               "World Trade Organization": "Switzerland"}
+
+
+def clean_location(job: dict) -> dict:
+    """Tidy messy locations from careers pages, e.g. 'DC | New York, NY' or long multi-city lists."""
+    city, country = (job.get("city") or "").strip(), (job.get("country") or "").strip()
+    first = lambda t: re.split(r"\s*\|\s*", t)[0].strip()
+    if "|" in country or "|" in city:
+        city, country = first(city), first(country)
+    if city.upper() in US_STATES and re.search(r",\s*(D\.?C\.?|[A-Z]{2})$", country):
+        city, country = country.split(",")[0].strip(), "United States"
+    if country.upper() in US_STATES:
+        city, country = (city or {"DC": "Washington DC"}.get(country.upper(), "")), "United States"
+    if country.count(",") >= 2 or "Toggle dropdown" in country:
+        country = country.split(",")[0].strip()
+    country = re.sub(r"\s+or Remote$|\s*\(.*?\)$|\.\s.*$", "", country).strip()
+    if re.match(r"^O/P\s", country):
+        country = country[4:].strip()
+    if country in CAPITALS:
+        city, country = city or country, CAPITALS[country]
+    country = COUNTRY_FIX.get(country, country)
+    if city in ("Washington, DC", "Washington D.C.", "Washington, D.C.") or (city == "Washington" and country == "United States"):
+        city = "Washington DC"
+    job["city"], job["country"] = city, country
+    return job
+
+
 def dedupe(jobs: list[dict]) -> list[dict]:
     jobs = sorted(jobs, key=lambda j: (PRIORITY.get(j["source"], 5), -sum(bool(j.get(k)) for k in
                                                                           ("deadline", "grade", "city", "contract"))))
@@ -154,7 +187,7 @@ def main(argv=None) -> int:
             all_jobs += [j for j in js if not_expired(j, now)]
 
     jobs = [j for j in all_jobs if j.get("title") and j.get("url") and not_expired(j, now)]
-    jobs = dedupe(jobs)
+    jobs = dedupe([clean_location(j) for j in jobs])
     stamp = now.isoformat(timespec="minutes")
     for j in jobs:
         j["first_seen"] = first_seen.get(norm_url(j["url"])) or j.get("first_seen") or stamp

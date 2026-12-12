@@ -144,7 +144,7 @@ employers, and keep the contact email current.
 
 ## Languages
 
-The interface comes in 10 languages: English, French, German, Spanish, Italian, Portuguese, Dutch, Greek, Arabic (right to left) and Chinese. Visitors choose a language from the globe menu. Their choice is remembered, and you can link to a language with `?lang=fr`.
+The language menu offers the six UN languages plus Greek: English, French, Spanish, Arabic (right to left), Chinese, Russian and Greek. Drafts for German, Italian, Portuguese and Dutch are kept in the code and can be switched back on by adding them to `LANGS`. Russian translations are in `i18n/strings_ru.txt`. Visitors choose a language from the globe menu. Their choice is remembered, and you can link to a language with `?lang=fr`.
 
 - Every translation lives in `i18n/strings.txt`, one line per English string. To add a language, add a column there, add it to `LANGS` in `site/index.html`, and rebuild the `I18N` block.
 - Country names are translated automatically by the browser.

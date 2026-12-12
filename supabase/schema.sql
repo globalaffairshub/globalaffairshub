@@ -151,3 +151,14 @@ create policy "cv: own delete"  on storage.objects for delete to authenticated
 -- paying recruiters can read every CV
 create policy "cv: recruiters read" on storage.objects for select to authenticated
   using (bucket_id = 'cvs' and public.is_recruiter());
+
+-- ------------------------------------------------------------------ saved jobs (per account)
+create table if not exists public.saved_jobs (
+  user_id uuid not null default auth.uid() references auth.users(id) on delete cascade,
+  url text not null check (url like 'http%' and char_length(url) <= 1000),
+  created_at timestamptz not null default now(),
+  primary key (user_id, url)
+);
+alter table public.saved_jobs enable row level security;
+create policy "own saved jobs" on public.saved_jobs for all to authenticated
+  using (user_id = auth.uid()) with check (user_id = auth.uid());

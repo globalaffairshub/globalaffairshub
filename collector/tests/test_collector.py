@@ -354,3 +354,16 @@ def test_country_news_parse():
     items = CNW.parse((FX / "gdelt.json").read_text(), 10)
     assert [i["source"] for i in items] == ["athensvoice.gr", "efsyn.gr"]      # duplicate and too-short titles dropped
     assert items[0]["date"] == "2026-12-12T08:30+00:00" and items[0]["lang"] == "Greek"
+
+
+def test_cost_index():
+    from collector import cost_index as CI
+    hdr = {"page": 1}
+    ppp = json.dumps([hdr, [{"country": {"id": "US", "value": "United States"}, "countryiso3code": "USA", "date": "2025", "value": 1.0},
+                            {"country": {"id": "GR", "value": "Greece"}, "countryiso3code": "GRC", "date": "2025", "value": 0.58},
+                            {"country": {"id": "EU", "value": "European Union"}, "countryiso3code": "EUU", "date": "2025", "value": 0.7},
+                            {"country": {"id": "XX", "value": "Aggregate"}, "countryiso3code": "", "date": "2025", "value": 1}]])
+    fx = json.dumps([hdr, [{"country": {"id": "US", "value": "United States"}, "countryiso3code": "USA", "date": "2025", "value": 1.0},
+                           {"country": {"id": "GR", "value": "Greece"}, "countryiso3code": "GRC", "date": "2025", "value": 0.92}]])
+    out = CI.build(CI.records(ppp), CI.records(fx))
+    assert out["US"]["level"] == 100 and out["GR"]["level"] == 63 and "XX" not in out

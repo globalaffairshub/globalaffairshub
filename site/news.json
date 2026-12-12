@@ -1,6 +1,28 @@
 {
-"updated": "2026-12-12T11:45+00:00",
-"sources": [],
+"updated": "2026-12-12T14:07+00:00",
+"sources": [
+{
+"name": "ec_press",
+"ok": true,
+"count": 8
+},
+{
+"name": "council_press",
+"ok": false,
+"error": "HTTPError: 403 Client Error: Forbidden for url: https://www.consilium.europa.eu/en/press/press-releases/",
+"kept": 4
+},
+{
+"name": "eeas_press",
+"ok": true,
+"count": 15
+},
+{
+"name": "who_news",
+"ok": true,
+"count": 4
+}
+],
 "items": [
 {
 "title": "Commission will add two ship recycling facilities in India to the European List",
@@ -20,6 +42,17 @@
 "date": "2026-12-11T10:28+00:00",
 "topics": [
 "Digital & tech"
+]
+},
+{
+"title": "Questions and answers on the NGEU Green Bond Allocation and Impact Report",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2811",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-11T09:55+00:00",
+"topics": [
+"Trade & economy",
+"Energy & climate"
 ]
 },
 {
@@ -52,26 +85,6 @@
 "topics": [
 "Trade & economy",
 "Health"
-]
-},
-{
-"title": "Remarks by Commissioner Dombrovskis at the ECOFIN press conference",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2799",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-10T23:00+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Speech by Commissioner Lahbib at the Baltic Individual Crisis Preparedness Barometer",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2804",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-10T16:49+00:00",
-"topics": [
-"Foreign affairs & security"
 ]
 },
 {
@@ -116,16 +129,6 @@
 ]
 },
 {
-"title": "WHO guidelines on the clinical management of sepsis",
-"url": "https://www.who.int/publications/i/item/9789240127418",
-"source": "World Health Organization",
-"region": "Global",
-"date": "2026-12-11T00:00+00:00",
-"topics": [
-"Health"
-]
-},
-{
 "title": "WHO Expert Committee on Biological Standardization: eighty-second report",
 "url": "https://www.who.int/publications/i/item/9789240127371",
 "source": "World Health Organization",
@@ -136,34 +139,33 @@
 ]
 },
 {
-"title": "Human Rights Day: Statement by the High Representative on behalf of the EU",
-"url": "https://www.eeas.europa.eu/delegations/thailand/human-rights-day-statement-high-representative-behalf-eu_en",
-"source": "EU External Action Service",
+"title": "WHO guidelines on the clinical management of sepsis",
+"url": "https://www.who.int/publications/i/item/9789240127418",
+"source": "World Health Organization",
 "region": "Global",
-"date": "2026-12-10T00:00+00:00",
+"date": "2026-12-11T00:00+00:00",
 "topics": [
-"Human rights & development"
+"Health"
 ]
 },
 {
-"title": "EU grants CRMA Strategic Project status to Australia's Arafura Rare Earths",
-"url": "https://www.eeas.europa.eu/delegations/australia/eu-grants-crma-strategic-project-status-australias-arafura-rare-earths_en",
-"source": "EU External Action Service",
-"region": "Global",
-"date": "2026-12-10T00:00+00:00",
+"title": "Remarks by Commissioner Dombrovskis at the ECOFIN press conference",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2799",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-10T23:00+00:00",
 "topics": [
-"Energy & climate"
+"Institutions & policy"
 ]
 },
 {
-"title": "A secure digital space must be safe for women and girls",
-"url": "https://www.eeas.europa.eu/eupm-armenia/secure-digital-space-must-be-safe-women-and-girls_en",
-"source": "EU External Action Service",
-"region": "Global",
-"date": "2026-12-10T00:00+00:00",
+"title": "Speech by Commissioner Lahbib at the Baltic Individual Crisis Preparedness Barometer",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2804",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-10T16:49+00:00",
 "topics": [
-"Digital & tech",
-"Human rights & development"
+"Foreign affairs & security"
 ]
 },
 {
@@ -177,23 +179,142 @@
 ]
 },
 {
-"title": "European Commission proposes comprehensive package to make EU supply chains more resilient and strengthen its trade toolbox",
-"url": "https://www.eeas.europa.eu/delegations/gambia/european-commission-proposes-comprehensive-package-make-eu-supply-chains-more-resilient-and_en",
-"source": "EU External Action Service",
+"title": "Formative evaluation of the Global Health Cluster: Executive summary",
+"url": "https://www.who.int/publications/i/item/WHO-DGO-EVL-2025.87",
+"source": "World Health Organization",
 "region": "Global",
-"date": "2026-12-09T00:00+00:00",
+"date": "2026-12-08T00:00+00:00",
 "topics": [
-"Trade & economy"
+"Health"
 ]
 },
 {
-"title": "European Union and AFD join forces with the Government of Fiji to strengthen flood resilience in the Ba catchment",
-"url": "https://www.eeas.europa.eu/node/470313_en",
+"title": "About the European External Action Service",
+"url": "https://www.eeas.europa.eu/eeas/about-european-external-action-service_en",
 "source": "EU External Action Service",
 "region": "Global",
-"date": "2026-12-09T00:00+00:00",
+"date": null,
 "topics": [
-"Energy & climate",
+"Institutions & policy"
+]
+},
+{
+"title": "Creation of the EEAS",
+"url": "https://www.eeas.europa.eu/eeas/creation-european-external-action-service_en",
+"source": "EU External Action Service",
+"region": "Global",
+"date": null,
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Structure and Organisation",
+"url": "https://www.eeas.europa.eu/eeas/structure-and-organisation_en",
+"source": "EU External Action Service",
+"region": "Global",
+"date": null,
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "High Representative / Vice President",
+"url": "https://www.eeas.europa.eu/eeas/high-representative-vice-president_en",
+"source": "EU External Action Service",
+"region": "Global",
+"date": null,
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Consular protection for EU citizens",
+"url": "https://www.eeas.europa.eu/eeas/consular-protection-eu-citizens_en",
+"source": "EU External Action Service",
+"region": "Global",
+"date": null,
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "EU special representatives",
+"url": "https://www.eeas.europa.eu/eeas/eu-special-representatives_en",
+"source": "EU External Action Service",
+"region": "Global",
+"date": null,
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Latin America & the Caribbean",
+"url": "https://www.eeas.europa.eu/eeas/latin-america-and-caribbean_en",
+"source": "EU External Action Service",
+"region": "Global",
+"date": null,
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Middle East and North Africa (MENA)",
+"url": "https://www.eeas.europa.eu/eeas/middle-east-and-north-africa-mena_en",
+"source": "EU External Action Service",
+"region": "Global",
+"date": null,
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "EU Facilitated Dialogue: Belgrade-Pristina relations",
+"url": "https://www.eeas.europa.eu/eeas/belgrade-pristina-dialogue_en",
+"source": "EU External Action Service",
+"region": "Global",
+"date": null,
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "European Neighbourhood Policy",
+"url": "https://www.eeas.europa.eu/eeas/european-neighbourhood-policy_en",
+"source": "EU External Action Service",
+"region": "Global",
+"date": null,
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Middle East Peace Process",
+"url": "https://www.eeas.europa.eu/eeas/eu-and-middle-east-peace-process_en",
+"source": "EU External Action Service",
+"region": "Global",
+"date": null,
+"topics": [
+"Foreign affairs & security"
+]
+},
+{
+"title": "EU Peace, Security and Defence",
+"url": "https://www.eeas.europa.eu/eeas/eu-peace-security-and-defence_en",
+"source": "EU External Action Service",
+"region": "Global",
+"date": null,
+"topics": [
+"Foreign affairs & security"
+]
+},
+{
+"title": "Human Rights & Democracy",
+"url": "https://www.eeas.europa.eu/eeas/human-rights-democracy_en",
+"source": "EU External Action Service",
+"region": "Global",
+"date": null,
+"topics": [
 "Human rights & development"
 ]
 }

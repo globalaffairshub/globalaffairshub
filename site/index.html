@@ -1227,7 +1227,7 @@ async function storeRow(table,row){
 
 /* ---------- views ---------- */
 const P={hub:['pHub','tabCi','#guide'],jobs:['pJobs','tabJobs','#jobs'],ci:['pCi','tabCi','#cost-of-living'],ag:['pAg','tabAg','#organisations'],cv:['pCv','tabCv','#candidates'],me:['pMe','tabMe','#profile'],emp:['pEmp','tabEmp','#employers'],com:['pCom','tabCom','#community'],news:['pNews','tabNews','#news']};
-function show(v){for(const k in P)$(P[k][0]).hidden=k!==v;for(const k in P)if(k!=='hub')$(P[k][1]).setAttribute('aria-selected',k===v||(v==='hub'&&k==='ci'));if(v!=='hub'&&location.hash!==P[v][2])history.replaceState(null,'',P[v][2]);if(v!=='jobs')scrollTo({top:0})}
+function show(v){for(const k in P)$(P[k][0]).hidden=k!==v;for(const k in P)if(k!=='hub')$(P[k][1]).setAttribute('aria-selected',k===v||(v==='hub'&&k==='ci'));if(v!=='hub'){const want=v==='jobs'?location.pathname+location.search:P[v][2];if(v==='jobs'?location.hash!=='':location.hash!==P[v][2])history.replaceState(null,'',want)}if(v!=='jobs')scrollTo({top:0})}
 for(const k in P)if(k!=='hub')$(P[k][1]).addEventListener('click',()=>show(k));
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){e.preventDefault();show(b.dataset.go)}});
 const H=Object.fromEntries(Object.entries(P).map(([k,v])=>[v[2],k]));

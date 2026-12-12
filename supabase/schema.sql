@@ -130,3 +130,24 @@ create or replace view public.public_profiles as
   select id, name, headline, city, country, years, languages, sectors, regions, contracts, summary, updated_at, mentor and mentor_approved as is_mentor
   from public.profiles where consent;
 grant select on public.public_profiles to anon, authenticated;
+
+-- ------------------------------------------------------------------ CV uploads (PDF)
+-- Files live in a private storage bucket "cvs", one folder per person: cvs/<user id>/cv.pdf
+alter table public.profiles add column if not exists cv_file text;   -- storage path, e.g. "<user id>/cv.pdf"
+
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values ('cvs', 'cvs', false, 5242880, array['application/pdf'])          -- private, max 5 MB, PDF only
+on conflict (id) do nothing;
+
+-- the candidate can upload, replace, read and delete only their own CV
+create policy "cv: own upload"  on storage.objects for insert to authenticated
+  with check (bucket_id = 'cvs' and (storage.foldername(name))[1] = auth.uid()::text);
+create policy "cv: own update"  on storage.objects for update to authenticated
+  using (bucket_id = 'cvs' and (storage.foldername(name))[1] = auth.uid()::text);
+create policy "cv: own read"    on storage.objects for select to authenticated
+  using (bucket_id = 'cvs' and (storage.foldername(name))[1] = auth.uid()::text);
+create policy "cv: own delete"  on storage.objects for delete to authenticated
+  using (bucket_id = 'cvs' and (storage.foldername(name))[1] = auth.uid()::text);
+-- paying recruiters can read every CV
+create policy "cv: recruiters read" on storage.objects for select to authenticated
+  using (bucket_id = 'cvs' and public.is_recruiter());

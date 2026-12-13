@@ -125,6 +125,15 @@ workday:
     # - {org: Vodafone, host: <tenant>.wd3.myworkdayjobs.com, site: <site>}
 
 # France: all civil service vacancies (open data, weekly), filtered to public affairs titles
+taleo:       # Oracle Taleo career sites (job lists loaded from Taleo's JSON service)
+  enabled: true
+  sites:
+    - name: who
+      org: WHO
+      host: careers.who.int
+      section: ex
+      tz: 1
+
 france_csp:
   enabled: true
 

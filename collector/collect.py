@@ -21,7 +21,7 @@ from pathlib import Path
 import yaml
 
 from .common import HERE, Http, Job, Orgs, SourceSkipped, norm_title, norm_url, utcnow
-from .sources import adzuna, ats, datagouv_csp, epso, euan, feeds, links, reliefweb, usajobs, workday
+from .sources import adzuna, ats, datagouv_csp, epso, euan, feeds, links, reliefweb, usajobs, workday, taleo
 
 ROOT = HERE.parent
 OUT = ROOT / "site" / "jobs.json"
@@ -49,6 +49,9 @@ def run_sources(cfg: dict, http: Http, orgs: Orgs, only: set[str] | None):
     if want("workday"):
         yield "workday", lambda: workday.collect(http, orgs, cfg["workday"].get("companies") or [],
                                                  cfg["workday"].get("keywords", []), ats_errors)
+    if want("taleo"):
+        for site in cfg["taleo"].get("sites") or []:
+            yield site["name"], (lambda site=site: taleo.collect(http, orgs, site))
     if want("france_csp"):
         yield "france_csp", lambda: datagouv_csp.collect(http, orgs)
     if (cfg.get("feeds") or {}).get("enabled"):

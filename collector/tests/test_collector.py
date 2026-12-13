@@ -379,3 +379,14 @@ def test_ebrd():
     jobs = links.parse((FX / "ebrd.html").read_text(), ORGS, site)
     assert [(j.title, j.city, j.org) for j in jobs] == [("Principal, Corporate Strategy", "London", "EBRD"),
                                                         ("Penetration Tester (Mid/Senior Level)", "Sofia", "EBRD")]
+
+
+def test_taleo_parse():
+    from collector.sources import taleo
+    data = {"requisitionList": [{"contestNo": "2412345", "column": ["Technical Officer (Health Policy)", "[\"Geneva, Switzerland\"]", "Jan 5, 2027"]},
+                                {"contestNo": "x", "column": [""]}], "pagingData": {"totalCount": 1, "pageSize": 25}}
+    jobs = taleo.parse(data, ORGS, {"name": "who", "org": "WHO", "host": "careers.who.int"})
+    assert len(jobs) == 1 and jobs[0].title == "Technical Officer (Health Policy)"
+    assert (jobs[0].city, jobs[0].country, jobs[0].deadline[:10]) == ("Geneva", "Switzerland", "2027-01-05")
+    assert jobs[0].url.endswith("jobdetail.ftl?job=2412345&lang=en") and jobs[0].org == "WHO"
+    assert taleo.portal_id('foo portal=101430233 bar') == "101430233"

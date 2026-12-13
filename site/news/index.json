@@ -1,0 +1,37 @@
+{
+"updated": "2026-12-13T06:35+00:00",
+"countries": {
+"FJ": {
+"name": "Fiji",
+"count": 2
+},
+"FI": {
+"name": "Finland",
+"count": 4
+},
+"FR": {
+"name": "France",
+"count": 9
+},
+"GE": {
+"name": "Georgia",
+"count": 0
+},
+"DE": {
+"name": "Germany",
+"count": 19
+},
+"GH": {
+"name": "Ghana",
+"count": 0
+},
+"GT": {
+"name": "Guatemala",
+"count": 0
+},
+"GY": {
+"name": "Guyana",
+"count": 0
+}
+}
+}

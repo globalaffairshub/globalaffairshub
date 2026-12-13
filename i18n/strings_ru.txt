@@ -323,3 +323,4 @@ Show amounts in | Показывать суммы в
 Government offices and parliaments we follow | Отслеживаемые госорганы и парламенты
 Cost of living in 49 cities | Стоимость жизни в 49 городах
 Free during our launch. | Бесплатно на период запуска.
+Posted by employer | Опубликовано работодателем

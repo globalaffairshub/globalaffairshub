@@ -161,8 +161,34 @@ def clean_location(job: dict) -> dict:
     return job
 
 
+
+def posted_jobs() -> list[dict]:
+    """Jobs that employers sent in and the editor approved (collector/posted_jobs.yaml)."""
+    import yaml
+    from datetime import date
+    try:
+        data = yaml.safe_load((HERE / "posted_jobs.yaml").read_text(encoding="utf-8")) or {}
+    except (OSError, ValueError):
+        return []
+    out = []
+    for p in data.get("jobs") or []:
+        if not isinstance(p, dict) or not p.get("title") or not str(p.get("url", "")).startswith("http"):
+            continue
+        closing = str(p.get("closing") or "")
+        if closing and closing < date.today().isoformat():
+            continue                                   # expired
+        org = str(p.get("organisation") or "")
+        out.append({"title": str(p["title"]), "org": org, "org_name": org, "url": str(p["url"]),
+                    "sector": str(p.get("sector") or "Companies and trade associations"),
+                    "contract": str(p.get("contract") or ""), "grade": "",
+                    "deadline": f"{closing}T23:59+01:00" if closing else "", "city": str(p.get("city") or ""),
+                    "country": str(p.get("country") or ""), "source": "posted", "source_group": "posted",
+                    "posted": True, "featured": bool(p.get("featured"))})
+    return out
+
 def dedupe(jobs: list[dict]) -> list[dict]:
-    jobs = [j for j in jobs if "other-jobs-matching" not in j.get("url", "")]   # 'more jobs like this' links, not vacancies
+    jobs = [j for j in jobs if "other-jobs-matching" not in j.get("url", "")
+            and not re.fullmatch(r"(?i)\s*(about us|contact( us)?|careers?|vacancies|jobs|read more|apply|home)\s*", j.get("title", ""))]   # 'more jobs like this' links, not vacancies
     seen_slug = set()
     keep = []
     for j in jobs:                                         # same job posted twice, e.g. /job/x and /job/x-2
@@ -241,7 +267,7 @@ def main(argv=None) -> int:
             all_jobs += [j for j in js if not_expired(j, now)]
 
     jobs = [j for j in all_jobs if j.get("title") and j.get("url") and not_expired(j, now)]
-    jobs = dedupe([clean_location(j) for j in jobs])
+    jobs = dedupe([clean_location(j) for j in posted_jobs() + jobs])
     stamp = now.isoformat(timespec="minutes")
     for j in jobs:
         j["first_seen"] = first_seen.get(norm_url(j["url"])) or j.get("first_seen") or stamp

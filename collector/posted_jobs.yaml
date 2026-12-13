@@ -1,0 +1,15 @@
+# Jobs posted directly by employers (approved by the editor).
+# To publish one: copy the example below, fill it in, remove the "#" signs, and save.
+# The site shows it from the next update (or straight away if you run "Collect jobs" in GitHub Actions).
+# A job disappears automatically after its closing date.
+#
+# - title: Senior Public Affairs Manager
+#   organisation: Example Consulting
+#   sector: Public affairs consultancies      # e.g. Companies and trade associations, NGOs and advocacy, Think tanks, ...
+#   city: Brussels
+#   country: Belgium
+#   contract: Permanent                        # optional
+#   closing: 2027-01-31                        # optional, YYYY-MM-DD
+#   url: https://example.com/careers/senior-public-affairs-manager
+#   featured: false                            # true = pinned at the top of the list
+jobs: []

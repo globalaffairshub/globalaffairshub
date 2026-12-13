@@ -1,0 +1,22 @@
+{
+"country": "Lithuania",
+"code": "LT",
+"updated": "2026-12-13T11:53+00:00",
+"local": [
+{
+"title": "Panorama - Mediateka",
+"url": "https://www.lrt.lt/mediateka/irasas/2000953065/panorama",
+"source": "lrt.lt",
+"date": "2026-12-13T03:00+00:00",
+"lang": "Lithuanian"
+},
+{
+"title": "Panorama ( su vertimu į gestų k .)",
+"url": "https://www.lrt.lt/mediateka/irasas/2000953068/panorama-su-vertimu-i-gestu-k",
+"source": "lrt.lt",
+"date": "2026-12-13T03:00+00:00",
+"lang": "Lithuanian"
+}
+],
+"intl": []
+}

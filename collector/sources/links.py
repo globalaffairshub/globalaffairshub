@@ -124,7 +124,12 @@ def collect(http: Http, orgs: Orgs, site: dict) -> list:
     pages = site.get("pages", 1)
     for p in range(pages):
         url = site["url"] if p == 0 else site["page_url"].format(page=p + site.get("page_start", 0))
-        r = http.get(url, tag=f"{site['name']}_p{p}")
+        try:
+            r = http.get(url, tag=f"{site['name']}_p{p}")
+        except Exception:
+            if p == 0:
+                raise
+            break                                   # no further pages (e.g. 404 on page 2): keep what we have
         found = [j for j in parse(r.text, orgs, site) if j.url not in urls]
         if not found:
             break

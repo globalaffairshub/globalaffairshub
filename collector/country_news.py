@@ -139,13 +139,14 @@ def main(argv=None) -> int:
         path.write_text(json.dumps(data, ensure_ascii=False, indent=0), encoding="utf-8")
         index[code] = {"name": name, "count": len(data["local"]) + len(data["intl"])}
         print(f"{code} {name}: {len(data['local'])} local, {len(data['intl'])} international", file=sys.stderr)
-    # keep entries for countries not run this time
-    try:
-        old = json.loads((OUT / "index.json").read_text(encoding="utf-8")).get("countries", {})
-        for k, v in old.items():
-            index.setdefault(k, v)
-    except (OSError, ValueError):
-        pass
+    # index of every country file on disk, not only the ones refreshed in this run
+    for f in OUT.glob("*.json"):
+        if f.stem in COUNTRIES and f.stem not in index:
+            try:
+                d = json.loads(f.read_text(encoding="utf-8"))
+                index[f.stem] = {"name": d.get("country", f.stem), "count": len(d.get("local", [])) + len(d.get("intl", []))}
+            except (OSError, ValueError):
+                pass
     (OUT / "index.json").write_text(json.dumps({"updated": now, "countries": index}, ensure_ascii=False, indent=0), encoding="utf-8")
     return 0
 

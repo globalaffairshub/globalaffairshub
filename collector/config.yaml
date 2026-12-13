@@ -137,14 +137,12 @@ news:
     type: rss
     url: https://ec.europa.eu/commission/presscorner/api/rss?language=en
     skip: ["^Daily News", "^Weekly meeting"]
-  - name: council_press
-    label: Council of the EU
+  # The Council of the EU's press page refuses automated visits (403), so it is not collected.
+  - name: ep_press
+    label: European Parliament
     region: Europe
-    type: links
-    url: https://www.consilium.europa.eu/en/press/press-releases/
-    link_pattern: "consilium\\.europa\\.eu/en/press/press-releases/\\d{4}/\\d{2}/\\d{2}/[a-z0-9-]+/?$"
-    date_from_url: true
-    skip: ["^Weekly schedule", "^Media advisory", "^Forward look"]
+    type: rss
+    url: https://www.europarl.europa.eu/rss/doc/press-releases/en.xml
   - name: eeas_press
     label: EU External Action Service
     region: Global

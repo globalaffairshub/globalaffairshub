@@ -336,7 +336,11 @@ def test_news_rss_skips_daily_digest():
 
 
 def test_news_links_page():
-    items = NEWS.parse_links((FX / "council.html").read_text(), _news_src("council_press"))
+    src = {"name": "council_press", "label": "Council of the EU", "region": "Europe", "type": "links",
+           "url": "https://www.consilium.europa.eu/en/press/press-releases/",
+           "link_pattern": r"consilium\.europa\.eu/en/press/press-releases/\d{4}/\d{2}/\d{2}/[a-z0-9-]+/?$",
+           "date_from_url": True, "skip": ["^Weekly schedule", "^Media advisory", "^Forward look"]}
+    items = NEWS.parse_links((FX / "council.html").read_text(), src)
     assert len(items) == 1
     i = items[0]
     assert i["url"].startswith("https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation")

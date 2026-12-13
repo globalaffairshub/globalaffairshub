@@ -51,7 +51,7 @@ jobs:
         run: python -m collector.news
         continue-on-error: true
       - name: Collect news for every country
-        run: python -m collector.country_news --minutes 25
+        run: python -m collector.country_news --minutes 10
         continue-on-error: true
         timeout-minutes: 30
       - name: Commit jobs.json

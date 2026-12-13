@@ -56,7 +56,12 @@ def collect(http: Http, orgs: Orgs, max_pages: int = 30) -> list:
     out, urls = [], set()
     for contract, base in PAGES.items():
         for page in range(max_pages):
-            r = http.get(f"{base}?page={page}", tag=f"epso_{contract[:4]}_p{page}")
+            try:
+                r = http.get(base if page == 0 else f"{base}?page={page}", tag=f"epso_{contract[:4]}_p{page}")
+            except Exception:
+                if page == 0:
+                    raise
+                break                               # past the last page
             found = [j for j in parse(r.text, orgs, contract) if j.url not in urls]
             if not found:
                 break

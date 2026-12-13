@@ -371,3 +371,11 @@ def test_cost_index():
                            {"country": {"id": "GR", "value": "Greece"}, "countryiso3code": "GRC", "date": "2025", "value": 0.92}]])
     out = CI.build(CI.records(ppp), CI.records(fx))
     assert out["US"]["level"] == 100 and out["GR"]["level"] == 63 and "XX" not in out
+
+
+def test_ebrd():
+    site = _site("ebrd")
+    site = {**site, "url": "https://jobs.ebrd.com/search/"}
+    jobs = links.parse((FX / "ebrd.html").read_text(), ORGS, site)
+    assert [(j.title, j.city, j.org) for j in jobs] == [("Principal, Corporate Strategy", "London", "EBRD"),
+                                                        ("Penetration Tester (Mid/Senior Level)", "Sofia", "EBRD")]

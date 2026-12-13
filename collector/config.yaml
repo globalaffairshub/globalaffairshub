@@ -64,6 +64,13 @@ links:
       link_pattern: "tal\\.net/vx/.*opp/"
       location_next_cell: true
       tz: 0
+    # EBRD (London headquarters and resident offices): all current vacancies
+    - name: ebrd
+      org: EBRD
+      url: https://jobs.ebrd.com/search/?q=&sortColumn=referencedate&sortDirection=desc
+      link_pattern: "jobs\\.ebrd\\.com/job/"
+      location_from_url_regex: "/job/(?P<city>[A-Z][A-Za-z]+)-"
+      tz: 0
     # Public Affairs Council job board: corporate, association and consultancy public affairs roles.
     # One entry per listing page; each vacancy page is opened to read its organisation and location.
     - name: pac_brussels

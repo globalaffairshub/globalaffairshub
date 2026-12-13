@@ -75,6 +75,10 @@ def parse(html: str, orgs: Orgs, site: dict) -> list:
                 cand = parts[parts.index(title) + 1]
                 if not DATE.search(cand):
                     city = cand
+        if site.get("location_from_url_regex"):
+            m5 = re.search(site["location_from_url_regex"], href)
+            if m5:
+                city = m5.groupdict().get("city", city) or city
         if site.get("location_from_title_regex"):
             m4 = re.search(site["location_from_title_regex"], title)
             if m4:

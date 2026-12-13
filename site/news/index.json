@@ -1,17 +1,25 @@
 {
-"updated": "2026-12-13T17:41+00:00",
+"updated": "2026-12-13T19:58+00:00",
 "countries": {
-"NE": {
-"name": "Niger",
+"NO": {
+"name": "Norway",
 "count": 4
 },
-"NG": {
-"name": "Nigeria",
-"count": 9
+"PK": {
+"name": "Pakistan",
+"count": 24
 },
-"MK": {
-"name": "North Macedonia",
-"count": 4
+"PA": {
+"name": "Panama",
+"count": 3
+},
+"PE": {
+"name": "Peru",
+"count": 7
+},
+"PH": {
+"name": "Philippines",
+"count": 3
 },
 "FJ": {
 "name": "Fiji",
@@ -73,9 +81,17 @@
 "name": "Czechia",
 "count": 6
 },
+"NE": {
+"name": "Niger",
+"count": 4
+},
 "BE": {
 "name": "Belgium",
 "count": 0
+},
+"NG": {
+"name": "Nigeria",
+"count": 9
 },
 "EE": {
 "name": "Estonia",
@@ -208,6 +224,10 @@
 "ML": {
 "name": "Mali",
 "count": 1
+},
+"MK": {
+"name": "North Macedonia",
+"count": 4
 },
 "JO": {
 "name": "Jordan",

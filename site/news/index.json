@@ -1,36 +1,180 @@
 {
-"updated": "2026-12-13T06:35+00:00",
+"updated": "2026-12-13T08:14+00:00",
 "countries": {
-"FJ": {
-"name": "Fiji",
-"count": 2
-},
-"FI": {
-"name": "Finland",
-"count": 4
-},
-"FR": {
-"name": "France",
-"count": 9
-},
-"GE": {
-"name": "Georgia",
+"HT": {
+"name": "Haiti",
 "count": 0
 },
-"DE": {
-"name": "Germany",
-"count": 19
+"HU": {
+"name": "Hungary",
+"count": 4
+},
+"IS": {
+"name": "Iceland",
+"count": 1
+},
+"AZ": {
+"name": "Azerbaijan",
+"count": 2
+},
+"CN": {
+"name": "China",
+"count": 0
+},
+"CY": {
+"name": "Cyprus",
+"count": 0
+},
+"CZ": {
+"name": "Czechia",
+"count": 6
+},
+"EE": {
+"name": "Estonia",
+"count": 0
 },
 "GH": {
 "name": "Ghana",
 "count": 0
 },
+"FJ": {
+"name": "Fiji",
+"count": 2
+},
+"HR": {
+"name": "Croatia",
+"count": 0
+},
+"ET": {
+"name": "Ethiopia",
+"count": 0
+},
+"DO": {
+"name": "Dominican Republic",
+"count": 1
+},
+"CL": {
+"name": "Chile",
+"count": 9
+},
+"EG": {
+"name": "Egypt",
+"count": 12
+},
+"AU": {
+"name": "Australia",
+"count": 12
+},
+"AR": {
+"name": "Argentina",
+"count": 12
+},
+"DZ": {
+"name": "Algeria",
+"count": 0
+},
+"CM": {
+"name": "Cameroon",
+"count": 0
+},
+"EC": {
+"name": "Ecuador",
+"count": 0
+},
+"BO": {
+"name": "Bolivia",
+"count": 3
+},
+"CA": {
+"name": "Canada",
+"count": 24
+},
+"GE": {
+"name": "Georgia",
+"count": 0
+},
+"FR": {
+"name": "France",
+"count": 9
+},
+"CV": {
+"name": "Cabo Verde",
+"count": 0
+},
+"AF": {
+"name": "Afghanistan",
+"count": 5
+},
+"BE": {
+"name": "Belgium",
+"count": 0
+},
+"KH": {
+"name": "Cambodia",
+"count": 1
+},
+"BR": {
+"name": "Brazil",
+"count": 0
+},
+"BD": {
+"name": "Bangladesh",
+"count": 9
+},
+"AM": {
+"name": "Armenia",
+"count": 9
+},
+"GY": {
+"name": "Guyana",
+"count": 0
+},
+"AT": {
+"name": "Austria",
+"count": 12
+},
+"DK": {
+"name": "Denmark",
+"count": 0
+},
+"CI": {
+"name": "Côte d'Ivoire",
+"count": 1
+},
+"CO": {
+"name": "Colombia",
+"count": 15
+},
+"FI": {
+"name": "Finland",
+"count": 4
+},
+"GR": {
+"name": "Greece",
+"count": 4
+},
 "GT": {
 "name": "Guatemala",
 "count": 0
 },
-"GY": {
-"name": "Guyana",
+"CR": {
+"name": "Costa Rica",
+"count": 0
+},
+"BG": {
+"name": "Bulgaria",
+"count": 6
+},
+"DE": {
+"name": "Germany",
+"count": 19
+},
+"AL": {
+"name": "Albania",
+"count": 0
+},
+"BA": {
+"name": "Bosnia and Herzegovina",
 "count": 0
 }
 }

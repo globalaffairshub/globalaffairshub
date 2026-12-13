@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T06:34+00:00",
+"updated": "2026-12-13T08:14+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -7,10 +7,9 @@
 "count": 8
 },
 {
-"name": "council_press",
-"ok": false,
-"error": "HTTPError: 403 Client Error: Forbidden for url: https://www.consilium.europa.eu/en/press/press-releases/",
-"kept": 4
+"name": "ep_press",
+"ok": true,
+"count": 15
 },
 {
 "name": "eeas_press",
@@ -88,47 +87,6 @@
 ]
 },
 {
-"title": "Stability and growth pact: Council adopts decisions regarding Bulgaria and Hungary under the excessive deficit procedure",
-"url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/stability-and-growth-pact-council-adopts-decisions-regarding-bulgaria-and-hungary-under-the-excessive-deficit-procedure/",
-"source": "Council of the EU",
-"region": "Europe",
-"date": "2026-12-11T00:00+00:00",
-"topics": [
-"Trade & economy"
-]
-},
-{
-"title": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv's recovery and modernisation",
-"url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
-"source": "Council of the EU",
-"region": "Europe",
-"date": "2026-12-11T00:00+00:00",
-"topics": [
-"Foreign affairs & security"
-]
-},
-{
-"title": "Taxation: Council agrees to strengthen and simplify tax cooperation between EU member states",
-"url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-to-strengthen-and-simplify-tax-cooperation-between-eu-member-states/",
-"source": "Council of the EU",
-"region": "Europe",
-"date": "2026-12-11T00:00+00:00",
-"topics": [
-"Trade & economy"
-]
-},
-{
-"title": "Taxation: Council agrees new rules for tobacco and nicotine products",
-"url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/",
-"source": "Council of the EU",
-"region": "Europe",
-"date": "2026-12-11T00:00+00:00",
-"topics": [
-"Trade & economy",
-"Health"
-]
-},
-{
 "title": "WHO Expert Committee on Biological Standardization: eighty-second report",
 "url": "https://www.who.int/publications/i/item/9789240127371",
 "source": "World Health Organization",
@@ -169,6 +127,46 @@
 ]
 },
 {
+"title": "Press release - Press briefing on next week’s plenary session",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49319/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-10T14:03+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - Deal to secure military mobility in the EU",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49241/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-10T03:23+00:00",
+"topics": [
+"Foreign affairs & security"
+]
+},
+{
+"title": "Press release - Digital euro deal: innovation to secure sovereignty, privacy and stability",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-10T02:33+00:00",
+"topics": [
+"Digital & tech"
+]
+},
+{
+"title": "Press release - Citizens want EU to invest more in strategic autonomy, poll shows",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49247/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-09T06:53+00:00",
+"topics": [
+"Trade & economy"
+]
+},
+{
 "title": "World malaria report 2026",
 "url": "https://www.who.int/publications/i/item/9789240127111",
 "source": "World Health Organization",
@@ -179,6 +177,16 @@
 ]
 },
 {
+"title": "Press release - High-level political dialogue to mark International Human Rights Day",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261208IPR49301/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-08T16:33+00:00",
+"topics": [
+"Human rights & development"
+]
+},
+{
 "title": "Formative evaluation of the Global Health Cluster: Executive summary",
 "url": "https://www.who.int/publications/i/item/WHO-DGO-EVL-2025.87",
 "source": "World Health Organization",
@@ -186,6 +194,106 @@
 "date": "2026-12-08T00:00+00:00",
 "topics": [
 "Health"
+]
+},
+{
+"title": "Press release - Economics Committee backs EU-level supervision for, and integration of, financial markets",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49246/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-07T18:43+00:00",
+"topics": [
+"Trade & economy"
+]
+},
+{
+"title": "Press release - MEPs reshape Commission plan for EU carbon market after 2030",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49239/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-07T18:33+00:00",
+"topics": [
+"Trade & economy"
+]
+},
+{
+"title": "Press release - ECB president: Spain’s Pablo Hernández de Cos endorsed by Economic and Monetary Affairs Committee",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49243/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-07T18:33+00:00",
+"topics": [
+"Trade & economy"
+]
+},
+{
+"title": "Press release - Home Affairs MEPs back updates to EU rules on migrant smuggling",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261207IPR49268/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-07T18:03+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - 2026 Sakharov Prize: seminar and interviews with laureates and finalists",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261126IPR49120/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-04T10:03+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - New Eurobarometer survey: media briefing on Tuesday at 10.30",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261125IPR49093/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-03T10:43+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - Road safety: deal to revise the technical inspections rules for vehicles",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49185/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-02T22:33+00:00",
+"topics": [
+"Digital & tech"
+]
+},
+{
+"title": "Press release - Deal on new EU energy infrastructure rules to lower energy prices",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49177/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-02T01:03+00:00",
+"topics": [
+"Energy & climate"
+]
+},
+{
+"title": "Press release - EP President and group leaders in Vilnius ahead of Lithuania’s presidency",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49182/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-01T14:31+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - Digital deal with South Korea: MEPs back easier online shopping, cloud services",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49180/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-01T09:18+00:00",
+"topics": [
+"Digital & tech"
 ]
 },
 {

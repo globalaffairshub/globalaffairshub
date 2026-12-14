@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-BASE = "https://globalaffairshub.com"
+BASE = "https://www.globalaffairshub.com"
 
 
 def slug(s: str) -> str:

@@ -1,0 +1,37 @@
+{
+"country": "Switzerland",
+"code": "CH",
+"updated": "2026-12-14T04:28+00:00",
+"local": [
+{
+"title": "Football : Le Servette FC boit la tasse à Lucerne",
+"url": "https://www.lematin.ch/story/super-league-servette-boit-la-tasse-a-lucerne-103684658",
+"source": "lematin.ch",
+"date": "2026-12-13T16:45+00:00",
+"lang": "French"
+},
+{
+"title": "Kuba : Trump droht mit Invasion , das wäre ein Fehler",
+"url": "https://www.tagesanzeiger.ch/kuba-trump-droht-mit-invasion-das-waere-ein-fehler-656784252953",
+"source": "tagesanzeiger.ch",
+"date": "2026-12-13T16:45+00:00",
+"lang": "German"
+},
+{
+"title": "Selenskyj lädt Trump in die Ukraine ein – und hat eine Idee",
+"url": "https://www.gmx.ch/magazine/politik/russland-krieg-ukraine/selenskyj-laedt-trump-ukraine-idee-43044312",
+"source": "gmx.ch",
+"date": "2026-12-12T08:30+00:00",
+"lang": "German"
+}
+],
+"intl": [
+{
+"title": "Expert reveals group first to be called up for united kingdom conscription as Andy Burnham refuses to rule it out",
+"url": "https://www.birminghammail.co.uk/news/uk-news/expert-reveals-group-first-called-35050007",
+"source": "birminghammail.co.uk",
+"date": "2026-12-13T16:45+00:00",
+"lang": "English"
+}
+]
+}

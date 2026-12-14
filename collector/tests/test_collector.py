@@ -307,7 +307,7 @@ def test_eeas_delegations():
     assert len(jobs) == 2                              # navigation links skipped
     d, hq = jobs
     assert (d.org, d.sector, d.country, d.deadline) == ("EU Delegations", "Embassies and diplomatic missions",
-                                                        "Armenia", "2027-01-05T23:59+01:00")
+                                                        "Armenia", "2027-01-05")
     assert (hq.org, hq.sector) == ("EEAS", "EU institutions")
 
 
@@ -470,3 +470,13 @@ def test_date_only_closes_in_source_calendar_without_invented_clock_time():
     assert not is_expired(j, datetime.fromisoformat("2026-12-16T12:59:00+00:00"))
     assert is_expired(j, datetime.fromisoformat("2026-12-16T13:00:00+00:00"))
     assert not is_expired({}, datetime.fromisoformat("2030-01-01T10:00:00+00:00"))
+
+
+def test_generic_reader_only_reports_explicit_closing_date():
+    site = {"url": "https://example.org/careers", "name": "another_source", "org": "OSCE",
+            "link_pattern": r"/job/"}
+    template = '<main><article><a href="/job/135">Vacancy notice</a>{}</article></main>'
+    item, = links.parse(template.format('<span>Date Posted: 12 December 2026</span>'), ORGS, site)
+    assert item.deadline is None
+    item, = links.parse(template.format('<span>Closing date: 18 December 2026</span>'), ORGS, site)
+    assert item.deadline == "2026-12-18"

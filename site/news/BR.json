@@ -1,7 +1,92 @@
 {
 "country": "Brazil",
 "code": "BR",
-"updated": "2026-12-12T14:07+00:00",
-"local": [],
+"updated": "2026-12-14T16:21+00:00",
+"local": [
+{
+"title": "CVE - 2026 - 120154 no PostgreSQL : como validar a atualizao em bancos com políticas por linha",
+"url": "https://forum.imasters.com.br/post/cve-2026-120154-no-postgresql-como-validar-a-atualizacao-em-bancos-com-politicas-por-linha",
+"source": "forum.imasters.com.br",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Como ajustar a startup probe do Kubernetes quando um catálogo demora a carregar",
+"url": "https://forum.imasters.com.br/post/como-ajustar-a-startup-probe-do-kubernetes-quando-um-catalogo-demora-a-carregar",
+"source": "forum.imasters.com.br",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Governo de São Paulo destina 16 , 8 mil itens de ajuda a vítimas de temporais - 13 / 12 / 2026",
+"url": "https://www.dgabc.com.br/Noticia/4374041/governo-de-sao-paulo-destina-16-8-mil-itens-de-ajuda-a-vitimas-de-temporais",
+"source": "dgabc.com.br",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Entenda o que muda com o pacote de ajuste fiscal",
+"url": "https://portalodia.com/noticias/brasil/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal-600003953.html",
+"source": "portalodia.com",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Aldeia Marakanã recebe caciques do país em apoio à demarcao",
+"url": "https://www.alagoas24horas.com.br/1780433/aldeia-marakana-recebe-caciques-do-pais-em-apoio-a-demarcacao/",
+"source": "alagoas24horas.com.br",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Bad Bunny cita falta de agenda e não vai à posse de Lula",
+"url": "https://www.brasil247.com/cultura/bad-bunny-cita-falta-de-agenda-e-nao-vai-a-posse-de-lula/",
+"source": "brasil247.com",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "MidiaNews | Emendas impositivas",
+"url": "https://www.midianews.com.br/fogo-amigo/emendas-impositivas/536306",
+"source": "midianews.com.br",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Atos convocados por Netanyahu contra novo governo terminam em confronto , diz agência - 13 / 12 / 2026",
+"url": "https://www.dgabc.com.br/Noticia/4374045/atos-convocados-por-netanyahu-contra-novo-governo-terminam-em-confronto-diz-agencia",
+"source": "dgabc.com.br",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Assinaturas de IA para PME com 20 funcionários custam de R$ 8 , 4 mil a R$ 52 , 8 mil por ano , aponta simulao",
+"url": "https://imasters.com.br/noticia/assinaturas-de-ia-para-pme-com-20-funcionarios-custam-de-r-84-mil-a-r-528-mil-por-ano-aponta-simulacao",
+"source": "imasters.com.br",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "PL ensaia acordo com Tereza Cristina pela presidência do Senado",
+"url": "https://www.brasil247.com/brasilia/pl-ensaia-acordo-com-tereza-cristina-pela-presidencia-do-senado/",
+"source": "brasil247.com",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Plataforma de IA da UnB para consultas com surdos fica em 2º lugar",
+"url": "https://www.correiobraziliense.com.br/euestudante/trabalho-e-formacao/2026/12/7551913-plataforma-de-ia-da-unb-para-consultas-com-surdos-fica-em-2-lugar.html",
+"source": "correiobraziliense.com.br",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Lula embarca para Miami para reunião do G20 e defende multilateralismo",
+"url": "https://www.correiobraziliense.com.br/politica/2026/12/7553701-lula-embarca-para-miami-para-reuniao-do-g20-e-defende-multilateralismo.html",
+"source": "correiobraziliense.com.br",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Portuguese"
+}
+],
 "intl": []
 }

@@ -152,10 +152,10 @@ def main() -> int:
         level = cidx.get(code, {}).get("level") if code else None
         hubs = [c for c, g in guides.items() if g.get("country") == country]
         figs = f'<div><b>{len(cj)}</b>listed jobs</div>' + (f'<div><b>{level}</b>price level (US = 100)</div>' if level else "")
-        hero = (f'<h1>Public affairs and policy jobs in {esc(country)}</h1><p>Open vacancies in public affairs, policy, '
+        hero = (f'<h1>Public affairs and policy jobs in {esc(country)}</h1><p>Listed vacancies in public affairs, policy, '
                 f'communications, diplomacy and international organisations in {esc(country)}, collected daily from official sources.</p>'
                 f'<div class="figs">{figs}</div>')
-        mainp = f'<section><h2>Open jobs in {esc(country)}</h2>{job_list(cj, 80)}</section>'
+        mainp = f'<section><h2>Listed vacancies in {esc(country)}</h2>{job_list(cj, 80)}</section>'
         side = ""
         if hubs:
             side += f'<section><h2>City guides</h2><div class="chips">{"".join(f"<a href=\"/guide/{slug(h)}/\">{esc(h)}</a>" for h in hubs)}</div></section>'
@@ -163,7 +163,7 @@ def main() -> int:
                  f'<a href="/#cost-of-living">cost of living page</a>, and the latest news from {esc(country)} on the '
                  f'<a href="/#news-{(code or "").lower()}">news page</a>.</p><a class="btn" href="/#country-{slug(country)}">Open in Global Affairs Hub</a></section>')
         path = f"country/{slug(country)}/"
-        desc = f"{len(cj)} open public affairs, policy and international jobs in {country}, updated daily."
+        desc = f"{len(cj)} public affairs, policy and international listings in {country}, updated daily."
         out = SITE / path / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page(path, f"Public affairs jobs in {country}", desc, hero, mainp, side, guide_links), encoding="utf-8")
@@ -174,7 +174,7 @@ def main() -> int:
         cj = [j for j in jobs if j.get("city") == city]
         if not cj:
             continue
-        hero = (f'<h1>Public affairs jobs in {esc(city)}</h1><p>{len(cj)} open vacancies in public affairs, policy and '
+        hero = (f'<h1>Public affairs jobs in {esc(city)}</h1><p>{len(cj)} listed vacancies in public affairs, policy and '
                 f'international affairs in {esc(city)}, updated every day.</p>')
         mainp = f'<section><h2>Listed vacancies</h2>{job_list(cj, 100)}</section>'
         side = f'<section><h2>Moving to {esc(city)}?</h2><p>Read the <a href="/guide/{slug(city)}/">{esc(city)} guide</a>: permits, tax, languages and rent.</p></section>'

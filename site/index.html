@@ -153,6 +153,7 @@ nav.tabs button[aria-selected=true]{color:#fff;border-color:var(--acc)}
    <div class="job-actions">
     <button class="btn o" type="button" data-go="emp" data-section="post-job">Post a job</button>
     <button class="pricing-link" type="button" data-go="emp" data-section="pricing">Pricing</button>
+    <button class="pricing-link" type="button" id="openFit" aria-controls="jobFit" aria-expanded="false">Find roles that fit me</button>
    </div>
    <p class="chiph">Browse by field</p>
    <div class="chips fld" id="fchips" role="group" aria-label="Fields of public affairs"></div>
@@ -177,6 +178,18 @@ nav.tabs button[aria-selected=true]{color:#fff;border-color:var(--acc)}
 </section>
 
 <style>
+#jobFit{scroll-margin-top:116px;background:var(--soft)}
+.jobfit-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,4vw,28px)}
+.jobfit-card p{color:var(--mut);margin:8px 0 16px}
+.jobfit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;margin:12px 0}
+.jobfit-grid label{display:grid;gap:6px;min-width:0;font-size:14px;font-weight:600}
+.jobfit-grid input,.jobfit-grid select{width:100%;min-width:0;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:6px 10px;background:var(--bg);color:var(--ink);font:inherit}
+.jobfit-results{display:grid;gap:10px;padding:0;list-style:none}
+.jobfit-results li{border:1px solid var(--line);border-radius:12px;padding:14px;overflow-wrap:anywhere}
+.jobfit-results h3{margin:0;font-size:17px}
+.jobfit-results p{margin:5px 0}
+.jobfit-news{margin-top:12px}
+@media(max-width:540px){.jobfit-grid{grid-template-columns:minmax(0,1fr)}}
 .res{background:var(--soft);scroll-margin-top:124px}
 .res .wrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;align-items:start}
 aside.filt{position:sticky;top:110px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:14px}
@@ -194,7 +207,7 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
 .job{display:grid;grid-template-columns:52px minmax(0,1fr) 190px;gap:6px 18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px}
 .job:hover{border-color:var(--link)}
 .mono{width:52px;height:52px;border-radius:12px;background:var(--c,#145463);color:#fff;display:grid;place-items:center;font:700 15px "Schibsted Grotesk",sans-serif;letter-spacing:.01em}
-.job h3{font-size:19px}
+.job h3{font-size:19px;overflow-wrap:anywhere}
 .job h3 a{color:var(--ink);text-decoration:none}.job h3 a:hover{color:var(--link);text-decoration:underline}
 .job .org{color:var(--mut);font-size:14px;margin-top:3px}
 .job .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
@@ -211,6 +224,24 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
 .empty{padding:40px;text-align:center;color:var(--mut);background:var(--card);border:1px dashed var(--line);border-radius:16px}
 .note{font-size:13px;color:var(--mut);margin-top:10px}
 </style>
+<section class="band" id="jobFit" hidden aria-labelledby="jobFitTitle">
+ <div class="wrap"><div class="jobfit-card">
+  <h2 id="jobFitTitle" tabindex="-1">Find roles that fit me</h2>
+  <p>Pick what matters to you and get up to three suggestions from the job board. It’s free, and your answers stay in this tab. No CV or account needed.</p>
+  <form id="jobFitForm" autocomplete="off">
+   <div class="jobfit-grid">
+    <label>Field<select id="fitField"><option value="">Any field</option></select></label>
+    <label>Location<select id="fitPlace"><option value="">Anywhere</option></select></label>
+    <label>Career stage<select id="fitStage"><option value="">Any career stage</option><option value="early">Internships, traineeships or junior roles</option><option value="established">Officer, adviser or manager roles</option><option value="senior">Director or leadership roles</option></select></label>
+    <label>Languages you work in (optional)<input id="fitLanguage" maxlength="80" placeholder="e.g. English, French"></label>
+   </div>
+   <div class="acts"><button class="btn" type="submit">Show my matches</button><button class="btn o" type="reset">Clear answers</button></div>
+  </form>
+  <p id="fitStatus" role="status" aria-live="polite"></p>
+  <ol class="jobfit-results" id="fitResults"></ol>
+  <p class="jobfit-news">Exploring a country? <button class="btn o" type="button" data-go="news">Read policy news by country</button></p>
+ </div></div>
+</section>
 <section class="band res" id="results">
  <div class="wrap">
   <aside class="filt" aria-label="Filters">
@@ -1044,6 +1075,65 @@ let SAVED=new Set();try{SAVED=new Set(JSON.parse(localStorage.getItem('gah-saved
 let onlySaved=false;
 let st={};try{st=JSON.parse(localStorage.getItem('gah-f')||'{}')}catch(e){}
 
+/* ---------- free browser-only job matching ---------- */
+function fitStageOf(j){
+ const title=j.t, type=j.ct;
+ if(/\b(intern(ship)?|trainee(ship)?|graduate|junior)\b/i.test(title+' '+type))return 'early';
+ if(/\b(head|director|chief|vice president|deputy director)\b/i.test(title))return 'senior';
+ if(/\b(officer|advis[eo]r|manager|analyst|specialist|associate|consultant)\b/i.test(title))return 'established';
+ return '';
+}
+function fitDirect(url){
+ try{const u=new URL(url);return /^https?:$/.test(u.protocol)&&!u.username&&!u.password&&
+  (u.pathname.split('/').filter(Boolean).length>1||/\/(?:job|position|vacancy|posting)[-_0-9]/i.test(u.pathname)||
+    [...u.searchParams.keys()].some(k=>/^(job|jobid|job_id|vacancy|vacancyid|postingid|identifier|id)$/i.test(k)));}
+ catch{return false}
+}
+function selectFits(list,field,place,stage,at){
+ const seen=new Set(), results=[];
+ const placeType=place.slice(0,2),placeValue=place.slice(2);
+ for(const j of list){
+  if(!j.d||j.d<=at||!fitDirect(j.url)||seen.has(j.url))continue;
+  if(field&&!j.fl.includes(field))continue;
+  if(place&&(placeType==='c:'?j.country!==placeValue:(j.city+' | '+j.country)!==placeValue))continue;
+  if(stage&&fitStageOf(j)!==stage)continue;
+  seen.add(j.url);results.push(j);
+ }
+ return results.sort((a,b)=>a.d-b.d||a.t.localeCompare(b.t)).slice(0,3);
+}
+function refreshFitOptions(){
+ refill('fitField',FIELDS.map(x=>x[0]).filter(f=>jobs.some(j=>j.fl.includes(f))));
+ const countries=uniq('country').map(x=>'c:'+x), cities=[...new Set(jobs.filter(j=>j.city&&j.country).map(j=>'p:'+j.city+' | '+j.country))].sort((a,b)=>a.localeCompare(b));
+ refill('fitPlace',[...countries,...cities],x=>x.startsWith('c:')?x.slice(2)+' (country)':x.slice(2).replace(' | ',', '));
+}
+$('openFit').addEventListener('click',()=>{
+ const panel=$('jobFit');panel.hidden=!panel.hidden;
+ $('openFit').setAttribute('aria-expanded',String(!panel.hidden));
+ if(!panel.hidden){$('jobFitTitle').focus({preventScroll:true});panel.scrollIntoView({block:'start'});}
+});
+$('jobFitForm').addEventListener('reset',()=>{$('fitResults').replaceChildren();$('fitStatus').textContent='';});
+$('jobFitForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const field=$('fitField').value, place=$('fitPlace').value, stage=$('fitStage').value, lang=$('fitLanguage').value.trim();
+ const output=$('fitResults'),status=$('fitStatus');output.replaceChildren();
+ if(!field&&!place&&!stage){status.textContent='Choose at least a field, location or career stage to get suggestions.';return;}
+ const matches=selectFits(jobs,field,place,stage,new Date());
+ if(!matches.length){status.textContent='No matches with a listed future deadline. Try removing a preference or browse all jobs.';return;}
+ status.textContent='Showing '+matches.length+' '+(matches.length===1?'match':'matches')+'. These suggestions use job titles and listing details, not a CV or an eligibility assessment.';
+ for(const j of matches){
+  const li=document.createElement('li'), h=document.createElement('h3'), info=document.createElement('p'), why=document.createElement('p'), check=document.createElement('p'), a=document.createElement('a');
+  h.textContent=j.t;info.textContent=[j.agn,j.city,j.country,'Listed deadline: '+fmt(j.d)].filter(Boolean).join(' · ');
+  const reasons=[];
+  if(field)reasons.push('title category: '+field);
+  if(place)reasons.push('location matches your choice');
+  if(stage)reasons.push('title or contract suggests the selected career stage');
+  why.textContent='Why it’s here: '+reasons.join('; ')+'.';
+  check.textContent=lang?'Check whether the language requirements match '+lang+' and confirm eligibility and deadline in the employer notice.':'Check languages, eligibility and the deadline in the employer notice.';
+  a.href=j.url;a.target='_blank';a.rel='noopener';a.textContent='View employer notice';
+  li.append(h,info,why,check,a);output.append(li);
+ }
+});
+
 /* ---------- jobs ---------- */
 function render(){
  const v=Object.fromEntries(F.map(k=>[k,$(k).value]));const q=v.q.trim().toLowerCase();
@@ -1330,7 +1420,7 @@ function setJobs(list){
  $('sOpen').textContent=jobs.length;
  $('sWeek').textContent=jobs.filter(j=>j.days!==null&&j.days<=7).length;
  $('sCo').textContent=new Set(jobs.map(j=>j.country).filter(Boolean)).size;
- refill('fSec',SV.filter(v=>jobs.some(j=>j.sec===v)),v=>SHORT[v]||v);refill('fFld',[...FIELDS.map(x=>x[0]),'Other roles'].filter(f=>jobs.some(j=>j.fl.includes(f))));refill('fAg',uniq('ag'));refill('fCt',uniq('ct'));refill('fCity',uniq('country'));
+ refill('fSec',SV.filter(v=>jobs.some(j=>j.sec===v)),v=>SHORT[v]||v);refill('fFld',[...FIELDS.map(x=>x[0]),'Other roles'].filter(f=>jobs.some(j=>j.fl.includes(f))));refill('fAg',uniq('ag'));refill('fCt',uniq('ct'));refill('fCity',uniq('country'));refreshFitOptions();
  F.forEach(k=>{const v=st[k];if(v&&!$(k).value&&(k==='q'||[...$(k).options].some(o=>o.value===v)))$(k).value=v});st={};
  cnt={};ccnt={};jobs.forEach(j=>{cnt[j.ag]=(cnt[j.ag]||0)+1;ccnt[j.country]=(ccnt[j.country]||0)+1});
  render();renderMap();renderCi();renderCmp();renderAg();renderCountryChips();

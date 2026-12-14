@@ -1,91 +1,134 @@
 {
 "country": "Australia",
 "code": "AU",
-"updated": "2026-12-12T14:07+00:00",
-"local": [],
+"updated": "2026-12-14T15:17+00:00",
+"local": [
+{
+"title": "Eisenkot says Israeli inquiry will probe Hamas attack",
+"url": "https://www.canberratimes.com.au/story/9408294/eisenkot-says-israeli-inquiry-will-probe-hamas-attack/",
+"source": "canberratimes.com.au",
+"date": "2026-12-13T16:45+00:00",
+"lang": "English"
+},
+{
+"title": "Britain Burnham heads to G20 with ambitious AI aims",
+"url": "https://www.canberratimes.com.au/story/9408289/britains-burnham-heads-to-g20-with-ambitious-ai-aims/",
+"source": "canberratimes.com.au",
+"date": "2026-12-13T16:45+00:00",
+"lang": "English"
+},
+{
+"title": "Australian cyberattacks : Why experts warn that government demands for faster software patching could be costly and complex for businesses",
+"url": "https://www.smh.com.au/technology/patch-unplug-and-report-can-business-do-what-the-government-asks-20261213-p61lr1.html",
+"source": "smh.com.au",
+"date": "2026-12-13T03:00+00:00",
+"lang": "English"
+},
+{
+"title": "Woolworths shortage warning as firms battle cyber surge",
+"url": "https://www.oberonreview.com.au/story/9407950/woolworths-shortage-warning-as-firms-battle-cyber-surge/",
+"source": "oberonreview.com.au",
+"date": "2026-12-13T03:00+00:00",
+"lang": "English"
+},
+{
+"title": "Greens claim victory for Australia youngest MP",
+"url": "https://www.oberonreview.com.au/story/9408008/greens-claim-victory-for-australias-youngest-mp/",
+"source": "oberonreview.com.au",
+"date": "2026-12-13T03:00+00:00",
+"lang": "English"
+},
+{
+"title": "PM arrives in Miami ahead of G20 | ABC News Top Stories",
+"url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/pm-arrives-in-miami-ahead-of-g20/107493978",
+"source": "abc.net.au",
+"date": "2026-12-13T03:00+00:00",
+"lang": "English"
+},
+{
+"title": "Two dead , three people critical after music festival",
+"url": "https://www.oberonreview.com.au/story/9407985/two-dead-three-people-critical-after-music-festival/",
+"source": "oberonreview.com.au",
+"date": "2026-12-13T03:00+00:00",
+"lang": "English"
+},
+{
+"title": "Joyou : youngest Bondi victim legacy to live on",
+"url": "https://www.oberonreview.com.au/story/9407974/joyous-youngest-bondi-victims-legacy-to-live-on/",
+"source": "oberonreview.com.au",
+"date": "2026-12-13T03:00+00:00",
+"lang": "English"
+},
+{
+"title": "Job numbers likely to further reflect weakening economy",
+"url": "https://www.oberonreview.com.au/story/9408058/job-numbers-likely-to-further-reflect-weakening-economy/",
+"source": "oberonreview.com.au",
+"date": "2026-12-13T03:00+00:00",
+"lang": "English"
+},
+{
+"title": "AI bosses to cop warning as PM touches down in US",
+"url": "https://www.oberonreview.com.au/story/9407990/ai-bosses-to-cop-warning-as-pm-touches-down-in-us/",
+"source": "oberonreview.com.au",
+"date": "2026-12-13T03:00+00:00",
+"lang": "English"
+}
+],
 "intl": [
 {
-"title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
-"url": "http://www.newyorktelegraph.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
-"source": "newyorktelegraph.com",
-"date": "2026-12-12T01:30+00:00",
+"title": "Sobi appoints Tolga Tanguler as Chief Executive Officer",
+"url": "https://www.prnewswire.com/news-releases/sobi-appoints-tolga-tanguler-as-chief-executive-officer-302966121.html",
+"source": "prnewswire.com",
+"date": "2026-12-13T16:45+00:00",
 "lang": "English"
 },
 {
-"title": "India - Australia trade surges , but investment ties offer bigger opportunity : Philip Green",
-"url": "https://www.thehindu.com/business/Economy/india-australia-trade-surges-but-investment-ties-offer-bigger-opportunity-philip-green/article71804707.ece",
-"source": "thehindu.com",
-"date": "2026-12-12T01:30+00:00",
+"title": "The New York Times hardcover bestseller list , week ended Nov . 28",
+"url": "https://www.pilotonline.com/2026/12/13/the-new-york-times-hardcover-bestseller-list-week-ended-nov-28/",
+"source": "pilotonline.com",
+"date": "2026-12-13T16:45+00:00",
 "lang": "English"
 },
 {
-"title": "National system to track diagnoses of incurable disease",
-"url": "https://www.theleader.com.au/story/9407862/national-system-to-track-diagnoses-of-incurable-disease/",
-"source": "theleader.com.au",
-"date": "2026-12-12T01:30+00:00",
+"title": "Australian cyberattacks : Why experts warn that government demands for faster software patching could be costly and complex for businesses",
+"url": "https://www.smh.com.au/technology/patch-unplug-and-report-can-business-do-what-the-government-asks-20261213-p61lr1.html",
+"source": "smh.com.au",
+"date": "2026-12-13T03:00+00:00",
 "lang": "English"
 },
 {
-"title": "NDIS client says quality of life being eroded by payment freeze",
-"url": "https://www.theage.com.au/politics/federal/cut-after-cut-after-cut-ndis-client-says-quality-of-life-being-eroded-by-payment-freeze-20261212-p61lqh.html",
-"source": "theage.com.au",
-"date": "2026-12-12T01:30+00:00",
+"title": "$11 . 3 mln in student loan settlements : Why discretion makes financial sense",
+"url": "https://www.interest.co.nz/business/141510/dave-ananth-examines-first-six-months-new-student-loan-interest-remission-power-and",
+"source": "interest.co.nz",
+"date": "2026-12-13T03:00+00:00",
 "lang": "English"
 },
 {
-"title": "Cruise Line Introduces Immediate Fleetwide Vape Ban",
-"url": "https://www.cruisehive.com/cruise-line-introduces-immediate-fleetwide-vape-ban/228057",
-"source": "cruisehive.com",
-"date": "2026-12-12T01:30+00:00",
+"title": "Woolworths shortage warning as firms battle cyber surge",
+"url": "https://www.oberonreview.com.au/story/9407950/woolworths-shortage-warning-as-firms-battle-cyber-surge/",
+"source": "oberonreview.com.au",
+"date": "2026-12-13T03:00+00:00",
 "lang": "English"
 },
 {
-"title": "Major central banks keep hiking rates , but next year could see some cuts",
-"url": "https://www.aol.com/articles/major-central-banks-keep-hiking-135534000.html",
-"source": "aol.com",
-"date": "2026-12-10T15:00+00:00",
+"title": "Greens claim victory for Australia youngest MP",
+"url": "https://www.oberonreview.com.au/story/9408008/greens-claim-victory-for-australias-youngest-mp/",
+"source": "oberonreview.com.au",
+"date": "2026-12-13T03:00+00:00",
 "lang": "English"
 },
 {
-"title": "PM reaffirms Pakistan commitment to end violence against women",
-"url": "https://www.samaa.tv/2087361932-pm-reaffirms-pakistan-s-commitment-to-end-violence-against-women-pakistan-news",
-"source": "samaa.tv",
-"date": "2026-12-10T15:00+00:00",
+"title": "Job numbers likely to further reflect weakening economy",
+"url": "https://www.oberonreview.com.au/story/9408058/job-numbers-likely-to-further-reflect-weakening-economy/",
+"source": "oberonreview.com.au",
+"date": "2026-12-13T03:00+00:00",
 "lang": "English"
 },
 {
-"title": "Changi Airport data breach compromises 1 . 7 million passenger records – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
-"url": "https://thestatesmanonline.com/changi-airport-data-breach-compromises-1-7-million-passenger-records/",
-"source": "thestatesmanonline.com",
-"date": "2026-12-10T15:00+00:00",
-"lang": "English"
-},
-{
-"title": "Taiwan Mainland Affairs Council opposes foreign agent registration plan , warns it could legitimise Chinese agents",
-"url": "http://www.chinanationalnews.com/news/279495144/taiwan-mainland-affairs-council-opposes-foreign-agent-registration-plan-warns-it-could-legitimise-chinese-agents",
-"source": "chinanationalnews.com",
-"date": "2026-12-10T15:00+00:00",
-"lang": "English"
-},
-{
-"title": "2027 forecast to be the world hottest year on record | Dumbarton and Vale of Leven Reporter",
-"url": "https://www.dumbartonreporter.co.uk/news/26805654.met-office-predicts-2027-worlds-hottest-record/",
-"source": "dumbartonreporter.co.uk",
-"date": "2026-12-10T15:00+00:00",
-"lang": "English"
-},
-{
-"title": "Fox News Antisemitism Exposed Newsletter : Jews fight for right to pray at home",
-"url": "https://www.foxnews.com/us/fox-news-antisemitism-exposed-newsletter-jews-fight-right-pray-home",
-"source": "foxnews.com",
-"date": "2026-12-10T15:00+00:00",
-"lang": "English"
-},
-{
-"title": "Who Will Stock the Toothpaste ? - Dissent Magazine",
-"url": "https://dissentmagazine.org/article/blueprint-market-socialism-review/",
-"source": "dissentmagazine.org",
-"date": "2026-12-10T15:00+00:00",
+"title": "AI bosses to cop warning as PM touches down in US",
+"url": "https://www.oberonreview.com.au/story/9407990/ai-bosses-to-cop-warning-as-pm-touches-down-in-us/",
+"source": "oberonreview.com.au",
+"date": "2026-12-13T03:00+00:00",
 "lang": "English"
 }
 ]

@@ -1,7 +1,29 @@
 {
 "country": "Belgium",
 "code": "BE",
-"updated": "2026-12-12T14:07+00:00",
+"updated": "2026-12-14T15:17+00:00",
 "local": [],
-"intl": []
+"intl": [
+{
+"title": "PM Modi thanks Canada , Carney after Ottawa visit ; calls future of bilateral ties vibrant",
+"url": "http://www.orlandoecho.com/news/279501343/pm-modi-thanks-canada-carney-after-ottawa-visit-calls-future-of-bilateral-ties-vibrant",
+"source": "orlandoecho.com",
+"date": "2026-12-13T16:45+00:00",
+"lang": "English"
+},
+{
+"title": "Japan PM Takaichi heads to US for G20 Summit ; scheduled to meet PM Modi on sidelines",
+"url": "http://www.orlandoecho.com/news/279501202/japan-pm-takaichi-heads-to-us-for-g20-summit-scheduled-to-meet-pm-modi-on-sidelines",
+"source": "orlandoecho.com",
+"date": "2026-12-13T16:45+00:00",
+"lang": "English"
+},
+{
+"title": "Belgian Prime Minister De Wever Resigns over Budget Deadlock",
+"url": "https://www.breitbart.com/politics/2026/12/12/belgian-prime-minister-de-wever-resigns-over-budget-deadlock/",
+"source": "breitbart.com",
+"date": "2026-12-13T03:00+00:00",
+"lang": "English"
+}
+]
 }

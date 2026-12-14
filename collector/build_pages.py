@@ -17,6 +17,8 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from .listings import publication_rows
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 BASE = "https://www.globalaffairshub.com"
@@ -87,11 +89,11 @@ def page(path: str, title: str, desc: str, hero: str, main: str, side: str, link
 
 def job_list(jobs: list, limit: int = 60) -> str:
     if not jobs:
-        return "<p>No open jobs are listed right now. New jobs are added every day.</p>"
+        return "<p>No vacancies are listed right now. New jobs are added every day.</p>"
     items = []
     for j in jobs[:limit]:
         dl = (j.get("deadline") or "")[:10]
-        meta = " · ".join(x for x in [j.get("org_name") or j.get("org"), j.get("city"), f"closes {dl}" if dl else ""] if x)
+        meta = " · ".join(x for x in [j.get("org_name") or j.get("org"), j.get("city"), f"Listed deadline: {dl}" if dl else "Deadline not listed – check the notice"] if x)
         items.append(f'<li><a href="{esc(j["url"])}" rel="nofollow noopener" target="_blank">{esc(j["title"])}</a>'
                      f'<div class="m">{esc(meta)}</div></li>')
     more = f'<p class="m">Showing {limit} of {len(jobs)}. <a href="/">See all jobs and filters</a>.</p>' if len(jobs) > limit else ""
@@ -104,6 +106,7 @@ def main() -> int:
     except Exception as e:  # never break the daily run because of page building
         print(f"pages not built: {e}", file=sys.stderr)
         return 0
+    jobs, _ = publication_rows(jobs, datetime.now(timezone.utc))
     jobs = sorted(jobs, key=lambda j: j.get("deadline") or "9999")
     city_row = {c[0]: c for c in cities}
     by_country: dict[str, list] = {}
@@ -123,7 +126,7 @@ def main() -> int:
         figs = ""
         if c:
             figs += f'<div><b>€{int(c[2]):,}</b>rent a month (1-bed, centre)</div><div><b>{esc(c[4])}%</b>top income tax</div>'
-        figs += f'<div><b>{len(cj)}</b>open jobs</div>'
+        figs += f'<div><b>{len(cj)}</b>listed jobs</div>'
         hero = (f'<h1>Working in public affairs in {esc(city)}</h1><p>{esc(g.get("intro"))}</p><div class="figs">{figs}</div>')
         mainp = (f'<section><h2>Who\'s there</h2>{"".join(f"<p>{esc(t)}</p>" for t in g.get("scene", []))}</section>'
                  f'<section><h2>Working there</h2>{"".join(f"<p><b>{esc(w[0])}.</b> {esc(w[1])}</p>" for w in g.get("work", []))}</section>'
@@ -148,7 +151,7 @@ def main() -> int:
         code = iso.get(country)
         level = cidx.get(code, {}).get("level") if code else None
         hubs = [c for c, g in guides.items() if g.get("country") == country]
-        figs = f'<div><b>{len(cj)}</b>open jobs</div>' + (f'<div><b>{level}</b>price level (US = 100)</div>' if level else "")
+        figs = f'<div><b>{len(cj)}</b>listed jobs</div>' + (f'<div><b>{level}</b>price level (US = 100)</div>' if level else "")
         hero = (f'<h1>Public affairs and policy jobs in {esc(country)}</h1><p>Open vacancies in public affairs, policy, '
                 f'communications, diplomacy and international organisations in {esc(country)}, collected daily from official sources.</p>'
                 f'<div class="figs">{figs}</div>')
@@ -173,7 +176,7 @@ def main() -> int:
             continue
         hero = (f'<h1>Public affairs jobs in {esc(city)}</h1><p>{len(cj)} open vacancies in public affairs, policy and '
                 f'international affairs in {esc(city)}, updated every day.</p>')
-        mainp = f'<section><h2>Open jobs</h2>{job_list(cj, 100)}</section>'
+        mainp = f'<section><h2>Listed vacancies</h2>{job_list(cj, 100)}</section>'
         side = f'<section><h2>Moving to {esc(city)}?</h2><p>Read the <a href="/guide/{slug(city)}/">{esc(city)} guide</a>: permits, tax, languages and rent.</p></section>'
         path = f"jobs/{slug(city)}/"
         out = SITE / path / "index.html"

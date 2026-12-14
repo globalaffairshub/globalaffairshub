@@ -21,6 +21,7 @@ from pathlib import Path
 import yaml
 
 from .common import HERE, Http, Job, Orgs, SourceSkipped, norm_title, norm_url, utcnow
+from .listings import is_expired, publication_rows
 from .sources import adzuna, ats, datagouv_csp, epso, euan, feeds, links, reliefweb, usajobs, workday, taleo
 
 ROOT = HERE.parent
@@ -79,13 +80,7 @@ def load_previous() -> dict:
 
 
 def not_expired(job: dict, now: datetime) -> bool:
-    d = job.get("deadline")
-    if not d:
-        return True
-    try:
-        return datetime.fromisoformat(d) > now
-    except ValueError:
-        return True
+    return not is_expired(job, now)
 
 
 US_STATES = {"AL","AK","AZ","AR","CA","CO","CT","DE","DC","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN",
@@ -276,13 +271,20 @@ def main(argv=None) -> int:
             all_jobs += [j for j in js if not_expired(j, now)]
 
     jobs = [j for j in all_jobs if j.get("title") and j.get("url") and not_expired(j, now)]
-    jobs = dedupe([clean_location(j) for j in posted_jobs() + jobs])
+    jobs, review = publication_rows([clean_location(j) for j in posted_jobs() + jobs], now)
+    jobs = dedupe(jobs)
+    # Keep questionable/closed records out of the public jobs list; retain their
+    # last snapshot for review without letting stale rows re-enter on a failed crawl.
+    held = {(j.get("url"), j.get("title")): j for j in prev.get("review_jobs", [])}
+    held.update({(j.get("url"), j.get("title")): j for j in review})
+    for j in jobs:
+        held.pop((j.get("url"), j.get("title")), None)
     stamp = now.isoformat(timespec="minutes")
     for j in jobs:
         j["first_seen"] = first_seen.get(norm_url(j["url"])) or j.get("first_seen") or stamp
     jobs.sort(key=lambda j: (j.get("deadline") is None, j.get("deadline") or ""))
 
-    out = {"updated": stamp, "count": len(jobs), "sources": status, "jobs": jobs}
+    out = {"updated": stamp, "count": len(jobs), "sources": status, "jobs": jobs, "review_jobs": list(held.values())}
     # countries with jobs but no written hub guide yet (the site builds an automatic page for them)
     try:
         import re as _re

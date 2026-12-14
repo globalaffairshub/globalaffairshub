@@ -270,10 +270,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-15T23:59+01:00",
-"city": "Egypt-Cairo",
-"country": "Switzerland",
+"city": "Cairo",
+"country": "Egypt",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Consultant national Ingénieur de Génie civil - NOB",
@@ -285,10 +288,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-15T23:59+01:00",
-"city": "Guinea-Conakry",
-"country": "Switzerland",
+"city": "Conakry",
+"country": "Guinea",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "SSA - National Assistive Technology Coordinator",
@@ -300,10 +306,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-15T23:59+01:00",
-"city": "Fiji-Suva",
-"country": "Switzerland",
+"city": "Suva",
+"country": "Fiji",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "2605199: SSA – HIV/SRH/BBV Warehouse Management Support Officer",
@@ -315,10 +324,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-15T23:59+01:00",
-"city": "Fiji-Suva",
-"country": "Switzerland",
+"city": "Suva",
+"country": "Fiji",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Administrative Services Officer",
@@ -330,10 +342,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-15T23:59+01:00",
-"city": "Hungary-Budapest",
-"country": "Switzerland",
+"city": "Budapest",
+"country": "Hungary",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Public Health Officer - Life Course",
@@ -345,10 +360,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-15T23:59+01:00",
-"city": "Moldova",
-"country": "Republic of-Chisinau",
+"city": "Chisinau",
+"country": "Moldova",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "National Professional Officer (Family Health)",
@@ -360,10 +378,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-15T23:59+01:00",
-"city": "Uganda-Kampala",
-"country": "Switzerland",
+"city": "Kampala",
+"country": "Uganda",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Scientist (GICR Hub for Northern Africa, Central and Western Asia)",
@@ -375,10 +396,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-15T23:59+01:00",
-"city": "France-Lyon",
-"country": "Switzerland",
+"city": "Lyon",
+"country": "France",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Funded traineeship for young graduates at the EU Permanent Mission to the World Trade Organization",
@@ -480,10 +504,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-16T23:59+01:00",
-"city": "Uganda-Kampala",
-"country": "Switzerland",
+"city": "Kampala",
+"country": "Uganda",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Funded traineeship for young graduates at the EU Delegation to North Macedonia",
@@ -615,10 +642,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-17T23:59+01:00",
-"city": "Malaysia-Kuala Lumpur",
-"country": "Switzerland",
+"city": "Kuala Lumpur",
+"country": "Malaysia",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Secretary in the Trade & Agriculture Section",
@@ -795,10 +825,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-18T23:59+01:00",
-"city": "Ukraine",
-"country": "Switzerland",
+"city": "",
+"country": "Ukraine",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "National Consultant on PHC capacity building, monitoring and quality assurance",
@@ -810,10 +843,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-18T23:59+01:00",
-"city": "Ukraine",
-"country": "Switzerland",
+"city": "",
+"country": "Ukraine",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "EUBAM Rafah 4-2026 Call for Contributions for a Border Police and Customs Expert Specialised Team for the European Union Border Assistance Mission for the Rafah Crossing Point (EUBAM Rafah)",
@@ -1080,10 +1116,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-20T23:59+01:00",
-"city": "Switzerland-Geneva",
+"city": "Geneva",
 "country": "Switzerland",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "VNT - Office and Estates Assistant, AA",
@@ -1200,10 +1239,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-21T23:59+01:00",
-"city": "Korea",
-"country": "Republic of-Seoul",
+"city": "Seoul",
+"country": "South Korea",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "International Consultant - One Health",
@@ -1215,10 +1257,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-21T23:59+01:00",
-"city": "India-New Delhi",
-"country": "Switzerland",
+"city": "New Delhi",
+"country": "India",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Stage subventionné pour jeunes diplômés au sein de la Délégation de l’UE en République de Guinée",
@@ -1365,10 +1410,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-22T23:59+01:00",
-"city": "South Africa-Pretoria",
-"country": "Switzerland",
+"city": "Pretoria",
+"country": "South Africa",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Consultants - (IFMIS) and Public Financial Management (PFM) Expert",
@@ -1380,10 +1428,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-22T23:59+01:00",
-"city": "Uganda-Kampala",
-"country": "Switzerland",
+"city": "Kampala",
+"country": "Uganda",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Travel Associate",
@@ -1395,10 +1446,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-22T23:59+01:00",
-"city": "Ukraine-Kyiv",
-"country": "Switzerland",
+"city": "Kyiv",
+"country": "Ukraine",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "National Technical Officer (PPM, Childhood TB)",
@@ -1410,10 +1464,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-22T23:59+01:00",
-"city": "Myanmar-Yangon",
-"country": "Switzerland",
+"city": "Yangon",
+"country": "Myanmar",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Technical Officer",
@@ -1425,10 +1482,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-22T23:59+01:00",
-"city": "Germany-Bonn",
-"country": "Switzerland",
+"city": "Bonn",
+"country": "Germany",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Regional Staff Counsellor",
@@ -1440,10 +1500,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-22T23:59+01:00",
-"city": "Denmark-Copenhagen",
-"country": "Switzerland",
+"city": "Copenhagen",
+"country": "Denmark",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "3-2026 - Call for Contribution for Visiting Experts – European Union Partnership Mission Moldova (EUPM Moldova)",
@@ -1575,10 +1638,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-23T23:59+01:00",
-"city": "Cambodia-Phnom Penh",
-"country": "Switzerland",
+"city": "Phnom Penh",
+"country": "Cambodia",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Unit Head, Programme Budget, Resources Management and Evaluation",
@@ -1590,10 +1656,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-23T23:59+01:00",
-"city": "Türkiye-Istanbul",
-"country": "Switzerland",
+"city": "Istanbul",
+"country": "Türkiye",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Communication Officer",
@@ -1605,10 +1674,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-23T23:59+01:00",
-"city": "Uganda-Kampala",
-"country": "Switzerland",
+"city": "Kampala",
+"country": "Uganda",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Finance Assistance",
@@ -1620,10 +1692,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-23T23:59+01:00",
-"city": "Uganda-Kampala",
-"country": "Switzerland",
+"city": "Kampala",
+"country": "Uganda",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": ": EUAM RCA - CfC 2-2026 - Call for Contributions for the European Union Advisory Mission in the Central African Republic (EUAM RCA)",
@@ -1755,10 +1830,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-24T23:59+01:00",
-"city": "Myanmar-Yangon",
-"country": "Switzerland",
+"city": "Yangon",
+"country": "Myanmar",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "SSA_National Consultant _ CRVS Digital Transformation & System Development",
@@ -1770,10 +1848,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-24T23:59+01:00",
-"city": "Sri Lanka-Colombo",
-"country": "Switzerland",
+"city": "Colombo",
+"country": "Sri Lanka",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "External Relations/Resource Mobilization (EXR) Officer",
@@ -1785,10 +1866,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-24T23:59+01:00",
-"city": "Sudan-Khartoum",
-"country": "Switzerland",
+"city": "Khartoum",
+"country": "Sudan",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Deputy Head of WHO Country Office",
@@ -1800,10 +1884,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-24T23:59+01:00",
-"city": "India-New Delhi",
-"country": "Switzerland",
+"city": "New Delhi",
+"country": "India",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "27909 - People and Operations Manager (Maternity Cover) (MPT)",
@@ -1860,10 +1947,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-25T23:59+01:00",
-"city": "Denmark-Copenhagen",
-"country": "Switzerland",
+"city": "Copenhagen",
+"country": "Denmark",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "SSA - AMU/AMC Project Support Officer",
@@ -1875,10 +1965,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-25T23:59+01:00",
-"city": "Fiji-Suva",
-"country": "Switzerland",
+"city": "Suva",
+"country": "Fiji",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "SSA - Primary Health Care Coordinator",
@@ -1890,10 +1983,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-25T23:59+01:00",
-"city": "Vanuatu-Port Vila",
-"country": "Switzerland",
+"city": "Port Vila",
+"country": "Vanuatu",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Technical Officer",
@@ -1905,10 +2001,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-25T23:59+01:00",
-"city": "Germany-Bonn",
-"country": "Switzerland",
+"city": "Bonn",
+"country": "Germany",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Executive Assistant",
@@ -1920,10 +2019,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-25T23:59+01:00",
-"city": "Sri Lanka-Colombo",
-"country": "Switzerland",
+"city": "Colombo",
+"country": "Sri Lanka",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Fuel Tanker & Water Bowser Helper, Grade - S2, Islamabad",
@@ -1950,10 +2052,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-26T23:59+01:00",
-"city": "Egypt-Cairo",
-"country": "Switzerland",
+"city": "Cairo",
+"country": "Egypt",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Consultant – Youth Entrepreneurship (Nationals only, Remote with field visits, 11 months, New Delhi)",
@@ -2025,10 +2130,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-28T23:59+01:00",
-"city": "Philippines-Manila",
-"country": "Switzerland",
+"city": "Manila",
+"country": "Philippines",
 "first_seen": "2026-12-14T06:18+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Invitation to submit offers for local consultancy services - EU4RIVERS",
@@ -2160,10 +2268,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-31T23:59+01:00",
-"city": "Congo-Brazzaville",
-"country": "Switzerland",
+"city": "Brazzaville",
+"country": "Congo",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Roster: Programme Assistant",
@@ -2175,10 +2286,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-31T23:59+01:00",
-"city": "Solomon Islands-Honiara",
-"country": "Switzerland",
+"city": "Honiara",
+"country": "Solomon Islands",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Team Lead, Platform and Infrastructure",
@@ -2190,10 +2304,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2026-12-31T23:59+01:00",
-"city": "Malaysia-Kuala Lumpur",
-"country": "Switzerland",
+"city": "Kuala Lumpur",
+"country": "Malaysia",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Head of Operations Unit - GHEDCTP3/2026/TA/06",
@@ -2220,10 +2337,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2027-01-01T23:59+01:00",
-"city": "Egypt-Cairo",
-"country": "Switzerland",
+"city": "Cairo",
+"country": "Egypt",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Regional Adviser",
@@ -2235,10 +2355,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2027-01-01T23:59+01:00",
-"city": "Egypt-Cairo",
-"country": "Switzerland",
+"city": "Cairo",
+"country": "Egypt",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Staff Officer (Contracting), SOFCOM – temporary post (job 261774)",
@@ -2340,10 +2463,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2027-01-03T23:59+01:00",
-"city": "Egypt-Cairo",
-"country": "Switzerland",
+"city": "Cairo",
+"country": "Egypt",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Funded traineeship for young graduates at the EU Delegation to Norway",
@@ -2475,10 +2601,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2027-01-04T23:59+01:00",
-"city": "Libya-Tripoli",
-"country": "Switzerland",
+"city": "Tripoli",
+"country": "Libya",
 "first_seen": "2026-12-14T06:18+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "General Service (GS) Roster for G4 and G5 Standard Positions",
@@ -2490,10 +2619,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2027-01-04T23:59+01:00",
-"city": "Switzerland-Geneva",
+"city": "Geneva",
 "country": "Switzerland",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "General Service (GS) Roster for Assistant to ADG/EXD and Senior Assistant to Director G6",
@@ -2505,10 +2637,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2027-01-04T23:59+01:00",
-"city": "Switzerland-Geneva",
+"city": "Geneva",
 "country": "Switzerland",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Executive Assistant to the Director of the Northern Ireland Bureau North America",
@@ -2790,10 +2925,13 @@
 "contract": "",
 "grade": "",
 "deadline": "2027-01-10T23:59+01:00",
-"city": "France-Lyon",
-"country": "Switzerland",
+"city": "Lyon",
+"country": "France",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 },
 {
 "title": "Assistant Director, Policy & International Affairs – Affirmative Measures (Indigenous) (EL1) – IP Australia",
@@ -7462,9 +7600,12 @@
 "grade": "",
 "deadline": null,
 "city": "Anywhere",
-"country": "Switzerland",
+"country": "",
 "first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
+"source_group": "who",
+"extra": {
+"location_source": "who_duty_station"
+}
 }
 ],
 "countries_without_guide": [
@@ -7474,13 +7615,17 @@
 "Bangladesh",
 "Brazil",
 "Cabo Verde",
+"Cambodia",
 "Colombia",
+"Congo",
 "Czechia",
 "East and South Africa Region",
 "Ecuador",
+"Egypt",
 "Estonia",
 "Fiji",
 "Finland",
+"Guinea",
 "Hong Kong",
 "Hungary",
 "Iceland",
@@ -7488,22 +7633,29 @@
 "Jordan",
 "Kazakhstan",
 "Lebanon",
+"Libya",
 "Lithuania",
+"Malaysia",
 "Malta",
 "Mexico",
 "Moldova",
+"Myanmar",
 "Nigeria",
 "North Macedonia",
 "Norway",
 "Pakistan",
-"Republic of-Chisinau",
-"Republic of-Seoul",
 "Saudi Arabia",
 "Slovakia",
 "Slovenia",
+"Solomon Islands",
 "South Africa",
+"South Korea",
 "Sri Lanka",
+"Sudan",
 "Sweden",
-"Türkiye"
+"Türkiye",
+"Uganda",
+"Ukraine",
+"Vanuatu"
 ]
 }

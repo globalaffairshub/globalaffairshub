@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Global Affairs Hub</title>
-<meta name="description" content="Jobs in public affairs, policy, corporate affairs and communications worldwide, with news, city guides, cost of living and a global community. Join the hub. Find what's next. Get informed. Connect.">
+<meta name="description" content="Search public affairs, policy and communications jobs for free. Browse vacancies worldwide and apply directly with the employer.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="apple-touch-icon" href="logo-512.png">
 <link rel="canonical" href="https://www.globalaffairshub.com/">
-<meta property="og:title" content="Global Affairs Hub"><meta property="og:description" content="Join the hub. Find what's next. Get informed. Connect."><meta property="og:url" content="https://www.globalaffairshub.com/"><meta property="og:type" content="website"><meta property="og:image" content="https://www.globalaffairshub.com/logo-512.png">
-<meta name="claude:search" content="Global Affairs Hub is a job board and talent network for public affairs careers. Search vacancies from EU agencies, the UN system, governments, companies, trade associations, consultancies, think tanks and NGOs, see each city's rent and tax beside every job, compare 49 cities and every country, create a candidate profile, and let recruiters search candidates. Petrol-blue hero with a world map of hubs, white job cards and coral buttons, similar to Devex or EuroBrussels.">
+<meta property="og:title" content="Global Affairs Hub"><meta property="og:description" content="Free job search for public affairs, policy and communications. Apply directly with employers."><meta property="og:url" content="https://www.globalaffairshub.com/"><meta property="og:type" content="website"><meta property="og:image" content="https://www.globalaffairshub.com/logo-512.png">
+<meta name="claude:search" content="Global Affairs Hub is a job board and talent network for public affairs careers. Search vacancies from EU agencies, the UN system, governments, companies, trade associations, consultancies, think tanks and NGOs, see each city's rent and tax beside every job, and compare the cost of living across cities and countries. Petrol-blue hero with a world map of hubs, white job cards and coral buttons, similar to Devex or EuroBrussels.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -43,6 +43,10 @@ nav.tabs button:hover{color:#fff}
 nav.tabs button[aria-selected=true]{color:#fff;border-color:var(--acc)}
 .top .acts{display:flex;gap:8px;margin-left:auto}
 .top .btn.o{color:#fff;border-color:rgba(255,255,255,.35)}
+.top .btn.o.profile-link{color:#c9dfe2;border-color:transparent;padding-inline:12px}
+.top .btn.o.profile-link:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.top .btn.o.pricing-link{color:#fff;border-color:transparent;padding-inline:12px}
+#pricing,#post-job,#c-pro{scroll-margin-top:124px}
 .top .btn[aria-selected=true]{box-shadow:0 0 0 2px #fff}
 @media(max-width:1020px){.top .wrap{flex-wrap:wrap;gap:0 12px}.logo{min-height:56px}.top .acts{margin-left:auto}nav.tabs{order:3;width:100%;margin-inline:-12px}nav.tabs button{min-height:46px}}
 @media(max-width:1679px){.top .wrap{flex-wrap:wrap;row-gap:0;padding-top:8px}.logo,.top .acts{flex:none}nav.tabs{order:3;flex:1 0 100%;margin-inline:-12px;scrollbar-width:none}nav.tabs button{min-height:46px}}
@@ -71,19 +75,22 @@ nav.tabs button[aria-selected=true]{color:#fff;border-color:var(--acc)}
   </nav>
   <div class="acts">
    <label class="lang"><span class="sr">Language of the site</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><select id="langSel" data-noi18n></select></label>
-   <button class="btn o" id="tabMe" type="button" aria-selected="false">Create profile</button>
-   <button class="btn" id="tabEmp" type="button" aria-selected="false">Post a job</button>
+   <button class="btn o profile-link" id="tabMe" type="button" aria-selected="false">Create profile</button>
+   <button class="btn o pricing-link" type="button" data-go="emp" data-section="pricing">Pricing</button>
+   <button class="btn" id="tabEmp" type="button" aria-selected="false" data-go="emp" data-section="post-job">Post a job</button>
   </div>
  </div>
 </header>
 
 <style>
 .hero{background:var(--pet);color:#fff;padding-top:clamp(24px,4vw,48px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(16px,3vw,40px) clamp(20px,4vw,56px);align-items:center}
-.hero .hs{grid-column:1/-1}
-.hero .search{max-width:1000px}
-.hero h1{font-size:clamp(34px,4.6vw,54px);font-weight:800;max-width:14ch}
-.hero .lead{color:#c9dfe2;font-size:18px;max-width:46ch;margin:14px 0 22px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.hero .search,.hero .map-tools{max-width:1000px}
+.hero .job-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0 2px}
+.hero .job-actions .btn{min-height:40px;color:#fff;border-color:rgba(255,255,255,.4)}
+.hero .job-actions .pricing-link{font:inherit;color:#c9dfe2;background:none;border:0;text-decoration:underline;text-underline-offset:4px;padding:4px 8px;min-height:40px;cursor:pointer}
+.hero h1{font-size:clamp(34px,4.6vw,54px);font-weight:800;max-width:21ch}
+.hero .lead{color:#c9dfe2;font-size:18px;max-width:62ch;margin:14px 0 0}
 .search{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr) auto;background:#fff;border-radius:16px;padding:6px;gap:0;box-shadow:0 10px 30px rgba(0,0,0,.25);align-items:stretch}
 .search .f{display:flex;flex-direction:column;justify-content:center;padding:6px 12px 4px;border-left:1px solid #dde7e7;min-width:0}
 .search .f:first-child{border-left:0}
@@ -105,7 +112,10 @@ nav.tabs button[aria-selected=true]{color:#fff;border-color:var(--acc)}
 .govlink button{background:none;border:0;padding:0;color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:32px}
 .stats{display:flex;flex-wrap:wrap;gap:10px 32px;margin-top:22px;color:#c9dfe2;font-size:14px}
 .stats b{display:block;font-family:"Schibsted Grotesk",sans-serif;font-size:30px;color:#fff;line-height:1.1}
-.mapbox{position:relative}
+.map-tools{border-top:1px solid rgba(255,255,255,.18);padding-top:10px;color:#c9dfe2}
+.map-tools summary{width:fit-content;padding:8px 0;cursor:pointer;font-weight:600}
+.map-tools summary:hover{color:#fff}
+.mapbox{position:relative;max-width:780px;margin-top:8px}
 .mapbox svg{width:100%;height:auto;display:block}
 .land{fill:rgba(255,255,255,.13)}
 .dot{fill:#ff7a5c;stroke:#0d3b45;stroke-width:1.5;cursor:pointer}
@@ -119,12 +129,9 @@ nav.tabs button[aria-selected=true]{color:#fff;border-color:var(--acc)}
 .mapinfo .bt{display:flex;gap:8px;flex-wrap:wrap}
 .mapinfo .btn{min-height:40px;padding:0 14px;font-size:14px}
 .mapinfo .btn.o{color:#fff;border-color:rgba(255,255,255,.35)}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){
- .hero .wrap>div:first-child{display:contents}
- .hero .motto{order:1;margin:0}.hero h1{order:2;font-size:34px}.hero .hs{order:3}
- .hero .stats{order:4;display:grid;grid-template-columns:repeat(4,auto);gap:6px 14px;margin-top:4px;font-size:12px}.hero .stats b{font-size:22px}
- .hero .lead{order:5;font-size:16px;margin:0}.hero .mapbox{order:6}
+ .hero .wrap{gap:16px}.hero h1{font-size:34px}.hero .lead{font-size:16px;margin-top:10px}
+ .hero .stats{gap:8px 18px;font-size:12px}.hero .stats b{font-size:22px}
  body .ck{font-size:13px;padding:10px 12px;bottom:10px;inset-inline:10px}body .ck .btn{min-height:36px}
 }
 @media(max-width:560px){.mapinfo{grid-template-columns:minmax(0,1fr)}}
@@ -133,38 +140,44 @@ nav.tabs button[aria-selected=true]{color:#fff;border-color:var(--acc)}
 <section class="band hero">
  <div class="wrap">
   <div>
-   <p class="motto"><b>Join the hub.</b> <span>Find what's next.</span> <span>Get informed.</span> <span>Connect.</span></p>
-<h1>Find your next job in public affairs</h1>
-   <p class="lead">Jobs in public affairs, policy, corporate affairs and communications at EU agencies, the UN, governments, companies, trade associations, consultancies, law firms, think tanks and NGOs in every hub, with the rent and tax of each city beside the job.</p>
-   <div class="stats">
-    <div><b id="sOpen"></b>open vacancies</div>
-    <div><b id="sWeek"></b>closing this week</div>
-    <div><b id="sAg"></b>organisations</div>
-    <div><b id="sCo"></b>countries</div>
-   </div>
-  </div>
-  <div class="mapbox">
-   <svg id="map" viewBox="20 20 960 420" role="img" aria-label="World map of policy hubs; select a dot to see jobs, rent and tax"><path class="land" id="land"/><g id="dots"></g></svg>
-   <div class="mapinfo" id="mapInfo"></div>
+   <h1>Find your next job in public affairs</h1>
+   <p class="lead">Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.</p>
   </div>
   <div class="hs">
    <form class="search" id="sForm" role="search">
     <label class="f"><span>What</span><input id="q" type="search" placeholder="Job title, keyword or employer"></label>
     <label class="f"><span>Type of employer</span><select id="fSec"><option value="">All employers</option></select></label>
     <label class="f"><span>Where</span><select id="fCity"><option value="">Anywhere</option></select></label>
-    <button class="btn" type="submit">Search jobs</button>
+    <button class="btn" type="submit">Browse jobs</button>
    </form>
+   <div class="job-actions">
+    <button class="btn o" type="button" data-go="emp" data-section="post-job">Post a job</button>
+    <button class="pricing-link" type="button" data-go="emp" data-section="pricing">Pricing</button>
+   </div>
    <p class="chiph">Browse by field</p>
    <div class="chips fld" id="fchips" role="group" aria-label="Fields of public affairs"></div>
    <p class="chiph">Browse by type of employer</p>
    <div class="chips" id="chips" role="group" aria-label="Types of employer"></div>
    <p class="govlink">Looking for government jobs? <button type="button" id="goGov">Official job portals for 27 countries and the EU</button></p>
   </div>
+   <div class="stats">
+    <div><b id="sOpen"></b>open vacancies</div>
+    <div><b id="sWeek"></b>closing this week</div>
+    <div><b id="sAg"></b>organisations</div>
+    <div><b id="sCo"></b>countries</div>
+   </div>
+  <details class="map-tools">
+   <summary>Explore the map and cost of living</summary>
+  <div class="mapbox">
+   <svg id="map" viewBox="20 20 960 420" role="group" aria-label="World map of policy hubs; select a dot to see jobs, rent and tax"><path class="land" id="land"/><g id="dots"></g></svg>
+   <div class="mapinfo" id="mapInfo"></div>
+  </div>
+  </details>
  </div>
 </section>
 
 <style>
-.res{background:var(--soft)}
+.res{background:var(--soft);scroll-margin-top:124px}
 .res .wrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;align-items:start}
 aside.filt{position:sticky;top:110px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:14px}
 aside.filt h2{font-size:18px}
@@ -210,7 +223,7 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
    <button class="lnk" id="reset" type="button">Clear all filters</button>
   </aside>
   <div>
-   <div class="meta"><span id="count"></span><span>Soonest deadline first</span></div>
+   <div class="meta"><span id="count" tabindex="-1"></span><span>Soonest deadline first</span></div>
    <div id="placeLink"></div>
    <div class="active" id="active"></div>
    <div id="list"></div>
@@ -356,9 +369,9 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
 .unlock input{width:20px;height:20px;accent-color:var(--acc)}
 </style>
 <div id="pCv" hidden>
- <section class="band ph"><div class="wrap"><h1>Find candidates</h1><p>Search professionals who want to work in international affairs, by sector, region, languages and experience. Profiles are created by the candidates themselves, who can change or delete them at any time.</p></div></section>
+ <section class="band ph"><div class="wrap"><h1>Find candidates</h1><p>Explore sample candidate profiles. Live recruiter search and contact access are not available during the launch.</p></div></section>
  <section class="band"><div class="wrap">
-  <div class="unlock"><p>Names, profiles and summaries are open to every recruiter. Contact details and CVs are part of the Recruiter plan.</p><label><input type="checkbox" id="cvUnlock">Preview as a subscribed recruiter</label></div>
+  <div class="unlock"><p>Sample directory only. A profile you save on this device is visible only in this browser.</p></div>
   <div class="cvbar">
    <input id="cvQ" type="search" placeholder="Search skills, roles or names" aria-label="Search candidates">
    <select id="cvSec" aria-label="Sector"><option value="">Any sector</option></select>
@@ -395,9 +408,9 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
 @media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
 <div id="pMe" hidden>
- <section class="band ph"><div class="wrap"><h1>Create your candidate profile</h1><p>Let recruiters at international organisations, think tanks, NGOs and advisory firms find you. It takes three minutes, and you can edit or delete it whenever you like.</p></div></section>
+ <section class="band ph"><div class="wrap"><h1>Create your candidate profile</h1><p>Try a candidate profile preview. It stays in this browser and is not shared with recruiters.</p></div></section>
  <section class="band"><div class="wrap two">
-  <div><h2>How it works</h2><p>Your name, headline, experience, sectors, regions and languages are visible to recruiters searching Global Affairs Hub. Your email and CV link are shown only to recruiters on the paid Recruiter plan.</p><p>Only you can change your profile. Delete it here and it disappears from search straight away.</p><p id="meWho" class="msg"></p></div>
+  <div><h2>How it works</h2><p>You can edit or delete the preview here. There is no live recruiter directory or CV upload during the launch.</p><p id="meWho" class="msg"></p></div>
   <form class="form2" id="meForm">
    <label>Full name<input name="name" required maxlength="80" autocomplete="name"></label>
    <label>Email<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
@@ -413,7 +426,7 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
 <label class="w" id="cvFileRow">Upload your CV (PDF, max 5 MB)<input type="file" name="cvfile" accept="application/pdf" disabled><small id="cvFileNow" style="color:var(--mut)">CV upload coming soon. For now, add a link to your CV or LinkedIn above.</small></label>
    <fieldset class="w mfs"><legend>Mentoring</legend><label class="mchk"><input type="checkbox" name="mentor" value="1"> I'd like to mentor others in the community</label><label>Topics I can help with<input name="mentor_topics" placeholder="EPSO preparation, UN interviews, moving to Brussels"></label></fieldset>
 <label class="w">Short summary<textarea name="summary" maxlength="600" placeholder="Two or three sentences on what you do and what you are looking for."></textarea></label>
-   <label class="w consent"><input type="checkbox" name="consent" required>I agree that recruiters using Global Affairs Hub can see this profile, and that my email and CV link are shown to subscribed recruiters. I can edit or delete it at any time.</label>
+   <label class="w consent"><input type="checkbox" name="consent" required>I understand this preview is stored in this browser only.</label>
    <div class="w acts"><button class="btn" type="submit" id="meSave">Save profile</button><button class="btn o" type="button" id="meDel" hidden>Delete my profile</button><span class="msg" id="meMsg" role="status"></span></div>
   </form>
  </div></section>
@@ -425,9 +438,10 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
 .plan h3{font-size:20px}
 .plan .pr{font:800 32px "Schibsted Grotesk",sans-serif;line-height:1}
 .launch{margin:16px 0 0;padding:14px 16px;border-radius:14px;background:color-mix(in srgb,var(--acc) 10%,transparent);border:1px solid color-mix(in srgb,var(--acc) 35%,transparent)}
-.plan .pr .money{text-decoration:line-through;text-decoration-thickness:2px;opacity:.55}
-.plan .pr::after{content:'Free at launch';display:block;font:600 13px Inter,sans-serif;color:var(--hot);margin-top:6px}
-.plan:first-child .pr::after{content:none}
+.pricing-intro{margin:8px 0 20px;max-width:65ch;color:var(--mut)}
+.pricing-sub{margin-top:36px}
+.plan .pr .after-launch{display:block;margin-top:8px}
+.plan .pr .after-launch .money{font-weight:600}
 .plan .pr small{font:400 13px Inter,sans-serif;color:var(--mut)}
 .plan ul{margin:0;padding-left:18px;color:var(--mut);font-size:14px}
 .plan li{margin-bottom:4px}
@@ -509,12 +523,12 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
     <div class="evt"><h3>Policy briefings</h3><p>Short talks on the files that matter: AI, energy, trade, health and security.</p></div>
     <div class="evt"><h3>Newcomer evenings</h3><p>Meet other people who have just moved to your hub.</p></div>
    </div></div>
-  <div class="csec" id="c-pro"><h2>Pro membership</h2><p>Job search stays free for everyone. Pro is for people who want the full hub.</p>
+  <div class="csec" id="c-pro" tabindex="-1"><h2>Pro membership</h2><p>Job search stays free for everyone. Pro is planned and is not available to buy yet.</p>
    <div class="mgrid">
-    <div class="mcard"><h3>Free</h3><div class="pr"><span class="money" data-eur="0">€0</span></div><ul><li>All jobs, filters and alerts by email</li><li>Cost of living and hub guides</li><li>Candidate profile for recruiters</li></ul></div>
+    <div class="mcard"><h3>Free</h3><div class="pr"><span class="money" data-eur="0">€0</span></div><ul><li>All jobs and search filters</li><li>Cost of living and hub guides</li></ul></div>
     <div class="mcard" style="border-color:var(--acc)"><span class="soon">Opening soon</span><h3>Pro</h3><div class="pr"><span class="money" data-eur="12">€12</span> <small>a month, or <span class="money" data-eur="99">€99</span> a year</small></div><ul><li>Salary ranges by organisation, grade and city</li><li>Early job alerts and saved searches</li><li>All city circles and the member directory</li><li>Mentor matching</li><li>Members' prices for events and courses</li></ul><button class="btn" type="button" data-join="Pro membership" id="proBtn">Join the Pro waitlist</button></div>
    </div>
-   <p class="sample">Suggested launch prices; adjust them to your market.</p></div>
+   <p class="sample">Planned subscription rates. Nothing is charged now.</p></div>
   <div class="two csec" id="c-join">
    <div><h2>Join the waitlist</h2><p>Tell us what you're interested in and we'll invite you as soon as it opens. We'll only use your details to contact you about the community.</p></div>
    <div>
@@ -533,23 +547,32 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
 </div>
 
 <div id="pEmp" hidden>
- <section class="band ph"><div class="wrap"><span class="soon" style="background:rgba(255,255,255,.14);color:#fff">🎁 Launch offer: all job ads free until 31 March 2027</span><h1>Hire in international affairs</h1><p>Advertise a vacancy to people already working in policy, diplomacy, international organisations and advocacy, or search candidate profiles directly. Vacancies from international organisations are listed free.</p></div></section>
+ <section class="band ph"><div class="wrap"><h1>Post a job or see pricing</h1><p>Reach people working in public affairs, policy and communications. Job postings are free until 31 March 2027.</p>
+  <div class="pillars"><button class="btn" type="button" data-go="emp" data-section="post-job">Post a job</button><button class="btn o" style="color:#fff" type="button" data-go="emp" data-section="pricing">See all pricing</button></div>
+ </div></section>
  <section class="band"><div class="wrap">
-  <div class="plans">
-   <div class="plan"><h3>Basic</h3><div class="pr">Free</div><ul><li>Listed for 30 days</li><li>Links to your own notice</li><li>Reviewed within two working days</li></ul><button class="btn o" type="button" data-plan="Basic">Choose Basic</button></div>
-   <div class="plan"><h3>Standard</h3><div class="pr"><span class="money" data-eur="290">€290</span> <small>per vacancy</small></div><ul><li>Listed for 45 days</li><li>Full description hosted here</li><li>Shared on our social media</li></ul><button class="btn o" type="button" data-plan="Standard">Choose Standard</button></div>
-   <div class="plan hi"><span class="tag">Most visible</span><h3>Featured</h3><div class="pr"><span class="money" data-eur="590">€590</span> <small>per vacancy</small></div><ul><li>Pinned at the top for 14 days</li><li>Highlighted on the home page</li><li>Shown on the hub's city page</li></ul><button class="btn" type="button" data-plan="Featured">Choose Featured</button></div>
-   <div class="plan"><h3>Recruiter</h3><div class="pr"><span class="money" data-eur="149">€149</span> <small>a month</small></div><ul><li>Search all candidate profiles</li><li>See emails and CV links</li><li>Saved searches and alerts</li></ul><button class="btn o" type="button" data-plan="Recruiter">Choose Recruiter</button></div>
-   <div class="plan"><h3>Partner</h3><div class="pr"><span class="money" data-eur="2400">€2,400</span> <small>a year, from</small></div><ul><li>Unlimited Standard listings</li><li>Recruiter access for 3 users</li><li>Employer profile page</li></ul><button class="btn o" type="button" data-plan="Partner">Ask about Partner</button></div>
+  <div id="pricing" tabindex="-1">
+   <h2>Employer listing fees</h2><p class="pricing-intro">Basic listings are free. Standard and Featured listings are also free through 31 March 2027; their planned prices after that date are per vacancy, not subscriptions.</p>
+   <div class="plans">
+    <div class="plan"><h3>Basic</h3><div class="pr">Free</div><ul><li>Listed for 30 days</li><li>Links to your own notice</li></ul><button class="btn o" type="button" data-plan="Basic">Choose Basic</button></div>
+    <div class="plan"><h3>Standard</h3><div class="pr">Free now <small class="after-launch"><span class="money" data-eur="290">€290</span> per vacancy after launch</small></div><ul><li>Listed for 45 days</li><li>Full description hosted here</li><li>Shared on our social media</li></ul><button class="btn o" type="button" data-plan="Standard">Choose Standard</button></div>
+    <div class="plan hi"><span class="tag">Most visible</span><h3>Featured</h3><div class="pr">Free now <small class="after-launch"><span class="money" data-eur="590">€590</span> per vacancy after launch</small></div><ul><li>Pinned at the top for 14 days</li><li>Highlighted on the home page</li><li>Shown on the hub's city page</li></ul><button class="btn" type="button" data-plan="Featured">Choose Featured</button></div>
+   </div>
+   <h2 class="pricing-sub">Planned subscriptions</h2><p class="pricing-intro">Job search and applications stay free. These optional subscriptions are not available to buy yet. Recruiter access to candidate profiles is not available.</p>
+   <div class="plans">
+    <div class="plan"><h3>Candidate Pro</h3><div class="pr"><span class="money" data-eur="12">€12</span> <small>a month or <span class="money" data-eur="99">€99</span> a year</small></div><button class="btn o" type="button" data-go="com" data-section="c-pro">See Pro details</button></div>
+    <div class="plan"><h3>Recruiter</h3><div class="pr"><span class="money" data-eur="149">€149</span> <small>a month</small></div></div>
+    <div class="plan"><h3>Partner</h3><div class="pr"><span class="money" data-eur="2400">€2,400</span> <small>a year, from</small></div></div>
+   </div>
+   <p class="sample" id="curNote2" hidden>Shown in your chosen currency for reference; prices are set in euros.</p>
   </div>
-  <p class="launch"><b>Free during our launch.</b> Every listing is free until 31 March 2027, and employers who post during the launch get a <b>Founding employer</b> badge. The prices above apply after the launch; nothing is charged without your agreement.</p><p class="sample" id="curNote2" hidden>Shown in your chosen currency for reference; plans are charged in euros.</p>
-  <div class="two" style="margin-top:48px">
-   <div><h2>Submit a vacancy or plan request</h2><p>Fill in the details and send them to the editors. During the launch every listing is free and goes live within two working days.</p></div>
+  <div class="two" id="post-job" tabindex="-1" style="margin-top:48px">
+   <div><h2>Submit a vacancy</h2><p>Fill in your vacancy details, then send the prepared email to the editors for review. There is no charge for a listing during the launch.</p></div>
    <div>
     <form class="form2" id="postForm">
-     <label>Plan<select id="plan" name="plan"><option>Basic</option><option>Standard</option><option>Featured</option><option>Recruiter</option><option>Partner</option></select></label>
+     <label>Listing type<select id="plan" name="plan"><option>Basic</option><option>Standard</option><option>Featured</option></select></label>
      <label>Organisation<input id="pOrg" name="org" required autocomplete="organization"></label>
-     <label class="w">Job title (or "Recruiter access")<input name="title" required></label>
+     <label class="w">Job title<input name="title" required></label>
      <label>City and country<input name="loc" placeholder="Brussels, Belgium"></label>
      <label>Contract<select name="ct"><option>Permanent</option><option>Fixed term</option><option>Consultancy</option><option>Internship</option><option>Secondment</option></select></label>
      <label>Closing date<input name="dl" type="date"></label>
@@ -599,7 +622,7 @@ footer .fine{margin-top:32px;padding-top:14px;border-top:1px solid rgba(255,255,
   <div class="cols">
    <div><a class="logo" href="#jobs"><b>Global Affairs <span>Hub</span></b></a><p class="motto" style="font-size:16px"><b>Join the hub.</b> <span>Find what's next.</span> <span>Get informed.</span> <span>Connect.</span></p><p>Jobs, cities and people in international affairs.</p></div>
    <div><h2>Job seekers</h2><button type="button" data-go="jobs">Find jobs</button><button type="button" data-go="ci">Cost of living</button><button type="button" data-go="me">Create profile</button><button type="button" data-go="com">Community and mentoring</button><button type="button" data-go="news">News</button></div>
-   <div><h2>Employers</h2><button type="button" data-go="emp">Post a job</button><button type="button" data-go="cv">Find candidates</button><button type="button" data-go="ag">Organisations</button></div>
+   <div><h2>Employers</h2><button type="button" data-go="emp" data-section="post-job">Post a job</button><button type="button" data-go="emp" data-section="pricing">Pricing</button><button type="button" data-go="cv">Find candidates</button><button type="button" data-go="ag">Organisations</button></div>
    <div><h2>About the listings</h2>Collected every morning from official careers sites and portals such as the EU Agencies Network, EPSO and ReliefWeb. Every listing links to the official notice. Independent; not affiliated with the organisations listed.</div>
   </div>
   <div class="fine" style="margin-bottom:10px"><b>City guides:</b> <a href="guide/addis-ababa/" style="color:inherit">Addis Ababa</a> · <a href="guide/amsterdam/" style="color:inherit">Amsterdam</a> · <a href="guide/athens/" style="color:inherit">Athens</a> · <a href="guide/bangkok/" style="color:inherit">Bangkok</a> · <a href="guide/brussels/" style="color:inherit">Brussels</a> · <a href="guide/copenhagen/" style="color:inherit">Copenhagen</a> · <a href="guide/doha/" style="color:inherit">Doha</a> · <a href="guide/dubai/" style="color:inherit">Dubai</a> · <a href="guide/frankfurt/" style="color:inherit">Frankfurt</a> · <a href="guide/geneva/" style="color:inherit">Geneva</a> · <a href="guide/jakarta/" style="color:inherit">Jakarta</a> · <a href="guide/lisbon/" style="color:inherit">Lisbon</a> · <a href="guide/london/" style="color:inherit">London</a> · <a href="guide/luxembourg/" style="color:inherit">Luxembourg</a> · <a href="guide/manila/" style="color:inherit">Manila</a> · <a href="guide/montreal/" style="color:inherit">Montreal</a> · <a href="guide/nairobi/" style="color:inherit">Nairobi</a> · <a href="guide/new-delhi/" style="color:inherit">New Delhi</a> · <a href="guide/new-york/" style="color:inherit">New York</a> · <a href="guide/panama-city/" style="color:inherit">Panama City</a> · <a href="guide/paris/" style="color:inherit">Paris</a> · <a href="guide/rome/" style="color:inherit">Rome</a> · <a href="guide/santiago/" style="color:inherit">Santiago</a> · <a href="guide/singapore/" style="color:inherit">Singapore</a> · <a href="guide/tokyo/" style="color:inherit">Tokyo</a> · <a href="guide/vienna/" style="color:inherit">Vienna</a> · <a href="guide/warsaw/" style="color:inherit">Warsaw</a> · <a href="guide/washington-dc/" style="color:inherit">Washington DC</a></div>
@@ -1006,7 +1029,7 @@ function mk(j){
  if(Array.isArray(j))j={title:j[0],org:j[1],contract:j[2],grade:j[3],deadline:j[4],url:j[5],city:j[6],country:j[7]};
  const o=OM[j.org]||[j.org,j.org_name||j.org,"","",SV.includes(j.sector)?j.sector:S.IGO,""];
  const d=j.deadline?new Date(j.deadline):null,ok=d&&!isNaN(d);
- return{feat:!!j.featured,posted:!!j.posted,t:String(j.title||''),ag:String(j.org||''),agn:String(j.org_name||o[1]),sec:SV.includes(j.sector)?j.sector:o[4],city:String(j.city||o[2]||''),country:String(j.country||o[3]||''),ct:String(j.contract||'See notice'),gr:String(j.grade||''),d:ok?d:null,url:/^https?:\/\//.test(j.url||'')?String(j.url):'',days:ok?Math.ceil((d-now)/864e5):null,hrs:ok?(d-now)/36e5:null,fl:fieldsOf(String(j.title||''))};
+ return{feat:!!j.featured,posted:!!j.posted,t:String(j.title||''),ag:String(j.org||''),agn:String(j.org_name||o[1]),sec:SV.includes(j.sector)?j.sector:o[4],city:String(j.city||(j.source==='who'?'':o[2])||''),country:String(j.country||(j.source==='who'?'':o[3])||''),ct:String(j.contract||'See notice'),gr:String(j.grade||''),d:ok?d:null,url:/^https?:\/\//.test(j.url||'')?String(j.url):'',days:ok?Math.ceil((d-now)/864e5):null,hrs:ok?(d-now)/36e5:null,fl:fieldsOf(String(j.title||''))};
 }
 const cityFor=j=>CITIES.find(c=>c[0]===j.city)||CITIES.find(c=>c[1]===j.country)||null;
 let jobs=[],cnt={},ccnt={};
@@ -1051,7 +1074,7 @@ const savedLbl=()=>{const b=$('showSaved');b.textContent=(onlySaved?'← '+tr('A
 $('showSaved').addEventListener('click',()=>{onlySaved=!onlySaved;savedLbl();render()});
 $('list').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(!b)return;const u=b.dataset.save;SAVED.has(u)?SAVED.delete(u):SAVED.add(u);try{localStorage.setItem('gah-saved',JSON.stringify([...SAVED]))}catch(err){}const on=SAVED.has(u);if(sb&&sbUser){on?sb.from('saved_jobs').upsert({url:u}).then(()=>{}):sb.from('saved_jobs').delete().eq('url',u).then(()=>{})}b.setAttribute('aria-pressed',on);b.textContent=on?'★ '+tr('Saved'):'☆ '+tr('Save');savedLbl();if(onlySaved)render()});
 setTimeout(savedLbl,0);
-$('sForm').addEventListener('submit',e=>{e.preventDefault();render();$('results').scrollIntoView({behavior:'smooth'})});
+$('sForm').addEventListener('submit',e=>{e.preventDefault();render();$('count').focus({preventScroll:true});$('results').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
 $('reset').addEventListener('click',()=>{F.forEach(k=>$(k).value='');render()});
 $('active').addEventListener('click',e=>{const b=e.target.closest('[data-clear]');if(!b)return;(b.dataset.clear==='all'?F:[b.dataset.clear]).forEach(k=>$(k).value='');render()});
 $('fchips').addEventListener('click',e=>{const b=e.target.closest('[data-fld]');if(!b)return;$('fFld').value=$('fFld').value===b.dataset.fld?'':b.dataset.fld;render()});
@@ -1179,13 +1202,13 @@ let profiles=[],myId=null,mine=null,dbRef=null,mode='local',sb=null,sbUser=null,
 try{const p=JSON.parse(localStorage.getItem('gah-profile')||'null');if(p&&p.name){mine={...p,id:'local'};profiles=[mine]}}catch(e){}
 const clean=v=>String(v||'').trim();
 function renderCv(){
- const q=$('cvQ').value.trim().toLowerCase(),sec=$('cvSec').value,reg=$('cvReg').value,exp=+$('cvExp').value||0,lang=$('cvLang').value.trim().toLowerCase(),open=(mode!=='sb'&&$('cvUnlock').checked)||sbRecruiter;
+ const q=$('cvQ').value.trim().toLowerCase(),sec=$('cvSec').value,reg=$('cvReg').value,exp=+$('cvExp').value||0,lang=$('cvLang').value.trim().toLowerCase(),open=mode==='sb'&&sbRecruiter;
  const all=[...profiles,...SAMPLE];
  const r=all.filter(p=>(!sec||(p.sectors||[]).includes(sec))&&(!reg||(p.regions||[]).includes(reg))&&(+p.years||0)>=exp&&(!lang||(p.languages||[]).some(l=>String(l).toLowerCase().includes(lang)))&&(!q||[p.name,p.headline,p.summary,p.city,p.country].join(' ').toLowerCase().includes(q)));
  $('cvCount').textContent=r.length+(r.length===1?' candidate':' candidates')+' · '+profiles.length+' real '+(profiles.length===1?'profile':'profiles')+' and '+SAMPLE.length+' samples';
- $('cvList').innerHTML=r.length?r.map(p=>{const cv=/^https:\/\//.test(p.cv||'')?p.cv:'';const isMe=mine&&p.id===mine.id;return `<div class="pc">${p.sample?'<span class="badge">Sample profile</span>':isMe?'<span class="badge me">Your profile</span>':''}<div class="hd"><div class="av" aria-hidden="true">${esc(initials(p.name||'?'))}</div><div><h3>${esc(p.name)}</h3><div class="hl">${esc(p.headline)}</div></div></div><div class="kv"><b>${esc(+p.years||0)} years</b> experience · ${esc([p.city,p.country].filter(Boolean).join(', ')||'Location not given')}</div>${p.summary?`<div class="kv">${esc(p.summary)}</div>`:''}<div class="tg">${(p.sectors||[]).map(s=>`<span class="chip">${esc(SHORT[s]||s)}</span>`).join('')}</div><div class="kv">Languages: <b>${esc((p.languages||[]).join(', ')||'not given')}</b></div><div class="kv">Would move to: ${esc((p.regions||[]).join(', ')||'not given')} · ${esc((p.contracts||[]).join(', '))}</div><div class="ct">${p.sample?'<span class="kv">Contact hidden on sample profiles</span>':open?`<span>${esc(p.email||'')}</span>${cv?`<a class="btn" href="${esc(cv)}" target="_blank" rel="noopener">Open CV</a>`:''}${p.cv_file&&sb?`<button class="btn o" type="button" data-cvfile="${esc(p.cv_file)}">Download CV (PDF)</button>`:''}`:`<span class="kv">Email and CV on the Recruiter plan</span><button class="btn o" type="button" data-go="emp">See plan</button>`}</div></div>`}).join(''):'<div class="empty">No candidates match these filters yet.</div>';
+ $('cvList').innerHTML=r.length?r.map(p=>{const cv=/^https:\/\//.test(p.cv||'')?p.cv:'';const isMe=mine&&p.id===mine.id;return `<div class="pc">${p.sample?'<span class="badge">Sample profile</span>':isMe?'<span class="badge me">Your profile</span>':''}<div class="hd"><div class="av" aria-hidden="true">${esc(initials(p.name||'?'))}</div><div><h3>${esc(p.name)}</h3><div class="hl">${esc(p.headline)}</div></div></div><div class="kv"><b>${esc(+p.years||0)} years</b> experience · ${esc([p.city,p.country].filter(Boolean).join(', ')||'Location not given')}</div>${p.summary?`<div class="kv">${esc(p.summary)}</div>`:''}<div class="tg">${(p.sectors||[]).map(s=>`<span class="chip">${esc(SHORT[s]||s)}</span>`).join('')}</div><div class="kv">Languages: <b>${esc((p.languages||[]).join(', ')||'not given')}</b></div><div class="kv">Would move to: ${esc((p.regions||[]).join(', ')||'not given')} · ${esc((p.contracts||[]).join(', '))}</div><div class="ct">${p.sample?'<span class="kv">Contact hidden on sample profiles</span>':open?`<span>${esc(p.email||'')}</span>${cv?`<a class="btn" href="${esc(cv)}" target="_blank" rel="noopener">Open CV</a>`:''}${p.cv_file&&sb?`<button class="btn o" type="button" data-cvfile="${esc(p.cv_file)}">Download CV (PDF)</button>`:''}`:`<span class="kv">Contact details are not public</span>`}</div></div>`}).join(''):'<div class="empty">No candidates match these filters yet.</div>';
 }
-['cvQ','cvSec','cvReg','cvExp','cvLang','cvUnlock'].forEach(id=>$(id).addEventListener('input',renderCv));
+['cvQ','cvSec','cvReg','cvExp','cvLang'].forEach(id=>$(id).addEventListener('input',renderCv));
 function setMode(text){$('cvMode').textContent=text;$('meWho').textContent=mode==='sb'?(sbUser?'Signed in as '+(sbUser.email||'')+'. Your profile is saved to the candidate database.':'Saving your profile sends a sign-in link to your email; open it on this device to confirm.'):mode==='db'?'Profiles are saved to the shared candidate database.':'Preview mode: your profile is saved in this browser only until the site has its candidate database.'}
 function fillMe(){
  const f=$('meForm');$('meDel').hidden=!mine;$('meSave').textContent=mine?'Update profile':'Save profile';
@@ -1295,8 +1318,9 @@ async function storeRow(table,row){
 /* ---------- views ---------- */
 const P={hub:['pHub','tabCi','#guide'],jobs:['pJobs','tabJobs','#jobs'],ci:['pCi','tabCi','#cost-of-living'],ag:['pAg','tabAg','#organisations'],cv:['pCv','tabCv','#candidates'],me:['pMe','tabMe','#profile'],emp:['pEmp','tabEmp','#employers'],com:['pCom','tabCom','#community'],news:['pNews','tabNews','#news']};
 function show(v){for(const k in P)$(P[k][0]).hidden=k!==v;for(const k in P)if(k!=='hub')$(P[k][1]).setAttribute('aria-selected',k===v||(v==='hub'&&k==='ci'));if(v!=='hub'){const want=v==='jobs'?location.pathname+location.search:P[v][2];if(v==='jobs'?location.hash!=='':location.hash!==P[v][2])history.replaceState(null,'',want)}if(v!=='jobs')scrollTo({top:0})}
-for(const k in P)if(k!=='hub')$(P[k][1]).addEventListener('click',()=>show(k));
-document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){e.preventDefault();show(b.dataset.go)}});
+for(const k in P)if(k!=='hub'&&!$(P[k][1]).hasAttribute('data-go'))$(P[k][1]).addEventListener('click',()=>show(k));
+const jumpToSection=(id)=>{const target=$(id);if(!target)return;target.focus({preventScroll:true});target.scrollIntoView({block:'start'})};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){e.preventDefault();show(b.dataset.go);if(b.dataset.section)requestAnimationFrame(()=>jumpToSection(b.dataset.section))}});
 const H=Object.fromEntries(Object.entries(P).map(([k,v])=>[v[2],k]));
 if(!/^#(guide|country|news)-/.test(location.hash))show(H[location.hash]||'jobs');
 addEventListener('hashchange',()=>{const mn=location.hash.match(/^#news-([a-z]{2})$/);if(mn&&typeof NEWS_COUNTRIES!=='undefined'&&NEWS_COUNTRIES[mn[1].toUpperCase()]){$('nCty').value=mn[1].toUpperCase();show('news');renderCtyNews();return}const mc=location.hash.match(/^#country-(.+)$/);if(mc){const c=autoCountries().find(x=>slug(x)===mc[1]);if(c){openCountry(c);return}}const m=location.hash.match(/^#guide-(.+)$/);if(m){const c=Object.keys(GUIDES).find(x=>slug(x)===m[1]);if(c){openGuide(c);return}}if(H[location.hash])show(H[location.hash])});
@@ -1340,7 +1364,7 @@ $('joinForm').addEventListener('submit',async e=>{e.preventDefault();const f=new
  if(await storeRow('waitlist',{name:v('name').slice(0,80),email:v('email').slice(0,120),interest:v('what').slice(0,200),city:v('city').slice(0,60),field:v('field').slice(0,80)})){$('joinOut').hidden=false;$('joinOut').innerHTML='<p><b>You\'re on the waitlist.</b> We\'ll email you as soon as it opens.</p>';e.target.reset();return}
  const body=['Name: '+v('name'),'Email: '+v('email'),'Interested in: '+v('what'),'City: '+v('city'),'Field: '+v('field')].join('\n');
  $('joinAddr').textContent=EDITOR_EMAIL;$('joinMail').href='mailto:'+EDITOR_EMAIL+'?subject='+encodeURIComponent('Community waitlist: '+v('what'))+'&body='+encodeURIComponent(body);$('joinOut').hidden=false;$('joinOut').scrollIntoView({block:'nearest'})});
-document.querySelectorAll('[data-plan]').forEach(b=>b.addEventListener('click',()=>{$('plan').value=b.dataset.plan;$('pOrg').focus()}));
+document.querySelectorAll('[data-plan]').forEach(b=>b.addEventListener('click',()=>{$('plan').value=b.dataset.plan;jumpToSection('post-job');$('pOrg').focus({preventScroll:true})}));
 $('postCopy').addEventListener('click',()=>{try{navigator.clipboard.writeText($('postText').value).then(()=>{$('postCopy').textContent='Copied'},()=>$('postText').select())}catch(err){$('postText').select()}});
 
 /* ---------- news ---------- */
@@ -1497,6 +1521,15 @@ function tr(k){try{return (LANG!=='en'&&I18N[LANG]&&I18N[LANG][k])||k}catch(e){r
 function tf(k,o){return tr(k).replace(/\{(\w)\}/g,(_,x)=>o[x]??'')}
 let dn=null;
 const CN=n=>{if(LANG==='en'||!ISO[n])return n;try{return dn.of(ISO[n])||n}catch(e){return n}};
+const JOB_SEARCH_COPY={
+ fr:{"Pricing": "Tarifs", "Post a job": "Publier une offre", "See all pricing": "Voir tous les tarifs", "Employer listing fees": "Tarifs des offres d’emploi", "Planned subscriptions": "Abonnements prévus", "Submit a vacancy": "Soumettre une offre", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Recherchez gratuitement des emplois en affaires publiques, politiques publiques et communication. Filtrez par lieu ou par domaine, puis postulez directement auprès de l’employeur.", "Browse jobs": "Voir les offres", "Explore the map and cost of living": "Explorer la carte et le coût de la vie"},
+ de:{"Pricing": "Preise", "Post a job": "Stelle ausschreiben", "See all pricing": "Alle Preise ansehen", "Employer listing fees": "Preise für Stellenanzeigen", "Planned subscriptions": "Geplante Abonnements", "Submit a vacancy": "Stellenanzeige einreichen", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Suchen Sie kostenlos nach Stellen in Public Affairs, Politik und Kommunikation. Filtern Sie nach Ort oder Fachgebiet und bewerben Sie sich direkt beim Arbeitgeber.", "Browse jobs": "Stellen ansehen", "Explore the map and cost of living": "Karte und Lebenshaltungskosten erkunden"},
+ es:{"Pricing": "Precios", "Post a job": "Publicar una oferta", "See all pricing": "Ver todos los precios", "Employer listing fees": "Precios de publicación", "Planned subscriptions": "Suscripciones previstas", "Submit a vacancy": "Enviar una oferta", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Busca gratis empleos en asuntos públicos, políticas públicas y comunicación. Filtra por ubicación o sector y presenta tu candidatura directamente al empleador.", "Browse jobs": "Ver ofertas", "Explore the map and cost of living": "Explorar el mapa y el coste de vida"},
+ ar:{"Pricing": "الأسعار", "Post a job": "انشر وظيفة", "See all pricing": "عرض جميع الأسعار", "Employer listing fees": "رسوم نشر الوظائف", "Planned subscriptions": "الاشتراكات المخططة", "Submit a vacancy": "أرسل إعلان وظيفة", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "ابحث مجانًا عن وظائف في الشؤون العامة والسياسات والاتصالات. تصفّح حسب الموقع أو المجال وقدّم طلبك مباشرةً إلى جهة العمل.", "Browse jobs": "تصفّح الوظائف", "Explore the map and cost of living": "استكشف الخريطة وتكاليف المعيشة"},
+ zh:{"Pricing": "价格", "Post a job": "发布职位", "See all pricing": "查看所有价格", "Employer listing fees": "职位发布费用", "Planned subscriptions": "计划推出的订阅", "Submit a vacancy": "提交职位", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "免费搜索公共事务、政策和传播类职位。按地点或领域浏览，并直接向雇主申请。", "Browse jobs": "浏览职位", "Explore the map and cost of living": "查看地图和生活成本"},
+ ru:{"Pricing": "Цены", "Post a job": "Разместить вакансию", "See all pricing": "Посмотреть все цены", "Employer listing fees": "Стоимость размещения вакансий", "Planned subscriptions": "Планируемые подписки", "Submit a vacancy": "Отправить вакансию", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Бесплатно ищите вакансии в сфере общественных связей, государственной политики и коммуникаций. Выбирайте по месту или сфере и откликайтесь напрямую работодателю.", "Browse jobs": "Смотреть вакансии", "Explore the map and cost of living": "Посмотреть карту и стоимость жизни"},
+ el:{"Pricing": "Τιμές", "Post a job": "Δημοσίευση θέσης", "See all pricing": "Δες όλες τις τιμές", "Employer listing fees": "Χρεώσεις αγγελιών", "Planned subscriptions": "Συνδρομές υπό προετοιμασία", "Submit a vacancy": "Υποβολή αγγελίας", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Βρες δωρεάν θέσεις εργασίας στις δημόσιες υποθέσεις, τη δημόσια πολιτική και την επικοινωνία. Αναζήτησε ανά περιοχή ή αντικείμενο και κάνε αίτηση απευθείας στον εργοδότη.", "Browse jobs": "Δες τις θέσεις", "Explore the map and cost of living": "Εξερεύνησε τον χάρτη και το κόστος ζωής"}
+};
 const REGIONS=['Europe','Americas','Asia-Pacific','Middle East','Africa'];
 const PATS=[
  [/^(\d+) days left$/,m=>tf('{n} days left',{n:m[1]})],
@@ -1527,7 +1560,7 @@ const PATS=[
 function trText(s,el){
  if(LANG==='en')return s;
  const core=s.trim();if(!core)return s;
- let out=I18N[LANG][core];
+ let out=JOB_SEARCH_COPY[LANG]?.[core]??I18N[LANG][core];
  if(out===undefined&&ISO[core])out=CN(core);
  if(out===undefined)for(const [re,fn] of PATS){const m=core.match(re);if(m){const r=fn(m,el);if(r!=null){out=r;break}}}
  if(out===undefined)return s;

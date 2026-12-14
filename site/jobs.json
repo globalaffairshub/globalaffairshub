@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-14T06:18+00:00",
-"count": 452,
+"count": 446,
 "sources": [
 {
 "name": "euan",
@@ -110,36 +110,6 @@
 }
 ],
 "jobs": [
-{
-"title": "European Border and Coast Guard Officer - Member of the Team (AST4)",
-"org": "FRONTEX",
-"url": "https://agencies-network.europa.eu/european-border-and-coast-guard-officer-member-team-ast4_en",
-"source": "euan",
-"org_name": "European Border and Coast Guard Agency",
-"sector": "EU agencies and bodies",
-"contract": "Temporary agent",
-"grade": "",
-"deadline": "2026-12-14T12:00+01:00",
-"city": "Warsaw",
-"country": "Poland",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "euan"
-},
-{
-"title": "European Border and Coast Guard Officer - Member of the Team (FGIII)",
-"org": "FRONTEX",
-"url": "https://agencies-network.europa.eu/european-border-and-coast-guard-officer-member-team-fgiii_en",
-"source": "euan",
-"org_name": "European Border and Coast Guard Agency",
-"sector": "EU agencies and bodies",
-"contract": "Contract agent",
-"grade": "",
-"deadline": "2026-12-14T12:00+01:00",
-"city": "Warsaw",
-"country": "Poland",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "euan"
-},
 {
 "title": "Head of Communication, Grade – HEO, Dhaka",
 "org": "UK Embassies",
@@ -530,17 +500,20 @@
 {
 "title": "Assistant Director, Policy & International Affairs (EL1) – IP Australia",
 "org": "Australian Public Service",
-"url": "https://careers.ipaustralia.gov.au/",
+"url": "https://careers.ipaustralia.gov.au/job/Executive-Level-1-Assistant-Director%2C-Policy-%26-International-Affairs_EXT/1371112566/",
 "source": "snapshot_gov",
 "org_name": "Australian Public Service",
 "sector": "Governments and parliaments",
 "contract": "See notice",
 "grade": "EL1",
-"deadline": "2026-12-16T23:59+11:00",
+"deadline": "2026-12-16",
 "city": "Canberra",
 "country": "Australia",
 "first_seen": "2026-12-12T10:34+00:00",
-"source_group": "snapshot_gov"
+"source_group": "snapshot_gov",
+"extra": {
+"deadline_zone": "Australia/Canberra"
+}
 },
 {
 "title": "Head of Situational Assessment Sector",
@@ -616,21 +589,6 @@
 "country": "France",
 "first_seen": "2026-12-13T06:28+00:00",
 "source_group": "france_csp"
-},
-{
-"title": "Corporate Affairs & Communications Associate",
-"org": "JTI",
-"url": "https://www.jti.com",
-"source": "snapshot_corp",
-"org_name": "Japan Tobacco International",
-"sector": "Companies and trade associations",
-"contract": "See notice",
-"grade": "",
-"deadline": "2026-12-17T23:59+01:00",
-"city": "Geneva",
-"country": "Switzerland",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "snapshot_corp"
 },
 {
 "title": "National Consultant - Baseline Analysis of Paediatric Medicines Needs, Availability and Use in Malaysia",
@@ -2201,17 +2159,20 @@
 {
 "title": "Temporary Staff, DIANA (job 250739)",
 "org": "NATO",
-"url": "https://nato.taleo.net/careersection/2/jobsearch.ftl?lang=en",
+"url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=250739",
 "source": "nato",
 "org_name": "North Atlantic Treaty Organization",
 "sector": "Other international organisations",
 "contract": "Temporary",
 "grade": "TEMP",
-"deadline": "2026-12-31T16:59+01:00",
+"deadline": "2026-12-31",
 "city": "London / Tallinn / Halifax",
 "country": "United Kingdom",
 "first_seen": "2026-12-12T10:34+00:00",
-"source_group": "snapshot"
+"source_group": "snapshot",
+"extra": {
+"deadline_zone": "Europe/London"
+}
 },
 {
 "title": "SECONDED NATIONAL EXPERTS (SNEs), ENISA-SNE-2025-01",
@@ -2362,21 +2323,6 @@
 "extra": {
 "location_source": "who_duty_station"
 }
-},
-{
-"title": "Staff Officer (Contracting), SOFCOM – temporary post (job 261774)",
-"org": "NATO",
-"url": "https://nato.taleo.net/careersection/2/jobsearch.ftl?lang=en",
-"source": "nato",
-"org_name": "North Atlantic Treaty Organization",
-"sector": "Other international organisations",
-"contract": "Temporary",
-"grade": "G15",
-"deadline": "2027-01-03T16:59+01:00",
-"city": "Mons",
-"country": "Belgium",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "snapshot"
 },
 {
 "title": "TW - Head of Investment, SEO (Maternity Cover)",
@@ -2564,7 +2510,7 @@
 {
 "title": "Trainee",
 "org": "CEPOL",
-"url": "https://www.cepol.europa.eu/work/careers/traineeships",
+"url": "https://www.cepol.europa.eu/work/trainee-2026-int-01",
 "source": "euan",
 "org_name": "EU Agency for Law Enforcement Training",
 "sector": "EU agencies and bodies",
@@ -2579,17 +2525,20 @@
 {
 "title": "Senior Policy Advisor: Economy (25141) – Ministry of Justice",
 "org": "UK Civil Service",
-"url": "https://jobs.justice.gov.uk/careers/SearchJobs",
+"url": "https://www.jobs.service.gov.uk/jobs/6b1c0ba9bd563bc11675af26",
 "source": "snapshot_gov",
 "org_name": "UK Civil Service",
 "sector": "Governments and parliaments",
 "contract": "Full time",
 "grade": "",
-"deadline": "2027-01-04T23:59+00:00",
+"deadline": "2027-01-04",
 "city": "See notice",
 "country": "United Kingdom",
 "first_seen": "2026-12-12T10:34+00:00",
-"source_group": "snapshot_gov"
+"source_group": "snapshot_gov",
+"extra": {
+"deadline_zone": "Europe/London"
+}
 },
 {
 "title": "Health Information Systems Officer",
@@ -2843,22 +2792,25 @@
 {
 "title": "Head, Business Management Systems (vacancy 261886)",
 "org": "NATO",
-"url": "https://www.nato.int/en/work-with-us/careers/vacancies",
+"url": "https://nato.int/content/dam/nato/vacancies/pdf/Head%2C%20Business%20Management%20Systems.pdf",
 "source": "nato",
 "org_name": "North Atlantic Treaty Organization",
 "sector": "Other international organisations",
 "contract": "Staff",
 "grade": "G17 / A3",
-"deadline": "2027-01-07T23:59+01:00",
+"deadline": "2027-01-07",
 "city": "Brussels",
 "country": "Belgium",
 "first_seen": "2026-12-12T10:34+00:00",
-"source_group": "snapshot"
+"source_group": "snapshot",
+"extra": {
+"deadline_zone": "Europe/Brussels"
+}
 },
 {
 "title": "Administrative Assistant (AST/SC1)",
 "org": "ECDC",
-"url": "https://erecruitment.ecdc.europa.eu/en",
+"url": "https://erecruitment.ecdc.europa.eu/en/our-vacancies/administrative-assistant-211",
 "source": "euan",
 "org_name": "European Centre for Disease Prevention and Control",
 "sector": "EU agencies and bodies",
@@ -2936,17 +2888,20 @@
 {
 "title": "Assistant Director, Policy & International Affairs – Affirmative Measures (Indigenous) (EL1) – IP Australia",
 "org": "Australian Public Service",
-"url": "https://careers.ipaustralia.gov.au/",
+"url": "https://careers.ipaustralia.gov.au/job/EL1-Assistant-Director%2C-Policy-%26-International-Affairs-Affirmative-Measures-%28Indigenous%29_EXT/1371093266/",
 "source": "snapshot_gov",
 "org_name": "Australian Public Service",
 "sector": "Governments and parliaments",
 "contract": "See notice",
 "grade": "EL1",
-"deadline": "2027-01-10T23:59+11:00",
+"deadline": "2027-01-10",
 "city": "Canberra",
 "country": "Australia",
 "first_seen": "2026-12-12T10:34+00:00",
-"source_group": "snapshot_gov"
+"source_group": "snapshot_gov",
+"extra": {
+"deadline_zone": "Australia/Canberra"
+}
 },
 {
 "title": "Administrative Specialist (AST3)",
@@ -3221,17 +3176,20 @@
 {
 "title": "Temporary Staff pool, NATO HQ (job 261428)",
 "org": "NATO",
-"url": "https://nato.taleo.net/careersection/2/jobsearch.ftl?lang=en",
+"url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261428",
 "source": "nato",
 "org_name": "North Atlantic Treaty Organization",
 "sector": "Other international organisations",
 "contract": "Temporary",
 "grade": "TEMP",
-"deadline": "2027-09-05T16:59+02:00",
+"deadline": "2027-09-05",
 "city": "Brussels",
 "country": "Belgium",
 "first_seen": "2026-12-12T10:34+00:00",
-"source_group": "snapshot"
+"source_group": "snapshot",
+"extra": {
+"deadline_zone": "Europe/Brussels"
+}
 },
 {
 "title": "Seconded National Experts 2026-2028",
@@ -7485,54 +7443,27 @@
 "source_group": "snapshot_gov"
 },
 {
-"title": "Public Affairs Specialist (Legislative Affairs) – Department of Justice",
-"org": "US Federal Government",
-"url": "https://www.usajobs.gov/job/883287100",
-"source": "snapshot_gov",
-"org_name": "US federal government (USAJOBS)",
-"sector": "Governments and parliaments",
-"contract": "Permanent",
-"grade": "GS-14",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "snapshot_gov"
-},
-{
-"title": "Congressional Affairs Specialist – Patent and Trademark Office, Department of Commerce",
-"org": "US Federal Government",
-"url": "https://www.usajobs.gov/job/887911900",
-"source": "snapshot_gov",
-"org_name": "US federal government (USAJOBS)",
-"sector": "Governments and parliaments",
-"contract": "Permanent",
-"grade": "",
-"deadline": null,
-"city": "See notice",
-"country": "United States",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "snapshot_gov"
-},
-{
 "title": "Senior Adviser – Government Affairs and Policy Reforms – NOPSEMA",
 "org": "Australian Public Service",
-"url": "https://www.apsjobs.gov.au/s/job-search",
+"url": "https://www.apsjobs.gov.au/s/job-details?Id=a05OY00000SHD8oYAH",
 "source": "snapshot_gov",
 "org_name": "Australian Public Service",
 "sector": "Governments and parliaments",
 "contract": "Ongoing / non-ongoing",
 "grade": "",
-"deadline": null,
+"deadline": "2027-01-04",
 "city": "Perth",
 "country": "Australia",
 "first_seen": "2026-12-12T10:34+00:00",
-"source_group": "snapshot_gov"
+"source_group": "snapshot_gov",
+"extra": {
+"deadline_zone": "Australia/Perth"
+}
 },
 {
 "title": "State Attorneys General Strategic Engagement Lead, Government Affairs and Public Policy",
 "org": "Google",
-"url": "https://www.google.com/about/careers/applications/jobs/results/?q=%22State%20Attorneys%20General%22",
+"url": "https://www.google.com/about/careers/applications/jobs/results/100208030863237830-state-attorneys-general-strategic-engagement-lead-government-affairs-and-public-policy",
 "source": "snapshot_corp",
 "org_name": "Google",
 "sector": "Companies and trade associations",
@@ -7577,7 +7508,7 @@
 {
 "title": "Corporate Affairs & Communications Manager, JTI Israel",
 "org": "JTI",
-"url": "https://www.jti.com",
+"url": "https://jobs.jti.com/job/TEL-AVIV-YAFO-CORPORATE-AFFAIRS-%26COMMUNICATION-MANAGER-6789009/1458935433/",
 "source": "snapshot_corp",
 "org_name": "Japan Tobacco International",
 "sector": "Companies and trade associations",
@@ -7657,5 +7588,103 @@
 "Uganda",
 "Ukraine",
 "Vanuatu"
+],
+"review_jobs": [
+{
+"title": "European Border and Coast Guard Officer - Member of the Team (AST4)",
+"org": "FRONTEX",
+"url": "https://agencies-network.europa.eu/european-border-and-coast-guard-officer-member-team-ast4_en",
+"source": "euan",
+"org_name": "European Border and Coast Guard Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2026-12-14T12:00+01:00",
+"city": "Warsaw",
+"country": "Poland",
+"first_seen": "2026-12-12T10:34+00:00",
+"source_group": "euan",
+"review_reason": "past_deadline"
+},
+{
+"title": "European Border and Coast Guard Officer - Member of the Team (FGIII)",
+"org": "FRONTEX",
+"url": "https://agencies-network.europa.eu/european-border-and-coast-guard-officer-member-team-fgiii_en",
+"source": "euan",
+"org_name": "European Border and Coast Guard Agency",
+"sector": "EU agencies and bodies",
+"contract": "Contract agent",
+"grade": "",
+"deadline": "2026-12-14T12:00+01:00",
+"city": "Warsaw",
+"country": "Poland",
+"first_seen": "2026-12-12T10:34+00:00",
+"source_group": "euan",
+"review_reason": "past_deadline"
+},
+{
+"title": "Corporate Affairs & Communications Associate",
+"org": "JTI",
+"url": "https://www.jti.com",
+"source": "snapshot_corp",
+"org_name": "Japan Tobacco International",
+"sector": "Companies and trade associations",
+"contract": "See notice",
+"grade": "",
+"deadline": "2026-12-17T23:59+01:00",
+"city": "Geneva",
+"country": "Switzerland",
+"first_seen": "2026-12-12T10:34+00:00",
+"source_group": "snapshot_corp",
+"review_reason": "specific_notice_needed"
+},
+{
+"title": "Staff Officer (Contracting), SOFCOM – temporary post (job 261774)",
+"org": "NATO",
+"url": "https://nato.taleo.net/careersection/2/jobsearch.ftl?lang=en",
+"source": "nato",
+"org_name": "North Atlantic Treaty Organization",
+"sector": "Other international organisations",
+"contract": "Temporary",
+"grade": "G15",
+"deadline": "2027-01-03T16:59+01:00",
+"city": "Mons",
+"country": "Belgium",
+"first_seen": "2026-12-12T10:34+00:00",
+"source_group": "snapshot",
+"review_reason": "specific_notice_needed"
+},
+{
+"title": "Public Affairs Specialist (Legislative Affairs) – Department of Justice",
+"org": "US Federal Government",
+"url": "https://www.usajobs.gov/job/883287100",
+"source": "snapshot_gov",
+"org_name": "US federal government (USAJOBS)",
+"sector": "Governments and parliaments",
+"contract": "Permanent",
+"grade": "GS-14",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-12T10:34+00:00",
+"source_group": "snapshot_gov",
+"review_reason": "closed_by_publisher"
+},
+{
+"title": "Congressional Affairs Specialist – Patent and Trademark Office, Department of Commerce",
+"org": "US Federal Government",
+"url": "https://www.usajobs.gov/job/887911900",
+"source": "snapshot_gov",
+"org_name": "US federal government (USAJOBS)",
+"sector": "Governments and parliaments",
+"contract": "Permanent",
+"grade": "",
+"deadline": null,
+"city": "See notice",
+"country": "United States",
+"first_seen": "2026-12-12T10:34+00:00",
+"source_group": "snapshot_gov",
+"review_reason": "closed_by_publisher"
+}
 ]
 }

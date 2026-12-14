@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T18:02+00:00",
+"updated": "2026-12-14T19:59+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,57 @@
 }
 ],
 "items": [
+{
+"title": "Press release - Fisheries Committee insists on future EU budget support for small-scale fishing",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261123IPR49036/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-14T18:53+00:00",
+"topics": [
+"Trade & economy",
+"Agriculture & food"
+]
+},
+{
+"title": "Press release - Made in EU: MEPs propose changes to landmark EU industry protection law",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-14T18:33+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - Industrial Accelerator Act: quotes from key MEPs",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49398/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-14T18:33+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - Opening: 14-17 December plenary session",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49326/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-14T17:53+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Statement by President von der Leyen at the G20 Summit – Session I: Growth and Deregulation",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2830",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-14T17:28+00:00",
+"topics": [
+"Trade & economy"
+]
+},
 {
 "title": "Press release - Sakharov Prize 2026: press conference on Tuesday at 11.15",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49389/",
@@ -135,16 +186,6 @@
 ]
 },
 {
-"title": "Commission welcomes political agreement on European Business Wallets",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-11T10:28+00:00",
-"topics": [
-"Digital & tech"
-]
-},
-{
 "title": "WHO Expert Committee on Biological Standardization: eighty-second report",
 "url": "https://www.who.int/publications/i/item/9789240127371",
 "source": "World Health Organization",
@@ -252,46 +293,6 @@
 "date": "2026-12-07T18:33+00:00",
 "topics": [
 "Trade & economy"
-]
-},
-{
-"title": "Press release - Home Affairs MEPs back updates to EU rules on migrant smuggling",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261207IPR49268/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-07T18:03+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Press release - 2026 Sakharov Prize: seminar and interviews with laureates and finalists",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261126IPR49120/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-04T10:03+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Press release - New Eurobarometer survey: media briefing on Tuesday at 10.30",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261125IPR49093/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-03T10:43+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Press release - Road safety: deal to revise the technical inspections rules for vehicles",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49185/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-02T22:33+00:00",
-"topics": [
-"Digital & tech"
 ]
 },
 {

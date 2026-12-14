@@ -1,7 +1,29 @@
 {
 "country": "Cameroon",
 "code": "CM",
-"updated": "2026-12-12T14:07+00:00",
+"updated": "2026-12-14T19:59+00:00",
 "local": [],
-"intl": []
+"intl": [
+{
+"title": "Cameroon Court Weighs Council List Disputes",
+"url": "https://www.riotimesonline.com/cameroon-yaounde-court-council-list-disputes/",
+"source": "riotimesonline.com",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Departing UN chief to AP : Deepening division of major powers is the greatest obstacle to peace",
+"url": "https://www.news4jax.com/news/world/2026/12/14/departing-un-chief-to-ap-deepening-division-of-major-powers-is-the-greatest-obstacle-to-peace/",
+"source": "news4jax.com",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Who Owns The Riches Beneath The Oceans ? - Analysis",
+"url": "https://www.eurasiareview.com/13122026-who-owns-the-riches-beneath-the-oceans-analysis/",
+"source": "eurasiareview.com",
+"date": "2026-12-13T03:00+00:00",
+"lang": "English"
+}
+]
 }

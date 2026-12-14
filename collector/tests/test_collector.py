@@ -390,3 +390,44 @@ def test_taleo_parse():
     assert (jobs[0].city, jobs[0].country, jobs[0].deadline[:10]) == ("Geneva", "Switzerland", "2027-01-05")
     assert jobs[0].url.endswith("jobdetail.ftl?job=2412345&lang=en") and jobs[0].org == "WHO"
     assert taleo.portal_id('foo portal=101430233 bar') == "101430233"
+
+
+@pytest.mark.parametrize("location,expected", [
+    ('["Egypt-Cairo"]', ("Cairo", "Egypt")),
+    ('["Fiji-Suva"]', ("Suva", "Fiji")),
+    ('["Switzerland-Basel"]', ("Basel", "Switzerland")),
+    ('["Unspecified-Station"]', ("Unspecified-Station", "")),
+    ('["Moldova, Republic of-Chisinau"]', ("Chisinau", "Moldova")),
+    ('["Korea, Republic of-Seoul"]', ("Seoul", "South Korea")),
+    ('["Timor-Leste-Dili"]', ("Dili", "Timor-Leste")),
+    ('["Ukraine"]', ("", "Ukraine")),
+    ('["Anywhere"]', ("Anywhere", "")),
+    ('["Remote"]', ("Remote", "")),
+    ('[]', ("", "")),
+    ("Jan 5, 2027", ("", "")),
+])
+def test_who_taleo_duty_station(location, expected):
+    from collector.sources import taleo
+    data = {"requisitionList": [{"contestNo": "2605234", "column": [
+        "Consultant (Geneva unit)", location, "Jan 5, 2027",
+    ]}]}
+    job, = taleo.parse(data, ORGS, {"name": "who", "org": "WHO", "host": "careers.who.int"})
+    assert (job.city, job.country) == expected
+    assert (job.org, job.org_name) == ("WHO", "World Health Organization")
+    assert job.deadline[:10] == "2027-01-05"
+    cleaned = C.clean_location(job.as_dict())
+    assert (cleaned["city"], cleaned["country"]) == expected
+
+
+@pytest.mark.parametrize("city,country,expected", [
+    ("Egypt-Cairo", "Switzerland", ("Cairo", "Egypt")),
+    ("Moldova", "Republic of-Chisinau", ("Chisinau", "Moldova")),
+    ("Korea", "Republic of-Seoul", ("Seoul", "South Korea")),
+    ("Switzerland-Geneva", "Switzerland", ("Geneva", "Switzerland")),
+    ("Sylhet", "Switzerland", ("Sylhet", "")),
+    ("Anywhere", "Switzerland", ("Anywhere", "")),
+])
+def test_cached_who_rows_not_mislabeled_if_source_unavailable(city, country, expected):
+    row = C.clean_location({"source": "who", "org": "WHO", "title": "Consultant",
+                            "city": city, "country": country})
+    assert (row["city"], row["country"]) == expected

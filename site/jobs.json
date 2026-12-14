@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-13T09:04+00:00",
-"count": 464,
+"updated": "2026-12-14T06:18+00:00",
+"count": 452,
 "sources": [
 {
 "name": "euan",
@@ -25,7 +25,7 @@
 {
 "name": "ats",
 "ok": true,
-"count": 26,
+"count": 18,
 "error": ""
 },
 {
@@ -44,7 +44,7 @@
 {
 "name": "who",
 "ok": true,
-"count": 48,
+"count": 47,
 "error": ""
 },
 {
@@ -75,7 +75,7 @@
 {
 "name": "eeas",
 "ok": true,
-"count": 136,
+"count": 103,
 "error": ""
 },
 {
@@ -105,161 +105,11 @@
 {
 "name": "pac_international",
 "ok": true,
-"count": 45,
+"count": 44,
 "error": ""
 }
 ],
 "jobs": [
-{
-"title": "SG - Head of Trade Policy, SEO (MATL Cover)(Part-Time)",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27759-SG-Head-of-Trade-Policy-SEO-MATL-Cover-Part-Time/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-13T23:55+00:00",
-"city": "Singapore",
-"country": "Singapore",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "DXB - Accommodation Officer (AO)",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27945-DXB-Accommodation-Officer-AO/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-13T23:55+00:00",
-"city": "Dubai",
-"country": "United Arab Emirates",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "MOR - Intern – Political, Economic and Communications",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27947-MOR-Intern-Political-Economic-and-Communications/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-13T23:55+00:00",
-"city": "Rabat",
-"country": "Morocco",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "Audit Implementation and Governance Coordinator, Corporate Services, BE Santiago",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27911-Audit-Implementation-and-Governance-Coordinator-Corporate-Services-BE-Santiago/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-13T23:55+00:00",
-"city": "Santiago",
-"country": "Chile",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "Security Programme Support Officer",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27913-Security-Programme-Support-Officer/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-13T23:55+00:00",
-"city": "Tortola",
-"country": "British Virgin Islands",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "Chargé de mission appui aux politiques publiques agricoles",
-"org": "DPT",
-"url": "https://choisirleservicepublic.gouv.fr/offre-emploi/AGRI_2026-17-A5DPT00029-58076/",
-"source": "france_csp",
-"org_name": "DPT",
-"sector": "Governments and parliaments",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-13T23:59+01:00",
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-13T06:28+00:00",
-"source_group": "france_csp"
-},
-{
-"title": "Security Desk Officer - Contract Agent FGIV - EEAS Headquarters - GII.CRC.3 - Job no 531873",
-"org": "EEAS",
-"url": "https://www.eeas.europa.eu/eeas/security-desk-officer-contract-agent-fgiv-eeas-headquarters-giicrc3-job-no-531873_en",
-"source": "eeas",
-"org_name": "European External Action Service",
-"sector": "EU institutions",
-"contract": "",
-"grade": "FGIV",
-"deadline": "2026-12-13T23:59+01:00",
-"city": "Brussels",
-"country": "Belgium",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "eeas"
-},
-{
-"title": "National Professional Officer (NPO TVD - Tropical & Vector Born Diseases)",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604665&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-13T23:59+01:00",
-"city": "Cameroon-Yaounde",
-"country": "Switzerland",
-"first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
-},
-{
-"title": "NPO/Essential Drug & Medecine (EDM)",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604668&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-13T23:59+01:00",
-"city": "Cameroon-Yaounde",
-"country": "Switzerland",
-"first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
-},
-{
-"title": "WHE Team Lead",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605012&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-13T23:59+01:00",
-"city": "Yemen-Aden",
-"country": "Switzerland",
-"first_seen": "2026-12-13T09:04+00:00",
-"source_group": "who"
-},
 {
 "title": "European Border and Coast Guard Officer - Member of the Team (AST4)",
 "org": "FRONTEX",
@@ -381,21 +231,6 @@
 "source_group": "euan"
 },
 {
-"title": "SSRRE 2027-2028: Representative, D-2, New Delhi, India",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/ssrre-2027-2028-representative-d-2-new-delhi-india-india",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "D-2",
-"deadline": "2026-12-15T20:45+05:00",
-"city": "New Delhi",
-"country": "India",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "unicef"
-},
-{
 "title": "Estates Intern",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27775-Estates-Intern/en-GB",
@@ -424,21 +259,6 @@
 "country": "Ecuador",
 "first_seen": "2026-12-12T14:01+00:00",
 "source_group": "fcdo_embassies"
-},
-{
-"title": "Programme Assistant (G-5), Temporary, (364 days), #00139702, Santo Domingo – Dominican Republic, LACR",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/programme-assistant-g-5-temporary-364-days-00139702-santo-domingo-dominican-republic-lacr-dominican-republic",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "G-5",
-"deadline": "2026-12-15T23:55-04:00",
-"city": "Santo Domingo",
-"country": "Dominican Republic",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "unicef"
 },
 {
 "title": "Consultant -Strengthening laboratory biosafety and biosecurity legislation, policies and frameworks. Band level B.",
@@ -891,21 +711,6 @@
 "source_group": "unicef"
 },
 {
-"title": "Re-advertisement: MoSD Monitoring & Evaluation Consultant, Social Policy Section, 6 months, Jerusalem/Ramallah, Palestine. Office-based (Nationals only)",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/re-advertisement-mosd-monitoring-evaluation-consultant-social-policy-section-6-months-jerusalem-ramallah-palestine-office-based-nationals-only-state-of-palestine-sop-palestine-state-of",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-18T23:55+02:00",
-"city": "Jerusalem/Ramallah",
-"country": "Palestine",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "unicef"
-},
-{
 "title": "Resource Mobilization Manager (P-4), FT, #00044779, Sudan O/P to Nairobi, Kenya, East and South Africa Region (ESAR)",
 "org": "UNICEF",
 "url": "https://jobs.unicef.org/jobs/resource-mobilization-manager-p-4-ft-00044779-sudan-o-p-to-nairobi-kenya-east-and-south-africa-region-esar-kenya",
@@ -918,6 +723,21 @@
 "city": "Kenya",
 "country": "East and South Africa Region",
 "first_seen": "2026-12-13T06:28+00:00",
+"source_group": "unicef"
+},
+{
+"title": "Chief Field Office (P-3), FT, #00139706, Atbara, Sudan, East and South Africa Region (ESAR)",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/chief-field-office-p-3-ft-00139706-atbara-sudan-east-and-south-africa-region-esar-sudan",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "P-3",
+"deadline": "2026-12-18T23:55+03:00",
+"city": "Sudan",
+"country": "East and South Africa Region",
+"first_seen": "2026-12-14T06:18+00:00",
 "source_group": "unicef"
 },
 {
@@ -1204,6 +1024,21 @@
 "country": "Colombia",
 "first_seen": "2026-12-12T14:01+00:00",
 "source_group": "fcdo_embassies"
+},
+{
+"title": "Evidence and Data Consultant, Child Protection and Migration Practice – CoE, Amman, Jordan, remote with possible travel, # 597530",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/evidence-and-data-consultant-child-protection-and-migration-practice-coe-amman-jordan-remote-with-possible-travel-597530-jordan-amman",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-20T23:55+03:00",
+"city": "New York",
+"country": "United States",
+"first_seen": "2026-12-14T06:18+00:00",
+"source_group": "unicef"
 },
 {
 "title": "Emergency Specialist, (P-3), Fixed Term, #00118604, Panama City – Panama, LACRO",
@@ -2121,6 +1956,21 @@
 "source_group": "who"
 },
 {
+"title": "Consultant – Youth Entrepreneurship (Nationals only, Remote with field visits, 11 months, New Delhi)",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/consultant-youth-entrepreneurship-nationals-only-remote-with-field-visits-11-months-new-delhi-india",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-27T23:55+05:00",
+"city": "New York",
+"country": "United States",
+"first_seen": "2026-12-14T06:18+00:00",
+"source_group": "unicef"
+},
+{
 "title": "Corporate Service Officer (SVN26-025345)",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27982-Corporate-Service-Officer-SVN26-025345/en-GB",
@@ -2164,6 +2014,21 @@
 "country": "France",
 "first_seen": "2026-12-13T06:28+00:00",
 "source_group": "france_csp"
+},
+{
+"title": "Consultant - Evaluation of the WHO Programme Budget Performance Review Mechanisms in the Western Pacific Region",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605342&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-28T23:59+01:00",
+"city": "Philippines-Manila",
+"country": "Switzerland",
+"first_seen": "2026-12-14T06:18+00:00",
+"source_group": "who"
 },
 {
 "title": "Invitation to submit offers for local consultancy services - EU4RIVERS",
@@ -2556,6 +2421,21 @@
 "source_group": "fcdo_embassies"
 },
 {
+"title": "Senior Trade and Investment Officer, Infrastructure - British Consulate General Atlanta",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28005-Senior-Trade-and-Investment-Officer-Infrastructure-British-Consulate-General-Atlanta/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-04T23:55+00:00",
+"city": "Atlanta",
+"country": "",
+"first_seen": "2026-12-14T06:18+00:00",
+"source_group": "fcdo_embassies"
+},
+{
 "title": "Trainee",
 "org": "CEPOL",
 "url": "https://www.cepol.europa.eu/work/careers/traineeships",
@@ -2586,6 +2466,21 @@
 "source_group": "snapshot_gov"
 },
 {
+"title": "Health Information Systems Officer",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605353&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-04T23:59+01:00",
+"city": "Libya-Tripoli",
+"country": "Switzerland",
+"first_seen": "2026-12-14T06:18+00:00",
+"source_group": "who"
+},
+{
 "title": "General Service (GS) Roster for G4 and G5 Standard Positions",
 "org": "WHO",
 "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604759&lang=en",
@@ -2614,6 +2509,21 @@
 "country": "Switzerland",
 "first_seen": "2026-12-13T09:04+00:00",
 "source_group": "who"
+},
+{
+"title": "Executive Assistant to the Director of the Northern Ireland Bureau North America",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27995-Executive-Assistant-to-the-Director-of-the-Northern-Ireland-Bureau-North-America/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-05T23:55+00:00",
+"city": "Washington",
+"country": "",
+"first_seen": "2026-12-14T06:18+00:00",
+"source_group": "fcdo_embassies"
 },
 {
 "title": "196a - Head of Unit Resilience and Support",
@@ -2689,6 +2599,51 @@
 "country": "",
 "first_seen": "2026-12-12T14:01+00:00",
 "source_group": "euan"
+},
+{
+"title": "AUS (Perth) - Executive Assistant to the British Consul General, AO",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27970-AUS-Perth-Executive-Assistant-to-the-British-Consul-General-AO/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-06T23:55+00:00",
+"city": "Perth",
+"country": "",
+"first_seen": "2026-12-14T06:18+00:00",
+"source_group": "fcdo_embassies"
+},
+{
+"title": "27954 - Deputy Estates Manager – Accommodation & Helpdesk (NR)",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27954-27954-Deputy-Estates-Manager-Accommodation-Helpdesk-NR/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-06T23:55+00:00",
+"city": "Nairobi",
+"country": "Kenya",
+"first_seen": "2026-12-14T06:18+00:00",
+"source_group": "fcdo_embassies"
+},
+{
+"title": "Defence Section Courses & Visa Coordinator, Grade- EO, Islamabad",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27050-Defence-Section-Courses-Visa-Coordinator-Grade-EO-Islamabad/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-07T23:55+00:00",
+"city": "Islamabad",
+"country": "Pakistan",
+"first_seen": "2026-12-14T06:18+00:00",
+"source_group": "fcdo_embassies"
 },
 {
 "title": "202a - Project Officer Information",
@@ -3681,36 +3636,6 @@
 "source_group": "ats"
 },
 {
-"title": "Scientific Administrator for Risk Assessment of Chemicals",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000165246319",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
-"title": "Coordinateur/trice de la communication interne de l’AIE - Temporaire",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000164555929",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
 "title": "Chargé·e d’achats",
 "org": "OECD",
 "url": "https://jobs.smartrecruiters.com/OECD/744000164554759",
@@ -3744,21 +3669,6 @@
 "title": "Economist/Policy Analyst – Digital Policy - Connectivity Services and Infrastructures",
 "org": "OECD",
 "url": "https://jobs.smartrecruiters.com/OECD/744000164260919",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
-"title": "Internal Communications Co-ordinator - Temporary",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000163634279",
 "source": "smartrecruiters",
 "org_name": "Organisation for Economic Co-operation and Development",
 "sector": "Other international organisations",
@@ -3846,84 +3756,9 @@
 "source_group": "ats"
 },
 {
-"title": "Deputy Head of CEM Secretariat – Clean Energy Ministerial",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000162779209",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
-"title": "Coordinateur ou coordinatrice du Bureau",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000162769045",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
-"title": "Office Coordinator",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000162770399",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
-"title": "Chef·fe adjoint·e du Secrétariat de la CEM – Réunion ministérielle sur les énergies propres",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000162740801",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
 "title": "Temporary Junior Policy Analyst – Research and Statistics",
 "org": "OECD",
 "url": "https://jobs.smartrecruiters.com/OECD/744000161803898",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
-"title": "Administrateur/trice scientifique",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000161443154",
 "source": "smartrecruiters",
 "org_name": "Organisation for Economic Co-operation and Development",
 "sector": "Other international organisations",
@@ -7482,24 +7317,6 @@
 "source_group": "pac_international"
 },
 {
-"title": "Senior Director, Social Media & Content Strategy, Global",
-"org": "Vantage Data Centers",
-"url": "https://pac.org/job/senior-director-social-media-content-strategy-global",
-"source": "pac_international",
-"org_name": "Vantage Data Centers",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Denver",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "09/29/2026"
-},
-"source_group": "pac_international"
-},
-{
 "title": "Manager, US Institutional Relations",
 "org": "Council on International Educational Exchange (CIEE)",
 "url": "https://pac.org/job/manager-us-institutional-relations",
@@ -7656,11 +7473,9 @@
 "BE",
 "Bangladesh",
 "Brazil",
-"British Virgin Islands",
 "Cabo Verde",
 "Colombia",
 "Czechia",
-"Dominican Republic",
 "East and South Africa Region",
 "Ecuador",
 "Estonia",
@@ -7677,12 +7492,10 @@
 "Malta",
 "Mexico",
 "Moldova",
-"Morocco",
 "Nigeria",
 "North Macedonia",
 "Norway",
 "Pakistan",
-"Palestine",
 "Republic of-Chisinau",
 "Republic of-Seoul",
 "Saudi Arabia",

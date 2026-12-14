@@ -76,7 +76,7 @@ nav.tabs button[aria-selected=true]{color:#fff;border-color:var(--acc)}
   <div class="acts">
    <label class="lang"><span class="sr">Language of the site</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><select id="langSel" data-noi18n></select></label>
    <button class="btn o profile-link" id="tabMe" type="button" aria-selected="false">Create profile</button>
-   <button class="btn o pricing-link" type="button" data-go="emp" data-section="pricing">Pricing</button>
+   <button class="btn o pricing-link" type="button" data-go="emp" data-section="pricing">Plans</button>
    <button class="btn" id="tabEmp" type="button" aria-selected="false" data-go="emp" data-section="post-job">Post a job</button>
   </div>
  </div>
@@ -154,7 +154,7 @@ nav.tabs button[aria-selected=true]{color:#fff;border-color:var(--acc)}
    </form>
    <div class="job-actions">
     <button class="btn o" type="button" data-go="emp" data-section="post-job">Post a job</button>
-    <button class="pricing-link" type="button" data-go="emp" data-section="pricing">Pricing</button>
+    <button class="pricing-link" type="button" data-go="emp" data-section="pricing">Plans</button>
     <button class="pricing-link" type="button" id="openFit" aria-controls="jobFit" aria-expanded="false">Find roles that fit me</button>
    </div>
    <p class="chiph">Browse by field</p>
@@ -658,6 +658,10 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
    <h2>City circles and events</h2><p>We’re exploring local meetups, career clinics and policy discussions. No events are scheduled here yet.</p><button class="btn o" type="button" data-join="events">Tell us which city interests you</button>
   </div>
   <div class="csec" id="c-pro" tabindex="-1"><h2>Pro membership</h2><p>Job search stays free for everyone. Pro is planned and is not available to buy yet. You don’t need Pro to join the community waitlist.</p>
+   <div class="plan-currency">
+    <label class="curpick">Display currency <select id="proCurrency" data-noi18n aria-describedby="proCurrencyNote"></select></label>
+    <p class="sample" id="proCurrencyNote" role="status">Fees are set in EUR. Other currencies are estimates.</p>
+   </div>
    <div class="mgrid">
     <div class="mcard"><h3>Free</h3><div class="pr"><span class="money" data-eur="0">€0</span></div><ul><li>All jobs and search filters</li><li>Cost of living and hub guides</li></ul></div>
     <div class="mcard" style="border-color:var(--acc)"><span class="soon">Planned</span><h3>Pro</h3><div class="pr"><span class="money" data-eur="12">€12</span> <small>a month, or <span class="money" data-eur="99">€99</span> a year</small></div><ul><li>Personalised job alerts and saved searches</li><li>More detailed salary research</li></ul><button class="btn" type="button" data-join="pro" id="proBtn">Join the Pro waitlist</button></div>
@@ -667,6 +671,9 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
 </div>
 
 <style>
+.plan-currency{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;margin:12px 0 18px}
+.plan-currency .curpick,.plan-currency .sample{margin:0}
+.plan-currency select{min-height:44px;max-width:min(100%,260px)}
 #post-job{grid-template-areas:"intro form" "sample form";grid-template-rows:auto 1fr;gap:18px 56px}
 #post-job-intro{grid-area:intro}
 #post-job-form{grid-area:form;min-width:0}
@@ -680,12 +687,16 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
 @media(max-width:900px){#post-job{grid-template-areas:"intro" "form" "sample";grid-template-rows:auto}}
 </style>
 <div id="pEmp" hidden>
- <section class="band ph"><div class="wrap"><h1>Post a job or see pricing</h1><p>Reach people working in public affairs, policy and communications. Job postings are free until 31 March 2027.</p>
-  <div class="pillars"><button class="btn" type="button" data-go="emp" data-section="post-job">Post a job</button><button class="btn o" style="color:#fff" type="button" data-go="emp" data-section="pricing">See all pricing</button></div>
+ <section class="band ph"><div class="wrap"><h1>Post a job or explore plans</h1><p>Reach people working in public affairs, policy and communications. Job postings are free until 31 March 2027.</p>
+  <div class="pillars"><button class="btn" type="button" data-go="emp" data-section="post-job">Post a job</button><button class="btn o" style="color:#fff" type="button" data-go="emp" data-section="pricing">See all plans</button></div>
  </div></section>
  <section class="band"><div class="wrap">
   <div id="pricing" tabindex="-1">
-   <h2>Employer listing fees</h2><p class="pricing-intro">Basic listings are free. Standard and Featured listings are also free through 31 March 2027; their planned prices after that date are per vacancy, not subscriptions.</p>
+   <h2>Plans and fees</h2><p class="pricing-intro">Basic listings are free. Standard and Featured listings are also free through 31 March 2027; their planned prices after that date are per vacancy, not subscriptions.</p>
+   <div class="plan-currency">
+    <label class="curpick">Display currency <select id="planCurrency" data-noi18n aria-describedby="planCurrencyNote"></select></label>
+    <p class="sample" id="planCurrencyNote" role="status">Fees are set in EUR. Other currencies are estimates.</p>
+   </div>
    <div class="plans">
     <div class="plan"><h3>Basic</h3><div class="pr">Free</div><ul><li>Listed for 30 days</li><li>Links to your own notice</li></ul><button class="btn o" type="button" data-plan="Basic">Choose Basic</button></div>
     <div class="plan"><h3>Standard</h3><div class="pr">Free now <small class="after-launch"><span class="money" data-eur="290">€290</span> per vacancy after launch</small></div><ul><li>Listed for 45 days</li><li>Full description hosted here</li><li>Shared on our social media</li></ul><button class="btn o" type="button" data-plan="Standard">Choose Standard</button></div>
@@ -697,7 +708,6 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
     <div class="plan"><h3>Recruiter</h3><div class="pr"><span class="money" data-eur="149">€149</span> <small>a month</small></div></div>
     <div class="plan"><h3>Partner</h3><div class="pr"><span class="money" data-eur="2400">€2,400</span> <small>a year, from</small></div></div>
    </div>
-   <p class="sample" id="curNote2" hidden>Shown in your chosen currency for reference; prices are set in euros.</p>
   </div>
   <div class="two" id="post-job" tabindex="-1" style="margin-top:48px">
    <div id="post-job-intro">
@@ -775,7 +785,7 @@ footer .fine{margin-top:32px;padding-top:14px;border-top:1px solid rgba(255,255,
   <div class="cols">
    <div><a class="logo" href="#jobs"><b>Global Affairs <span>Hub</span></b></a><p class="motto" style="font-size:16px"><b>Join the hub.</b> <span>Find what's next.</span> <span>Get informed.</span> <span>Connect.</span></p><p>Jobs, cities and people in international affairs.</p></div>
    <div><h2>Job seekers</h2><button type="button" data-go="jobs">Find jobs</button><button type="button" data-go="ci">Cost of living</button><button type="button" data-go="me">Create profile</button><button type="button" data-go="com">Community and mentoring</button><button type="button" data-go="news">News</button></div>
-   <div><h2>Employers</h2><button type="button" data-go="emp" data-section="post-job">Post a job</button><button type="button" data-go="emp" data-section="pricing">Pricing</button><button type="button" data-go="cv">Find candidates</button><button type="button" data-go="ag">Organisations</button></div>
+   <div><h2>Employers</h2><button type="button" data-go="emp" data-section="post-job">Post a job</button><button type="button" data-go="emp" data-section="pricing">Plans</button><button type="button" data-go="cv">Find candidates</button><button type="button" data-go="ag">Organisations</button></div>
    <div><h2>About the listings</h2>Collected every morning from official careers sites and portals such as the EU Agencies Network, EPSO and ReliefWeb. Listings link to a specific employer or source notice. Independent; not affiliated with the organisations listed.</div>
   </div>
   <div class="fine" style="margin-bottom:10px"><b>City guides:</b> <a href="guide/addis-ababa/" style="color:inherit">Addis Ababa</a> · <a href="guide/amsterdam/" style="color:inherit">Amsterdam</a> · <a href="guide/athens/" style="color:inherit">Athens</a> · <a href="guide/bangkok/" style="color:inherit">Bangkok</a> · <a href="guide/brussels/" style="color:inherit">Brussels</a> · <a href="guide/copenhagen/" style="color:inherit">Copenhagen</a> · <a href="guide/doha/" style="color:inherit">Doha</a> · <a href="guide/dubai/" style="color:inherit">Dubai</a> · <a href="guide/frankfurt/" style="color:inherit">Frankfurt</a> · <a href="guide/geneva/" style="color:inherit">Geneva</a> · <a href="guide/jakarta/" style="color:inherit">Jakarta</a> · <a href="guide/lisbon/" style="color:inherit">Lisbon</a> · <a href="guide/london/" style="color:inherit">London</a> · <a href="guide/luxembourg/" style="color:inherit">Luxembourg</a> · <a href="guide/manila/" style="color:inherit">Manila</a> · <a href="guide/montreal/" style="color:inherit">Montreal</a> · <a href="guide/nairobi/" style="color:inherit">Nairobi</a> · <a href="guide/new-delhi/" style="color:inherit">New Delhi</a> · <a href="guide/new-york/" style="color:inherit">New York</a> · <a href="guide/panama-city/" style="color:inherit">Panama City</a> · <a href="guide/paris/" style="color:inherit">Paris</a> · <a href="guide/rome/" style="color:inherit">Rome</a> · <a href="guide/santiago/" style="color:inherit">Santiago</a> · <a href="guide/singapore/" style="color:inherit">Singapore</a> · <a href="guide/tokyo/" style="color:inherit">Tokyo</a> · <a href="guide/vienna/" style="color:inherit">Vienna</a> · <a href="guide/warsaw/" style="color:inherit">Warsaw</a> · <a href="guide/washington-dc/" style="color:inherit">Washington DC</a></div>
@@ -1618,18 +1628,29 @@ $('ckOk').addEventListener('click',()=>{$('ck').hidden=true;try{localStorage.set
 
 /* ---------- currency ---------- */
 const CURS=['EUR','USD','GBP','CHF','JPY','CNY','INR','AUD','CAD','SEK','DKK','NOK','PLN','CZK','HUF','SGD','BRL','MXN','KRW','IDR','PHP','THB','ILS','ZAR','TRY'];
-const curSym=c=>{try{return new Intl.NumberFormat('en',{style:'currency',currency:c,currencyDisplay:'narrowSymbol'}).formatToParts(0).find(p=>p.type==='currency').value}catch(e){return ''}};
-function fillCur(){$('curSel').innerHTML=CURS.filter(c=>RATES[c]).map(c=>{const y=curSym(c);return `<option value="${c}">${c}${y&&y!==c?' '+y:''}</option>`}).join('');$('curSel').value=CUR}
+const currencySelects=['curSel','planCurrency','proCurrency'];
+function fillCur(){
+ let names;try{names=new Intl.DisplayNames([LANG],{type:'currency'})}catch(e){}
+ const markup=CURS.filter(c=>Number.isFinite(RATES[c])&&RATES[c]>0).map(c=>{
+  const name=names?.of(c);return `<option value="${c}">${esc(name&&name!==c?c+' — '+name:c)}</option>`;
+ }).join('');
+ currencySelects.forEach(id=>{const el=$(id);el.innerHTML=markup;el.value=RATES[CUR]?CUR:'EUR';});
+}
+function planCurrencyNotes(){
+ const message=CUR==='EUR'?'Fees are set in EUR. Other currencies are estimates.':'Showing estimated amounts in '+CUR+'. Fees are set in EUR.';
+ ['planCurrencyNote','proCurrencyNote'].forEach(id=>{$(id).textContent=message;});
+}
 function setCur(c){
- if(!RATES[c])c='EUR';CUR=c;try{localStorage.setItem('gah-cur',c)}catch(e){}
- $('curSel').value=c;
+ if(!CURS.includes(c)||!Number.isFinite(RATES[c])||RATES[c]<=0)c='EUR';
+ CUR=c;try{localStorage.setItem('gah-cur',c)}catch(e){}
+ currencySelects.forEach(id=>{$(id).value=c;});
  document.querySelectorAll('.money[data-eur]').forEach(el=>el.textContent=money(+el.dataset.eur));
- $('curNote2').hidden=c==='EUR';
+ planCurrencyNotes();
  const n=$('curNote');n.hidden=c==='EUR';n.textContent=c==='EUR'?'':'Amounts converted from euros at the European Central Bank reference rate of '+new Date(RATES_DATE).toLocaleDateString(LANG==='en'?'en-GB':LANG,{day:'numeric',month:'long',year:'numeric'})+'; for comparison only.';
  render();renderMap();renderCi();renderCmp();
  if(!$('pHub').hidden){const m=location.hash.match(/^#guide-(.+)$/),mc=location.hash.match(/^#country-(.+)$/);if(m){const g=Object.keys(GUIDES).find(x=>slug(x)===m[1]);if(g)openGuide(g)}else if(mc){const g=autoCountries().find(x=>slug(x)===mc[1]);if(g)openCountry(g)}}
 }
-fillCur();$('curSel').addEventListener('change',e=>setCur(e.target.value));
+fillCur();currencySelects.forEach(id=>$(id).addEventListener('change',e=>setCur(e.target.value)));
 fetch('rates.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.rates&&d.rates.USD){RATES={EUR:1,...d.rates};RATES_DATE=d.date||RATES_DATE;fillCur();if(CUR!=='EUR')setCur(CUR)}}).catch(()=>{});
 {let c=new URLSearchParams(location.search).get('cur');
  if(!c)try{c=localStorage.getItem('gah-cur')}catch(e){}
@@ -1647,13 +1668,13 @@ function tf(k,o){return tr(k).replace(/\{(\w)\}/g,(_,x)=>o[x]??'')}
 let dn=null;
 const CN=n=>{if(LANG==='en'||!ISO[n])return n;try{return dn.of(ISO[n])||n}catch(e){return n}};
 const JOB_SEARCH_COPY={
- fr:{"Pricing": "Tarifs", "Post a job": "Publier une offre", "See all pricing": "Voir tous les tarifs", "Employer listing fees": "Tarifs des offres d’emploi", "Planned subscriptions": "Abonnements prévus", "Submit a vacancy": "Soumettre une offre", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Recherchez gratuitement des emplois en affaires publiques, politiques publiques et communication. Filtrez par lieu ou par domaine, puis postulez directement auprès de l’employeur.", "Browse jobs": "Voir les offres", "Explore the map and cost of living": "Explorer la carte et le coût de la vie"},
- de:{"Pricing": "Preise", "Post a job": "Stelle ausschreiben", "See all pricing": "Alle Preise ansehen", "Employer listing fees": "Preise für Stellenanzeigen", "Planned subscriptions": "Geplante Abonnements", "Submit a vacancy": "Stellenanzeige einreichen", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Suchen Sie kostenlos nach Stellen in Public Affairs, Politik und Kommunikation. Filtern Sie nach Ort oder Fachgebiet und bewerben Sie sich direkt beim Arbeitgeber.", "Browse jobs": "Stellen ansehen", "Explore the map and cost of living": "Karte und Lebenshaltungskosten erkunden"},
- es:{"Pricing": "Precios", "Post a job": "Publicar una oferta", "See all pricing": "Ver todos los precios", "Employer listing fees": "Precios de publicación", "Planned subscriptions": "Suscripciones previstas", "Submit a vacancy": "Enviar una oferta", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Busca gratis empleos en asuntos públicos, políticas públicas y comunicación. Filtra por ubicación o sector y presenta tu candidatura directamente al empleador.", "Browse jobs": "Ver ofertas", "Explore the map and cost of living": "Explorar el mapa y el coste de vida"},
- ar:{"Pricing": "الأسعار", "Post a job": "انشر وظيفة", "See all pricing": "عرض جميع الأسعار", "Employer listing fees": "رسوم نشر الوظائف", "Planned subscriptions": "الاشتراكات المخططة", "Submit a vacancy": "أرسل إعلان وظيفة", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "ابحث مجانًا عن وظائف في الشؤون العامة والسياسات والاتصالات. تصفّح حسب الموقع أو المجال وقدّم طلبك مباشرةً إلى جهة العمل.", "Browse jobs": "تصفّح الوظائف", "Explore the map and cost of living": "استكشف الخريطة وتكاليف المعيشة"},
- zh:{"Pricing": "价格", "Post a job": "发布职位", "See all pricing": "查看所有价格", "Employer listing fees": "职位发布费用", "Planned subscriptions": "计划推出的订阅", "Submit a vacancy": "提交职位", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "免费搜索公共事务、政策和传播类职位。按地点或领域浏览，并直接向雇主申请。", "Browse jobs": "浏览职位", "Explore the map and cost of living": "查看地图和生活成本"},
- ru:{"Pricing": "Цены", "Post a job": "Разместить вакансию", "See all pricing": "Посмотреть все цены", "Employer listing fees": "Стоимость размещения вакансий", "Planned subscriptions": "Планируемые подписки", "Submit a vacancy": "Отправить вакансию", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Бесплатно ищите вакансии в сфере общественных связей, государственной политики и коммуникаций. Выбирайте по месту или сфере и откликайтесь напрямую работодателю.", "Browse jobs": "Смотреть вакансии", "Explore the map and cost of living": "Посмотреть карту и стоимость жизни"},
- el:{"Pricing": "Τιμές", "Post a job": "Δημοσίευση θέσης", "See all pricing": "Δες όλες τις τιμές", "Employer listing fees": "Χρεώσεις αγγελιών", "Planned subscriptions": "Συνδρομές υπό προετοιμασία", "Submit a vacancy": "Υποβολή αγγελίας", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Βρες δωρεάν θέσεις εργασίας στις δημόσιες υποθέσεις, τη δημόσια πολιτική και την επικοινωνία. Αναζήτησε ανά περιοχή ή αντικείμενο και κάνε αίτηση απευθείας στον εργοδότη.", "Browse jobs": "Δες τις θέσεις", "Explore the map and cost of living": "Εξερεύνησε τον χάρτη και το κόστος ζωής"}
+ fr:{"Post a job": "Publier une offre", "Employer listing fees": "Tarifs des offres d’emploi", "Planned subscriptions": "Abonnements prévus", "Submit a vacancy": "Soumettre une offre", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Recherchez gratuitement des emplois en affaires publiques, politiques publiques et communication. Filtrez par lieu ou par domaine, puis postulez directement auprès de l’employeur.", "Browse jobs": "Voir les offres", "Explore the map and cost of living": "Explorer la carte et le coût de la vie", "Plans": "Offres", "See all plans": "Voir toutes les offres", "Plans and fees": "Offres et tarifs", "Post a job or explore plans": "Publier une offre ou voir les options", "Display currency": "Devise d’affichage"},
+ de:{"Post a job": "Stelle ausschreiben", "Employer listing fees": "Preise für Stellenanzeigen", "Planned subscriptions": "Geplante Abonnements", "Submit a vacancy": "Stellenanzeige einreichen", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Suchen Sie kostenlos nach Stellen in Public Affairs, Politik und Kommunikation. Filtern Sie nach Ort oder Fachgebiet und bewerben Sie sich direkt beim Arbeitgeber.", "Browse jobs": "Stellen ansehen", "Explore the map and cost of living": "Karte und Lebenshaltungskosten erkunden", "Plans": "Pakete", "See all plans": "Alle Pakete ansehen", "Plans and fees": "Pakete und Gebühren", "Post a job or explore plans": "Stelle ausschreiben oder Pakete ansehen", "Display currency": "Anzeigewährung"},
+ es:{"Post a job": "Publicar una oferta", "Employer listing fees": "Precios de publicación", "Planned subscriptions": "Suscripciones previstas", "Submit a vacancy": "Enviar una oferta", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Busca gratis empleos en asuntos públicos, políticas públicas y comunicación. Filtra por ubicación o sector y presenta tu candidatura directamente al empleador.", "Browse jobs": "Ver ofertas", "Explore the map and cost of living": "Explorar el mapa y el coste de vida", "Plans": "Planes", "See all plans": "Ver todos los planes", "Plans and fees": "Planes y tarifas", "Post a job or explore plans": "Publicar una oferta o ver los planes", "Display currency": "Moneda de visualización"},
+ ar:{"Post a job": "انشر وظيفة", "Employer listing fees": "رسوم نشر الوظائف", "Planned subscriptions": "الاشتراكات المخططة", "Submit a vacancy": "أرسل إعلان وظيفة", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "ابحث مجانًا عن وظائف في الشؤون العامة والسياسات والاتصالات. تصفّح حسب الموقع أو المجال وقدّم طلبك مباشرةً إلى جهة العمل.", "Browse jobs": "تصفّح الوظائف", "Explore the map and cost of living": "استكشف الخريطة وتكاليف المعيشة", "Plans": "الباقات", "See all plans": "عرض كل الباقات", "Plans and fees": "الباقات والرسوم", "Post a job or explore plans": "انشر وظيفة أو استعرض الباقات", "Display currency": "عملة العرض"},
+ zh:{"Post a job": "发布职位", "Employer listing fees": "职位发布费用", "Planned subscriptions": "计划推出的订阅", "Submit a vacancy": "提交职位", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "免费搜索公共事务、政策和传播类职位。按地点或领域浏览，并直接向雇主申请。", "Browse jobs": "浏览职位", "Explore the map and cost of living": "查看地图和生活成本", "Plans": "方案", "See all plans": "查看所有方案", "Plans and fees": "方案和费用", "Post a job or explore plans": "发布职位或查看方案", "Display currency": "显示币种"},
+ ru:{"Post a job": "Разместить вакансию", "Employer listing fees": "Стоимость размещения вакансий", "Planned subscriptions": "Планируемые подписки", "Submit a vacancy": "Отправить вакансию", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Бесплатно ищите вакансии в сфере общественных связей, государственной политики и коммуникаций. Выбирайте по месту или сфере и откликайтесь напрямую работодателю.", "Browse jobs": "Смотреть вакансии", "Explore the map and cost of living": "Посмотреть карту и стоимость жизни", "Plans": "Тарифы", "See all plans": "Посмотреть все тарифы", "Plans and fees": "Тарифы и стоимость", "Post a job or explore plans": "Разместить вакансию или посмотреть тарифы", "Display currency": "Валюта отображения"},
+ el:{"Post a job": "Δημοσίευση θέσης", "Employer listing fees": "Χρεώσεις αγγελιών", "Planned subscriptions": "Συνδρομές υπό προετοιμασία", "Submit a vacancy": "Υποβολή αγγελίας", "Search public affairs, policy and communications jobs for free. Browse by location or field and apply directly with the employer.": "Βρες δωρεάν θέσεις εργασίας στις δημόσιες υποθέσεις, τη δημόσια πολιτική και την επικοινωνία. Αναζήτησε ανά περιοχή ή αντικείμενο και κάνε αίτηση απευθείας στον εργοδότη.", "Browse jobs": "Δες τις θέσεις", "Explore the map and cost of living": "Εξερεύνησε τον χάρτη και το κόστος ζωής", "Plans": "Πακέτα", "See all plans": "Δες όλα τα πακέτα", "Plans and fees": "Πακέτα και χρεώσεις", "Post a job or explore plans": "Δημοσίευσε θέση ή δες τα πακέτα", "Display currency": "Νόμισμα προβολής"}
 };
 const REGIONS=['Europe','Americas','Asia-Pacific','Middle East','Africa'];
 const PATS=[
@@ -1718,7 +1739,7 @@ new MutationObserver(ms=>{if(LANG==='en'&&!document.documentElement.dataset.wasT
 async function setLang(l){
  if(!LANGS.some(x=>x[0]===l))l='en';
  if(l!=='en'&&!I18N[l]){try{const r=await fetch('i18n/'+l+'.json');if(!r.ok)throw 0;I18N[l]=await r.json()}catch(e){l='en'}}
- LANG=l;
+ LANG=l;fillCur();planCurrencyNotes();
  try{dn=new Intl.DisplayNames([l],{type:'region'})}catch(e){dn=null}
  try{localStorage.setItem('gah-lang',l)}catch(e){}
  document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';

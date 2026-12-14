@@ -126,26 +126,32 @@ COUNTRY_FIX = {"Czech Republic": "Czechia", "The Netherlands": "Netherlands", "T
 def clean_location(job: dict) -> dict:
     """Tidy messy locations from careers pages, e.g. 'DC | New York, NY' or long multi-city lists."""
     city, country = (job.get("city") or "").strip(), (job.get("country") or "").strip()
-    first = lambda t: re.split(r"\s*\|\s*", t)[0].strip()
-    if "|" in country or "|" in city:
-        city, country = first(city), first(country)
-    if city.upper() in US_STATES and re.search(r",\s*(D\.?C\.?|[A-Z]{2})$", country):
-        city, country = country.split(",")[0].strip(), "United States"
-    if country.upper() in US_STATES:
-        city, country = (city or {"DC": "Washington DC"}.get(country.upper(), "")), "United States"
-    if country.count(",") >= 2 or "Toggle dropdown" in country:
-        country = country.split(",")[0].strip()
-    country = re.sub(r"\s+or Remote$|\s*\(.*?\)$|\.\s.*$", "", country).strip()
-    if re.match(r"^O/P\s", country):
-        country = country[4:].strip()
-    if country in CAPITALS:
-        city, country = city or country, CAPITALS[country]
-    country = COUNTRY_FIX.get(country, country)
-    if not country or country in ("Worldwide", "See notice"):
-        for name, ctry in CITY_COUNTRY.items():            # e.g. city "Panama City" or "UK Mission to the United Nations, Geneva"
-            if re.search(r"\b" + re.escape(name) + r"\b", city or "") or re.search(r"\b" + re.escape(name) + r"\b", job.get("title", "")):
-                city, country = (name if not city or len(city) > 30 or city in ("Worldwide", "See notice") else city), ctry
-                break
+    who = job.get("source") == "who"
+    if who:
+        if (job.get("extra") or {}).get("location_source") != "who_duty_station":
+            city, country = taleo.repair_who_location(city, country)
+            job.setdefault("extra", {})["location_source"] = "who_duty_station"
+    else:
+        first = lambda t: re.split(r"\s*\|\s*", t)[0].strip()
+        if "|" in country or "|" in city:
+            city, country = first(city), first(country)
+        if city.upper() in US_STATES and re.search(r",\s*(D\.?C\.?|[A-Z]{2})$", country):
+            city, country = country.split(",")[0].strip(), "United States"
+        if country.upper() in US_STATES:
+            city, country = (city or {"DC": "Washington DC"}.get(country.upper(), "")), "United States"
+        if country.count(",") >= 2 or "Toggle dropdown" in country:
+            country = country.split(",")[0].strip()
+        country = re.sub(r"\s+or Remote$|\s*\(.*?\)$|\.\s.*$", "", country).strip()
+        if re.match(r"^O/P\s", country):
+            country = country[4:].strip()
+        if country in CAPITALS:
+            city, country = city or country, CAPITALS[country]
+        country = COUNTRY_FIX.get(country, country)
+        if not country or country in ("Worldwide", "See notice"):
+            for name, ctry in CITY_COUNTRY.items():            # e.g. city "Panama City" or "UK Mission to the United Nations, Geneva"
+                if re.search(r"\b" + re.escape(name) + r"\b", city or "") or re.search(r"\b" + re.escape(name) + r"\b", job.get("title", "")):
+                    city, country = (name if not city or len(city) > 30 or city in ("Worldwide", "See notice") else city), ctry
+                    break
     for k in ("title", "org_name"):                        # repair text that was decoded with the wrong character set
         v = job.get(k) or ""
         if "Ã" in v or "â€" in v:
@@ -156,7 +162,7 @@ def clean_location(job: dict) -> dict:
                 pass
     if city in ("Washington, DC", "Washington D.C.", "Washington, D.C.") or (city == "Washington" and country == "United States"):
         city = "Washington DC"
-    if not country and job.get("org") in ORG_PLACE and city in ("", "See notice", "Worldwide"):
+    if not who and not country and job.get("org") in ORG_PLACE and city in ("", "See notice", "Worldwide"):
         city, country = ORG_PLACE[job["org"]]              # e.g. an EU agency's own seat
     if city == "Remote":
         city = "Remote"

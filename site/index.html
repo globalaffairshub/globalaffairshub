@@ -616,50 +616,52 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
  </div></section>
 </div>
 
+<style>
+#c-mentor,#c-circles,#c-join{scroll-margin-top:115px}
+#pCom .wait-card{min-width:0}
+#pCom .wait-card p{overflow-wrap:anywhere}
+#pCom .wait-note{font-size:14px;color:var(--mut)}
+#pCom .ph .btn{width:auto;text-align:center}
+</style>
 <div id="pCom" hidden>
- <section class="band ph"><div class="wrap"><span class="soon" style="background:rgba(255,255,255,.12);color:#ffb4a3">Opening soon</span><h1>The community for people in public affairs</h1><p>Meet people working in policy, diplomacy and advocacy in your city, get help with applications from someone who has been through them, and join events in every hub.</p>
- <div class="pillars"><a href="#c-circles">City circles</a><a href="#c-mentor">Mentoring</a><a href="#c-events">Events</a><a href="#c-pro">Pro membership</a></div></div></section>
+ <section class="band ph"><div class="wrap">
+  <span class="soon" style="background:rgba(255,255,255,.12);color:#ffb4a3">Waitlist open · no sessions to book yet</span>
+  <h1>Connect with people who know your field</h1>
+  <p>Interested in public affairs mentoring? Join the waitlist for feedback on a specific job application or advice on working in a particular city.</p>
+  <div class="pillars"><button class="btn" type="button" data-go="com" data-section="c-join">Join the mentoring waitlist</button><button class="btn o" style="color:#fff" type="button" data-go="com" data-section="c-pro">See planned Pro membership</button></div>
+ </div></section>
  <section class="band"><div class="wrap">
-  <div class="csec" id="c-circles" style="margin-top:0"><h2>City circles</h2><p>A private group for each hub: ask where to live, how interviews work at a given organisation, who is hiring, and meet people at local drinks. Join a circle now and you'll be invited when it opens.</p>
-   <div class="cgrid"><div class="circ"><h3>Brussels</h3><p>EU institutions, EU affairs, trade associations</p><button class="btn o" type="button" data-join="Brussels">Join the Brussels circle</button></div><div class="circ"><h3>Geneva</h3><p>UN, humanitarian and trade diplomacy</p><button class="btn o" type="button" data-join="Geneva">Join the Geneva circle</button></div><div class="circ"><h3>Washington DC</h3><p>Government relations, think tanks, development banks</p><button class="btn o" type="button" data-join="Washington DC">Join the Washington DC circle</button></div><div class="circ"><h3>New York</h3><p>UN headquarters, philanthropy, finance</p><button class="btn o" type="button" data-join="New York">Join the New York circle</button></div><div class="circ"><h3>London</h3><p>Policy consultancies, corporate affairs, think tanks</p><button class="btn o" type="button" data-join="London">Join the London circle</button></div><div class="circ"><h3>Paris</h3><p>OECD, UNESCO, French public affairs</p><button class="btn o" type="button" data-join="Paris">Join the Paris circle</button></div><div class="circ"><h3>Vienna</h3><p>OSCE, IAEA, UN Vienna</p><button class="btn o" type="button" data-join="Vienna">Join the Vienna circle</button></div><div class="circ"><h3>Nairobi</h3><p>UN Environment, UN-Habitat, development</p><button class="btn o" type="button" data-join="Nairobi">Join the Nairobi circle</button></div><div class="circ"><h3>Singapore</h3><p>Asia-Pacific corporate and government affairs</p><button class="btn o" type="button" data-join="Singapore">Join the Singapore circle</button></div><div class="circ"><h3>Dubai</h3><p>Gulf government affairs and diplomacy</p><button class="btn o" type="button" data-join="Dubai">Join the Dubai circle</button></div></div></div>
-  <div class="csec" id="c-mentor"><h2>Mentoring</h2><p>Experienced professionals help you in two ways: getting the application right, and settling in once you arrive.</p>
+  <div class="csec" id="c-mentor" style="margin-top:0" tabindex="-1">
+   <h2>What could a mentor help with?</h2>
    <div class="mgrid">
-    <div class="mcard"><h3>Apply the right way</h3><ul><li>CV and cover letter review in the style each employer expects: EU, UN, consultancy or corporate</li><li>Interview practice, including UN competency-based interviews</li><li>Preparing for EPSO tests and assessment centres</li><li>Which roles and grades fit your profile</li></ul><button class="btn" type="button" data-join="Mentoring: find a mentor">Find a mentor</button></div>
-    <div class="mcard"><h3>New in a hub</h3><ul><li>How the local scene works and which organisations to target</li><li>Networking: associations, events and people to meet</li><li>Practical help: neighbourhoods, permits, schools and tax</li><li>A contact in your new city from day one</li></ul><button class="btn" type="button" data-join="Mentoring: newcomer">Get newcomer help</button></div>
-    <div class="mcard"><h3>Become a mentor</h3><ul><li>Help newcomers and applicants in your field</li><li>Choose how much time you give</li><li>Raise your profile across the community</li><li>Free Pro membership for active mentors</li></ul><button class="btn o" type="button" data-join="Mentoring: become a mentor">Become a mentor</button></div>
+    <article class="mcard wait-card"><h3>Get feedback on a specific vacancy</h3><p>Share the public job link and a question. A mentor could help you separate must-haves from nice-to-haves, decide which experience to highlight, and find the language in the posting that fits your experience.</p><button class="btn o" type="button" data-join="vacancy">I want help with a vacancy</button></article>
+    <article class="mcard wait-card"><h3>Understand a city or job market</h3><p>Get a local perspective on who hires, how recruitment works, and what to check about languages or work eligibility before applying.</p><button class="btn o" type="button" data-join="city">I want advice about a city</button></article>
+    <article class="mcard wait-card"><h3>Volunteer to mentor</h3><p>Work in public affairs, policy, diplomacy or communications? Tell us which city, sector or application process you know well.</p><button class="btn o" type="button" data-join="mentor">I’m interested in mentoring</button></article>
    </div>
-   <p class="sample">Paid one-to-one sessions planned: CV and cover letter review from <span class="money" data-eur="49">€49</span>, mock interview from <span class="money" data-eur="69">€69</span>.</p></div>
-  <div class="csec" id="c-mentors"><h2>Meet the mentors</h2><p>Browse mentors, read their profiles and ask the one who fits you. Every mentor is an experienced member approved by the hub.</p>
-   <div class="nlf" style="margin-bottom:14px"><input id="mQ" type="search" placeholder="Search topic, city, language or name" aria-label="Search mentors" style="flex:1 1 260px;min-height:46px;border:1px solid var(--line);border-radius:999px;padding:0 18px;background:var(--card);color:var(--ink);font:inherit"></div>
-   <div class="cgrid" id="mList"></div>
-   <div id="mAsk" class="gsec" hidden style="margin-top:14px"><h3 id="mAskT" style="font-size:19px;margin-bottom:8px"></h3><form id="mAskF" class="form2"><label class="w">Your message<textarea name="message" maxlength="1000" required placeholder="Who you are, what you'd like help with, and when."></textarea></label><div class="w acts"><button class="btn" type="submit">Send request</button><button class="btn o" type="button" id="mAskX">Cancel</button></div></form><p id="mAskMsg" role="status"></p></div>
+   <p class="wait-note">Joining the waitlist doesn’t book a session or guarantee a match. Please don’t send a CV, private documents or someone else’s contact details.</p>
   </div>
-  <div class="csec" id="c-events"><h2>Events</h2><p>Events in every hub, both online and in person. The first dates go to people on the waitlist.</p>
-   <div class="cgrid">
-    <div class="evt"><h3>Hub drinks</h3><p>Informal monthly meetups in Brussels, Geneva, Washington DC and more.</p></div>
-    <div class="evt"><h3>Career clinics</h3><p>Online sessions on EU, UN and corporate affairs careers, with recruiters and insiders.</p></div>
-    <div class="evt"><h3>Policy briefings</h3><p>Short talks on the files that matter: AI, energy, trade, health and security.</p></div>
-    <div class="evt"><h3>Newcomer evenings</h3><p>Meet other people who have just moved to your hub.</p></div>
-   </div></div>
-  <div class="csec" id="c-pro" tabindex="-1"><h2>Pro membership</h2><p>Job search stays free for everyone. Pro is planned and is not available to buy yet.</p>
-   <div class="mgrid">
-    <div class="mcard"><h3>Free</h3><div class="pr"><span class="money" data-eur="0">€0</span></div><ul><li>All jobs and search filters</li><li>Cost of living and hub guides</li></ul></div>
-    <div class="mcard" style="border-color:var(--acc)"><span class="soon">Opening soon</span><h3>Pro</h3><div class="pr"><span class="money" data-eur="12">€12</span> <small>a month, or <span class="money" data-eur="99">€99</span> a year</small></div><ul><li>Salary ranges by organisation, grade and city</li><li>Early job alerts and saved searches</li><li>All city circles and the member directory</li><li>Mentor matching</li><li>Members' prices for events and courses</li></ul><button class="btn" type="button" data-join="Pro membership" id="proBtn">Join the Pro waitlist</button></div>
-   </div>
-   <p class="sample">Planned subscription rates. Nothing is charged now.</p></div>
-  <div class="two csec" id="c-join">
-   <div><h2>Join the waitlist</h2><p>Tell us what you're interested in and we'll invite you as soon as it opens. We'll only use your details to contact you about the community.</p></div>
+  <div class="two csec" id="c-join" tabindex="-1">
+   <div><h2>Join the community waitlist</h2><p>Tell us what you’re interested in, then send the draft from your email app. Preparing the email does not add you to the waitlist until you send it.</p><p class="wait-note"><a href="privacy.html">Privacy policy</a></p></div>
    <div>
     <form class="form2" id="joinForm">
-     <label>Full name<input name="name" required autocomplete="name"></label>
-     <label>Email<input name="email" type="email" required autocomplete="email"></label>
-     <label class="w">I'm interested in<input id="joinWhat" name="what" required placeholder="Brussels circle, mentoring, Pro"></label>
-     <label>Current city<input name="city" autocomplete="address-level2"></label>
-     <label>Field<input name="field" placeholder="EU affairs, communications"></label>
-     <div class="w acts"><button class="btn" type="submit">Join the waitlist</button></div>
+     <label class="w">I’m interested in<select id="joinWhat" name="what" required><option value="vacancy">Feedback on a particular vacancy</option><option value="city">Advice about a city</option><option value="mentor">Volunteering as a mentor</option><option value="events">City circles and events</option><option value="pro">Pro membership</option></select></label>
+     <label>Email<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+     <label>City (optional)<input name="city" maxlength="70" placeholder="e.g. Brussels"></label>
+     <label class="w">Public vacancy link (optional)<input id="joinVacancy" name="vacancy" type="url" pattern="https?://.+" maxlength="350" placeholder="https://employer.example/jobs/..."></label>
+     <label class="w">One question or topic (optional)<textarea name="question" maxlength="300" rows="3" placeholder="e.g. Which of my experiences should I highlight for this policy role?"></textarea></label>
+     <div class="w acts"><button class="btn" type="submit">Prepare waitlist email</button></div>
     </form>
-    <div id="joinOut" hidden><p>Almost done. Send your request to <b id="joinAddr"></b> to join the waitlist.</p><div class="acts"><a class="btn" id="joinMail" href="#">Open in email</a></div></div>
+    <div id="joinOut" hidden><p>To register your interest, send the draft to <b id="joinAddr"></b>.</p><div class="acts"><a class="btn" id="joinMail" href="#">Open in email</a></div></div>
    </div>
+  </div>
+  <div class="csec" id="c-circles">
+   <h2>City circles and events</h2><p>We’re exploring local meetups, career clinics and policy discussions. No events are scheduled here yet.</p><button class="btn o" type="button" data-join="events">Tell us which city interests you</button>
+  </div>
+  <div class="csec" id="c-pro" tabindex="-1"><h2>Pro membership</h2><p>Job search stays free for everyone. Pro is planned and is not available to buy yet. You don’t need Pro to join the community waitlist.</p>
+   <div class="mgrid">
+    <div class="mcard"><h3>Free</h3><div class="pr"><span class="money" data-eur="0">€0</span></div><ul><li>All jobs and search filters</li><li>Cost of living and hub guides</li></ul></div>
+    <div class="mcard" style="border-color:var(--acc)"><span class="soon">Planned</span><h3>Pro</h3><div class="pr"><span class="money" data-eur="12">€12</span> <small>a month, or <span class="money" data-eur="99">€99</span> a year</small></div><ul><li>Personalised job alerts and saved searches</li><li>More detailed salary research</li></ul><button class="btn" type="button" data-join="pro" id="proBtn">Join the Pro waitlist</button></div>
+   </div><p class="sample">Planned subscription rates. Nothing is charged now.</p>
   </div>
  </div></section>
 </div>
@@ -1386,9 +1388,8 @@ $('meForm').addEventListener('submit',async e=>{
   }
   else if(mode==='db'){await dbRef.doc('profiles/'+myId).set(p)}
   else{localStorage.setItem('gah-profile',JSON.stringify(p));mine={...p,id:'local'};profiles=[mine]}
-  msg.textContent='Saved. Recruiters can now find you.';
+  msg.textContent=mode==='local'?'Saved in this browser only. Recruiters can’t see this preview.':'Profile saved.';
   if(mode!=='db'){fillMe();renderCv()}
-  loadMentors();
  }catch(err){msg.className='msg err';msg.textContent=err&&err.message==='cv'?'Please choose a PDF file under 5 MB.':err&&err.code==='invalid_argument'?'Your access to this page does not allow saving a profile. Ask the owner for Contributor access.':'Could not save right now. Please try again.'}
  $('meSave').disabled=false;
 });
@@ -1416,7 +1417,7 @@ async function sbLoad(){
  if(sbUser){try{const sv=await sb.from('saved_jobs').select('url');if(sv.data){const local=[...SAVED];sv.data.forEach(r=>SAVED.add(r.url));const up=local.filter(u=>!sv.data.some(r=>r.url===u));if(up.length)await sb.from('saved_jobs').upsert(up.map(url=>({url})));localStorage.setItem('gah-saved',JSON.stringify([...SAVED]));if(typeof savedLbl==='function')savedLbl()}}catch(e){}
   const m=await sb.from('profiles').select('*').eq('id',sbUser.id).maybeSingle();mine=m.data||null;if(mine&&!profiles.some(x=>x.id===mine.id))profiles.unshift(mine)}
  $('cvFileRow').hidden=false;$('meForm').elements.cvfile.disabled=false;$('cvFileNow').textContent=mine&&mine.cv_file?'A CV file is on your profile. Choose a new file to replace it.':'';
- setMode(sbRecruiter?'Live candidate database · Recruiter access':'Live candidate database');fillMe();renderCv();if(typeof loadMentors==='function')loadMentors();
+ setMode(sbRecruiter?'Live candidate database · Recruiter access':'Live candidate database');fillMe();renderCv();
 }
 async function initSb(){
  if(!CONFIG.SUPABASE_URL||!CONFIG.SUPABASE_ANON_KEY)return false;
@@ -1500,12 +1501,18 @@ $('postForm').addEventListener('submit',async e=>{
  $('postMail').href='mailto:'+EDITOR_EMAIL+'?subject='+encodeURIComponent((v('plan')==='Recruiter'?'Recruiter access: ':'Job listing: ')+v('title'))+'&body='+encodeURIComponent(body);
  $('postOut').scrollIntoView({block:'nearest'});
 });
-document.addEventListener('click',e=>{const b=e.target.closest('[data-join]');if(!b)return;const w=$('joinWhat');const k=b.dataset.join.replace(/^Join the | circle$/g,'');w.value=w.value&&!w.value.includes(k)?w.value+', '+k:k;$('c-join').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>$('joinForm').querySelector('input').focus({preventScroll:true}),400)});
-document.querySelectorAll('.pillars a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'})}));
-$('joinForm').addEventListener('submit',async e=>{e.preventDefault();const f=new FormData(e.target),v=k=>String(f.get(k)||'').trim();
- if(await storeRow('waitlist',{name:v('name').slice(0,80),email:v('email').slice(0,120),interest:v('what').slice(0,200),city:v('city').slice(0,60),field:v('field').slice(0,80)})){$('joinOut').hidden=false;$('joinOut').innerHTML='<p><b>You\'re on the waitlist.</b> We\'ll email you as soon as it opens.</p>';e.target.reset();return}
- const body=['Name: '+v('name'),'Email: '+v('email'),'Interested in: '+v('what'),'City: '+v('city'),'Field: '+v('field')].join('\n');
- $('joinAddr').textContent=EDITOR_EMAIL;$('joinMail').href='mailto:'+EDITOR_EMAIL+'?subject='+encodeURIComponent('Community waitlist: '+v('what'))+'&body='+encodeURIComponent(body);$('joinOut').hidden=false;$('joinOut').scrollIntoView({block:'nearest'})});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-join]');if(!b)return;const w=$('joinWhat');if(![...w.options].some(o=>o.value===b.dataset.join))return;w.value=b.dataset.join;$('joinOut').hidden=true;jumpToSection('c-join');w.focus({preventScroll:true});});
+document.querySelectorAll('.pillars a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.getAttribute('href'))?.scrollIntoView({behavior:'smooth'})}));
+$('joinForm').addEventListener('input',()=>{$('joinOut').hidden=true;});
+$('joinForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const f=new FormData(e.target),v=k=>String(f.get(k)||'').trim();
+ const topic=$('joinWhat').selectedOptions[0].textContent.trim();
+ const body=['Email: '+v('email'),'Interested in: '+topic,v('city')?'City: '+v('city'):'',v('vacancy')?'Public vacancy: '+v('vacancy'):'',v('question')?'Question or topic: '+v('question'):''].filter(Boolean).join('\n');
+ $('joinAddr').textContent=EDITOR_EMAIL;
+ $('joinMail').href='mailto:'+EDITOR_EMAIL+'?subject='+encodeURIComponent('Community waitlist: '+topic)+'&body='+encodeURIComponent(body);
+ $('joinOut').hidden=false;$('joinMail').focus({preventScroll:true});$('joinOut').scrollIntoView({block:'nearest'});
+});
 document.querySelectorAll('[data-plan]').forEach(b=>b.addEventListener('click',()=>{$('plan').value=b.dataset.plan;jumpToSection('post-job');$('pOrg').focus({preventScroll:true})}));
 $('postCopy').addEventListener('click',()=>{try{navigator.clipboard.writeText($('postText').value).then(()=>{$('postCopy').textContent='Copied'},()=>$('postText').select())}catch(err){$('postText').select()}});
 
@@ -1538,30 +1545,6 @@ $('cvList').addEventListener('click',async e=>{const b=e.target.closest('[data-c
  if(error||!data){if(w)w.close();alertBox('This CV could not be opened. Recruiter access is needed.');return}
  if(w)w.location=data.signedUrl;else location.href=data.signedUrl});
 function alertBox(t){const m=$('cvMode');m.textContent=t}
-
-/* ---------- mentors ---------- */
-let mentors=[],mSel=null;
-async function loadMentors(){
- if(sb){const {data}=await sb.from('mentors').select('*').limit(300);mentors=data||[]}
- else mentors=(mine&&mine.mentor&&mine.name)?[{...mine,id:'local',preview:true}]:[];
- renderMentors();
-}
-function renderMentors(){
- const q=$('mQ').value.trim().toLowerCase();
- const L=mentors.filter(m=>!q||[m.name,m.headline,m.city,m.country,(m.languages||[]).join(' '),(m.mentor_topics||[]).join(' ')].join(' ').toLowerCase().includes(q));
- $('mList').innerHTML=L.length?L.map(m=>`<div class="circ"><h3>${esc(m.name)}</h3><p>${esc(m.headline||'')}</p><p>${esc(+m.years||0)} years · ${esc([m.city,m.country].filter(Boolean).join(', '))}${(m.languages||[]).length?' · '+esc(m.languages.join(', ')):''}</p><div class="tags" style="display:flex;flex-wrap:wrap;gap:6px">${(m.mentor_topics||[]).map(t=>`<span class="chip">${esc(t)}</span>`).join('')}</div>${m.preview?'<p><i>Preview: your mentor profile appears here once approved.</i></p>':`<button class="btn o" type="button" data-mentor="${esc(m.id)}">Ask for mentoring</button>`}</div>`).join('')
-  :`<div class="circ" style="grid-column:1/-1"><h3>Mentor profiles open soon</h3><p>Experienced members can tick "I'd like to mentor" on their profile; approved mentors appear here. Want a mentor now? Join the waitlist and we'll match you.</p><button class="btn o" type="button" data-join="Mentoring: find a mentor">Find a mentor</button></div>`;
-}
-$('mQ').addEventListener('input',renderMentors);
-loadMentors();
-$('mList').addEventListener('click',e=>{const b=e.target.closest('[data-mentor]');if(!b)return;mSel=mentors.find(m=>String(m.id)===b.dataset.mentor);if(!mSel)return;
- $('mAsk').hidden=false;$('mAskT').textContent='Ask '+mSel.name+' for mentoring';$('mAskMsg').textContent=sbUser?'':'You need a profile to ask a mentor: create one, open the sign-in link we email you, then come back here.';$('mAsk').scrollIntoView({block:'nearest',behavior:'smooth'})});
-$('mAskX').addEventListener('click',()=>{$('mAsk').hidden=true});
-$('mAskF').addEventListener('submit',async e=>{e.preventDefault();const msg=$('mAskMsg');
- if(!sb||!sbUser){show('me');return}
- const {error}=await sb.from('mentor_requests').insert({mentor_id:mSel.id,requester_name:mine?mine.name:'',requester_email:sbUser.email||'',message:String(new FormData(e.target).get('message')||'').slice(0,1000)});
- msg.textContent=error?'Could not send right now. Please try again.':'Sent. '+mSel.name+' will reply by email.';if(!error)e.target.reset();
-});
 
 /* ---------- country news ---------- */
 var NEWS_COUNTRIES={"AF": "Afghanistan", "AL": "Albania", "DZ": "Algeria", "AR": "Argentina", "AM": "Armenia", "AU": "Australia", "AT": "Austria", "AZ": "Azerbaijan", "BD": "Bangladesh", "BE": "Belgium", "BO": "Bolivia", "BA": "Bosnia and Herzegovina", "BR": "Brazil", "BG": "Bulgaria", "CV": "Cabo Verde", "KH": "Cambodia", "CM": "Cameroon", "CA": "Canada", "CL": "Chile", "CN": "China", "CO": "Colombia", "CR": "Costa Rica", "CI": "Côte d'Ivoire", "HR": "Croatia", "CY": "Cyprus", "CZ": "Czechia", "DK": "Denmark", "DO": "Dominican Republic", "EC": "Ecuador", "EG": "Egypt", "EE": "Estonia", "ET": "Ethiopia", "FJ": "Fiji", "FI": "Finland", "FR": "France", "GE": "Georgia", "DE": "Germany", "GH": "Ghana", "GR": "Greece", "GT": "Guatemala", "GY": "Guyana", "HT": "Haiti", "HU": "Hungary", "IS": "Iceland", "IN": "India", "ID": "Indonesia", "IQ": "Iraq", "IE": "Ireland", "IL": "Israel", "IT": "Italy", "JP": "Japan", "JO": "Jordan", "KZ": "Kazakhstan", "KE": "Kenya", "XK": "Kosovo", "KG": "Kyrgyzstan", "LV": "Latvia", "LB": "Lebanon", "LY": "Libya", "LT": "Lithuania", "LU": "Luxembourg", "MY": "Malaysia", "ML": "Mali", "MT": "Malta", "MX": "Mexico", "MD": "Moldova", "ME": "Montenegro", "MA": "Morocco", "MZ": "Mozambique", "MM": "Myanmar", "NP": "Nepal", "NL": "Netherlands", "NZ": "New Zealand", "NE": "Niger", "NG": "Nigeria", "MK": "North Macedonia", "NO": "Norway", "PK": "Pakistan", "PA": "Panama", "PE": "Peru", "PH": "Philippines", "PL": "Poland", "PT": "Portugal", "QA": "Qatar", "RO": "Romania", "RW": "Rwanda", "SA": "Saudi Arabia", "SN": "Senegal", "RS": "Serbia", "SG": "Singapore", "SK": "Slovakia", "SI": "Slovenia", "SO": "Somalia", "ZA": "South Africa", "KR": "South Korea", "SS": "South Sudan", "ES": "Spain", "LK": "Sri Lanka", "SD": "Sudan", "SE": "Sweden", "CH": "Switzerland", "SY": "Syria", "TJ": "Tajikistan", "TZ": "Tanzania", "TH": "Thailand", "TN": "Tunisia", "TR": "Türkiye", "UG": "Uganda", "UA": "Ukraine", "AE": "United Arab Emirates", "GB": "United Kingdom", "US": "United States", "UY": "Uruguay", "UZ": "Uzbekistan", "VE": "Venezuela", "VN": "Vietnam", "YE": "Yemen", "ZM": "Zambia", "ZW": "Zimbabwe", "EU": "European Union"};

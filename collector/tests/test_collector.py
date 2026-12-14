@@ -431,3 +431,42 @@ def test_cached_who_rows_not_mislabeled_if_source_unavailable(city, country, exp
     row = C.clean_location({"source": "who", "org": "WHO", "title": "Consultant",
                             "city": city, "country": country})
     assert (row["city"], row["country"]) == expected
+
+
+def test_publication_gate_preserves_specific_links_and_holds_generic_or_closed():
+    from collector.listings import publication_rows
+    now = datetime.fromisoformat("2026-12-14T15:15:00+00:00")
+    feed = [
+        {"title": "Cairo position", "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605234"},
+        {"title": "Council vacancy", "url": "https://pac.org/job/government-affairs-director-21"},
+        {"title": "Search not a vacancy", "url": "https://www.google.com/about/careers/applications/jobs/results/?q=test"},
+        {"title": "No vacancy supplied", "url": "https://jobs.justice.gov.uk/careers/SearchJobs"},
+        {"title": "Direct APS posting", "url": "https://www.apsjobs.gov.au/s/job-details?Id=a05OY00000SHD8oYAH"},
+        {"title": "Not on publisher anymore", "url": "https://www.usajobs.gov/job/883287100"},
+        {"title": "Explicitly spent", "url": "https://euan.example/job", "deadline": "2026-12-14T12:00+01:00"},
+    ]
+    listed, review = publication_rows(feed, now)
+    assert [r["title"] for r in listed] == ["Cairo position", "Council vacancy", "Direct APS posting"]
+    assert [r["review_reason"] for r in review] == [
+        "specific_notice_needed", "specific_notice_needed", "closed_by_publisher", "past_deadline",
+    ]
+
+
+def test_verified_notice_override_keeps_official_date_only():
+    from collector.listings import prepare_job
+    j, reason = prepare_job({
+        "title": "Senior Policy Advisor: Economy (25141) – Ministry of Justice",
+        "url": "https://jobs.justice.gov.uk/careers/SearchJobs",
+        "deadline": "2027-01-04T23:59+00:00",
+    }, datetime.fromisoformat("2026-12-14T15:15:00+00:00"))
+    assert not reason
+    assert j["url"] == "https://www.jobs.service.gov.uk/jobs/6b1c0ba9bd563bc11675af26"
+    assert j["deadline"] == "2027-01-04"
+
+
+def test_date_only_closes_in_source_calendar_without_invented_clock_time():
+    from collector.listings import is_expired
+    j = {"deadline": "2026-12-16", "extra": {"deadline_zone": "Australia/Canberra"}}
+    assert not is_expired(j, datetime.fromisoformat("2026-12-16T12:59:00+00:00"))
+    assert is_expired(j, datetime.fromisoformat("2026-12-16T13:00:00+00:00"))
+    assert not is_expired({}, datetime.fromisoformat("2030-01-01T10:00:00+00:00"))

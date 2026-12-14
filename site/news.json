@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T14:35+00:00",
+"updated": "2026-12-14T14:53+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -71,6 +71,16 @@
 "date": "2026-12-14T08:27+00:00",
 "topics": [
 "Foreign affairs & security"
+]
+},
+{
+"title": "Evaluation of WHO contribution in Oman 2021–2025: Executive summary",
+"url": "https://www.who.int/publications/i/item/WHO-GPA-IOS-EVL-2026.04",
+"source": "World Health Organization",
+"region": "Global",
+"date": "2026-12-14T00:00+00:00",
+"topics": [
+"Institutions & policy"
 ]
 },
 {
@@ -202,16 +212,6 @@
 "date": "2026-12-08T16:33+00:00",
 "topics": [
 "Human rights & development"
-]
-},
-{
-"title": "Formative evaluation of the Global Health Cluster: Executive summary",
-"url": "https://www.who.int/publications/i/item/WHO-DGO-EVL-2025.87",
-"source": "World Health Organization",
-"region": "Global",
-"date": "2026-12-08T00:00+00:00",
-"topics": [
-"Health"
 ]
 },
 {

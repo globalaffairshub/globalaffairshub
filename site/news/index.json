@@ -1,17 +1,17 @@
 {
-"updated": "2026-12-14T10:41+00:00",
+"updated": "2026-12-14T12:22+00:00",
 "countries": {
-"UZ": {
-"name": "Uzbekistan",
-"count": 3
+"EU": {
+"name": "European Union",
+"count": 12
 },
-"VE": {
-"name": "Venezuela",
-"count": 9
+"YE": {
+"name": "Yemen",
+"count": 0
 },
-"VN": {
-"name": "Vietnam",
-"count": 18
+"ZM": {
+"name": "Zambia",
+"count": 0
 },
 "FJ": {
 "name": "Fiji",
@@ -149,6 +149,10 @@
 "name": "Ukraine",
 "count": 24
 },
+"UZ": {
+"name": "Uzbekistan",
+"count": 3
+},
 "EC": {
 "name": "Ecuador",
 "count": 0
@@ -273,6 +277,10 @@
 "name": "Dominican Republic",
 "count": 1
 },
+"VN": {
+"name": "Vietnam",
+"count": 18
+},
 "IS": {
 "name": "Iceland",
 "count": 1
@@ -332,6 +340,10 @@
 "ML": {
 "name": "Mali",
 "count": 1
+},
+"VE": {
+"name": "Venezuela",
+"count": 9
 },
 "MK": {
 "name": "North Macedonia",

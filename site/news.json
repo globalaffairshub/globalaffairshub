@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-14T10:41+00:00",
+"updated": "2026-12-14T12:22+00:00",
 "sources": [
 {
 "name": "ec_press",
 "ok": true,
-"count": 9
+"count": 8
 },
 {
 "name": "ep_press",
@@ -24,6 +24,16 @@
 ],
 "items": [
 {
+"title": "Commission and High Representative present Blueprint to counter foreign information manipulation and interference",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2822",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-14T10:48+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
 "title": "Press release - Press briefing on this week’s plenary session",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49320/",
 "source": "European Parliament",
@@ -34,6 +44,26 @@
 ]
 },
 {
+"title": "Questions and answers on the new EU sanctions framework countering threats posed by organised crime",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2821",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-14T08:58+00:00",
+"topics": [
+"Foreign affairs & security"
+]
+},
+{
+"title": "Commission welcomes new sanctions regime to fight migrant smuggling, human trafficking, and organised crime",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-14T08:27+00:00",
+"topics": [
+"Foreign affairs & security"
+]
+},
+{
 "title": "Joint read-out from President Ursula von der Leyen and President António Costa following their meeting with President Xi Jinping, Miami, 13 December 2026",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818",
 "source": "European Commission",
@@ -41,6 +71,17 @@
 "date": "2026-12-13T23:09+00:00",
 "topics": [
 "Institutions & policy"
+]
+},
+{
+"title": "2026 EU Industrial Research & Development Investment Scoreboard shows EU companies are stepping up investment in sectors driving competitiveness",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2816",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-13T23:00+00:00",
+"topics": [
+"Trade & economy",
+"Human rights & development"
 ]
 },
 {
@@ -74,49 +115,6 @@
 ]
 },
 {
-"title": "Questions and answers on the NGEU Green Bond Allocation and Impact Report",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2811",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-11T09:55+00:00",
-"topics": [
-"Trade & economy",
-"Energy & climate"
-]
-},
-{
-"title": "NextGenerationEU Green Bonds continue to support sustainable investments across Europe",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-11T09:52+00:00",
-"topics": [
-"Trade & economy",
-"Energy & climate"
-]
-},
-{
-"title": "Commission welcomes Member States' agreement on the recast of the Directive on Administrative Cooperation in taxation",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2806",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-11T09:21+00:00",
-"topics": [
-"Trade & economy"
-]
-},
-{
-"title": "Commission welcomes Member States' agreement to protect public health with a modernised tobacco taxation framework",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-11T09:20+00:00",
-"topics": [
-"Trade & economy",
-"Health"
-]
-},
-{
 "title": "WHO Expert Committee on Biological Standardization: eighty-second report",
 "url": "https://www.who.int/publications/i/item/9789240127371",
 "source": "World Health Organization",
@@ -134,16 +132,6 @@
 "date": "2026-12-11T00:00+00:00",
 "topics": [
 "Health"
-]
-},
-{
-"title": "Remarks by Commissioner Dombrovskis at the ECOFIN press conference",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2799",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-10T23:00+00:00",
-"topics": [
-"Institutions & policy"
 ]
 },
 {

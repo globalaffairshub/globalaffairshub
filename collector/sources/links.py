@@ -19,6 +19,46 @@ DATE = re.compile(
     r"|[A-Z][a-z]{2,8}\.?\s+\d{1,2},?\s+\d{4}|\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2}/\d{4}|\d{2}\.\d{2}\.\d{4})")
 
 
+CLOSING_LABEL = re.compile(
+    r"\b(?:closing date|application deadline|deadline for applications?|"
+    r"applications? clos(?:es?|ing)|apply by|closing at|deadline)\s*[:|–-]?\s*",
+    re.I,
+)
+
+
+def vacancy_deadline(block, title: str, rest: str, site: dict) -> str | None:
+    """Use a closing label/field, not a date merely appearing in the card."""
+    structured = block.select_one('[itemprop="validThrough"], [data-field="closing-date"], .closing')
+    candidates = []
+    if structured:
+        candidates.append(structured.get("datetime") or structured.get("content") or structured.get_text(" ", strip=True))
+    for label in CLOSING_LABEL.finditer(rest):
+        following = rest[label.end():].lstrip(" |")
+        if m := DATE.match(following):
+            candidates.append(m.group(0))
+    if not candidates and site.get("location_next_cell"):
+        # FCDO job tables are title | location | closing date.
+        parts = [part.strip() for part in block.get_text("|", strip=True).split("|")]
+        if title in parts and parts.index(title) + 2 < len(parts):
+            field = parts[parts.index(title) + 2]
+            if DATE.match(field):
+                candidates.append(field)
+    if not candidates and site.get("name") == "unicef":
+        # UNICEF renders its date without a label in some versions of the listing.
+        # Treat it as a closing date only if there is exactly one standalone date
+        # and the card does not also identify a posting/publication date.
+        if not re.search(r"\b(?:date posted|posted on|publication date|published on)\b", rest, re.I):
+            fields = [part.strip() for part in rest.split("|")]
+            dates = [part for part in fields if DATE.fullmatch(part)]
+            if len(dates) == 1:
+                candidates.extend(dates)
+    for candidate in candidates:
+        if result := parse_deadline(candidate, site.get("tz", 1)):
+            # Use a calendar date if the notice gives no clock time.
+            return result if re.search(r"\b\d{1,2}:\d{2}\b", candidate) else result[:10]
+    return None
+
+
 def title_tail_location(title: str) -> tuple[str, str]:
     """'..., Outposted to Nairobi, Kenya' -> ('Nairobi', 'Kenya'); '..., Accra, Ghana-WCAR' -> ('Accra', 'Ghana')."""
     seg = [x for x in re.split(r"\s*[,\u2013]\s*", title) if x]
@@ -52,8 +92,7 @@ def parse(html: str, orgs: Orgs, site: dict) -> list:
             block = parent
         text = block.get_text(" | ", strip=True)
         rest = text.replace(title, " ")
-        m = DATE.search(rest)
-        deadline = parse_deadline(m.group(0), site.get("tz", 1)) if m else None
+        deadline = vacancy_deadline(block, title, rest, site)
         city = country = ""
         if site.get("location_from_title_tail"):
             city, country = title_tail_location(title)

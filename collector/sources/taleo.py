@@ -9,6 +9,8 @@ from __future__ import annotations
 import json
 import re
 
+import pycountry
+
 from ..common import Http, Orgs, make_job, parse_deadline
 
 PAYLOAD = {
@@ -38,6 +40,76 @@ def _loc(v: str) -> str:
     return str(v or "")
 
 
+# WHO’s job board uses Country-City and official country names with commas.
+# Handle these before the general comma-separated City, Country convention.
+_WHO_COUNTRY_ALIASES = {
+    "Korea, Republic of": "South Korea",
+    "Korea, Democratic People's Republic of": "North Korea",
+    "Moldova, Republic of": "Moldova",
+    "Iran, Islamic Republic of": "Iran",
+    "Tanzania, United Republic of": "Tanzania",
+    "Venezuela, Bolivarian Republic of": "Venezuela",
+    "Turkey": "Türkiye",
+    "Viet Nam": "Vietnam",
+}
+
+
+def _who_country(label: str) -> str:
+    if label in _WHO_COUNTRY_ALIASES:
+        return _WHO_COUNTRY_ALIASES[label]
+    try:
+        country = pycountry.countries.lookup(label)
+    except LookupError:
+        return ""
+    # No guessing from abbreviations or numeric codes in a location string.
+    if label.casefold() in {getattr(country, k, "").casefold()
+                           for k in ("name", "official_name", "common_name")}:
+        return label
+    return ""
+
+
+def who_duty_station(location: str) -> tuple[str, str]:
+    location = location.strip()
+    if country := _who_country(location):
+        return "", country
+    # Prefer the longest recognised prefix: Timor-Leste is a country name.
+    for sep in reversed(list(re.finditer("-", location))):
+        candidate = location[:sep.start()].strip()
+        city = location[sep.end():].strip()
+        if city and (country := _who_country(candidate)):
+            return city, country
+    if "," in location:
+        city, country_label = (part.strip() for part in location.split(",", 1))
+        if city and (country := _who_country(country_label)):
+            return city, country
+    return location, ""
+
+
+def repair_who_location(city: str, country: str) -> tuple[str, str]:
+    """Recover WHO source locations from cached rows parsed by the previous code."""
+    # The old comma split broke names such as Moldova, Republic of-Chisinau.
+    if country.startswith("Republic of-") and city in {"Korea", "Moldova"}:
+        return who_duty_station(f"{city}, {country}")
+    # Previously make_job filled missing country with the employer's headquarters.
+    if country == "Switzerland" and city != "Geneva":
+        return who_duty_station(city)
+    return city, country
+
+
+def _who_location(cols: list[str]) -> str:
+    fields = cols[1:]
+    for col in fields:
+        try:
+            values = json.loads(col)
+        except (TypeError, ValueError):
+            continue
+        if isinstance(values, list):
+            return str(values[0]).strip() if values and values[0] else ""
+    if not fields or re.search(r"\b\d{4}\b", fields[0]):
+        return ""
+    return fields[0].strip()
+
+
 def parse(data: dict, orgs: Orgs, site: dict) -> list:
     out = []
     for r in data.get("requisitionList") or []:
@@ -46,16 +118,25 @@ def parse(data: dict, orgs: Orgs, site: dict) -> list:
             continue
         contest = r.get("contestNo") or r.get("jobId")
         url = f"https://{site['host']}/careersection/{site.get('section', 'ex')}/jobdetail.ftl?job={contest}&lang=en"
-        loc = next((_loc(c) for c in cols[1:] if "[" in c or "," in c), "")
-        city, country = (loc.split(",")[-2].strip() if loc.count(",") >= 1 else loc), (loc.split(",")[-1].strip() if "," in loc else "")
+        who = site["host"].lower() == "careers.who.int"
+        if who:
+            city, country = who_duty_station(_who_location(cols))
+        else:
+            loc = next((_loc(c) for c in cols[1:] if "[" in c or "," in c), "")
+            city, country = ([part.strip() for part in loc.rsplit(",", 1)]
+                             if "," in loc else (loc, ""))
         deadline = None
         for c in reversed(cols):
             if re.search(r"\d{4}|\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b", c):
                 deadline = parse_deadline(c, site.get("tz", 1))
                 if deadline:
                     break
-        out.append(make_job(orgs, title=cols[0].strip(), org_text=site["org"], url=url, source=site["name"],
-                            city=city, country=country, deadline=deadline))
+        job = make_job(orgs, title=cols[0].strip(), org_text=site["org"], url=url, source=site["name"],
+                       city=city, country=country, deadline=deadline)
+        if who:  # an unspecified duty station is not the organisation headquarters
+            job.city, job.country = city, country
+            job.extra["location_source"] = "who_duty_station"
+        out.append(job)
     return out
 
 

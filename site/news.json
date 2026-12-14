@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-13T23:37+00:00",
+"updated": "2026-12-14T02:38+00:00",
 "sources": [
 {
 "name": "ec_press",
 "ok": true,
-"count": 8
+"count": 9
 },
 {
 "name": "ep_press",
@@ -23,6 +23,16 @@
 }
 ],
 "items": [
+{
+"title": "Joint read-out from President Ursula von der Leyen and President António Costa following their meeting with President Xi Jinping, Miami, 13 December 2026",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-13T23:09+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Commission will add two ship recycling facilities in India to the European List",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",

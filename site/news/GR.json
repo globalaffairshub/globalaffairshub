@@ -1,7 +1,7 @@
 {
 "country": "Greece",
 "code": "GR",
-"updated": "2026-12-12T08:30+00:00",
+"updated": "2026-12-14T14:35+00:00",
 "local": [
 {
 "title": "ΤτΕ : Ανάπτυξη έως 2 % το 2027 - Το στοίχημα των επενδύσεων μετά το Ταμείο Ανάκαμψης",
@@ -32,5 +32,13 @@
 "lang": "Greek"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "Cyprus Police Chief on Financial and Organised Crime",
+"url": "https://cyprus-mail.com/2026/12/13/police-chief-we-must-get-ahead-of-crime",
+"source": "cyprus-mail.com",
+"date": "2026-12-13T03:00+00:00",
+"lang": "English"
+}
+]
 }

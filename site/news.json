@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T12:22+00:00",
+"updated": "2026-12-14T14:35+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,16 @@
 }
 ],
 "items": [
+{
+"title": "Press release - EP TODAY",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49321/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-14T14:03+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Commission and High Representative present Blueprint to counter foreign information manipulation and interference",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2822",
@@ -282,16 +292,6 @@
 "date": "2026-12-02T01:03+00:00",
 "topics": [
 "Energy & climate"
-]
-},
-{
-"title": "Press release - EP President and group leaders in Vilnius ahead of Lithuania’s presidency",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49182/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-01T14:31+00:00",
-"topics": [
-"Institutions & policy"
 ]
 },
 {

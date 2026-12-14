@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T06:47+00:00",
+"updated": "2026-12-14T10:41+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -24,11 +24,31 @@
 ],
 "items": [
 {
+"title": "Press release - Press briefing on this week’s plenary session",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49320/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-14T10:03+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
 "title": "Joint read-out from President Ursula von der Leyen and President António Costa following their meeting with President Xi Jinping, Miami, 13 December 2026",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818",
 "source": "European Commission",
 "region": "Europe",
 "date": "2026-12-13T23:09+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Remarks by Commissioner Hoekstra at the ENVI Council press conference",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2819",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-11T23:00+00:00",
 "topics": [
 "Institutions & policy"
 ]
@@ -124,16 +144,6 @@
 "date": "2026-12-10T23:00+00:00",
 "topics": [
 "Institutions & policy"
-]
-},
-{
-"title": "Speech by Commissioner Lahbib at the Baltic Individual Crisis Preparedness Barometer",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2804",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-10T16:49+00:00",
-"topics": [
-"Foreign affairs & security"
 ]
 },
 {
@@ -294,16 +304,6 @@
 "date": "2026-12-01T14:31+00:00",
 "topics": [
 "Institutions & policy"
-]
-},
-{
-"title": "Press release - Digital deal with South Korea: MEPs back easier online shopping, cloud services",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49180/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-01T09:18+00:00",
-"topics": [
-"Digital & tech"
 ]
 },
 {

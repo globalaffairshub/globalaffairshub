@@ -1,7 +1,22 @@
 {
 "country": "Guatemala",
 "code": "GT",
-"updated": "2026-12-13T06:35+00:00",
-"local": [],
+"updated": "2026-12-15T04:15+00:00",
+"local": [
+{
+"title": "Patricia Gámez anuncia su renuncia al CANG luego de ser proclamada candidata vicepresidencial por Firmes",
+"url": "https://www.prensalibre.com/guatemala/politica/patricia-gamez-anuncia-su-renuncia-al-cang-luego-de-ser-proclamada-candidata-vicepresidencial-por-firmes-breaking/",
+"source": "prensalibre.com",
+"date": "2026-12-15T03:30+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Migrantes detenidos en centro de ICE en Miami forman un SOS y denuncian que están secuestrados",
+"url": "https://lahora.gt/internacionales/dguzman/2026/12/13/migrantes-detenidos-en-centro-de-ice-en-miami-forman-un-sos-y-denuncian-que-estan-secuestrados/",
+"source": "lahora.gt",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Spanish"
+}
+],
 "intl": []
 }

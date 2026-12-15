@@ -1,25 +1,29 @@
 {
-"updated": "2026-12-14T23:53+00:00",
+"updated": "2026-12-15T04:15+00:00",
 "countries": {
-"DK": {
-"name": "Denmark",
+"FR": {
+"name": "France",
+"count": 13
+},
+"GE": {
+"name": "Georgia",
 "count": 6
 },
-"DO": {
-"name": "Dominican Republic",
-"count": 8
+"DE": {
+"name": "Germany",
+"count": 16
 },
-"EC": {
-"name": "Ecuador",
-"count": 1
+"GH": {
+"name": "Ghana",
+"count": 0
 },
-"EG": {
-"name": "Egypt",
-"count": 17
-},
-"EE": {
-"name": "Estonia",
+"GT": {
+"name": "Guatemala",
 "count": 2
+},
+"GY": {
+"name": "Guyana",
+"count": 3
 },
 "ZM": {
 "name": "Zambia",
@@ -113,13 +117,9 @@
 "name": "Libya",
 "count": 0
 },
-"DE": {
-"name": "Germany",
-"count": 19
-},
 "FI": {
 "name": "Finland",
-"count": 4
+"count": 8
 },
 "CZ": {
 "name": "Czechia",
@@ -153,6 +153,10 @@
 "name": "Nigeria",
 "count": 9
 },
+"EE": {
+"name": "Estonia",
+"count": 2
+},
 "UA": {
 "name": "Ukraine",
 "count": 24
@@ -160,6 +164,10 @@
 "UZ": {
 "name": "Uzbekistan",
 "count": 3
+},
+"EC": {
+"name": "Ecuador",
+"count": 1
 },
 "HT": {
 "name": "Haiti",
@@ -277,6 +285,10 @@
 "name": "Tunisia",
 "count": 0
 },
+"DO": {
+"name": "Dominican Republic",
+"count": 8
+},
 "VN": {
 "name": "Vietnam",
 "count": 18
@@ -325,13 +337,13 @@
 "name": "Cameroon",
 "count": 3
 },
-"GE": {
-"name": "Georgia",
-"count": 0
-},
 "LU": {
 "name": "Luxembourg",
 "count": 1
+},
+"EG": {
+"name": "Egypt",
+"count": 17
 },
 "SG": {
 "name": "Singapore",
@@ -360,10 +372,6 @@
 "JP": {
 "name": "Japan",
 "count": 16
-},
-"GT": {
-"name": "Guatemala",
-"count": 0
 },
 "SN": {
 "name": "Senegal",
@@ -413,13 +421,9 @@
 "name": "Slovakia",
 "count": 1
 },
-"FR": {
-"name": "France",
-"count": 9
-},
 "ET": {
 "name": "Ethiopia",
-"count": 0
+"count": 6
 },
 "BR": {
 "name": "Brazil",
@@ -428,10 +432,6 @@
 "AM": {
 "name": "Armenia",
 "count": 10
-},
-"GY": {
-"name": "Guyana",
-"count": 0
 },
 "AE": {
 "name": "United Arab Emirates",
@@ -445,16 +445,16 @@
 "name": "Albania",
 "count": 8
 },
+"DK": {
+"name": "Denmark",
+"count": 6
+},
 "NZ": {
 "name": "New Zealand",
 "count": 3
 },
 "CV": {
 "name": "Cabo Verde",
-"count": 0
-},
-"GH": {
-"name": "Ghana",
 "count": 0
 },
 "PH": {

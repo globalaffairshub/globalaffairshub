@@ -1,8 +1,36 @@
 {
 "country": "Finland",
 "code": "FI",
-"updated": "2026-12-13T06:35+00:00",
+"updated": "2026-12-15T02:22+00:00",
 "local": [
+{
+"title": "Putin toisti Venäjn propagandaa G20 - kokouksessa , Britannian pministeri tuomitsi Venäjn",
+"url": "https://www.keski-uusimaa.fi/uutissuomalainen/10042715",
+"source": "keski-uusimaa.fi",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Finnish"
+},
+{
+"title": "Tornio rahoittaa jousikvartettia toistaiseksi",
+"url": "https://www.lapinkansa.fi/tornio-rahoittaa-jousikvartettia-toistaiseksi/13808509",
+"source": "lapinkansa.fi",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Finnish"
+},
+{
+"title": "Lukijoilta | Onko terveys en politiikan tärkeysjärjestyksessä ensimmäisenä ?",
+"url": "https://www.iisalmensanomat.fi/paakirjoitus-mielipide/10041726",
+"source": "iisalmensanomat.fi",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Finnish"
+},
+{
+"title": "ISU kiristi linjaustaan kisojen järjestämisestä – ensi vuoden MM - kisat pysyvät kuitenkin Tampereella",
+"url": "https://www.keski-uusimaa.fi/urheilu/10042660",
+"source": "keski-uusimaa.fi",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Finnish"
+},
 {
 "title": "Kanada ja Intia hautasivat sotakirveen ja solmivat laajan kauppasopimuksen",
 "url": "https://yle.fi/a/74-20262110",
@@ -16,16 +44,16 @@
 "source": "yle.fi",
 "date": "2026-12-13T03:00+00:00",
 "lang": "Finnish"
-},
-{
-"title": "Eisenkotin Israel voi olla Euroopalle helpompi kumppani diplomatiassa",
-"url": "https://www.sss.fi/2026/12/eisenkotin-israel-voi-olla-euroopalle-helpompi-kumppani-diplomatiassa/",
-"source": "sss.fi",
-"date": "2026-12-12T01:30+00:00",
-"lang": "Finnish"
 }
 ],
 "intl": [
+{
+"title": "The Latest : World leaders begin first session of G20 summit",
+"url": "https://www.news4jax.com/news/politics/2026/12/14/the-latest-trump-will-host-g20-leaders-at-his-resorts-with-some-notable-names-left-off-guest-list/",
+"source": "news4jax.com",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
 {
 "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
 "url": "https://www.durangoherald.com/articles/associated-press/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/",

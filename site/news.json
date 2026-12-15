@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T08:47+00:00",
+"updated": "2026-12-15T12:09+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,16 @@
 }
 ],
 "items": [
+{
+"title": "Speech by Commissioner Hoekstra in the European Parliament Plenary debate on the Automotive Package",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2834",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-15T09:37+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Press release - EP TODAY",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49322/",
@@ -193,16 +203,6 @@
 "date": "2026-12-11T23:00+00:00",
 "topics": [
 "Institutions & policy"
-]
-},
-{
-"title": "Commission will add two ship recycling facilities in India to the European List",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-11T15:44+00:00",
-"topics": [
-"Energy & climate"
 ]
 },
 {

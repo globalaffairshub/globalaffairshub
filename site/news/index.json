@@ -1,17 +1,21 @@
 {
-"updated": "2026-12-15T06:10+00:00",
+"updated": "2026-12-15T08:47+00:00",
 "countries": {
-"HT": {
-"name": "Haiti",
-"count": 7
+"IL": {
+"name": "Israel",
+"count": 24
 },
-"HU": {
-"name": "Hungary",
-"count": 7
+"IT": {
+"name": "Italy",
+"count": 20
 },
-"IS": {
-"name": "Iceland",
-"count": 1
+"JP": {
+"name": "Japan",
+"count": 23
+},
+"JO": {
+"name": "Jordan",
+"count": 7
 },
 "AZ": {
 "name": "Azerbaijan",
@@ -133,6 +137,10 @@
 "name": "Nigeria",
 "count": 9
 },
+"HT": {
+"name": "Haiti",
+"count": 7
+},
 "AU": {
 "name": "Australia",
 "count": 18
@@ -189,9 +197,9 @@
 "name": "Cameroon",
 "count": 3
 },
-"JO": {
-"name": "Jordan",
-"count": 0
+"HU": {
+"name": "Hungary",
+"count": 7
 },
 "PE": {
 "name": "Peru",
@@ -236,10 +244,6 @@
 "UG": {
 "name": "Uganda",
 "count": 1
-},
-"IT": {
-"name": "Italy",
-"count": 14
 },
 "CV": {
 "name": "Cabo Verde",
@@ -296,6 +300,10 @@
 "GB": {
 "name": "United Kingdom",
 "count": 24
+},
+"IS": {
+"name": "Iceland",
+"count": 1
 },
 "NE": {
 "name": "Niger",
@@ -393,10 +401,6 @@
 "name": "Côte d'Ivoire",
 "count": 1
 },
-"IL": {
-"name": "Israel",
-"count": 15
-},
 "LB": {
 "name": "Lebanon",
 "count": 4
@@ -443,7 +447,7 @@
 },
 "IE": {
 "name": "Ireland",
-"count": 4
+"count": 17
 },
 "VN": {
 "name": "Vietnam",
@@ -461,13 +465,9 @@
 "name": "South Sudan",
 "count": 0
 },
-"JP": {
-"name": "Japan",
-"count": 16
-},
 "ID": {
 "name": "Indonesia",
-"count": 12
+"count": 17
 },
 "MT": {
 "name": "Malta",

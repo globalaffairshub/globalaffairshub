@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T06:24+00:00",
+"updated": "2026-12-15T08:47+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,16 @@
 }
 ],
 "items": [
+{
+"title": "Press release - EP TODAY",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49322/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-15T07:33+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Joint press statement by President von der Leyen and Prime Minister Takaichi in the margins of the G20",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832",
@@ -288,16 +298,6 @@
 {
 "title": "Press release - MEPs reshape Commission plan for EU carbon market after 2030",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49239/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-07T18:33+00:00",
-"topics": [
-"Trade & economy"
-]
-},
-{
-"title": "Press release - ECB president: Spain’s Pablo Hernández de Cos endorsed by Economic and Monetary Affairs Committee",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49243/",
 "source": "European Parliament",
 "region": "Europe",
 "date": "2026-12-07T18:33+00:00",

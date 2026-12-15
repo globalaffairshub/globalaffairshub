@@ -1,28 +1,91 @@
 {
 "country": "Israel",
 "code": "IL",
-"updated": "2026-12-13T09:12+00:00",
+"updated": "2026-12-15T08:47+00:00",
 "local": [
 {
-"title": "News1 | גל ברכות חם ללפיד בעולם עם סיום עידן נתניהו - סיכם להיפגש עם רוביו והוזמן לאמירויות",
-"url": "https://www.news1.co.il/Archive/001-D-527742-00.html",
+"title": "News1 | האמת והשלום אהבו",
+"url": "https://www.news1.co.il/Archive/0026-D-186640-00.html",
 "source": "news1.co.il",
-"date": "2026-12-12T08:30+00:00",
+"date": "2026-12-15T04:30+00:00",
 "lang": "Hebrew"
 },
 {
-"title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
-"url": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
-"source": "israelherald.com",
-"date": "2026-12-12T08:30+00:00",
+"title": "Саудовская Аравия покупает F - 35 : сделка на $24 , 3 млрд меняет расклад на Ближнем Востоке",
+"url": "https://www.9tv.co.il/item/310185",
+"source": "9tv.co.il",
+"date": "2026-12-15T04:30+00:00",
+"lang": "Russian"
+},
+{
+"title": "שירותי האבטחה הם קודם כל שירותי הסעה : מה יקרה לשיירה של משפחת נתניהו",
+"url": "https://www.themarker.com/podcasts/2026-12-15/ty-article/.premium/000001a2-7500-df23-afba-7ffcb8490000",
+"source": "themarker.com",
+"date": "2026-12-15T04:30+00:00",
+"lang": "Hebrew"
+},
+{
+"title": "واشنطن تطالب بترحيل لاجئ عراقي متهم بقيادة خلية لتنظيم القاعدة",
+"url": "https://www.aljazeera.net/news/2026/12/15/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%B7%D9%84%D8%A8-%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D9%84%D8%A7%D8%AC%D8%A6-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D9%85%D8%AA%D9%87%D9%85",
+"source": "aljazeera.net",
+"date": "2026-12-15T04:30+00:00",
+"lang": "Arabic"
+},
+{
+"title": "مشروعات ترمب تتهاوى .. هل تنتهي حقبة الهدم أولاً بواشنطن ؟ | سياسة",
+"url": "https://www.aljazeera.net/politics/2026/12/15/%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%AA%D8%B1%D9%85%D8%A8-%D8%AA%D8%AA%D9%87%D8%A7%D9%88%D9%89-%D9%87%D9%84-%D8%AA%D9%86%D8%AA%D9%87%D9%8A-%D8%AD%D9%82%D8%A8%D8%A9",
+"source": "aljazeera.net",
+"date": "2026-12-15T04:30+00:00",
+"lang": "Arabic"
+},
+{
+"title": "أيام قرطاج السينمائية بعد 60 عاما .. إرث الطاهر شريعة وقيم المهرجان تحت الاختبار",
+"url": "https://www.aljazeera.net/arts/2026/12/15/%D8%A3%D9%8A%D8%A7%D9%85-%D9%82%D8%B1%D8%B7%D8%A7%D8%AC-%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-60-%D8%B9%D8%A7%D9%85%D8%A7-%D8%A5%D8%B1%D8%AB",
+"source": "aljazeera.net",
+"date": "2026-12-15T04:30+00:00",
+"lang": "Arabic"
+},
+{
+"title": "Саудовская Аравия перехватила баллистическую ракету хуситов , нанесены новые удары по Йемену",
+"url": "https://www.newsru.co.il/mideast/15dec2026/sa_109.html",
+"source": "newsru.co.il",
+"date": "2026-12-15T04:30+00:00",
+"lang": "Russian"
+},
+{
+"title": "Кнессет окончательно отменил закон об изменении статуса юридического советника правительства",
+"url": "https://www.newsru.co.il/israel/15dec2026/kn_106.html",
+"source": "newsru.co.il",
+"date": "2026-12-15T04:30+00:00",
+"lang": "Russian"
+},
+{
+"title": "מה הוביל לפגישות שקיים הגר א סלים ממועצת החכמים של ש ס עם הגרמ ה הירש והגר ד לנדו",
+"url": "https://ch10.co.il/news/1120555/",
+"source": "ch10.co.il",
+"date": "2026-12-15T03:30+00:00",
+"lang": "Hebrew"
+},
+{
+"title": "الصحة تتسلم ثلاث عيادات متنقلة لتعزيز الاستجابة للإصابات والطوارئ في الضفة الغربية",
+"url": "https://www.wafa.ps/news/2026/12/14/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%AA%D8%B3%D9%84%D9%85-%D8%AB%D9%84%D8%A7%D8%AB-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D9%85%D8%AA%D9%86%D9%82%D9%84%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2",
+"source": "wafa.ps",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "Трамп открыл саммит G20 заявлением об Иране и предложением нефтяной сделки Китаю",
+"url": "https://www.newsru.co.il/world/14dec2026/g20_008.html",
+"source": "newsru.co.il",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Russian"
+},
+{
+"title": "Marc Utay Named Chair Of The Simon Wiesenthal Center Board Of Trustees",
+"url": "https://jewishpress.com/marc-utay-named-chair-of-the-simon-wiesenthal-center-board-of-trustees/",
+"source": "jewishpress.com",
+"date": "2026-12-14T17:45+00:00",
 "lang": "English"
-},
-{
-"title": "גדי איזנקוט : האיש שהצליח לעשות לנתניהו את מה שאיש לא הצליח לפניו",
-"url": "https://www.maariv.co.il/news/opinions/article-1397509",
-"source": "maariv.co.il",
-"date": "2026-12-12T01:30+00:00",
-"lang": "Hebrew"
 }
 ],
 "intl": [

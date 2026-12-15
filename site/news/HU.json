@@ -1,35 +1,57 @@
 {
 "country": "Hungary",
 "code": "HU",
-"updated": "2026-12-13T08:14+00:00",
-"local": [],
+"updated": "2026-12-15T06:10+00:00",
+"local": [
+{
+"title": "Veszélyben Elon Musk texasi kiváltsága",
+"url": "https://magyarhirlap.hu/kulfold/20261214-veszelyben-elon-musk-texasi-kivaltsaga",
+"source": "magyarhirlap.hu",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "Zajlik a floridai G20 - csúcs – Mit tudunk eddig ?",
+"url": "https://magyarhirlap.hu/kulfold/20261214-g20-csucstalalkozo-trump",
+"source": "magyarhirlap.hu",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "Itthon : A közmédia testület megütközött azon , hogy Koltay András a sajtószabadságról írta doktori értekezését",
+"url": "https://hvg.hu/itthon/20261213_fuggetlen-kozmedia-testulet-mediatanacs-koltay-andras-doktori-ertekezes-sajtoszabadsag",
+"source": "hvg.hu",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "Magyar Péter bejelentést tett : új bérpótlék és fejlesztési hullám érkezik a mentőellátásba",
+"url": "https://www.penzcentrum.hu/egeszseg/20261213/magyar-peter-bejelentest-tett-uj-berpotlek-es-fejlesztesi-hullam-erkezik-a-mentoellatasba-1210722",
+"source": "penzcentrum.hu",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "Élet+Stílus : Leó pápa a szerbiai áldozatokért imádkozott , majd közölte , hogy hét új bíborost nevez ki",
+"url": "https://hvg.hu/elet/20261213_leo-papa-a-szerbiai-aldozatokert-imadkozott-majd-kozolte-hogy-het-uj-biborost-nevez-ki",
+"source": "hvg.hu",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "A magyarok jövőképét is kutatta egy európai felmérés",
+"url": "https://divany.hu/eletem/magyarok-jovokepe-europai-kutatas-eredmeny/",
+"source": "divany.hu",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Hungarian"
+}
+],
 "intl": [
 {
-"title": "Political Change In Central Europe Revives The Visegrád - 4 - Analysis",
-"url": "https://www.eurasiareview.com/13122026-political-change-in-central-europe-revives-the-visegrad-4-analysis/",
-"source": "eurasiareview.com",
-"date": "2026-12-13T03:00+00:00",
-"lang": "English"
-},
-{
-"title": "Huge blasts level Serbian explosives factory , killing at least 11 and injuring more than 1 , 770",
-"url": "https://www.mankatofreepress.com/news/state_national_news/huge-blasts-level-serbian-explosives-factory-killing-at-least-11-and-injuring-more-than-1/article_5f369153-29d2-5b21-bb5e-ab6c32c26be8.html",
-"source": "mankatofreepress.com",
-"date": "2026-12-13T03:00+00:00",
-"lang": "English"
-},
-{
-"title": "Huge blast levels Serbian explosives factory , killing at least 11 and injuring over 1 , 770",
-"url": "https://abc23.com/news/nation-world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1770",
-"source": "abc23.com",
-"date": "2026-12-13T03:00+00:00",
-"lang": "English"
-},
-{
-"title": "Ron Howard testifies in Congress why Andy Griffith Show wouldnt film in America today",
-"url": "https://upnorthlive.com/news/entertainment/ron-howard-testifies-in-congress-why-andy-griffith-show-wouldnt-film-in-america-today",
-"source": "upnorthlive.com",
-"date": "2026-12-12T01:30+00:00",
+"title": "India , Hungary discuss expanding bilateral ties , new areas of cooperation at 12th FOC",
+"url": "http://www.cambodiantimes.com/news/279504115/india-hungary-discuss-expanding-bilateral-ties-new-areas-of-cooperation-at-12th-foc",
+"source": "cambodiantimes.com",
+"date": "2026-12-15T04:30+00:00",
 "lang": "English"
 }
 ]

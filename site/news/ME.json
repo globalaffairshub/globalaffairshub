@@ -1,7 +1,15 @@
 {
 "country": "Montenegro",
 "code": "ME",
-"updated": "2026-12-13T14:05+00:00",
+"updated": "2026-12-15T20:00+00:00",
 "local": [],
-"intl": []
+"intl": [
+{
+"title": "Montenegro police search villas belonging to Azerbaijani businessman Telman Ismailov",
+"url": "https://en.apa.az/incident/montenegro-police-search-villas-belonging-to-azerbaijani-businessman-telman-ismailov-542160",
+"source": "en.apa.az",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+}
+]
 }

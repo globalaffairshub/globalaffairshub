@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-15T06:03+00:00",
-"count": 478,
+"updated": "2026-12-15T14:16+00:00",
+"count": 488,
 "sources": [
 {
 "name": "euan",
@@ -107,6 +107,12 @@
 "ok": true,
 "count": 43,
 "error": ""
+},
+{
+"name": "revolut",
+"ok": true,
+"count": 13,
+"error": ""
 }
 ],
 "jobs": [
@@ -139,51 +145,6 @@
 "country": "",
 "first_seen": "2026-12-12T10:34+00:00",
 "source_group": "eeas"
-},
-{
-"title": "Facility Officer",
-"org": "EUSPA",
-"url": "https://agencies-network.europa.eu/facility-officer_en",
-"source": "euan",
-"org_name": "EU Agency for the Space Programme",
-"sector": "EU agencies and bodies",
-"contract": "Temporary agent",
-"grade": "",
-"deadline": "2026-12-15T11:59+01:00",
-"city": "Prague",
-"country": "Czechia",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "euan"
-},
-{
-"title": "Secured Satellite Telecommunications Service Manager",
-"org": "EUSPA",
-"url": "https://agencies-network.europa.eu/secured-satellite-telecommunications-service-manager_en",
-"source": "euan",
-"org_name": "EU Agency for the Space Programme",
-"sector": "EU agencies and bodies",
-"contract": "Temporary agent",
-"grade": "",
-"deadline": "2026-12-15T11:59+01:00",
-"city": "Prague",
-"country": "Czechia",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "euan"
-},
-{
-"title": "Trainees in Prudential Regulation and Supervisory Policy Department",
-"org": "EBA",
-"url": "https://agencies-network.europa.eu/trainees-prudential-regulation-and-supervisory-policy-department_en",
-"source": "euan",
-"org_name": "European Banking Authority",
-"sector": "EU agencies and bodies",
-"contract": "Traineeship",
-"grade": "",
-"deadline": "2026-12-15T12:00+01:00",
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "euan"
 },
 {
 "title": "Estates Intern",
@@ -8026,6 +7987,533 @@
 "country": "United Kingdom",
 "first_seen": "2026-12-15T06:03+00:00",
 "source_group": "ebrd"
+},
+{
+"title": "Regulatory Counsel (Growth)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-growth-c8ea8615-c57a-4be3-a593-520a74ab6b73/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Cyprus - Remote",
+"country": "Cyprus",
+"type": "remote"
+},
+{
+"city": "Ireland - Remote",
+"country": "Ireland",
+"type": "remote"
+},
+{
+"city": "Lithuania - Remote",
+"country": "Lithuania",
+"type": "remote"
+},
+{
+"city": "Poland - Remote",
+"country": "Poland",
+"type": "remote"
+},
+{
+"city": "Portugal - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Spain - Remote",
+"country": "Spain",
+"type": "remote"
+},
+{
+"city": "UAE - Remote",
+"country": "United Arab Emirates",
+"type": "remote"
+},
+{
+"city": "UK - Remote",
+"country": "United Kingdom",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (Wealth & Trading)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-wealth-trading-7aae2e29-a1d8-4cc3-805a-0971777d8ef9/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Spain - Remote",
+"country": "Spain",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Spain - Remote",
+"country": "Spain",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (Credit)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-credit-150ec124-d278-4206-b834-6644a91f9929/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "Germany",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Berlin",
+"country": "Germany",
+"type": "office"
+},
+{
+"city": "Germany - Remote",
+"country": "Germany",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (Credit)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-credit-2711e283-055f-4d35-959e-46304379659d/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "Poland",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Krakow",
+"country": "Poland",
+"type": "office"
+},
+{
+"city": "Poland - Remote",
+"country": "Poland",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (Premium)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-premium-ec035aef-40d9-4e75-b043-db15d016243d/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Barcelona",
+"country": "Spain",
+"type": "office"
+},
+{
+"city": "Dubai",
+"country": "United Arab Emirates",
+"type": "office"
+},
+{
+"city": "Krakow",
+"country": "Poland",
+"type": "office"
+},
+{
+"city": "Poland - Remote",
+"country": "Poland",
+"type": "remote"
+},
+{
+"city": "Porto - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Portugal - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Spain - Remote",
+"country": "Spain",
+"type": "remote"
+},
+{
+"city": "UAE - Remote",
+"country": "United Arab Emirates",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (AI Product)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-ai-product-c4a05881-f50f-4b4e-a498-fb867412e733/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "London",
+"country": "United Kingdom",
+"type": "office"
+},
+{
+"city": "UK - Remote",
+"country": "United Kingdom",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Legal Counsel",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-legal-counsel-8f9dce24-708b-4104-b85d-537a4d597b42/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Barcelona",
+"country": "Spain",
+"type": "office"
+},
+{
+"city": "Dublin",
+"country": "Ireland",
+"type": "office"
+},
+{
+"city": "Ireland - Remote",
+"country": "Ireland",
+"type": "remote"
+},
+{
+"city": "Lisbon",
+"country": "Portugal",
+"type": "office"
+},
+{
+"city": "London",
+"country": "United Kingdom",
+"type": "office"
+},
+{
+"city": "Portugal - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Spain - Remote",
+"country": "Spain",
+"type": "remote"
+},
+{
+"city": "UK - Remote",
+"country": "United Kingdom",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-6a4b8701-1207-40fe-a6d1-8a89c3b2371c/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "Romania",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Bucharest",
+"country": "Romania",
+"type": "office"
+},
+{
+"city": "Romania - Remote",
+"country": "Romania",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-30e4f21a-67c0-42f3-b347-57ac55409563/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Barcelona",
+"country": "Spain",
+"type": "office"
+},
+{
+"city": "Bucharest",
+"country": "Romania",
+"type": "office"
+},
+{
+"city": "Krakow",
+"country": "Poland",
+"type": "office"
+},
+{
+"city": "Lisbon",
+"country": "Portugal",
+"type": "office"
+},
+{
+"city": "Lithuania - Remote",
+"country": "Lithuania",
+"type": "remote"
+},
+{
+"city": "Madrid",
+"country": "Spain",
+"type": "office"
+},
+{
+"city": "Poland - Remote",
+"country": "Poland",
+"type": "remote"
+},
+{
+"city": "Portugal - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Romania - Remote",
+"country": "Romania",
+"type": "remote"
+},
+{
+"city": "Spain - Remote",
+"country": "Spain",
+"type": "remote"
+},
+{
+"city": "Vilnius",
+"country": "Lithuania",
+"type": "office"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (Crypto)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-crypto-cf87b0ca-0166-46ef-a858-23e2abf2d3d6/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "London",
+"country": "United Kingdom",
+"type": "office"
+},
+{
+"city": "UK - Remote",
+"country": "United Kingdom",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (Crypto)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-crypto-1f418ce6-39d5-4539-9a32-f6a112e2684d/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Barcelona",
+"country": "Spain",
+"type": "office"
+},
+{
+"city": "Lisbon",
+"country": "Portugal",
+"type": "office"
+},
+{
+"city": "London",
+"country": "United Kingdom",
+"type": "office"
+},
+{
+"city": "Madrid",
+"country": "Spain",
+"type": "office"
+},
+{
+"city": "Porto - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Portugal - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Spain - Remote",
+"country": "Spain",
+"type": "remote"
+},
+{
+"city": "UK - Remote",
+"country": "United Kingdom",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Affairs Manager",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-affairs-manager-e23edd86-e479-4154-858b-e8c74ec8e197/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Lithuania - Remote",
+"country": "Lithuania",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Lithuania - Remote",
+"country": "Lithuania",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Brand Experience Specialist",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/brand-experience-specialist-bce922fc-c273-4846-8a0a-9eef5c6fbbd1/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "RevStore - Barcelona",
+"country": "Spain",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "RevStore - Barcelona",
+"country": "Spain",
+"type": "office"
+}
+]
+},
+"source_group": "revolut"
 }
 ],
 "review_jobs": [

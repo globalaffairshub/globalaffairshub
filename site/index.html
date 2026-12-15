@@ -195,6 +195,7 @@ nav.tabs button[aria-selected=true]{color:#fff;border-color:var(--acc)}
 .res{background:var(--soft);scroll-margin-top:124px}
 .res .wrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;align-items:start}
 aside.filt{position:sticky;top:110px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:14px}
+aside.filt .recent-filter{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:44px;grid-column:1/-1}
 aside.filt h2{font-size:18px}
 aside.filt label{display:grid;gap:6px;font-size:14px;color:var(--mut);font-weight:500}
 aside.filt select{min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 10px;background:var(--bg)}
@@ -245,90 +246,6 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
  </div></div>
 </section>
 <!-- This dated editorial edition is intentionally hidden outside its week. -->
-<style>
-.weekly-picks{border-top:1px solid var(--line);background:var(--bg)}
-.weekly-picks .edition{color:var(--mut);margin:8px 0 18px;font-size:14px}
-.weekly-picks .picks-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:0;margin:0;list-style:none}
-.weekly-picks .pick{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;min-width:0;overflow-wrap:anywhere}
-.weekly-picks .pick h3{font-size:18px;line-height:1.26}
-.weekly-picks .pick h3 a{color:var(--ink);text-underline-offset:3px}
-.weekly-picks .pick h3 a:hover{color:var(--link)}
-.weekly-picks .pick p{margin:8px 0 0;font-size:14px;color:var(--mut)}
-.weekly-picks .pick .pick-meta{margin:0 0 6px;font-weight:600}
-.weekly-picks .pick time{color:var(--ink);font-weight:600}
-.weekly-picks .pick-news{border-color:var(--link);background:var(--soft)}
-@media(max-width:900px){.weekly-picks .picks-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.weekly-picks .picks-grid{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band weekly-picks" id="weeklyPicks" hidden aria-labelledby="weeklyPicksTitle"
- data-starts-at="2026-12-14T00:00:00+02:00" data-expires-at="2026-12-21T00:00:00+02:00">
- <div class="wrap">
-  <h2 id="weeklyPicksTitle">New this week</h2>
-  <p class="edition">14–20 December 2026 · Brussels vacancies and one EU policy update. Employer notices checked on 14 December.</p>
-  <ul class="picks-grid">
-   <li class="pick" data-closes-at="2026-12-16T18:00:00+01:00" hidden>
-    <p class="pick-meta">Greens/EFA · Brussels · Fixed term</p>
-    <h3><a href="https://www.greens-efa.eu/en/article/job/policy-advisor-in-the-employment-and-social-affairs-empl-committee-maternity-cover">Policy Advisor, Employment and Social Affairs</a></h3>
-    <p>Maternity cover advising MEPs on employment and social policy. Requires 2+ years of relevant experience, C1 English and B2 in another EU language.</p>
-    <p>Apply by <time datetime="2026-12-16T18:00:00+01:00">16 December, 18:00 CET</time></p>
-   </li>
-   <li class="pick" data-closes-at="2026-12-18T00:00:00+01:00" hidden>
-    <p class="pick-meta">OpenForum Europe · Brussels · 6-month internship</p>
-    <h3><a href="https://openforumeurope.org/join-the-next-ofe-intern-cohort/">Policy Intern</a></h3>
-    <p>EU digital policy and open technologies. For recent graduates with the right to work in Belgium and strong English. Allowance: €1,200/month.</p>
-    <p>Apply by <time datetime="2026-12-17">17 December</time></p>
-   </li>
-   <li class="pick" data-closes-at="2026-12-18T12:00:00+01:00" hidden>
-    <p class="pick-meta">European Commission, DG GROW · Brussels · 1-year contract</p>
-    <h3><a href="https://eu-careers.europa.eu/jobs/policy-officer-25_en">Policy Officer, Public Procurement</a></h3>
-    <p>Work on the Public Procurement Act proposal. Requires 2+ years of professional experience in EU policy or law; procurement experience is desirable.</p>
-    <p>Apply by <time datetime="2026-12-18T12:00:00+01:00">18 December, 12:00 CET</time></p>
-   </li>
-   <li class="pick" data-closes-at="2026-12-23T12:00:00+01:00" hidden>
-    <p class="pick-meta">European Commission, DG MENA · Brussels · Temporary, AD5–AD7</p>
-    <h3><a href="https://eu-careers.europa.eu/jobs/policy-coordinator-3_en">Policy Coordinator, Pact for the Mediterranean</a></h3>
-    <p>Requires professional experience in EU external relations and policy coordination, and strong knowledge of the Southern Neighbourhood and MENA region.</p>
-    <p>Apply by <time datetime="2026-12-23T12:00:00+01:00">23 December, 12:00 CET</time></p>
-   </li>
-   <li class="pick" data-closes-at="2027-01-04T00:00:00+01:00" hidden>
-    <p class="pick-meta">Party of European Socialists · Brussels, hybrid · Permanent</p>
-    <h3><a href="https://pes.eu/wp-content/uploads/2026/12/PES-EU-Policy-Unit-Adviser-2027.pdf">Cohesion, Sustainable Cities and Intergenerational Policy Adviser</a></h3>
-    <p>Requires 3+ years in a similar role, a degree in political science or a related field, and a commitment to PES values.</p>
-    <p>Apply by <time datetime="2027-01-03">3 January 2027</time></p>
-   </li>
-   <li class="pick pick-news">
-    <p class="pick-meta">EU policy · Council of the EU · <time datetime="2026-12-14">14 December</time></p>
-    <h3><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/">EU Council creates sanctions framework targeting organised crime</a></h3>
-    <p>The EU can impose travel bans and asset freezes for qualifying activities originating outside the EU. No individuals or entities have been listed under the new framework yet.</p>
-   </li>
-  </ul>
- </div>
-</section>
-<script>
-(()=>{
- const picks=document.getElementById('weeklyPicks');
- const starts=Date.parse(picks.dataset.startsAt), ends=Date.parse(picks.dataset.expiresAt);
- const jobs=[...picks.querySelectorAll('[data-closes-at]')].map(card=>[card,Date.parse(card.dataset.closesAt)]);
- let next;
- function refresh(){
-  clearTimeout(next);
-  const now=Date.now();
-  const inEdition=now>=starts&&now<ends;
-  const future=[starts,ends].filter(t=>t>now);
-  let live=0;
-  for(const [card,closes] of jobs){
-   card.hidden=!(inEdition&&now<closes);
-   if(!card.hidden){live++;future.push(closes);}
-  }
-  picks.hidden=!inEdition||live===0;
-  if(future.length)next=setTimeout(refresh,Math.min(2147483647,Math.min(...future)-now+10));
- }
- refresh();
- addEventListener('pageshow',refresh);
- document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
-})();
-</script>
-
 <section class="band res" id="results">
  <div class="wrap">
   <aside class="filt" aria-label="Filters">
@@ -337,11 +254,12 @@ aside.filt .lnk{background:none;border:0;padding:0;color:var(--link);font-weight
    <label>Organisation<select id="fAg"><option value="">All organisations</option></select></label>
    <label>Contract<select id="fCt"><option value="">All contracts</option></select></label>
 <label>Country<select id="fCty2"><option value="">All countries</option></select></label>
+<label class="recent-filter"><input type="checkbox" id="recentJobs"> Newly added (last 7 days)</label>
 <button type="button" class="lnk" id="showSaved" aria-pressed="false">★ Saved jobs (0)</button>
    <button class="lnk" id="reset" type="button">Clear all filters</button>
   </aside>
   <div>
-   <div class="meta"><span id="count" tabindex="-1"></span><span>Soonest deadline first</span></div>
+   <div class="meta"><span id="count" tabindex="-1"></span><span id="jobSortOrder">Soonest deadline first</span></div>
    <div id="placeLink"></div>
    <div class="active" id="active"></div>
    <div id="list"></div>
@@ -1117,10 +1035,13 @@ function mk(j){
  const o=OM[j.org]||[j.org,j.org_name||j.org,"","",SV.includes(j.sector)?j.sector:S.IGO,""];
  const dateOnly=deadlineDate(j.deadline),zone=j.extra?.deadline_zone||'UTC';
  const d=dateOnly?new Date(dateOnly+'T12:00:00Z'):/T.*(?:Z|[+-]\d{2}:\d{2})$/i.test(j.deadline||'')?new Date(j.deadline):null,ok=d&&!isNaN(d);
- return{feat:!!j.featured,posted:!!j.posted,t:String(j.title||''),ag:String(j.org||''),agn:String(j.org_name||o[1]),sec:SV.includes(j.sector)?j.sector:o[4],city:String(j.city||(j.source==='who'?'':o[2])||''),country:String(j.country||(j.source==='who'?'':o[3])||''),ct:String(j.contract||'See notice'),gr:String(j.grade||''),d:ok?d:null,dateOnly:ok?dateOnly:'',zone,url:fitDirect(j.url)?String(j.url):'',sourceNotice:String(j.source||'').startsWith('pac_'),days:ok?Math.max(0,Math.ceil((d-now)/864e5)):null,hrs:ok?(d-now)/36e5:null,fl:fieldsOf(String(j.title||''))};
+ return{curatedDetails:j.curated_details||'',curatedUntil:Date.parse(j.curated_until||''),firstSeen:/T.*(?:Z|[+-]\d{2}:\d{2})$/i.test(j.first_seen||'')?Date.parse(j.first_seen):NaN,feat:!!j.featured,posted:!!j.posted,t:String(j.title||''),ag:String(j.org||''),agn:String(j.org_name||o[1]),sec:SV.includes(j.sector)?j.sector:o[4],places:Array.isArray(j.extra?.locations)?j.extra.locations:[],city:String(j.city||(j.source==='who'?'':o[2])||''),country:String(j.country||(j.source==='who'?'':o[3])||''),ct:String(j.contract||'See notice'),gr:String(j.grade||''),d:ok?d:null,dateOnly:ok?dateOnly:'',zone,url:fitDirect(j.url)?String(j.url):'',sourceNotice:String(j.source||'').startsWith('pac_'),days:ok?Math.max(0,Math.ceil((d-now)/864e5)):null,hrs:ok?(d-now)/36e5:null,fl:fieldsOf(String(j.title||''))};
 }
 const cityFor=j=>CITIES.find(c=>c[0]===j.city)||CITIES.find(c=>c[1]===j.country)||null;
+const CURATED_JOBS=[{"title": "Policy Advisor, Employment and Social Affairs", "org": "Greens/EFA", "org_name": "Greens/EFA", "city": "Brussels", "country": "Belgium", "contract": "Fixed term", "sector": "EU institutions", "url": "https://www.greens-efa.eu/en/article/job/policy-advisor-in-the-employment-and-social-affairs-empl-committee-maternity-cover", "deadline": "2026-12-16T18:00:00+01:00", "first_seen": "2026-12-14T17:15:39+02:00", "curated_until": "2026-12-16T18:00:00+01:00", "curated_details": "Maternity cover advising MEPs on employment and social policy. Requires 2+ years of relevant experience, C1 English and B2 in another EU language.", "extra": {"deadline_zone": "Europe/Brussels"}}, {"title": "Policy Intern", "org": "OpenForum Europe", "org_name": "OpenForum Europe", "city": "Brussels", "country": "Belgium", "contract": "6-month internship", "sector": "NGOs and advocacy", "url": "https://openforumeurope.org/join-the-next-ofe-intern-cohort/", "deadline": "2026-12-17", "first_seen": "2026-12-14T17:15:39+02:00", "curated_until": "2026-12-18T00:00:00+01:00", "curated_details": "EU digital policy and open technologies. For recent graduates with the right to work in Belgium and strong English. Allowance: €1,200/month.", "extra": {"deadline_zone": "Europe/Brussels"}}, {"title": "Policy Officer, Public Procurement", "org": "European Commission, DG GROW", "org_name": "European Commission, DG GROW", "city": "Brussels", "country": "Belgium", "contract": "1-year contract", "sector": "EU institutions", "url": "https://eu-careers.europa.eu/jobs/policy-officer-25_en", "deadline": "2026-12-18T12:00:00+01:00", "first_seen": "2026-12-14T17:15:39+02:00", "curated_until": "2026-12-18T12:00:00+01:00", "curated_details": "Work on the Public Procurement Act proposal. Requires 2+ years of professional experience in EU policy or law; procurement experience is desirable.", "extra": {"deadline_zone": "Europe/Brussels"}}, {"title": "Policy Coordinator, Pact for the Mediterranean", "org": "European Commission, DG MENA", "org_name": "European Commission, DG MENA", "city": "Brussels", "country": "Belgium", "contract": "Temporary, AD5–AD7", "sector": "EU institutions", "url": "https://eu-careers.europa.eu/jobs/policy-coordinator-3_en", "deadline": "2026-12-23T12:00:00+01:00", "first_seen": "2026-12-14T17:15:39+02:00", "curated_until": "2026-12-23T12:00:00+01:00", "curated_details": "Requires professional experience in EU external relations and policy coordination, and strong knowledge of the Southern Neighbourhood and MENA region.", "extra": {"deadline_zone": "Europe/Brussels"}}, {"title": "Cohesion, Sustainable Cities and Intergenerational Policy Adviser", "org": "Party of European Socialists", "org_name": "Party of European Socialists", "city": "Brussels", "country": "Belgium", "contract": "Permanent", "sector": "NGOs and advocacy", "url": "https://pes.eu/wp-content/uploads/2026/12/PES-EU-Policy-Unit-Adviser-2027.pdf", "deadline": "2027-01-03", "first_seen": "2026-12-14T17:15:39+02:00", "curated_until": "2027-01-04T00:00:00+01:00", "curated_details": "Requires 3+ years in a similar role, a degree in political science or a related field, and a commitment to PES values.", "extra": {"deadline_zone": "Europe/Brussels"}}];
 let jobs=[],cnt={},ccnt={};
+const countriesOf=j=>j.places.length?[...new Set(j.places.map(p=>p.country).filter(Boolean))]:[j.country].filter(Boolean);
+const jobLocation=j=>j.places.length?j.places.map(p=>p.type==='remote'?p.city:p.city+', '+p.country).join(' · '):[j.city,j.country].filter(Boolean).join(', ');
 const uniq=k=>[...new Set(jobs.map(j=>j[k]).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
 const refill=(id,vals,lab)=>{const el=$(id),keep=el.value;while(el.options.length>1)el.remove(1);el.insertAdjacentHTML('beforeend',vals.map(v=>`<option value="${esc(v)}">${esc(lab?lab(v):v)}</option>`).join(''));if([...el.options].some(o=>o.value===keep))el.value=keep};
 var LANG='en';
@@ -1200,13 +1121,17 @@ $('jobFitForm').addEventListener('submit',e=>{
 function render(){
  const v=Object.fromEntries(F.map(k=>[k,$(k).value]));const q=v.q.trim().toLowerCase();
  try{localStorage.setItem('gah-f',JSON.stringify(v))}catch(e){}
- const r=jobs.filter(j=>(!onlySaved||SAVED.has(j.url))&&(!v.fFld||j.fl.includes(v.fFld))&&(!v.fSec||j.sec===v.fSec)&&(!v.fAg||j.ag===v.fAg)&&(!v.fCt||j.ct===v.fCt)&&(!v.fCity||j.country===v.fCity)&&(!q||(j.t+' '+j.ag+' '+j.agn+' '+j.city+' '+j.country+' '+j.gr).toLowerCase().includes(q)));
- const desc=[v.fFld?'in '+v.fFld.toLowerCase():'',v.q.trim()?'matching “'+v.q.trim()+'”':'',v.fSec?'at '+(SHORT[v.fSec]||v.fSec).toLowerCase():'',v.fAg?'at '+v.fAg:'',v.fCt?'('+v.fCt+')':'',v.fCity?'in '+v.fCity:''].filter(Boolean).join(' ');
+ const recent=$('recentJobs').checked, asOf=Date.now(), cutoff=asOf-7*864e5;
+ const liveAsOf=new Date(asOf);
+ $('jobSortOrder').textContent=recent?tr('Most recently added first'):tr('Soonest deadline first');
+ const r=jobs.filter(j=>(!Number.isFinite(j.curatedUntil)||j.curatedUntil>asOf)&&(!recent||(j.firstSeen>=cutoff&&j.firstSeen<=asOf&&!deadlinePassed(j,liveAsOf)))&&(!onlySaved||SAVED.has(j.url))&&(!v.fFld||j.fl.includes(v.fFld))&&(!v.fSec||j.sec===v.fSec)&&(!v.fAg||j.ag===v.fAg)&&(!v.fCt||j.ct===v.fCt)&&(!v.fCity||countriesOf(j).includes(v.fCity))&&(!q||(j.t+' '+j.ag+' '+j.agn+' '+jobLocation(j)+' '+countriesOf(j).join(' ')+' '+j.gr).toLowerCase().includes(q)));
+ if(recent)r.sort((a,b)=>b.firstSeen-a.firstSeen);
+ const desc=[recent?'added in the last 7 days':'',v.fFld?'in '+v.fFld.toLowerCase():'',v.q.trim()?'matching “'+v.q.trim()+'”':'',v.fSec?'at '+(SHORT[v.fSec]||v.fSec).toLowerCase():'',v.fAg?'at '+v.fAg:'',v.fCt?'('+v.fCt+')':'',v.fCity?'in '+v.fCity:''].filter(Boolean).join(' ');
  $('count').textContent=LANG==='en'?r.length+(r.length===1?' job':' jobs')+(desc?' '+desc:' in all sectors and countries'):(desc?tf('{n} jobs found',{n:r.length}):tf('{n} jobs in all sectors and countries',{n:r.length}));
  const lab={fFld:'Field',q:'Search',fSec:'Employer',fAg:'Organisation',fCt:'Contract',fCity:'Where'};
  const act=F.filter(k=>v[k].trim());
  $('active').innerHTML=act.length?act.map(k=>`<button type="button" data-clear="${k}" aria-label="Remove ${lab[k]} filter"><b>${lab[k]}:</b> ${esc(k==='fSec'?(SHORT[v[k]]||v[k]):v[k])} ×</button>`).join('')+'<button type="button" class="clr" data-clear="all">Clear all</button>':'';
- $('list').innerHTML=r.length?r.map((j,ix)=>{const c=cityFor(j);const near=c&&c[0]!==j.city;return `<article class="job${j.feat?' feat':''}"><div class="mono" style="--c:${SCOL[j.sec]||'#145463'}" aria-hidden="true">${esc(initials(j.ag))}</div><div><h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.t)}</a></h3><div class="org">${esc(j.agn)}${j.agn!==j.ag?' ('+esc(j.ag)+')':''}</div><div class="tags"><span class="loc">${esc([j.city,j.country].filter(Boolean).join(', '))}</span><span class="chip">${esc(j.ct)}</span>${j.gr?`<span class="chip">${esc(j.gr)}</span>`:''}<span class="chip">${esc(SHORT[j.sec]||j.sec)}</span>${j.feat?'<span class="chip fchip">Featured</span>':j.posted?'<span class="chip fchip">Posted by employer</span>':''}<button type="button" class="savej" data-save="${esc(j.url)}" aria-pressed="${SAVED.has(j.url)}">${SAVED.has(j.url)?'★ Saved':'☆ Save'}</button></div>${c?`<button class="cost" type="button" data-city="${esc(c[0])}"><span>Cost of living${near?' in '+esc(c[0]):''}:</span><span>rent <b>${euro(c[2])}</b> a month</span><span><b>${esc(taxTxt(c))}</b></span></button>`:''}</div><div class="side">${j.d&&!j.dateOnly?`<div class="dl${j.days<=7?' soon':''}"><b>${left(j)}</b>closes ${esc(dateLabel(j))}</div>`:`<div class="dl"><b>${esc(deadlineSummary(j))}</b></div>`}<a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener">${j.sourceNotice?'View source listing':'View vacancy notice'}</a></div></article>`+((ix+1)%8===0?'<div class="adslot" data-ad></div>':'')}).join(''):'<div class="empty">No vacancies match. Try fewer filters.</div>';
+ $('list').innerHTML=r.length?r.map((j,ix)=>{const c=cityFor(j);const near=c&&c[0]!==j.city;return `<article class="job${j.feat?' feat':''}"><div class="mono" style="--c:${SCOL[j.sec]||'#145463'}" aria-hidden="true">${esc(initials(j.ag))}</div><div><h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.t)}</a></h3><div class="org">${esc(j.agn)}${j.agn!==j.ag?' ('+esc(j.ag)+')':''}</div><div class="tags"><span class="loc">${esc(jobLocation(j))}</span><span class="chip">${esc(j.ct)}</span>${j.gr?`<span class="chip">${esc(j.gr)}</span>`:''}<span class="chip">${esc(SHORT[j.sec]||j.sec)}</span>${j.feat?'<span class="chip fchip">Featured</span>':j.posted?'<span class="chip fchip">Posted by employer</span>':''}<button type="button" class="savej" data-save="${esc(j.url)}" aria-pressed="${SAVED.has(j.url)}">${SAVED.has(j.url)?'★ Saved':'☆ Save'}</button></div>${j.curatedDetails?`<p class="note">${esc(j.curatedDetails)}</p>`:""}${c?`<button class="cost" type="button" data-city="${esc(c[0])}"><span>Cost of living${near?' in '+esc(c[0]):''}:</span><span>rent <b>${euro(c[2])}</b> a month</span><span><b>${esc(taxTxt(c))}</b></span></button>`:''}</div><div class="side">${j.d&&!j.dateOnly?`<div class="dl${j.days<=7?' soon':''}"><b>${left(j)}</b>closes ${esc(dateLabel(j))}</div>`:`<div class="dl"><b>${esc(deadlineSummary(j))}</b></div>`}<a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener">${j.sourceNotice?'View source listing':'View vacancy notice'}</a></div></article>`+((ix+1)%8===0?'<div class="adslot" data-ad></div>':'')}).join(''):'<div class="empty">No vacancies match. Try fewer filters.</div>';
  renderChips(v.fSec);renderFChips(v.fFld);
  {const a=$('fCty2'),src=$('fCity');a.innerHTML=[...src.options].map(o=>`<option value="${esc(o.value)}">${esc(o.value?o.textContent:tr('All countries'))}</option>`).join('');a.value=src.value}
  $('placeLink').innerHTML=v.fCity?`<button class="plink" type="button" data-country="${esc(v.fCity)}">About working in ${esc(v.fCity)} →</button>`:'';
@@ -1227,8 +1152,9 @@ $('showSaved').addEventListener('click',()=>{onlySaved=!onlySaved;savedLbl();ren
 $('list').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(!b)return;const u=b.dataset.save;SAVED.has(u)?SAVED.delete(u):SAVED.add(u);try{localStorage.setItem('gah-saved',JSON.stringify([...SAVED]))}catch(err){}const on=SAVED.has(u);if(sb&&sbUser){on?sb.from('saved_jobs').upsert({url:u}).then(()=>{}):sb.from('saved_jobs').delete().eq('url',u).then(()=>{})}b.setAttribute('aria-pressed',on);b.textContent=on?'★ '+tr('Saved'):'☆ '+tr('Save');savedLbl();if(onlySaved)render()});
 setTimeout(savedLbl,0);
 $('sForm').addEventListener('submit',e=>{e.preventDefault();render();$('count').focus({preventScroll:true});$('results').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
-$('reset').addEventListener('click',()=>{F.forEach(k=>$(k).value='');render()});
-$('active').addEventListener('click',e=>{const b=e.target.closest('[data-clear]');if(!b)return;(b.dataset.clear==='all'?F:[b.dataset.clear]).forEach(k=>$(k).value='');render()});
+$('recentJobs').addEventListener('change',render);
+$('reset').addEventListener('click',()=>{F.forEach(k=>$(k).value='');$('recentJobs').checked=false;render()});
+$('active').addEventListener('click',e=>{const b=e.target.closest('[data-clear]');if(!b)return;if(b.dataset.clear==='all')$('recentJobs').checked=false;(b.dataset.clear==='all'?F:[b.dataset.clear]).forEach(k=>$(k).value='');render()});
 $('fchips').addEventListener('click',e=>{const b=e.target.closest('[data-fld]');if(!b)return;$('fFld').value=$('fFld').value===b.dataset.fld?'':b.dataset.fld;render()});
 $('list').addEventListener('click',e=>{const b=e.target.closest('.cost');if(b)openCity(b.dataset.city)});
 
@@ -1477,11 +1403,16 @@ if(!/^#(guide|country|news)-/.test(location.hash))show(H[location.hash]||'jobs')
 addEventListener('hashchange',()=>{const mn=location.hash.match(/^#news-([a-z]{2})$/);if(mn&&typeof NEWS_COUNTRIES!=='undefined'&&NEWS_COUNTRIES[mn[1].toUpperCase()]){$('nCty').value=mn[1].toUpperCase();show('news');renderCtyNews();return}const mc=location.hash.match(/^#country-(.+)$/);if(mc){const c=autoCountries().find(x=>slug(x)===mc[1]);if(c){openCountry(c);return}}const m=location.hash.match(/^#guide-(.+)$/);if(m){const c=Object.keys(GUIDES).find(x=>slug(x)===m[1]);if(c){openGuide(c);return}}if(H[location.hash])show(H[location.hash])});
 
 function setJobs(list){
- jobs=list.map(mk).filter(j=>j.t&&j.url&&!deadlinePassed(j,now)).sort((a,b)=>(b.feat-a.feat)||((a.d?a.d:Infinity)-(b.d?b.d:Infinity)));
+ const live=j=>j.t&&j.url&&!deadlinePassed(j,now)&&(!Number.isFinite(j.curatedUntil)||j.curatedUntil>Date.now());
+ const normalized=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
+ const untracked=u=>{const parsed=new URL(u);parsed.hash='';[...parsed.searchParams.keys()].filter(k=>/^utm_|^(fbclid|gclid)$/i.test(k)).forEach(k=>parsed.searchParams.delete(k));parsed.searchParams.sort();return parsed.href.replace(/\/$/,'').replace(/:\/\/www\./,'://');};
+ const same=(a,b)=>untracked(a.url)===untracked(b.url)||(normalized(a.t)===normalized(b.t)&&normalized(a.agn)===normalized(b.agn)&&normalized(a.city)===normalized(b.city));
+ const feed=list.map(mk).filter(live);
+ jobs=[...feed,...CURATED_JOBS.map(mk).filter(j=>live(j)&&!feed.some(k=>same(j,k)))].sort((a,b)=>(b.feat-a.feat)||((a.d?a.d:Infinity)-(b.d?b.d:Infinity)));
  $('sOpen').textContent=jobs.length;
  $('sWeek').textContent=jobs.filter(j=>j.days!==null&&j.days<=7).length;
- $('sCo').textContent=new Set(jobs.map(j=>j.country).filter(Boolean)).size;
- refill('fSec',SV.filter(v=>jobs.some(j=>j.sec===v)),v=>SHORT[v]||v);refill('fFld',[...FIELDS.map(x=>x[0]),'Other roles'].filter(f=>jobs.some(j=>j.fl.includes(f))));refill('fAg',uniq('ag'));refill('fCt',uniq('ct'));refill('fCity',uniq('country'));refreshFitOptions();
+ $('sCo').textContent=new Set(jobs.flatMap(countriesOf)).size;
+ refill('fSec',SV.filter(v=>jobs.some(j=>j.sec===v)),v=>SHORT[v]||v);refill('fFld',[...FIELDS.map(x=>x[0]),'Other roles'].filter(f=>jobs.some(j=>j.fl.includes(f))));refill('fAg',uniq('ag'));refill('fCt',uniq('ct'));refill('fCity',[...new Set(jobs.flatMap(countriesOf))].sort((a,b)=>a.localeCompare(b)));refreshFitOptions();
  F.forEach(k=>{const v=st[k];if(v&&!$(k).value&&(k==='q'||[...$(k).options].some(o=>o.value===v)))$(k).value=v});st={};
  cnt={};ccnt={};jobs.forEach(j=>{cnt[j.ag]=(cnt[j.ag]||0)+1;ccnt[j.country]=(ccnt[j.country]||0)+1});
  render();renderMap();renderCi();renderCmp();renderAg();renderCountryChips();
@@ -1528,10 +1459,12 @@ $('postCopy').addEventListener('click',()=>{try{navigator.clipboard.writeText($(
 
 /* ---------- news ---------- */
 const NEWS_SNAPSHOT={"updated": "2026-12-12T11:45+00:00", "sources": [], "items": [{"title": "Commission will add two ship recycling facilities in India to the European List", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815", "source": "European Commission", "region": "Europe", "date": "2026-12-11T15:44+00:00", "topics": ["Energy & climate"]}, {"title": "Commission welcomes political agreement on European Business Wallets", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812", "source": "European Commission", "region": "Europe", "date": "2026-12-11T10:28+00:00", "topics": ["Digital & tech"]}, {"title": "NextGenerationEU Green Bonds continue to support sustainable investments across Europe", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810", "source": "European Commission", "region": "Europe", "date": "2026-12-11T09:52+00:00", "topics": ["Trade & economy", "Energy & climate"]}, {"title": "Commission welcomes Member States' agreement on the recast of the Directive on Administrative Cooperation in taxation", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2806", "source": "European Commission", "region": "Europe", "date": "2026-12-11T09:21+00:00", "topics": ["Trade & economy"]}, {"title": "Commission welcomes Member States' agreement to protect public health with a modernised tobacco taxation framework", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805", "source": "European Commission", "region": "Europe", "date": "2026-12-11T09:20+00:00", "topics": ["Trade & economy", "Health"]}, {"title": "Remarks by Commissioner Dombrovskis at the ECOFIN press conference", "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2799", "source": "European Commission", "region": "Europe", "date": "2026-12-10T23:00+00:00", "topics": ["Institutions & policy"]}, {"title": "Speech by Commissioner Lahbib at the Baltic Individual Crisis Preparedness Barometer", "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2804", "source": "European Commission", "region": "Europe", "date": "2026-12-10T16:49+00:00", "topics": ["Foreign affairs & security"]}, {"title": "Stability and growth pact: Council adopts decisions regarding Bulgaria and Hungary under the excessive deficit procedure", "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/stability-and-growth-pact-council-adopts-decisions-regarding-bulgaria-and-hungary-under-the-excessive-deficit-procedure/", "source": "Council of the EU", "region": "Europe", "date": "2026-12-11T00:00+00:00", "topics": ["Trade & economy"]}, {"title": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv's recovery and modernisation", "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/", "source": "Council of the EU", "region": "Europe", "date": "2026-12-11T00:00+00:00", "topics": ["Foreign affairs & security"]}, {"title": "Taxation: Council agrees to strengthen and simplify tax cooperation between EU member states", "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-to-strengthen-and-simplify-tax-cooperation-between-eu-member-states/", "source": "Council of the EU", "region": "Europe", "date": "2026-12-11T00:00+00:00", "topics": ["Trade & economy"]}, {"title": "Taxation: Council agrees new rules for tobacco and nicotine products", "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/", "source": "Council of the EU", "region": "Europe", "date": "2026-12-11T00:00+00:00", "topics": ["Trade & economy", "Health"]}, {"title": "WHO guidelines on the clinical management of sepsis", "url": "https://www.who.int/publications/i/item/9789240127418", "source": "World Health Organization", "region": "Global", "date": "2026-12-11T00:00+00:00", "topics": ["Health"]}, {"title": "WHO Expert Committee on Biological Standardization: eighty-second report", "url": "https://www.who.int/publications/i/item/9789240127371", "source": "World Health Organization", "region": "Global", "date": "2026-12-11T00:00+00:00", "topics": ["Institutions & policy"]}, {"title": "Human Rights Day: Statement by the High Representative on behalf of the EU", "url": "https://www.eeas.europa.eu/delegations/thailand/human-rights-day-statement-high-representative-behalf-eu_en", "source": "EU External Action Service", "region": "Global", "date": "2026-12-10T00:00+00:00", "topics": ["Human rights & development"]}, {"title": "EU grants CRMA Strategic Project status to Australia's Arafura Rare Earths", "url": "https://www.eeas.europa.eu/delegations/australia/eu-grants-crma-strategic-project-status-australias-arafura-rare-earths_en", "source": "EU External Action Service", "region": "Global", "date": "2026-12-10T00:00+00:00", "topics": ["Energy & climate"]}, {"title": "A secure digital space must be safe for women and girls", "url": "https://www.eeas.europa.eu/eupm-armenia/secure-digital-space-must-be-safe-women-and-girls_en", "source": "EU External Action Service", "region": "Global", "date": "2026-12-10T00:00+00:00", "topics": ["Digital & tech", "Human rights & development"]}, {"title": "World malaria report 2026", "url": "https://www.who.int/publications/i/item/9789240127111", "source": "World Health Organization", "region": "Global", "date": "2026-12-09T00:00+00:00", "topics": ["Health"]}, {"title": "European Commission proposes comprehensive package to make EU supply chains more resilient and strengthen its trade toolbox", "url": "https://www.eeas.europa.eu/delegations/gambia/european-commission-proposes-comprehensive-package-make-eu-supply-chains-more-resilient-and_en", "source": "EU External Action Service", "region": "Global", "date": "2026-12-09T00:00+00:00", "topics": ["Trade & economy"]}, {"title": "European Union and AFD join forces with the Government of Fiji to strengthen flood resilience in the Ba catchment", "url": "https://www.eeas.europa.eu/node/470313_en", "source": "EU External Action Service", "region": "Global", "date": "2026-12-09T00:00+00:00", "topics": ["Energy & climate", "Human rights & development"]}]};
+const COUNCIL_STORY={"title": "EU Council creates sanctions framework targeting organised crime", "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/", "source": "Council of the EU", "date": "2026-12-14T00:00+00:00", "region": "Europe", "topics": ["Foreign affairs & security"]};
 let news=[],nTopic='';
 const NTOPICS=['Institutions & policy','Trade & economy','Digital & tech','Energy & climate','Foreign affairs & security','Health','Human rights & development','Agriculture & food'];
 function setNews(d){
  news=(d.items||[]).filter(i=>i&&i.title&&/^https?:\/\//.test(i.url||''));
+ if(!news.some(i=>i.url.replace(/[?#].*$/,'').replace(/\/$/,'')===COUNCIL_STORY.url.replace(/\/$/,'')))news=[...news,COUNCIL_STORY].sort((a,b)=>(Date.parse(b.date)||0)-(Date.parse(a.date)||0));
  refill('nSrc',[...new Set(news.map(i=>i.source))].sort());refill('nReg',[...new Set(news.map(i=>i.region))].sort());
  const u=d.updated?new Date(d.updated):null;
  $('nNote').textContent='Headlines collected every morning from official press pages'+(u&&!isNaN(u)?', last updated '+u.toLocaleString(loc(),{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'')+'.';

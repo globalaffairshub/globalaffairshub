@@ -22,12 +22,12 @@ import yaml
 
 from .common import HERE, Http, Job, Orgs, SourceSkipped, norm_title, norm_url, utcnow
 from .listings import is_expired, publication_rows
-from .sources import adzuna, ats, datagouv_csp, epso, euan, feeds, links, reliefweb, usajobs, workday, taleo
+from .sources import adzuna, ats, revolut, datagouv_csp, epso, euan, feeds, links, reliefweb, usajobs, workday, taleo
 
 ROOT = HERE.parent
 OUT = ROOT / "site" / "jobs.json"
 # when the same vacancy appears twice, keep the copy from the more official source
-PRIORITY = {"euan": 0, "epso": 1, "usajobs": 1, "france_csp": 1, "smartrecruiters": 2, "greenhouse": 2, "lever": 2, "workable": 2,
+PRIORITY = {"euan": 0, "revolut": 1, "epso": 1, "usajobs": 1, "france_csp": 1, "smartrecruiters": 2, "greenhouse": 2, "lever": 2, "workable": 2,
             "workday": 2, "unicef": 2, "osce": 2, "pac_brussels": 4, "pac_dc": 4, "pac_international": 4,
             "reliefweb": 8, "adzuna": 9}
 
@@ -37,6 +37,8 @@ def run_sources(cfg: dict, http: Http, orgs: Orgs, only: set[str] | None):
     def want(name):
         return (only is None or name in only) and (cfg.get(name) or {}).get("enabled", False)
 
+    if want("revolut"):
+        yield "revolut", lambda: revolut.collect(http, orgs)
     if want("euan"):
         yield "euan", lambda: euan.collect(http, orgs, cfg["euan"].get("max_pages", 25))
     if want("epso"):

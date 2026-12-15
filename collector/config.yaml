@@ -171,3 +171,6 @@ news:
     type: links
     url: https://www.who.int/news
     link_pattern: "who\\.int/(news/item|publications/i/item)/"
+
+revolut:
+  enabled: true

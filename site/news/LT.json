@@ -1,22 +1,93 @@
 {
 "country": "Lithuania",
 "code": "LT",
-"updated": "2026-12-13T11:53+00:00",
+"updated": "2026-12-15T16:17+00:00",
 "local": [
 {
-"title": "Panorama - Mediateka",
-"url": "https://www.lrt.lt/mediateka/irasas/2000953065/panorama",
+"title": "Orlen Lietuva pledges EUR 150m solidarity payment",
+"url": "https://www.delfi.lt/en/politics/orlen-lietuva-to-pay-at-least-eur-150mn-as-solidarity-contribution-pm-120348071",
+"source": "delfi.lt",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Šaulių planams Varėnos r . steigti dronų kompetencijų centrą priešinasi meras ir gyventojai",
+"url": "https://www.lrt.lt/naujienos/lietuvoje/2/3144232/sauliu-planams-varenos-r-steigti-dronu-kompetenciju-centra-priesinasi-meras-ir-gyventojai",
 "source": "lrt.lt",
-"date": "2026-12-13T03:00+00:00",
+"date": "2026-12-14T17:45+00:00",
 "lang": "Lithuanian"
 },
 {
-"title": "Panorama ( su vertimu į gestų k .)",
-"url": "https://www.lrt.lt/mediateka/irasas/2000953068/panorama-su-vertimu-i-gestu-k",
+"title": "Ministras apie galimą grėsmę iš Kaliningrado pusės : svarbiausia remtis faktais ir žvalgyba",
+"url": "https://www.lrt.lt/naujienos/lietuvoje/2/3144175/ministras-apie-galima-gresme-is-kaliningrado-puses-svarbiausia-remtis-faktais-ir-zvalgyba",
 "source": "lrt.lt",
-"date": "2026-12-13T03:00+00:00",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Lithuanian"
+},
+{
+"title": "Konservatoriai ir liberalai kviečia Budrį paaiškinti politikos dėl Kinijos ir Baltarusijos",
+"url": "https://www.lrt.lt/naujienos/lietuvoje/2/3144187/konservatoriai-ir-liberalai-kviecia-budri-paaiskinti-politikos-del-kinijos-ir-baltarusijos",
+"source": "lrt.lt",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Lithuanian"
+},
+{
+"title": "Vyriausybė Mykolo Romerio universitetui perdavė mokslo ir studijų centro pastatą",
+"url": "https://www.15min.lt/naujiena/aktualu/lietuva/vyriausybe-mykolo-romerio-universitetui-perdave-mokslo-ir-studiju-centro-pastata-56-2827870",
+"source": "15min.lt",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Lithuanian"
+},
+{
+"title": "„ Elektrum Lietuva vadovė : ar verta statyti saulės elektrinę",
+"url": "https://www.delfi.lt/verslas/energetika/ar-dar-verta-statyti-saules-elektrine-nepriklausomo-tiekejo-vadove-ivertino-gaminanciu-vartotoju-buma-120341752",
+"source": "delfi.lt",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Lithuanian"
+},
+{
+"title": "Pagrindiniame šalies kelyje planuojami svarbūs pokyčiai",
+"url": "https://www.15min.lt/verslas/naujiena/saugukelyje-lt/pagrindiniame-salies-kelyje-planuojami-svarbus-pokyciai-1662-2824846",
+"source": "15min.lt",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Lithuanian"
+},
+{
+"title": "Kas kitąmet iš „ Sodros gaus daugiau pinigų ?",
+"url": "https://www.delfi.lt/verslas/naujienos/kas-kitamet-is-sodros-gaus-daugiau-pinigu-120347658",
+"source": "delfi.lt",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Lithuanian"
+},
+{
+"title": "Viešumoje pasirodė seniai matyta Vilija Blinkevičiūtė : štai kaip atrodo dabar",
+"url": "https://www.15min.lt/zmones/naujiena/lietuva/viesumoje-pasirode-seniai-matyta-vilija-blinkeviciute-stai-kaip-atrodo-dabar-1050-2827856",
+"source": "15min.lt",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Lithuanian"
+},
+{
+"title": "Rimvydas Valatka . Degradų lenciūgėlis",
+"url": "https://www.delfi.lt/news/ringas/lit/degradu-lenciugelis-120347649",
+"source": "delfi.lt",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Lithuanian"
+},
+{
+"title": "Ambasadoje Vokietijoje įsteigta gynybos patarėjo pavaduotojo pareigybė , Švedijoje – gynybos atašė",
+"url": "https://www.15min.lt/naujiena/aktualu/lietuva/ambasadoje-vokietijoje-isteigta-gynybos-patarejo-pavaduotojo-pareigybe-svedijoje-gynybos-atase-56-2827850",
+"source": "15min.lt",
+"date": "2026-12-13T16:45+00:00",
 "lang": "Lithuanian"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "Orlen Lietuva pledges EUR 150m solidarity payment",
+"url": "https://www.delfi.lt/en/politics/orlen-lietuva-to-pay-at-least-eur-150mn-as-solidarity-contribution-pm-120348071",
+"source": "delfi.lt",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+}
+]
 }

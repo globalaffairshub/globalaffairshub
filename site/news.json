@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T14:34+00:00",
+"updated": "2026-12-15T16:17+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,26 @@
 }
 ],
 "items": [
+{
+"title": "Opening Statement by Commissioner Kubilius at the ESA Intermediate Ministerial Meeting",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2841",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-15T15:54+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-15T15:27+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Press release - Hungary: MEPs no longer see a clear risk of a serious breach of EU values",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49333/",
@@ -104,6 +124,16 @@
 ]
 },
 {
+"title": "European Commission transfers in the interest of the service Paula Abreu Marques as Head of Representation in Lisbon",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2833",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-15T09:07+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
 "title": "Press release - EP TODAY",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49322/",
 "source": "European Parliament",
@@ -111,6 +141,26 @@
 "date": "2026-12-15T07:33+00:00",
 "topics": [
 "Institutions & policy"
+]
+},
+{
+"title": "Commission proposes Quality Jobs Act to strengthen workers' rights and give businesses clearer rules",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-14T23:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "EU to issue €110 billion in EU-Bonds in the first half of 2027",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2827",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-14T23:00+00:00",
+"topics": [
+"Trade & economy"
 ]
 },
 {
@@ -134,13 +184,13 @@
 ]
 },
 {
-"title": "Joint press statement by President von der Leyen and Prime Minister Takaichi in the margins of the G20",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832",
+"title": "Factsheet - Circular Economy Act",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2774",
 "source": "European Commission",
 "region": "Europe",
-"date": "2026-12-14T19:24+00:00",
+"date": "2026-12-14T23:00+00:00",
 "topics": [
-"Institutions & policy"
+"Trade & economy"
 ]
 },
 {
@@ -185,16 +235,6 @@
 ]
 },
 {
-"title": "Statement by President von der Leyen at the G20 Summit – Session I: Growth and Deregulation",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2830",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-14T17:28+00:00",
-"topics": [
-"Trade & economy"
-]
-},
-{
 "title": "Press release - Sakharov Prize 2026: press conference on Tuesday at 11.15",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49389/",
 "source": "European Parliament",
@@ -215,16 +255,6 @@
 ]
 },
 {
-"title": "Commission and High Representative present Blueprint to counter foreign information manipulation and interference",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2822",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-14T10:48+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
 "title": "Press release - Press briefing on this week’s plenary session",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49320/",
 "source": "European Parliament",
@@ -235,41 +265,11 @@
 ]
 },
 {
-"title": "Questions and answers on the new EU sanctions framework countering threats posed by organised crime",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2821",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-14T08:58+00:00",
-"topics": [
-"Foreign affairs & security"
-]
-},
-{
-"title": "Commission welcomes new sanctions regime to fight migrant smuggling, human trafficking, and organised crime",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-14T08:27+00:00",
-"topics": [
-"Foreign affairs & security"
-]
-},
-{
 "title": "Evaluation of WHO contribution in Oman 2021–2025: Executive summary",
 "url": "https://www.who.int/publications/i/item/WHO-GPA-IOS-EVL-2026.04",
 "source": "World Health Organization",
 "region": "Global",
 "date": "2026-12-14T00:00+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Joint read-out from President Ursula von der Leyen and President António Costa following their meeting with President Xi Jinping, Miami, 13 December 2026",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-13T23:09+00:00",
 "topics": [
 "Institutions & policy"
 ]

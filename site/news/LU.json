@@ -1,14 +1,50 @@
 {
 "country": "Luxembourg",
 "code": "LU",
-"updated": "2026-12-13T11:53+00:00",
-"local": [],
+"updated": "2026-12-15T16:17+00:00",
+"local": [
+{
+"title": "Luxembourg Announces National Strategy for Industry of the Future",
+"url": "https://www.chronicle.lu/category/business-1/65245",
+"source": "chronicle.lu",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Luxembourg Students Take Part in Landmine Awareness Public Speaking Competition",
+"url": "https://www.chronicle.lu/category/living-in-luxembourg/65243",
+"source": "chronicle.lu",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "LIST Announces Intellectual Property Transfer Agreement With Spinoff StrayProtect",
+"url": "https://www.chronicle.lu/category/business-1/65248",
+"source": "chronicle.lu",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+}
+],
 "intl": [
 {
-"title": "Will 2027 Be the year of the global Euro ?",
-"url": "https://www.interest.co.nz/currencies/141511/barry-eichengreen-says-while-donald-trump-has-opened-door-rival-us-dollar-europe",
-"source": "interest.co.nz",
-"date": "2026-12-13T03:00+00:00",
+"title": "Luxembourg Announces National Strategy for Industry of the Future",
+"url": "https://www.chronicle.lu/category/business-1/65245",
+"source": "chronicle.lu",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Luxembourg Students Take Part in Landmine Awareness Public Speaking Competition",
+"url": "https://www.chronicle.lu/category/living-in-luxembourg/65243",
+"source": "chronicle.lu",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "LIST Announces Intellectual Property Transfer Agreement With Spinoff StrayProtect",
+"url": "https://www.chronicle.lu/category/business-1/65248",
+"source": "chronicle.lu",
+"date": "2026-12-14T17:45+00:00",
 "lang": "English"
 }
 ]

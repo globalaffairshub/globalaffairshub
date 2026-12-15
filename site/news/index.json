@@ -1,17 +1,21 @@
 {
-"updated": "2026-12-15T16:17+00:00",
+"updated": "2026-12-15T18:01+00:00",
 "countries": {
-"LT": {
-"name": "Lithuania",
+"ML": {
+"name": "Mali",
+"count": 1
+},
+"MT": {
+"name": "Malta",
+"count": 1
+},
+"MX": {
+"name": "Mexico",
 "count": 12
 },
-"LU": {
-"name": "Luxembourg",
-"count": 6
-},
-"MY": {
-"name": "Malaysia",
-"count": 20
+"MD": {
+"name": "Moldova",
+"count": 0
 },
 "ZM": {
 "name": "Zambia",
@@ -56,14 +60,6 @@
 "IN": {
 "name": "India",
 "count": 24
-},
-"MD": {
-"name": "Moldova",
-"count": 0
-},
-"MT": {
-"name": "Malta",
-"count": 1
 },
 "TZ": {
 "name": "Tanzania",
@@ -188,10 +184,6 @@
 "XK": {
 "name": "Kosovo",
 "count": 1
-},
-"MX": {
-"name": "Mexico",
-"count": 5
 },
 "IL": {
 "name": "Israel",
@@ -333,6 +325,10 @@
 "name": "Georgia",
 "count": 6
 },
+"LU": {
+"name": "Luxembourg",
+"count": 6
+},
 "EG": {
 "name": "Egypt",
 "count": 17
@@ -340,10 +336,6 @@
 "SG": {
 "name": "Singapore",
 "count": 12
-},
-"ML": {
-"name": "Mali",
-"count": 1
 },
 "VE": {
 "name": "Venezuela",
@@ -397,6 +389,10 @@
 "name": "Yemen",
 "count": 0
 },
+"MY": {
+"name": "Malaysia",
+"count": 20
+},
 "CO": {
 "name": "Colombia",
 "count": 13
@@ -436,6 +432,10 @@
 "AE": {
 "name": "United Arab Emirates",
 "count": 0
+},
+"LT": {
+"name": "Lithuania",
+"count": 12
 },
 "AL": {
 "name": "Albania",

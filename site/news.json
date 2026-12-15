@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T16:17+00:00",
+"updated": "2026-12-15T18:00+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -154,6 +154,16 @@
 ]
 },
 {
+"title": "Joint Press remarks by Executive Vice-President Ribera, Executive Vice-President Séjourné and Commissioner Roswall on the Circular Economy Act",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2828",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-14T23:00+00:00",
+"topics": [
+"Trade & economy"
+]
+},
+{
 "title": "EU to issue €110 billion in EU-Bonds in the first half of 2027",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2827",
 "source": "European Commission",
@@ -176,16 +186,6 @@
 {
 "title": "Questions and answers on the Circular Economy Act",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2773",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-14T23:00+00:00",
-"topics": [
-"Trade & economy"
-]
-},
-{
-"title": "Factsheet - Circular Economy Act",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2774",
 "source": "European Commission",
 "region": "Europe",
 "date": "2026-12-14T23:00+00:00",

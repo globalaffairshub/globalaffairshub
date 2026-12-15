@@ -1,17 +1,21 @@
 {
-"updated": "2026-12-15T12:09+00:00",
+"updated": "2026-12-15T14:34+00:00",
 "countries": {
-"KZ": {
-"name": "Kazakhstan",
-"count": 2
-},
-"KE": {
-"name": "Kenya",
-"count": 3
-},
-"XK": {
-"name": "Kosovo",
+"KG": {
+"name": "Kyrgyzstan",
 "count": 1
+},
+"LV": {
+"name": "Latvia",
+"count": 1
+},
+"LB": {
+"name": "Lebanon",
+"count": 4
+},
+"LY": {
+"name": "Libya",
+"count": 2
 },
 "ZM": {
 "name": "Zambia",
@@ -33,13 +37,13 @@
 "name": "Saudi Arabia",
 "count": 4
 },
-"KG": {
-"name": "Kyrgyzstan",
-"count": 0
-},
 "NO": {
 "name": "Norway",
 "count": 4
+},
+"KZ": {
+"name": "Kazakhstan",
+"count": 2
 },
 "SD": {
 "name": "Sudan",
@@ -96,10 +100,6 @@
 "PA": {
 "name": "Panama",
 "count": 3
-},
-"LY": {
-"name": "Libya",
-"count": 0
 },
 "DE": {
 "name": "Germany",
@@ -181,6 +181,10 @@
 "name": "South Africa",
 "count": 6
 },
+"XK": {
+"name": "Kosovo",
+"count": 1
+},
 "MX": {
 "name": "Mexico",
 "count": 5
@@ -256,10 +260,6 @@
 "CH": {
 "name": "Switzerland",
 "count": 4
-},
-"LV": {
-"name": "Latvia",
-"count": 0
 },
 "SS": {
 "name": "South Sudan",
@@ -381,10 +381,6 @@
 "name": "Algeria",
 "count": 0
 },
-"LB": {
-"name": "Lebanon",
-"count": 4
-},
 "LK": {
 "name": "Sri Lanka",
 "count": 1
@@ -476,6 +472,10 @@
 "BG": {
 "name": "Bulgaria",
 "count": 9
+},
+"KE": {
+"name": "Kenya",
+"count": 3
 },
 "GB": {
 "name": "United Kingdom",

@@ -1,7 +1,15 @@
 {
 "country": "Latvia",
 "code": "LV",
-"updated": "2026-12-13T10:06+00:00",
+"updated": "2026-12-15T14:34+00:00",
 "local": [],
-"intl": []
+"intl": [
+{
+"title": "Security Council , 10295th Meeting ( AM ) Ukraine",
+"url": "http://www.theuknews.com/news/279503240/security-council-10295th-meeting-am-ukraine",
+"source": "theuknews.com",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+}
+]
 }

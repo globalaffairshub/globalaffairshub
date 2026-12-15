@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T12:09+00:00",
+"updated": "2026-12-15T14:34+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -24,6 +24,76 @@
 ],
 "items": [
 {
+"title": "Press release - Hungary: MEPs no longer see a clear risk of a serious breach of EU values",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49333/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-15T13:33+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - Simplifying obligations on packaging waste management for small producers",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49334/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-15T13:03+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - 2026 Sakharov Prize honours the International Criminal Court and its officials",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49327/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-15T12:41+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - Revised CO2 emission targets and more incentives for cleaner cars",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-15T12:33+00:00",
+"topics": [
+"Energy & climate"
+]
+},
+{
+"title": "Press release - MEPs endorse Pablo Hernández de Cos for European Central Bank president",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49332/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-15T12:13+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - New EU payment rules for better protection against fraud and hidden fees",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49330/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-15T12:13+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - European Parliament approves new law to combat child sexual abuse",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49331/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-15T11:53+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
 "title": "Speech by Commissioner Hoekstra in the European Parliament Plenary debate on the Automotive Package",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2834",
 "source": "European Commission",
@@ -41,6 +111,26 @@
 "date": "2026-12-15T07:33+00:00",
 "topics": [
 "Institutions & policy"
+]
+},
+{
+"title": "Circular Economy Act: from resource dependence to European independence",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2771",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-14T23:00+00:00",
+"topics": [
+"Trade & economy"
+]
+},
+{
+"title": "Questions and answers on the Circular Economy Act",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2773",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-14T23:00+00:00",
+"topics": [
+"Trade & economy"
 ]
 },
 {
@@ -185,27 +275,6 @@
 ]
 },
 {
-"title": "2026 EU Industrial Research & Development Investment Scoreboard shows EU companies are stepping up investment in sectors driving competitiveness",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2816",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-13T23:00+00:00",
-"topics": [
-"Trade & economy",
-"Human rights & development"
-]
-},
-{
-"title": "Remarks by Commissioner Hoekstra at the ENVI Council press conference",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2819",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-11T23:00+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
 "title": "WHO Expert Committee on Biological Standardization: eighty-second report",
 "url": "https://www.who.int/publications/i/item/9789240127371",
 "source": "World Health Organization",
@@ -226,46 +295,6 @@
 ]
 },
 {
-"title": "Press release - Press briefing on next week’s plenary session",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49319/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-10T14:03+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Press release - Deal to secure military mobility in the EU",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49241/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-10T03:23+00:00",
-"topics": [
-"Foreign affairs & security"
-]
-},
-{
-"title": "Press release - Digital euro deal: innovation to secure sovereignty, privacy and stability",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-10T02:33+00:00",
-"topics": [
-"Digital & tech"
-]
-},
-{
-"title": "Press release - Citizens want EU to invest more in strategic autonomy, poll shows",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49247/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-09T06:53+00:00",
-"topics": [
-"Trade & economy"
-]
-},
-{
 "title": "World malaria report 2026",
 "url": "https://www.who.int/publications/i/item/9789240127111",
 "source": "World Health Organization",
@@ -273,36 +302,6 @@
 "date": "2026-12-09T00:00+00:00",
 "topics": [
 "Health"
-]
-},
-{
-"title": "Press release - High-level political dialogue to mark International Human Rights Day",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261208IPR49301/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-08T16:33+00:00",
-"topics": [
-"Human rights & development"
-]
-},
-{
-"title": "Press release - Economics Committee backs EU-level supervision for, and integration of, financial markets",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49246/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-07T18:43+00:00",
-"topics": [
-"Trade & economy"
-]
-},
-{
-"title": "Press release - MEPs reshape Commission plan for EU carbon market after 2030",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49239/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-07T18:33+00:00",
-"topics": [
-"Trade & economy"
 ]
 },
 {

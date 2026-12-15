@@ -1,7 +1,22 @@
 {
 "country": "Estonia",
 "code": "EE",
-"updated": "2026-12-12T14:07+00:00",
+"updated": "2026-12-14T23:53+00:00",
 "local": [],
-"intl": []
+"intl": [
+{
+"title": "Russia almost certainly does not want war with NATO",
+"url": "http://www.theuknews.com/news/279503243/russia-almost-certainly-does-not-want-war-with-nato-uk-intelligence",
+"source": "theuknews.com",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "British hacking claims fit a pattern",
+"url": "http://www.theuknews.com/news/279502930/british-hacking-claims-fit-a-pattern-kremlin",
+"source": "theuknews.com",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+}
+]
 }

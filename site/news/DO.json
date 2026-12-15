@@ -1,15 +1,65 @@
 {
 "country": "Dominican Republic",
 "code": "DO",
-"updated": "2026-12-12T14:07+00:00",
+"updated": "2026-12-14T23:53+00:00",
 "local": [
 {
-"title": "Ministerio de Educación audita fondos envía a escuelas para reparaciones menores y material gastable",
-"url": "https://elnacional.com.do/nacionales/ministerio-educacion-audita-fondos-envia-escuelas-reparaciones-menores-material-gastable_588449.html",
+"title": "Galliani , nuevo presidente de la Federación Italiana de Fútbol tras ganar las elecciones",
+"url": "https://elnacional.com.do/deportes/galliani-nuevo-presidente-federacion-italiana-futbol-ganar-elecciones_588785.html",
 "source": "elnacional.com.do",
-"date": "2026-12-10T15:00+00:00",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Luis Abinader vuelve al top 3 de los presidentes mejor valorados de Latinoamérica",
+"url": "https://elnacional.com.do/nacionales/luis-abinader-vuelve-top-3-presidentes-mejor-valorados-latinoamerica_588783.html",
+"source": "elnacional.com.do",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "ADP le declara la guerra a EDUCA y al CONEP y le acusa de querer alzarse con el 4 % como si fuera un botín",
+"url": "https://elnacional.com.do/nacionales/adp-le-declara-guerra-educa-conep-le-acusa-querer-alzarse-botin-4_588786.html",
+"source": "elnacional.com.do",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Participación Ciudadana alerta sobre lentitud de casos de corrupción y financiamiento político",
+"url": "https://elnacional.com.do/nacionales/participacion-ciudadana-alerta-sobre-lentitud-casos-corrupcion-financiamiento-politico_588789.html",
+"source": "elnacional.com.do",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Haití tiene apenas un millón de electores inscritos en su padrón electoral",
+"url": "https://elnacional.com.do/mundo/consejo-electoral-haiti-confirmo-millon-registrado-padron-electoral_588784.html",
+"source": "elnacional.com.do",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Rechazan forma en que gobierno lleva a cabo proceso para desalojo en Pedro Brand",
+"url": "https://proceso.com.do/2026/12/12/rechazan-forma-en-que-gobierno-lleva-a-cabo-proceso-para-desalojo-en-pedro-brand/",
+"source": "proceso.com.do",
+"date": "2026-12-13T03:00+00:00",
+"lang": "Spanish"
+},
+{
+"title": "No se ven policías de operativo Navidad Segura en calles zona comercial de Herrera SDO",
+"url": "https://proceso.com.do/2026/12/12/no-se-ven-policias-de-operativo-navidad-segura-en-calles-zona-comercial-de-herrera-sdo/",
+"source": "proceso.com.do",
+"date": "2026-12-13T03:00+00:00",
 "lang": "Spanish"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "Haiti - FLASH : More than 2 , 000 Dominican soldiers are taking part in maneuvers on the border with Haiti",
+"url": "https://www.haitilibre.com/en/news-49103-haiti-flash-more-than-2-000-dominican-soldiers-are-taking-part-in-maneuvers-on-the-border-with-haiti.html",
+"source": "haitilibre.com",
+"date": "2026-12-13T16:45+00:00",
+"lang": "English"
+}
+]
 }

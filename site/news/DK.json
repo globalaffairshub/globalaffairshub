@@ -1,7 +1,51 @@
 {
 "country": "Denmark",
 "code": "DK",
-"updated": "2026-12-12T14:07+00:00",
-"local": [],
-"intl": []
+"updated": "2026-12-14T23:53+00:00",
+"local": [
+{
+"title": "Norges statsminister til møde med Rusland",
+"url": "https://ekstrabladet.dk/nyheder/norges-statsminister-til-moede-med-ruslands-udenrigsminister/11384547",
+"source": "ekstrabladet.dk",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Danish"
+},
+{
+"title": "Mulig udfordrer til Le Pen samler 15 . 000 støtter i Lyon",
+"url": "https://www.bt.dk/udland/mulig-udfordrer-til-le-pen-samler-15000-stoetter-i-lyon",
+"source": "bt.dk",
+"date": "2026-12-13T16:45+00:00",
+"lang": "Danish"
+}
+],
+"intl": [
+{
+"title": "Security Council , 10295th Meeting ( AM ) Ukraine",
+"url": "http://www.theuknews.com/news/279503240/security-council-10295th-meeting-am-ukraine",
+"source": "theuknews.com",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Inside united kingdom and Denmark new youth mobility scheme to get round exclusion from EU deal",
+"url": "https://www.thenews.com.pk/latest/1427529-inside-uk-and-denmark-new-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
+"source": "thenews.com.pk",
+"date": "2026-12-13T16:45+00:00",
+"lang": "English"
+},
+{
+"title": "Will 2027 Be the year of the global Euro ?",
+"url": "https://www.interest.co.nz/currencies/141511/barry-eichengreen-says-while-donald-trump-has-opened-door-rival-us-dollar-europe",
+"source": "interest.co.nz",
+"date": "2026-12-13T03:00+00:00",
+"lang": "English"
+},
+{
+"title": "Border Agents Continue To Apprehend Gotaways At Northern , Southern Borders",
+"url": "https://arizonadailyindependent.com/2026/12/12/border-agents-continue-to-apprehend-gotaways-at-northern-southern-borders/",
+"source": "arizonadailyindependent.com",
+"date": "2026-12-13T03:00+00:00",
+"lang": "English"
+}
+]
 }

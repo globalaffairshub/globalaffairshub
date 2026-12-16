@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T07:42+00:00",
+"updated": "2026-12-16T09:34+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,46 @@
 }
 ],
 "items": [
+{
+"title": "Opening remarks by Commissioner Serafin during the European Parliament debate \"Preparation of the European Council meeting of 17-18 December 2026\" in Strasbourg",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-16T09:15+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - Corporate cars and vans: increasing the share of clean vehicles",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49329/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-16T09:03+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Commission adopts first list of non-OECD countries that can receive certain non-hazardous waste from the EU under Waste Shipment Regulation",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2848",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-16T07:55+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - EP TODAY",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49323/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-16T07:33+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Opening Statement by Commissioner Kubilius at the ESA Intermediate Ministerial Meeting",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2841",
@@ -174,26 +214,6 @@
 ]
 },
 {
-"title": "Circular Economy Act: from resource dependence to European independence",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2771",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-14T23:00+00:00",
-"topics": [
-"Trade & economy"
-]
-},
-{
-"title": "Questions and answers on the Circular Economy Act",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2773",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-14T23:00+00:00",
-"topics": [
-"Trade & economy"
-]
-},
-{
 "title": "Press release - Fisheries Committee insists on future EU budget support for small-scale fishing",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261123IPR49036/",
 "source": "European Parliament",
@@ -240,26 +260,6 @@
 "source": "European Parliament",
 "region": "Europe",
 "date": "2026-12-14T17:06+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Press release - EP TODAY",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49321/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-14T14:03+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Press release - Press briefing on this week’s plenary session",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49320/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-14T10:03+00:00",
 "topics": [
 "Institutions & policy"
 ]

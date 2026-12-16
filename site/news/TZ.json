@@ -1,7 +1,65 @@
 {
 "country": "Tanzania",
 "code": "TZ",
-"updated": "2026-12-14T06:26+00:00",
-"local": [],
-"intl": []
+"updated": "2026-12-16T09:34+00:00",
+"local": [
+{
+"title": "WHO donates 7 vehicles worth 876m /- to Tanzania to bolster preparedness for disease outbreaks",
+"url": "https://dailynews.co.tz/who-donates-7-vehicles-worth-876m-to-tanzania-to-bolster-preparedness-for-disease-outbreaks/",
+"source": "dailynews.co.tz",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Jamii LLM : Breaking language barriers , unlocking opportunities",
+"url": "https://dailynews.co.tz/jamii-llm-breaking-language-barriers-unlocking-opportunities/",
+"source": "dailynews.co.tz",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Why Zanzibar New Workplace Safety Law Raises Hope for Workers Facing Daily Risks",
+"url": "https://dailynews.co.tz/why-zanzibars-new-workplace-safety-law-raises-hope-for-workers-facing-daily-risks-2/",
+"source": "dailynews.co.tz",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+}
+],
+"intl": [
+{
+"title": "Tanzania Debt Remains Sustainable , Says Finance Minister",
+"url": "https://allafrica.com/stories/202612160115.html",
+"source": "allafrica.com",
+"date": "2026-12-16T05:30+00:00",
+"lang": "English"
+},
+{
+"title": "Tanzania National Debt Hits 122 . 81tri / - As It Maintains the Debt Remains Sustainable",
+"url": "https://allafrica.com/stories/202612160117.html",
+"source": "allafrica.com",
+"date": "2026-12-16T05:30+00:00",
+"lang": "English"
+},
+{
+"title": "Tanzania : Zanzibar Adopts SDA Technology to Reduce Maternal and Newborn Deaths",
+"url": "https://allafrica.com/stories/202612160108.html",
+"source": "allafrica.com",
+"date": "2026-12-16T05:30+00:00",
+"lang": "English"
+},
+{
+"title": "WHO donates 7 vehicles worth 876m /- to Tanzania to bolster preparedness for disease outbreaks",
+"url": "https://dailynews.co.tz/who-donates-7-vehicles-worth-876m-to-tanzania-to-bolster-preparedness-for-disease-outbreaks/",
+"source": "dailynews.co.tz",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Jamii LLM : Breaking language barriers , unlocking opportunities",
+"url": "https://dailynews.co.tz/jamii-llm-breaking-language-barriers-unlocking-opportunities/",
+"source": "dailynews.co.tz",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+}
+]
 }

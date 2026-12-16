@@ -1,21 +1,33 @@
 {
-"updated": "2026-12-16T15:24+00:00",
+"updated": "2026-12-16T17:17+00:00",
 "countries": {
-"US": {
-"name": "United States",
+"VE": {
+"name": "Venezuela",
+"count": 21
+},
+"VN": {
+"name": "Vietnam",
 "count": 24
 },
-"UY": {
-"name": "Uruguay",
-"count": 3
+"EU": {
+"name": "European Union",
+"count": 12
 },
-"UZ": {
-"name": "Uzbekistan",
-"count": 6
+"YE": {
+"name": "Yemen",
+"count": 8
 },
 "ZM": {
 "name": "Zambia",
-"count": 0
+"count": 1
+},
+"DZ": {
+"name": "Algeria",
+"count": 1
+},
+"AF": {
+"name": "Afghanistan",
+"count": 6
 },
 "FJ": {
 "name": "Fiji",
@@ -153,6 +165,10 @@
 "name": "Ukraine",
 "count": 24
 },
+"UZ": {
+"name": "Uzbekistan",
+"count": 6
+},
 "EC": {
 "name": "Ecuador",
 "count": 1
@@ -168,6 +184,10 @@
 "SE": {
 "name": "Sweden",
 "count": 16
+},
+"US": {
+"name": "United States",
+"count": 24
 },
 "CY": {
 "name": "Cyprus",
@@ -196,10 +216,6 @@
 "BD": {
 "name": "Bangladesh",
 "count": 16
-},
-"AF": {
-"name": "Afghanistan",
-"count": 2
 },
 "CN": {
 "name": "China",
@@ -273,10 +289,6 @@
 "name": "Dominican Republic",
 "count": 8
 },
-"VN": {
-"name": "Vietnam",
-"count": 18
-},
 "IS": {
 "name": "Iceland",
 "count": 1
@@ -309,10 +321,6 @@
 "name": "Costa Rica",
 "count": 1
 },
-"EU": {
-"name": "European Union",
-"count": 12
-},
 "RO": {
 "name": "Romania",
 "count": 24
@@ -340,10 +348,6 @@
 "ML": {
 "name": "Mali",
 "count": 1
-},
-"VE": {
-"name": "Venezuela",
-"count": 9
 },
 "MK": {
 "name": "North Macedonia",
@@ -377,10 +381,6 @@
 "name": "Montenegro",
 "count": 1
 },
-"DZ": {
-"name": "Algeria",
-"count": 0
-},
 "LB": {
 "name": "Lebanon",
 "count": 4
@@ -388,10 +388,6 @@
 "LK": {
 "name": "Sri Lanka",
 "count": 1
-},
-"YE": {
-"name": "Yemen",
-"count": 0
 },
 "MY": {
 "name": "Malaysia",
@@ -404,6 +400,10 @@
 "AU": {
 "name": "Australia",
 "count": 18
+},
+"UY": {
+"name": "Uruguay",
+"count": 3
 },
 "SK": {
 "name": "Slovakia",

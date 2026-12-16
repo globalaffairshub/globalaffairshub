@@ -1,7 +1,72 @@
 {
 "country": "South Sudan",
 "code": "SS",
-"updated": "2026-12-14T02:38+00:00",
-"local": [],
-"intl": []
+"updated": "2026-12-16T05:23+00:00",
+"local": [
+{
+"title": "Abdelbagi SSOA names candidates for state governorships , Greater Pibor",
+"url": "https://www.radiotamazuj.org/en/news/article/abdelbagis-ssoa-names-candidates-for-state-governorships-greater-pibor",
+"source": "radiotamazuj.org",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Five killed in cattle raid in Duk County",
+"url": "https://www.radiotamazuj.org/en/news/article/five-killed-in-cattle-raid-in-duk-county",
+"source": "radiotamazuj.org",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "RSF - led government launches New Sudan News Agency in Nyala",
+"url": "https://www.radiotamazuj.org/en/news/article/rsf-led-government-launches-new-sudan-news-agency-in-nyala",
+"source": "radiotamazuj.org",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Former commissioner Wani political flip - flop causes confusion",
+"url": "https://www.radiotamazuj.org/en/news/article/former-juba-commissioner-wanis-political-flip-flop-causes-confusion",
+"source": "radiotamazuj.org",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Norway commits additional $5 million to boost food security in South Sudan",
+"url": "https://www.radiotamazuj.org/en/news/article/norway-commits-additional-5-million-to-boost-food-security-in-south-sudan",
+"source": "radiotamazuj.org",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+}
+],
+"intl": [
+{
+"title": "Abdelbagi SSOA names candidates for state governorships , Greater Pibor",
+"url": "https://www.radiotamazuj.org/en/news/article/abdelbagis-ssoa-names-candidates-for-state-governorships-greater-pibor",
+"source": "radiotamazuj.org",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Five killed in cattle raid in Duk County",
+"url": "https://www.radiotamazuj.org/en/news/article/five-killed-in-cattle-raid-in-duk-county",
+"source": "radiotamazuj.org",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Former commissioner Wani political flip - flop causes confusion",
+"url": "https://www.radiotamazuj.org/en/news/article/former-juba-commissioner-wanis-political-flip-flop-causes-confusion",
+"source": "radiotamazuj.org",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Norway commits additional $5 million to boost food security in South Sudan",
+"url": "https://www.radiotamazuj.org/en/news/article/norway-commits-additional-5-million-to-boost-food-security-in-south-sudan",
+"source": "radiotamazuj.org",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+}
+]
 }

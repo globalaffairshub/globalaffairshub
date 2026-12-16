@@ -1,7 +1,30 @@
 {
 "country": "Uruguay",
 "code": "UY",
-"updated": "2026-12-14T06:47+00:00",
-"local": [],
-"intl": []
+"updated": "2026-12-16T15:24+00:00",
+"local": [
+{
+"title": "No honrarás a tu padre - Semanario Brecha",
+"url": "https://brecha.com.uy/pod-no-honraras-a-tu-padre/",
+"source": "brecha.com.uy",
+"date": "2026-12-16T05:30+00:00",
+"lang": "Spanish"
+}
+],
+"intl": [
+{
+"title": "Brazil , Canada and Mexico agree to deepen trade ties and fight organized crime",
+"url": "https://www.manilatimes.net/2026/12/16/world/americas-emea/brazil-canada-and-mexico-agree-to-deepen-trade-ties-and-fight-organized-crime/2491121",
+"source": "manilatimes.net",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "Milei to meet Andy Burnham in G20 summit amid tensions over Malvinas",
+"url": "https://buenosairesherald.com/politics/milei-to-meet-andy-burnham-in-g20-summit-amid-tensions-over-malvinas",
+"source": "buenosairesherald.com",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+}
+]
 }

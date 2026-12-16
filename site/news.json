@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T13:38+00:00",
+"updated": "2026-12-16T15:24+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,26 @@
 }
 ],
 "items": [
+{
+"title": "Joint press release following the EU-India Leaders' Meeting",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-16T13:24+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "President von der Leyen participates in the G20 Summit in Miami strengthening the EU's geopolitical position",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2856",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-16T13:15+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Press release - More trade with Indonesia, less dependence on China",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/",
@@ -104,38 +124,18 @@
 ]
 },
 {
+"title": "EU and India sign landmark Free Trade Agreement",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-15T23:00+00:00",
+"topics": [
+"Trade & economy"
+]
+},
+{
 "title": "Commission decides to refer Spain to the Court of Justice of the European Union for breach of the public procurement rules in relation to two motorway concessions",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-15T23:00+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Commission proposes new rules for western Mediterranean to give fishers more stable planning conditions",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2847",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-15T23:00+00:00",
-"topics": [
-"Agriculture & food"
-]
-},
-{
-"title": "Commission presents fairer and simpler VAT rules for travel agents and passenger transport*",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2846",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-15T23:00+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "December infringements package: key decisions",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/inf_26_2491",
 "source": "European Commission",
 "region": "Europe",
 "date": "2026-12-15T23:00+00:00",

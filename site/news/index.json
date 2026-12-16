@@ -1,89 +1,209 @@
 {
-"updated": "2026-12-16T13:38+00:00",
+"updated": "2026-12-16T15:24+00:00",
 "countries": {
-"UG": {
-"name": "Uganda",
-"count": 3
-},
-"UA": {
-"name": "Ukraine",
+"US": {
+"name": "United States",
 "count": 24
 },
-"AE": {
-"name": "United Arab Emirates",
-"count": 8
+"UY": {
+"name": "Uruguay",
+"count": 3
 },
-"GB": {
-"name": "United Kingdom",
-"count": 20
-},
-"MA": {
-"name": "Morocco",
-"count": 2
-},
-"ET": {
-"name": "Ethiopia",
+"UZ": {
+"name": "Uzbekistan",
 "count": 6
 },
-"BG": {
-"name": "Bulgaria",
-"count": 9
-},
-"MD": {
-"name": "Moldova",
+"ZM": {
+"name": "Zambia",
 "count": 0
 },
-"SI": {
-"name": "Slovenia",
-"count": 4
-},
-"AZ": {
-"name": "Azerbaijan",
-"count": 7
-},
-"CR": {
-"name": "Costa Rica",
-"count": 1
+"FJ": {
+"name": "Fiji",
+"count": 2
 },
 "QA": {
 "name": "Qatar",
 "count": 5
 },
-"ML": {
-"name": "Mali",
+"CI": {
+"name": "Côte d'Ivoire",
 "count": 1
 },
-"SS": {
-"name": "South Sudan",
+"SA": {
+"name": "Saudi Arabia",
+"count": 5
+},
+"KG": {
+"name": "Kyrgyzstan",
+"count": 1
+},
+"NO": {
+"name": "Norway",
+"count": 11
+},
+"KZ": {
+"name": "Kazakhstan",
+"count": 2
+},
+"SD": {
+"name": "Sudan",
 "count": 9
+},
+"AR": {
+"name": "Argentina",
+"count": 10
+},
+"IN": {
+"name": "India",
+"count": 24
+},
+"MD": {
+"name": "Moldova",
+"count": 0
+},
+"MT": {
+"name": "Malta",
+"count": 1
+},
+"TZ": {
+"name": "Tanzania",
+"count": 8
+},
+"SY": {
+"name": "Syria",
+"count": 9
+},
+"RS": {
+"name": "Serbia",
+"count": 13
+},
+"TJ": {
+"name": "Tajikistan",
+"count": 1
+},
+"NL": {
+"name": "Netherlands",
+"count": 4
+},
+"BO": {
+"name": "Bolivia",
+"count": 3
+},
+"RW": {
+"name": "Rwanda",
+"count": 1
+},
+"AT": {
+"name": "Austria",
+"count": 6
+},
+"PA": {
+"name": "Panama",
+"count": 6
+},
+"LY": {
+"name": "Libya",
+"count": 2
+},
+"DE": {
+"name": "Germany",
+"count": 16
+},
+"FI": {
+"name": "Finland",
+"count": 8
+},
+"CZ": {
+"name": "Czechia",
+"count": 4
+},
+"NE": {
+"name": "Niger",
+"count": 6
+},
+"PE": {
+"name": "Peru",
+"count": 9
+},
+"BE": {
+"name": "Belgium",
+"count": 3
+},
+"PK": {
+"name": "Pakistan",
+"count": 24
+},
+"SI": {
+"name": "Slovenia",
+"count": 4
+},
+"PL": {
+"name": "Poland",
+"count": 14
+},
+"NG": {
+"name": "Nigeria",
+"count": 24
+},
+"EE": {
+"name": "Estonia",
+"count": 2
+},
+"UA": {
+"name": "Ukraine",
+"count": 24
 },
 "EC": {
 "name": "Ecuador",
 "count": 1
 },
-"CH": {
-"name": "Switzerland",
-"count": 13
+"HT": {
+"name": "Haiti",
+"count": 7
 },
-"TH": {
-"name": "Thailand",
-"count": 6
+"HR": {
+"name": "Croatia",
+"count": 0
 },
-"AM": {
-"name": "Armenia",
-"count": 10
+"SE": {
+"name": "Sweden",
+"count": 16
 },
-"IS": {
-"name": "Iceland",
+"CY": {
+"name": "Cyprus",
+"count": 4
+},
+"ZA": {
+"name": "South Africa",
+"count": 23
+},
+"XK": {
+"name": "Kosovo",
 "count": 1
 },
-"RO": {
-"name": "Romania",
+"MX": {
+"name": "Mexico",
+"count": 12
+},
+"IL": {
+"name": "Israel",
 "count": 24
 },
-"BE": {
-"name": "Belgium",
+"UG": {
+"name": "Uganda",
 "count": 3
+},
+"BD": {
+"name": "Bangladesh",
+"count": 16
+},
+"AF": {
+"name": "Afghanistan",
+"count": 2
+},
+"CN": {
+"name": "China",
+"count": 24
 },
 "CL": {
 "name": "Chile",
@@ -93,257 +213,241 @@
 "name": "Cambodia",
 "count": 2
 },
-"HU": {
-"name": "Hungary",
-"count": 7
+"NP": {
+"name": "Nepal",
+"count": 5
 },
-"KE": {
-"name": "Kenya",
-"count": 3
-},
-"RW": {
-"name": "Rwanda",
-"count": 1
-},
-"SY": {
-"name": "Syria",
-"count": 9
-},
-"ID": {
-"name": "Indonesia",
-"count": 17
-},
-"PE": {
-"name": "Peru",
-"count": 9
-},
-"IE": {
-"name": "Ireland",
-"count": 17
-},
-"DZ": {
-"name": "Algeria",
-"count": 0
-},
-"SO": {
-"name": "Somalia",
-"count": 1
-},
-"EE": {
-"name": "Estonia",
-"count": 2
-},
-"KG": {
-"name": "Kyrgyzstan",
-"count": 1
-},
-"TZ": {
-"name": "Tanzania",
-"count": 8
-},
-"IN": {
-"name": "India",
-"count": 24
-},
-"PL": {
-"name": "Poland",
-"count": 14
-},
-"TR": {
-"name": "Türkiye",
-"count": 17
-},
-"LU": {
-"name": "Luxembourg",
-"count": 6
-},
-"YE": {
-"name": "Yemen",
-"count": 0
+"IT": {
+"name": "Italy",
+"count": 20
 },
 "MM": {
 "name": "Myanmar",
 "count": 2
 },
+"AZ": {
+"name": "Azerbaijan",
+"count": 7
+},
+"SO": {
+"name": "Somalia",
+"count": 1
+},
+"TH": {
+"name": "Thailand",
+"count": 6
+},
+"TR": {
+"name": "Türkiye",
+"count": 17
+},
+"ES": {
+"name": "Spain",
+"count": 16
+},
+"IQ": {
+"name": "Iraq",
+"count": 0
+},
+"HU": {
+"name": "Hungary",
+"count": 7
+},
+"CH": {
+"name": "Switzerland",
+"count": 13
+},
+"LV": {
+"name": "Latvia",
+"count": 1
+},
+"SS": {
+"name": "South Sudan",
+"count": 9
+},
 "TN": {
 "name": "Tunisia",
+"count": 1
+},
+"DO": {
+"name": "Dominican Republic",
+"count": 8
+},
+"VN": {
+"name": "Vietnam",
+"count": 18
+},
+"IS": {
+"name": "Iceland",
+"count": 1
+},
+"MA": {
+"name": "Morocco",
+"count": 2
+},
+"MZ": {
+"name": "Mozambique",
+"count": 1
+},
+"GR": {
+"name": "Greece",
+"count": 13
+},
+"ID": {
+"name": "Indonesia",
+"count": 17
+},
+"BA": {
+"name": "Bosnia and Herzegovina",
+"count": 0
+},
+"PT": {
+"name": "Portugal",
+"count": 4
+},
+"CR": {
+"name": "Costa Rica",
+"count": 1
+},
+"EU": {
+"name": "European Union",
+"count": 12
+},
+"RO": {
+"name": "Romania",
+"count": 24
+},
+"CM": {
+"name": "Cameroon",
+"count": 3
+},
+"GE": {
+"name": "Georgia",
+"count": 6
+},
+"LU": {
+"name": "Luxembourg",
+"count": 6
+},
+"EG": {
+"name": "Egypt",
+"count": 17
+},
+"SG": {
+"name": "Singapore",
+"count": 11
+},
+"ML": {
+"name": "Mali",
 "count": 1
 },
 "VE": {
 "name": "Venezuela",
 "count": 9
 },
-"GT": {
-"name": "Guatemala",
-"count": 2
+"MK": {
+"name": "North Macedonia",
+"count": 12
 },
-"LV": {
-"name": "Latvia",
-"count": 1
+"JO": {
+"name": "Jordan",
+"count": 7
 },
-"CY": {
-"name": "Cyprus",
-"count": 4
-},
-"SE": {
-"name": "Sweden",
-"count": 16
-},
-"ME": {
-"name": "Montenegro",
-"count": 1
-},
-"LK": {
-"name": "Sri Lanka",
-"count": 1
-},
-"EG": {
-"name": "Egypt",
+"IE": {
+"name": "Ireland",
 "count": 17
-},
-"PK": {
-"name": "Pakistan",
-"count": 24
-},
-"LY": {
-"name": "Libya",
-"count": 2
-},
-"AF": {
-"name": "Afghanistan",
-"count": 2
-},
-"BO": {
-"name": "Bolivia",
-"count": 3
 },
 "JP": {
 "name": "Japan",
 "count": 23
 },
-"VN": {
-"name": "Vietnam",
-"count": 18
+"GT": {
+"name": "Guatemala",
+"count": 2
 },
-"AT": {
-"name": "Austria",
-"count": 6
-},
-"MT": {
-"name": "Malta",
-"count": 1
-},
-"FR": {
-"name": "France",
-"count": 13
-},
-"XK": {
-"name": "Kosovo",
-"count": 1
-},
-"IT": {
-"name": "Italy",
-"count": 20
-},
-"HR": {
-"name": "Croatia",
+"SN": {
+"name": "Senegal",
 "count": 0
-},
-"US": {
-"name": "United States",
-"count": 24
 },
 "ZW": {
 "name": "Zimbabwe",
 "count": 2
 },
-"ZM": {
-"name": "Zambia",
+"ME": {
+"name": "Montenegro",
+"count": 1
+},
+"DZ": {
+"name": "Algeria",
 "count": 0
 },
 "LB": {
 "name": "Lebanon",
 "count": 4
 },
-"MK": {
-"name": "North Macedonia",
-"count": 12
+"LK": {
+"name": "Sri Lanka",
+"count": 1
 },
-"SN": {
-"name": "Senegal",
+"YE": {
+"name": "Yemen",
 "count": 0
 },
-"IQ": {
-"name": "Iraq",
-"count": 0
+"MY": {
+"name": "Malaysia",
+"count": 20
 },
-"EU": {
-"name": "European Union",
-"count": 12
-},
-"PH": {
-"name": "Philippines",
-"count": 4
-},
-"DK": {
-"name": "Denmark",
-"count": 6
-},
-"RS": {
-"name": "Serbia",
+"CO": {
+"name": "Colombia",
 "count": 13
 },
-"BA": {
-"name": "Bosnia and Herzegovina",
-"count": 0
+"AU": {
+"name": "Australia",
+"count": 18
 },
-"IL": {
-"name": "Israel",
-"count": 24
+"SK": {
+"name": "Slovakia",
+"count": 1
 },
-"NO": {
-"name": "Norway",
-"count": 11
+"FR": {
+"name": "France",
+"count": 13
 },
-"SA": {
-"name": "Saudi Arabia",
-"count": 5
-},
-"PA": {
-"name": "Panama",
+"ET": {
+"name": "Ethiopia",
 "count": 6
 },
-"DO": {
-"name": "Dominican Republic",
+"BR": {
+"name": "Brazil",
+"count": 12
+},
+"AM": {
+"name": "Armenia",
+"count": 10
+},
+"GY": {
+"name": "Guyana",
+"count": 3
+},
+"AE": {
+"name": "United Arab Emirates",
 "count": 8
 },
 "LT": {
 "name": "Lithuania",
 "count": 12
 },
-"CI": {
-"name": "Côte d'Ivoire",
-"count": 1
+"AL": {
+"name": "Albania",
+"count": 8
 },
-"BD": {
-"name": "Bangladesh",
-"count": 16
+"DK": {
+"name": "Denmark",
+"count": 6
 },
-"CZ": {
-"name": "Czechia",
-"count": 4
-},
-"SD": {
-"name": "Sudan",
-"count": 9
-},
-"UY": {
-"name": "Uruguay",
-"count": 0
-},
-"TJ": {
-"name": "Tajikistan",
-"count": 1
+"NZ": {
+"name": "New Zealand",
+"count": 2
 },
 "CV": {
 "name": "Cabo Verde",
@@ -353,133 +457,29 @@
 "name": "Ghana",
 "count": 0
 },
-"MX": {
-"name": "Mexico",
-"count": 12
-},
-"GR": {
-"name": "Greece",
-"count": 13
-},
-"HT": {
-"name": "Haiti",
-"count": 7
-},
-"CM": {
-"name": "Cameroon",
-"count": 3
-},
-"CO": {
-"name": "Colombia",
-"count": 13
+"PH": {
+"name": "Philippines",
+"count": 4
 },
 "KR": {
 "name": "South Korea",
 "count": 19
 },
-"MY": {
-"name": "Malaysia",
-"count": 20
-},
-"MZ": {
-"name": "Mozambique",
-"count": 1
-},
-"ES": {
-"name": "Spain",
-"count": 16
-},
-"AL": {
-"name": "Albania",
-"count": 8
-},
-"FJ": {
-"name": "Fiji",
-"count": 2
-},
-"FI": {
-"name": "Finland",
-"count": 8
-},
-"NG": {
-"name": "Nigeria",
-"count": 24
-},
-"CN": {
-"name": "China",
-"count": 24
-},
-"SK": {
-"name": "Slovakia",
-"count": 1
-},
-"KZ": {
-"name": "Kazakhstan",
-"count": 2
-},
-"JO": {
-"name": "Jordan",
-"count": 7
-},
-"SG": {
-"name": "Singapore",
-"count": 11
-},
-"NZ": {
-"name": "New Zealand",
-"count": 2
-},
-"GE": {
-"name": "Georgia",
-"count": 6
-},
-"ZA": {
-"name": "South Africa",
-"count": 23
-},
-"NE": {
-"name": "Niger",
-"count": 6
-},
-"AR": {
-"name": "Argentina",
-"count": 10
-},
-"UZ": {
-"name": "Uzbekistan",
-"count": 3
-},
-"BR": {
-"name": "Brazil",
-"count": 12
-},
 "CA": {
 "name": "Canada",
 "count": 23
 },
-"NP": {
-"name": "Nepal",
-"count": 5
+"BG": {
+"name": "Bulgaria",
+"count": 9
 },
-"GY": {
-"name": "Guyana",
+"KE": {
+"name": "Kenya",
 "count": 3
 },
-"DE": {
-"name": "Germany",
-"count": 16
-},
-"AU": {
-"name": "Australia",
-"count": 18
-},
-"PT": {
-"name": "Portugal",
-"count": 4
-},
-"NL": {
-"name": "Netherlands",
-"count": 4
+"GB": {
+"name": "United Kingdom",
+"count": 20
 }
 }
 }

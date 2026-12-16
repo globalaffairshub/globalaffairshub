@@ -1,29 +1,120 @@
 {
 "country": "Sweden",
 "code": "SE",
-"updated": "2026-12-14T04:28+00:00",
+"updated": "2026-12-16T07:43+00:00",
 "local": [
 {
-"title": "Putins största skräck är hans egna soldater",
-"url": "https://www.expressen.se/nyheter/varlden/putins-storsta-skrack-ar-hans-egna-soldater/",
-"source": "expressen.se",
-"date": "2026-12-13T16:45+00:00",
+"title": "Centern får vad man förtjänar i opinionen – Arbetarbladet",
+"url": "https://www.arbetarbladet.se/ledare/centern-far-vad-man-fortjanar-i-opinionen/",
+"source": "arbetarbladet.se",
+"date": "2026-12-16T05:30+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Kaoset : Så tappade SD kontrollen över sina poster",
+"url": "https://www.arbetarbladet.se/ockelbo/kaoset-sa-tappade-sd-kontrollen-over-sina-poster/",
+"source": "arbetarbladet.se",
+"date": "2026-12-16T05:30+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Så får vi en större och tryggare elproduktion – Jönköpings - Posten",
+"url": "https://www.jp.se/debatt/sa-far-vi-en-storre-och-tryggare-elproduktion/",
+"source": "jp.se",
+"date": "2026-12-16T05:30+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Anders Lindberg lämnar rollen som politisk chefredaktör",
+"url": "https://www.dagensmedia.se/tidningar-och-tidskrifter/dagspress/anders-lindberg-lamnar-som-politisk-chefredaktor/",
+"source": "dagensmedia.se",
+"date": "2026-12-15T11:45+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Sänk åldern för gratis resor i Båstad och halvera priserna – HD",
+"url": "https://www.hd.se/min-mening/sank-aldern-for-gratis-resor-i-bastad-och-halvera-priserna/",
+"source": "hd.se",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Vallöften om skolan blev till tystnad när budgeten klubbades i Västerås – VLT",
+"url": "https://www.vlt.se/opinion/debatt/valloften-om-skolan-blev-till-tystnad-nar-budgeten-klubbades-i-vasteras/",
+"source": "vlt.se",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Kraftsamling Norrköpings ändringsbudget klubbad",
+"url": "https://www.nt.se/nyheter/norrkoping/artikel/kraftsamling-norrkopings-andringsbudget-klubbad/jvzx0k1r",
+"source": "nt.se",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Även växtbaserad mat kräver ett fungerande lantbruk – Gefle Dagblad",
+"url": "https://www.gd.se/opinion/debatt/aven-vaxtbaserad-mat-kraver-ett-fungerande-lantbruk/",
+"source": "gd.se",
+"date": "2026-12-14T17:45+00:00",
 "lang": "Swedish"
 }
 ],
 "intl": [
 {
-"title": "Race for Next UN Secretary - General and Battle for its Future",
-"url": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/",
-"source": "thenewsnigeria.com.ng",
-"date": "2026-12-13T16:45+00:00",
+"title": "Russia and Ukraine say theyve exchanged 500 prisoners from each side",
+"url": "https://www.wclk.com/2026-12-16/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side",
+"source": "wclk.com",
+"date": "2026-12-16T07:30+00:00",
 "lang": "English"
 },
 {
-"title": "Will 2027 Be the year of the global Euro ?",
-"url": "https://www.interest.co.nz/currencies/141511/barry-eichengreen-says-while-donald-trump-has-opened-door-rival-us-dollar-europe",
-"source": "interest.co.nz",
-"date": "2026-12-13T03:00+00:00",
+"title": "Russia and Ukraine say theyve exchanged 500 prisoners from each side in the first stage of a swap",
+"url": "https://kdhnews.com/news/nation/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side-in-the-first-stage/article_7012f2cc-ccc8-5d35-8439-d662f81b0595.html",
+"source": "kdhnews.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "Copenhagen Airport ordered to address working conditions for security staff",
+"url": "https://cphpost.dk/2026-12-16/news/round-up/copenhagen-airport-ordered-to-address-working-conditions-for-security-staff/",
+"source": "cphpost.dk",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "Preliminary tax assessment for 2027 records more than three million logins in two weeks",
+"url": "https://cphpost.dk/2026-12-16/news/round-up/preliminary-tax-assessment-for-2027-records-more-than-three-million-logins-in-two-weeks/",
+"source": "cphpost.dk",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "Aula introduces shortcuts to counseling services for children and young people",
+"url": "https://cphpost.dk/2026-12-16/news/round-up/aula-introduces-shortcuts-to-counseling-services-for-children-and-young-people/",
+"source": "cphpost.dk",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "District Metals Corp .: District Completes Phase I Drill Program at Viken Property in Sweden , Continuing to Intersect Thick Intervals of Alum Shale",
+"url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398386-district-metals-corp-district-completes-phase-i-drill-program-at-viken-property-in-sweden-continuing-to-intersect-thick-intervals-of-alum-shale-296.htm",
+"source": "finanznachrichten.de",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "Swedish Lawmaker Calls for International Tribunal to Prosecute Cuban Regime Leaders",
+"url": "https://www.cubaheadlines.com/articles/348254",
+"source": "cubaheadlines.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "Sabotage or no , the explosion in Serbia is all about Russia",
+"url": "https://www.hindustantimes.com/world-news/sabotage-or-no-the-explosion-in-serbia-is-all-about-russia-101797303639485.html",
+"source": "hindustantimes.com",
+"date": "2026-12-15T03:30+00:00",
 "lang": "English"
 }
 ]

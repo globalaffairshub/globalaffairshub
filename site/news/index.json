@@ -1,21 +1,17 @@
 {
-"updated": "2026-12-16T05:23+00:00",
+"updated": "2026-12-16T11:27+00:00",
 "countries": {
-"ZA": {
-"name": "South Africa",
-"count": 23
+"TH": {
+"name": "Thailand",
+"count": 6
 },
-"KR": {
-"name": "South Korea",
-"count": 19
+"TN": {
+"name": "Tunisia",
+"count": 1
 },
-"SS": {
-"name": "South Sudan",
-"count": 9
-},
-"ES": {
-"name": "Spain",
-"count": 16
+"TR": {
+"name": "Türkiye",
+"count": 17
 },
 "ZM": {
 "name": "Zambia",
@@ -51,7 +47,7 @@
 },
 "SD": {
 "name": "Sudan",
-"count": 0
+"count": 9
 },
 "AR": {
 "name": "Argentina",
@@ -71,11 +67,11 @@
 },
 "TZ": {
 "name": "Tanzania",
-"count": 0
+"count": 8
 },
 "SY": {
 "name": "Syria",
-"count": 7
+"count": 9
 },
 "RS": {
 "name": "Serbia",
@@ -175,7 +171,7 @@
 },
 "SE": {
 "name": "Sweden",
-"count": 3
+"count": 16
 },
 "US": {
 "name": "United States",
@@ -184,6 +180,10 @@
 "CY": {
 "name": "Cyprus",
 "count": 4
+},
+"ZA": {
+"name": "South Africa",
+"count": 23
 },
 "XK": {
 "name": "Kosovo",
@@ -241,13 +241,9 @@
 "name": "Somalia",
 "count": 1
 },
-"TH": {
-"name": "Thailand",
-"count": 6
-},
-"TR": {
-"name": "Türkiye",
-"count": 13
+"ES": {
+"name": "Spain",
+"count": 16
 },
 "IQ": {
 "name": "Iraq",
@@ -259,15 +255,15 @@
 },
 "CH": {
 "name": "Switzerland",
-"count": 4
+"count": 13
 },
 "LV": {
 "name": "Latvia",
 "count": 1
 },
-"TN": {
-"name": "Tunisia",
-"count": 0
+"SS": {
+"name": "South Sudan",
+"count": 9
 },
 "DO": {
 "name": "Dominican Republic",
@@ -464,6 +460,10 @@
 "PH": {
 "name": "Philippines",
 "count": 4
+},
+"KR": {
+"name": "South Korea",
+"count": 19
 },
 "CA": {
 "name": "Canada",

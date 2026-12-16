@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T09:34+00:00",
+"updated": "2026-12-16T11:27+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -24,6 +24,16 @@
 ],
 "items": [
 {
+"title": "European Commission welcomes Switzerland's vote to rejoin Erasmus+ programme in 2027",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2851",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-16T10:25+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
 "title": "Opening remarks by Commissioner Serafin during the European Parliament debate \"Preparation of the European Council meeting of 17-18 December 2026\" in Strasbourg",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850",
 "source": "European Commission",
@@ -41,6 +51,16 @@
 "date": "2026-12-16T09:03+00:00",
 "topics": [
 "Institutions & policy"
+]
+},
+{
+"title": "Commission publishes guidelines on trusted flaggers under Digital Services Act",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2849",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-16T08:59+00:00",
+"topics": [
+"Digital & tech"
 ]
 },
 {
@@ -64,23 +84,53 @@
 ]
 },
 {
-"title": "Opening Statement by Commissioner Kubilius at the ESA Intermediate Ministerial Meeting",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2841",
+"title": "Commission proposes new rules for western Mediterranean to give fishers more stable planning conditions",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2847",
 "source": "European Commission",
 "region": "Europe",
-"date": "2026-12-15T15:54+00:00",
+"date": "2026-12-15T23:00+00:00",
+"topics": [
+"Agriculture & food"
+]
+},
+{
+"title": "Commission presents fairer and simpler VAT rules for travel agents and passenger transport",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2846",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-15T23:00+00:00",
 "topics": [
 "Institutions & policy"
 ]
 },
 {
-"title": "Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839",
+"title": "December infringements package: key decisions",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/inf_26_2491",
 "source": "European Commission",
 "region": "Europe",
-"date": "2026-12-15T15:27+00:00",
+"date": "2026-12-15T23:00+00:00",
 "topics": [
 "Institutions & policy"
+]
+},
+{
+"title": "Commission decides to refer Portugal to the Court of Justice of the European Union for failing to ensure adequate treatment of waste",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2626",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-15T23:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Commission approves plans worth over €2.6 billion to help cut energy and transport costs in Croatia and the Netherlands",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2844",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-15T23:00+00:00",
+"topics": [
+"Energy & climate"
 ]
 },
 {
@@ -154,26 +204,6 @@
 ]
 },
 {
-"title": "Speech by Commissioner Hoekstra in the European Parliament Plenary debate on the Automotive Package",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2834",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-15T09:37+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "European Commission transfers in the interest of the service Paula Abreu Marques as Head of Representation in Lisbon",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2833",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-15T09:07+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
 "title": "Press release - EP TODAY",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49322/",
 "source": "European Parliament",
@@ -181,36 +211,6 @@
 "date": "2026-12-15T07:33+00:00",
 "topics": [
 "Institutions & policy"
-]
-},
-{
-"title": "Commission proposes Quality Jobs Act to strengthen workers' rights and give businesses clearer rules",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-14T23:00+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Joint Press remarks by Executive Vice-President Ribera, Executive Vice-President Séjourné and Commissioner Roswall on the Circular Economy Act",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2828",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-14T23:00+00:00",
-"topics": [
-"Trade & economy"
-]
-},
-{
-"title": "EU to issue €110 billion in EU-Bonds in the first half of 2027",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2827",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-14T23:00+00:00",
-"topics": [
-"Trade & economy"
 ]
 },
 {

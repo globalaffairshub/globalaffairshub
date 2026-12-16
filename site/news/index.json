@@ -1,21 +1,25 @@
 {
-"updated": "2026-12-15T23:55+00:00",
+"updated": "2026-12-16T01:46+00:00",
 "countries": {
-"MK": {
-"name": "North Macedonia",
-"count": 12
+"PE": {
+"name": "Peru",
+"count": 9
 },
-"NO": {
-"name": "Norway",
-"count": 11
+"PH": {
+"name": "Philippines",
+"count": 4
 },
-"PK": {
-"name": "Pakistan",
-"count": 24
+"PL": {
+"name": "Poland",
+"count": 14
 },
-"PA": {
-"name": "Panama",
-"count": 6
+"PT": {
+"name": "Portugal",
+"count": 4
+},
+"QA": {
+"name": "Qatar",
+"count": 5
 },
 "ZM": {
 "name": "Zambia",
@@ -24,10 +28,6 @@
 "FJ": {
 "name": "Fiji",
 "count": 2
-},
-"QA": {
-"name": "Qatar",
-"count": 7
 },
 "CI": {
 "name": "Côte d'Ivoire",
@@ -40,6 +40,10 @@
 "KG": {
 "name": "Kyrgyzstan",
 "count": 1
+},
+"NO": {
+"name": "Norway",
+"count": 11
 },
 "KZ": {
 "name": "Kazakhstan",
@@ -97,6 +101,10 @@
 "name": "Austria",
 "count": 6
 },
+"PA": {
+"name": "Panama",
+"count": 6
+},
 "LY": {
 "name": "Libya",
 "count": 2
@@ -117,21 +125,17 @@
 "name": "Niger",
 "count": 6
 },
-"PE": {
-"name": "Peru",
-"count": 7
-},
 "BE": {
 "name": "Belgium",
 "count": 3
 },
+"PK": {
+"name": "Pakistan",
+"count": 24
+},
 "SI": {
 "name": "Slovenia",
 "count": 1
-},
-"PL": {
-"name": "Poland",
-"count": 15
 },
 "NG": {
 "name": "Nigeria",
@@ -301,10 +305,6 @@
 "name": "Bosnia and Herzegovina",
 "count": 0
 },
-"PT": {
-"name": "Portugal",
-"count": 0
-},
 "CR": {
 "name": "Costa Rica",
 "count": 1
@@ -344,6 +344,10 @@
 "VE": {
 "name": "Venezuela",
 "count": 9
+},
+"MK": {
+"name": "North Macedonia",
+"count": 12
 },
 "JO": {
 "name": "Jordan",
@@ -456,10 +460,6 @@
 "GH": {
 "name": "Ghana",
 "count": 0
-},
-"PH": {
-"name": "Philippines",
-"count": 3
 },
 "KR": {
 "name": "South Korea",

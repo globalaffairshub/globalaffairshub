@@ -1,7 +1,37 @@
 {
 "country": "Portugal",
 "code": "PT",
-"updated": "2026-12-13T21:43+00:00",
-"local": [],
-"intl": []
+"updated": "2026-12-16T01:46+00:00",
+"local": [
+{
+"title": "Despedimentos na Accenture são situao selvagem e demonstrao de um modelo económico errado",
+"url": "https://www.esquerda.net/artigo/despedimentos-na-accenture-sao-situacao-selvagem-e-demonstracao-de-um-modelo-economico",
+"source": "esquerda.net",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Fim do mundo , fim do mês , fim do conhecimento ?",
+"url": "https://www.esquerda.net/opiniao/fim-do-mundo-fim-do-mes-fim-do-conhecimento/99699",
+"source": "esquerda.net",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Ver é um direito : cegueira corneana , transplantao e o acesso que ainda falta",
+"url": "https://sapo.pt/artigo/ver-e-um-direito-cegueira-corneana-transplantacao-e-o-acesso-que-ainda-falta-6b2010d47663c142d7742811",
+"source": "sapo.pt",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Portuguese"
+}
+],
+"intl": [
+{
+"title": "Antonio Guterres laments global conflict in United Nations farewell speech",
+"url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo",
+"source": "bbc.co.uk",
+"date": "2026-12-15T04:30+00:00",
+"lang": "English"
+}
+]
 }

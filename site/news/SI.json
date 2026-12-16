@@ -1,8 +1,30 @@
 {
 "country": "Slovenia",
 "code": "SI",
-"updated": "2026-12-13T23:37+00:00",
-"local": [],
+"updated": "2026-12-16T05:08+00:00",
+"local": [
+{
+"title": "Kako so okoljevarstveniki ustavili štiri velike ljubljanske projekte",
+"url": "https://www.delo.si/novice/slovenija/kako-so-okoljevarstveniki-ustavili-stiri-velike-ljubljanske-projekte",
+"source": "delo.si",
+"date": "2026-12-15T03:30+00:00",
+"lang": "Slovenian"
+},
+{
+"title": "Končno bodo preiskali ozadje 7 . oktobra",
+"url": "https://www.delo.si/novice/svet/koncno-bodo-preiskali-ozadje-7-oktobra",
+"source": "delo.si",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Slovenian"
+},
+{
+"title": "Drugi minister Janševe vlade , ki se bo zagovarjal",
+"url": "https://www.delo.si/novice/slovenija/drugi-minister-te-vlade-ki-se-bo-zagovarjal",
+"source": "delo.si",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Slovenian"
+}
+],
 "intl": [
 {
 "title": "Pope Leo XIV announces his first new cardinals , adding 7 new prince of the church",

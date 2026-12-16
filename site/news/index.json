@@ -1,21 +1,25 @@
 {
-"updated": "2026-12-16T03:23+00:00",
+"updated": "2026-12-16T05:08+00:00",
 "countries": {
-"RO": {
-"name": "Romania",
-"count": 24
+"RS": {
+"name": "Serbia",
+"count": 13
 },
-"RW": {
-"name": "Rwanda",
+"SG": {
+"name": "Singapore",
+"count": 11
+},
+"SK": {
+"name": "Slovakia",
 "count": 1
 },
-"SA": {
-"name": "Saudi Arabia",
-"count": 5
+"SI": {
+"name": "Slovenia",
+"count": 4
 },
-"SN": {
-"name": "Senegal",
-"count": 0
+"SO": {
+"name": "Somalia",
+"count": 1
 },
 "ZM": {
 "name": "Zambia",
@@ -32,6 +36,10 @@
 "CI": {
 "name": "Côte d'Ivoire",
 "count": 1
+},
+"SA": {
+"name": "Saudi Arabia",
+"count": 5
 },
 "KG": {
 "name": "Kyrgyzstan",
@@ -73,10 +81,6 @@
 "name": "Syria",
 "count": 7
 },
-"RS": {
-"name": "Serbia",
-"count": 7
-},
 "TJ": {
 "name": "Tajikistan",
 "count": 1
@@ -88,6 +92,10 @@
 "BO": {
 "name": "Bolivia",
 "count": 3
+},
+"RW": {
+"name": "Rwanda",
+"count": 1
 },
 "AT": {
 "name": "Austria",
@@ -128,10 +136,6 @@
 "PK": {
 "name": "Pakistan",
 "count": 24
-},
-"SI": {
-"name": "Slovenia",
-"count": 1
 },
 "PL": {
 "name": "Poland",
@@ -233,10 +237,6 @@
 "name": "Azerbaijan",
 "count": 7
 },
-"SO": {
-"name": "Somalia",
-"count": 0
-},
 "TH": {
 "name": "Thailand",
 "count": 6
@@ -317,6 +317,10 @@
 "name": "European Union",
 "count": 12
 },
+"RO": {
+"name": "Romania",
+"count": 24
+},
 "CM": {
 "name": "Cameroon",
 "count": 3
@@ -332,10 +336,6 @@
 "EG": {
 "name": "Egypt",
 "count": 17
-},
-"SG": {
-"name": "Singapore",
-"count": 12
 },
 "ML": {
 "name": "Mali",
@@ -364,6 +364,10 @@
 "GT": {
 "name": "Guatemala",
 "count": 2
+},
+"SN": {
+"name": "Senegal",
+"count": 0
 },
 "ZW": {
 "name": "Zimbabwe",
@@ -404,10 +408,6 @@
 "UY": {
 "name": "Uruguay",
 "count": 0
-},
-"SK": {
-"name": "Slovakia",
-"count": 1
 },
 "FR": {
 "name": "France",

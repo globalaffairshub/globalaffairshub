@@ -1,57 +1,100 @@
 {
 "country": "Serbia",
 "code": "RS",
-"updated": "2026-12-13T23:37+00:00",
+"updated": "2026-12-16T05:08+00:00",
 "local": [
 {
-"title": "Svi komentari - Fon der Lajen čestitala novom premijeru Izraela Gadiju Ajzenkotu",
-"url": "https://www.b92.net/svi-komentari/293220",
-"source": "b92.net",
-"date": "2026-12-13T16:45+00:00",
+"title": "Evropska centralna banka izabrala novi dizajn novčanica evra reke i ptice",
+"url": "https://www.blic.rs/biznis/moj-novcanik/evropska-centralna-banka-izabrala-novi-dizajn-novcanica-evra-reke-i-ptice/ehv9gw3",
+"source": "blic.rs",
+"date": "2026-12-15T11:45+00:00",
 "lang": "Serbian"
 },
 {
-"title": "Ekspo kao Muzej naprednjačke vlasti",
-"url": "https://www.danas.rs/dijalog/licni-stavovi/ekspo-kao-muzej-naprednjacke-vlasti/",
-"source": "danas.rs",
-"date": "2026-12-13T16:45+00:00",
+"title": "Sajber napadi na vladine institucije SAD",
+"url": "https://www.kurir.rs/planeta/10191648/sajber-napadi-na-vladine-institucije-sad",
+"source": "kurir.rs",
+"date": "2026-12-15T04:30+00:00",
 "lang": "Serbian"
 },
 {
-"title": "Fon der Lajen čestitala novom premijeru Izraela Gadiju Ajzenkotu",
-"url": "https://www.b92.net/info/svet/293220/fon-der-lajen-cestitala-novom-premijeru-izraela-gadiju-ajzenkotu/vest",
-"source": "b92.net",
-"date": "2026-12-13T16:45+00:00",
+"title": "Vlada u tehničkom mandatu donela odluku o proglašenju elementarne nepogode",
+"url": "https://www.glas-javnosti.rs/vesti/politika/vlada-u-tehnickom-mandatu-donela-odluku-o-proglasenju-elementarne-nepogode",
+"source": "glas-javnosti.rs",
+"date": "2026-12-14T17:45+00:00",
 "lang": "Serbian"
 },
 {
-"title": "СИТУАЦИЈА СЕ ПОЛАКО СТАБИЛИЗУЈЕ Чупић : Пожари у Баричу под контролом , повратак грађана се и даље не препоручује ЗАВРШЕНА СЕДНИЦА САВЕТА ЗА НАЦИОНАЛНУ БЕЗБЕДНОСТ",
-"url": "https://www.dnevnik.rs/vesti/politika/zavrsena-sednica-saveta-za-nacionalnu-bezbednost-2026-12-13",
-"source": "dnevnik.rs",
-"date": "2026-12-13T16:45+00:00",
-"lang": "Serbian"
-},
-{
-"title": "KSS doneo novu odluku posle tragedije u Bariču - nema košarke ni u ponedeljak i utorak",
-"url": "https://naslovi.net/2026-12-13/b92/kss-doneo-novu-odluku-posle-tragedije-u-baricu-nema-kosarke-ni-u-ponedeljak-i-utorak/42734998",
+"title": "Tragedija u Bariču : Ko je odgovoran za bezbednost fabrike i živote ljudi ? Šta čeka Srbiju ?",
+"url": "https://naslovi.net/2026-12-14/kurir/tragedija-u-baricu-ko-je-odgovoran-za-bezbednost-fabrike-i-zivote-ljudi-sta-ceka-srbiju/42740773",
 "source": "naslovi.net",
-"date": "2026-12-13T16:45+00:00",
+"date": "2026-12-14T17:45+00:00",
 "lang": "Serbian"
 },
 {
-"title": "Bloomberg : Ulazak Ukrajine u NATO bio bi najjeftinija bezbednosna garancija",
-"url": "https://www.b92.net/info/svet/293215/bloomberg-ulazak-ukrajine-u-nato-bio-bi-najjeftinija-bezbednosna-garancija/vest",
-"source": "b92.net",
-"date": "2026-12-13T16:45+00:00",
+"title": "Čupić sa šefom Unmik : Srbija opredeljena za konstruktivan dijalog u okviru međunarodnog prava",
+"url": "https://www.glas-javnosti.rs/vesti/politika/cupic-sa-sefom-unmik-srbija-opredeljena-za-konstruktivan-dijalog-u-okviru-medjunarodnog-prava",
+"source": "glas-javnosti.rs",
+"date": "2026-12-14T17:45+00:00",
 "lang": "Serbian"
 },
 {
-"title": "Šta je Prva iskra Barič gde se noćas dogodila serija eksplozija ?",
-"url": "https://www.danas.rs/vesti/drustvo/sta-je-prva-iskra-baric-gde-se-nocas-dogodila-serija-eksplozija/",
-"source": "danas.rs",
-"date": "2026-12-12T08:30+00:00",
-"lang": "Bosnian"
+"title": "Pronađena dva tela van Bariča : Utvrđuje se da li njihova smrt ima veze sa eksplozijom",
+"url": "https://www.blic.rs/vesti/hronika/pronadjena-dva-tela-van-barica-utvrdjuje-se-da-li-njihova-smrt-ima-veze-sa/mfx96wj",
+"source": "blic.rs",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Serbian"
+},
+{
+"title": "Kako da dođete sebi za 30 sekundi",
+"url": "https://www.glas-javnosti.rs/vesti/treba-znati/kako-da-dodjete-sebi-za-30-sekundi",
+"source": "glas-javnosti.rs",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Serbian"
+},
+{
+"title": "Drugi dan žalosti zbog nesreće u Bariču : Proglašena elementarna nepogoda , na terenu 73 pripadnika SVS sa 18 vozila radi na lokalizaciji požara",
+"url": "https://naslovi.net/2026-12-14/rtv/drugi-dan-zalosti-zbog-nesrece-u-baricu-proglasena-elementarna-nepogoda-na-terenu-73-pripadnika-svs-sa-18-vozila-radi-na-lokalizaciji-pozara/42737355",
+"source": "naslovi.net",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Serbian"
+},
+{
+"title": "Đedović Handanović : Energetska situacija se dodatno komplikuje , sa MMF - om razrađeno pet scenarija",
+"url": "https://www.glas-javnosti.rs/vesti/politika/djedovic-handanovic-energetska-situacija-se-dodatno-komplikuje--sa-mmf-om-razradjeno-pet-scenarija",
+"source": "glas-javnosti.rs",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Serbian"
+},
+{
+"title": "Koliko će trajati istraga o uzrocima eksplozije u Bariču i da li je požar uništio ključne dokaze ?",
+"url": "https://naslovi.net/2026-12-14/danas/koliko-ce-trajati-istraga-o-uzrocima-eksplozije-u-baricu-i-da-li-je-pozar-unistio-kljucne-dokaze/42740526",
+"source": "naslovi.net",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Serbian"
+},
+{
+"title": "Huti izdali upozorenje za evakuaciju : Nova meta u Saudijskoj Arabiji , sprečen napad dronom na Rijad !",
+"url": "https://www.alo.rs/vesti/svet/17098785/huti-izdali-upozorenje-za-evakuaciju-nova-meta-u-saudijskoj-arabiji-sprecen-napad-dronom-na-rijad.html",
+"source": "alo.rs",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Serbian"
+},
+{
+"title": "Aktiviran mehanizam civilne zaštite EU , 48 ljudi izvučeno iz ruševina",
+"url": "https://www.alo.rs/hronika/crna-hronika/17097755/aktiviran-mehanizam-civilne-zastite-eu-48-ljudi-izvuceno-iz-rusevina.html",
+"source": "alo.rs",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Serbian"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "Sabotage or no , the explosion in Serbia is all about Russia",
+"url": "https://www.hindustantimes.com/world-news/sabotage-or-no-the-explosion-in-serbia-is-all-about-russia-101797303639485.html",
+"source": "hindustantimes.com",
+"date": "2026-12-15T03:30+00:00",
+"lang": "English"
+}
+]
 }

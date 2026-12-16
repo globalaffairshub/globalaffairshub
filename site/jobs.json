@@ -1,11 +1,18 @@
 {
-"updated": "2026-12-15T14:16+00:00",
-"count": 488,
+"updated": "2026-12-16T05:00+00:00",
+"count": 477,
 "sources": [
+{
+"name": "revolut",
+"ok": false,
+"count": 0,
+"error": "HTTPError: 403 Client Error: Forbidden for url: https://www.revolut.com/careers/",
+"kept_from_previous": 13
+},
 {
 "name": "euan",
 "ok": true,
-"count": 48,
+"count": 36,
 "error": ""
 },
 {
@@ -25,7 +32,7 @@
 {
 "name": "ats",
 "ok": true,
-"count": 19,
+"count": 23,
 "error": ""
 },
 {
@@ -44,7 +51,7 @@
 {
 "name": "who",
 "ok": true,
-"count": 52,
+"count": 50,
 "error": ""
 },
 {
@@ -62,9 +69,10 @@
 },
 {
 "name": "unicef",
-"ok": true,
-"count": 10,
-"error": ""
+"ok": false,
+"count": 0,
+"error": "SSLError: HTTPSConnectionPool(host='jobs.unicef.org', port=443): Max retries exceeded with url: /en-us/listing/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))",
+"kept_from_previous": 10
 },
 {
 "name": "osce",
@@ -75,7 +83,7 @@
 {
 "name": "eeas",
 "ok": true,
-"count": 101,
+"count": 35,
 "error": ""
 },
 {
@@ -87,7 +95,7 @@
 {
 "name": "ebrd",
 "ok": true,
-"count": 18,
+"count": 17,
 "error": ""
 },
 {
@@ -105,221 +113,11 @@
 {
 "name": "pac_international",
 "ok": true,
-"count": 43,
-"error": ""
-},
-{
-"name": "revolut",
-"ok": true,
-"count": 13,
+"count": 41,
 "error": ""
 }
 ],
 "jobs": [
-{
-"title": "Funded traineeship for young graduates at the EU Permanent Mission to the World Trade Organization",
-"org": "EU Delegations",
-"url": "https://www.eeas.europa.eu/delegations/world-trade-organization-wto/funded-traineeship-young-graduates-eu-permanent-mission-world-trade-organization_en",
-"source": "eeas",
-"org_name": "EU delegations and offices worldwide (EEAS)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-15",
-"city": "Worldwide",
-"country": "Switzerland",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "eeas"
-},
-{
-"title": "Policy Officer (Energy), Global Issues & Innovation (GIN) Section",
-"org": "EU Delegations",
-"url": "https://www.eeas.europa.eu/delegations/united-states-america/policy-officer-energy-global-issues-innovation-gin-section_en",
-"source": "eeas",
-"org_name": "EU delegations and offices worldwide (EEAS)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-15",
-"city": "Worldwide",
-"country": "",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "eeas"
-},
-{
-"title": "Estates Intern",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27775-Estates-Intern/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-15T23:55-03:00",
-"city": "Sao Paulo",
-"country": "Brazil",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "Climate & Nature Programme Officer",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27949-Climate-Nature-Programme-Officer/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-15T23:55-05:00",
-"city": "Quito",
-"country": "Ecuador",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "Consultant -Strengthening laboratory biosafety and biosecurity legislation, policies and frameworks. Band level B.",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605375&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-15T23:59+01:00",
-"city": "Cairo",
-"country": "Egypt",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "Consultant national Ingénieur de Génie civil - NOB",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605308&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-15T23:59+01:00",
-"city": "Conakry",
-"country": "Guinea",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "SSA - National Assistive Technology Coordinator",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604356&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-15T23:59+01:00",
-"city": "Suva",
-"country": "Fiji",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "2605199: SSA – HIV/SRH/BBV Warehouse Management Support Officer",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605199&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-15T23:59+01:00",
-"city": "Suva",
-"country": "Fiji",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "Administrative Services Officer",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604544&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-15T23:59+01:00",
-"city": "Budapest",
-"country": "Hungary",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "Public Health Officer - Life Course",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605155&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-15T23:59+01:00",
-"city": "Chisinau",
-"country": "Moldova",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "National Professional Officer (Family Health)",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605142&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-15T23:59+01:00",
-"city": "Kampala",
-"country": "Uganda",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "Scientist (GICR Hub for Northern Africa, Central and Western Asia)",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605157&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-15T23:59+01:00",
-"city": "Lyon",
-"country": "France",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
 {
 "title": "Assistant Director, Policy & International Affairs (EL1) – IP Australia",
 "org": "Australian Public Service",
@@ -902,36 +700,6 @@
 "sector": "EU institutions",
 "contract": "",
 "grade": "FGIV",
-"deadline": "2026-12-21",
-"city": "Brussels",
-"country": "Belgium",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "eeas"
-},
-{
-"title": "Administrative Agent/Secretary - Contract Agent FGII - EEAS Headquarters - RM.TSO.5 - Job No 531239",
-"org": "EEAS",
-"url": "https://www.eeas.europa.eu/eeas/administrative-agentsecretary-contract-agent-fgii-eeas-headquarters-rmtso5-job-no-531239_en",
-"source": "eeas",
-"org_name": "European External Action Service",
-"sector": "EU institutions",
-"contract": "",
-"grade": "FGII",
-"deadline": "2026-12-21",
-"city": "Brussels",
-"country": "Belgium",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "eeas"
-},
-{
-"title": "Administrative Agent - Contract Agent FGII - EEAS Headquaters - POL.AFRICA.2 - Job no. 530235",
-"org": "EEAS",
-"url": "https://www.eeas.europa.eu/eeas/administrative-agent-contract-agent-fgii-eeas-headquaters-polafrica2-job-no-530235_en",
-"source": "eeas",
-"org_name": "European External Action Service",
-"sector": "EU institutions",
-"contract": "",
-"grade": "FGII",
 "deadline": "2026-12-21",
 "city": "Brussels",
 "country": "Belgium",
@@ -2013,6 +1781,57 @@
 "source_group": "who"
 },
 {
+"title": "Accounts Officer (NLD26-025943)",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28025-Accounts-Officer-NLD26-025943/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-29T23:55+01:00",
+"city": "The Hague",
+"country": "Netherlands",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "fcdo_embassies"
+},
+{
+"title": "VPD Surveillance Technical Consultant",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605458&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-29T23:59+01:00",
+"city": "Jakarta",
+"country": "Indonesia",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
+},
+{
+"title": "NPO -for Health Financing, NOC (SSA)",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605520&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-29T23:59+01:00",
+"city": "Kampala",
+"country": "Uganda",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
+},
+{
 "title": "27994 - Press and Public Relations Officer EO BJL",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27994-27994-Press-and-Public-Relations-Officer-EO-BJL/en-GB",
@@ -2091,6 +1910,21 @@
 "source_group": "euan"
 },
 {
+"title": "Visits and Outreach Officer - British Embassy Rome (ITA26-024327)",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27986-Visits-and-Outreach-Officer-British-Embassy-Rome-ITA26-024327/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-31T23:55+01:00",
+"city": "Rome",
+"country": "Italy",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "fcdo_embassies"
+},
+{
 "title": "Security Assistant, Grade- S2, Colombo",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27360-Security-Assistant-Grade-S2-Colombo/en-GB",
@@ -2119,6 +1953,24 @@
 "country": "United States",
 "first_seen": "2026-12-12T14:01+00:00",
 "source_group": "fcdo_embassies"
+},
+{
+"title": "Health Emergency Officer",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605543&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-31T23:59+01:00",
+"city": "Tripoli",
+"country": "Libya",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
 },
 {
 "title": "Advocacy Officer",
@@ -2173,6 +2025,21 @@
 "location_source": "who_duty_station"
 },
 "source_group": "who"
+},
+{
+"title": "Funded traineeship for young graduates at the EU Delegation to Uruguay",
+"org": "EU Delegations",
+"url": "https://www.eeas.europa.eu/delegations/uruguay/funded-traineeship-young-graduates-eu-delegation-uruguay_en",
+"source": "eeas",
+"org_name": "EU delegations and offices worldwide (EEAS)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-01",
+"city": "Worldwide",
+"country": "Uruguay",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "eeas"
 },
 {
 "title": "Head of Operations Unit - GHEDCTP3/2026/TA/06",
@@ -2316,6 +2183,21 @@
 "source_group": "fcdo_embassies"
 },
 {
+"title": "BK - International Verification Support Officer, AO",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28019-BK-International-Verification-Support-Officer-AO/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-03T23:55+07:00",
+"city": "Bangkok",
+"country": "Thailand",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "fcdo_embassies"
+},
+{
 "title": "Deputy Post Security Manager, Ottawa",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27961-Deputy-Post-Security-Manager-Ottawa/en-GB",
@@ -2359,6 +2241,24 @@
 "country": "Philippines",
 "first_seen": "2026-12-15T06:03+00:00",
 "source_group": "fcdo_embassies"
+},
+{
+"title": "SSA - Climate Health and Communicable Diseases Specialist",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605525&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-03T23:59+01:00",
+"city": "Ankara",
+"country": "Türkiye",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
 },
 {
 "title": "Resource Mobilization Officer",
@@ -2637,21 +2537,6 @@
 "source_group": "fcdo_embassies"
 },
 {
-"title": "Executive Assistant to the Director of the Northern Ireland Bureau North America",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27995-Executive-Assistant-to-the-Director-of-the-Northern-Ireland-Bureau-North-America/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2027-01-05T23:55-05:00",
-"city": "Washington",
-"country": "",
-"first_seen": "2026-12-14T06:18+00:00",
-"source_group": "fcdo_embassies"
-},
-{
 "title": "196a - Head of Unit Resilience and Support",
 "org": "EDA",
 "url": "https://agencies-network.europa.eu/196a-head-unit-resilience-and-support_en",
@@ -2680,6 +2565,24 @@
 "country": "Belgium",
 "first_seen": "2026-12-12T10:34+00:00",
 "source_group": "euan"
+},
+{
+"title": "Roster for National Consultant - Physician",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605278&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-05T23:59+01:00",
+"city": "New Delhi",
+"country": "India",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
 },
 {
 "title": "Roster Call for Experts (Toxicology, Exposure Assessment and Epidemiology)",
@@ -2836,6 +2739,21 @@
 "country": "Belgium",
 "first_seen": "2026-12-12T14:01+00:00",
 "source_group": "euan"
+},
+{
+"title": "Vacancy notice – Job title: Personal Assistant to the Ambassador - Contract Agent FGII - EU DELEGATION TO CUBA - Job No 151706",
+"org": "EEAS",
+"url": "https://www.eeas.europa.eu/eeas/vacancy-notice-job-title-personal-assistant-ambassador-contract-agent-fgii-eu-delegation-cuba-job-no_en",
+"source": "eeas",
+"org_name": "European External Action Service",
+"sector": "EU institutions",
+"contract": "",
+"grade": "FGII",
+"deadline": "2027-01-08",
+"city": "Brussels",
+"country": "Belgium",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "eeas"
 },
 {
 "title": "Policy Officer - Contract Agent FGIV - EEAS Headquaters - GII.GLOBAL.STRAT.4 - Job no. 465651",
@@ -3168,21 +3086,6 @@
 "source_group": "eeas"
 },
 {
-"title": "DevSecOps and AI delivery officer (AST4)",
-"org": "EUDA",
-"url": "https://agencies-network.europa.eu/devsecops-and-ai-delivery-officer-ast4_en",
-"source": "euan",
-"org_name": "EU Drugs Agency",
-"sector": "EU agencies and bodies",
-"contract": "Temporary agent",
-"grade": "",
-"deadline": "2027-01-15T23:59+01:00",
-"city": "Lisbon",
-"country": "Portugal",
-"first_seen": "2026-12-15T06:03+00:00",
-"source_group": "euan"
-},
-{
 "title": "DevSecOps and AI delivery officer (inter-agency mobility AST4-6)",
 "org": "EUDA",
 "url": "https://agencies-network.europa.eu/devsecops-and-ai-delivery-officer-inter-agency-mobility-ast4-6_en",
@@ -3198,6 +3101,39 @@
 "source_group": "euan"
 },
 {
+"title": "DevSecOps and AI delivery officer (AST4)",
+"org": "EUDA",
+"url": "https://agencies-network.europa.eu/devsecops-and-ai-delivery-officer-ast4_en",
+"source": "euan",
+"org_name": "EU Drugs Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-15T23:59+01:00",
+"city": "Lisbon",
+"country": "Portugal",
+"first_seen": "2026-12-15T06:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "HR Officer",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605320&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-17T23:59+01:00",
+"city": "Lyon",
+"country": "France",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
+},
+{
 "title": "Chargé(e) de mission - Gestion administrative et évaluation des politiques publiques",
 "org": "Fonction publique française",
 "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/O034261119000638/",
@@ -3211,6 +3147,21 @@
 "country": "France",
 "first_seen": "2026-12-13T06:28+00:00",
 "source_group": "france_csp"
+},
+{
+"title": "Digital solutions officers",
+"org": "ETF",
+"url": "https://agencies-network.europa.eu/digital-solutions-officers_en",
+"source": "euan",
+"org_name": "European Training Foundation",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-20T16:00+01:00",
+"city": "Turin",
+"country": "Italy",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "euan"
 },
 {
 "title": "CDT - 2027 - 2028 Traineeship Call",
@@ -3243,66 +3194,6 @@
 "source_group": "euan"
 },
 {
-"title": "EFSA Seconded National Experts Call 2025-2027",
-"org": "EFSA",
-"url": "https://agencies-network.europa.eu/efsa-seconded-national-experts-call-2025-2027_en",
-"source": "euan",
-"org_name": "European Food Safety Authority",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
-"grade": "",
-"deadline": "2027-01-30T23:59+01:00",
-"city": "Parma",
-"country": "Italy",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "euan"
-},
-{
-"title": "Traineeship - Cybersecurity profile",
-"org": "ESMA",
-"url": "https://agencies-network.europa.eu/traineeship-cybersecurity-profile_en",
-"source": "euan",
-"org_name": "European Securities and Markets Authority",
-"sector": "EU agencies and bodies",
-"contract": "Traineeship",
-"grade": "",
-"deadline": "2027-01-31T23:59+01:00",
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "euan"
-},
-{
-"title": "023g - Project Officer Cyber Defence Workforce Development",
-"org": "EDA",
-"url": "https://agencies-network.europa.eu/023g-project-officer-cyber-defence-workforce-development_en",
-"source": "euan",
-"org_name": "European Defence Agency",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
-"grade": "",
-"deadline": "2027-02-11T23:59+01:00",
-"city": "Brussels",
-"country": "Belgium",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "euan"
-},
-{
-"title": "049i - Project Officer Materials and Structures",
-"org": "EDA",
-"url": "https://agencies-network.europa.eu/049i-project-officer-materials-and-structures_en",
-"source": "euan",
-"org_name": "European Defence Agency",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
-"grade": "",
-"deadline": "2027-02-11T23:59+01:00",
-"city": "Brussels",
-"country": "Belgium",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "euan"
-},
-{
 "title": "Temporary Staff pool, NATO HQ (job 261428)",
 "org": "NATO",
 "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261428",
@@ -3321,79 +3212,531 @@
 }
 },
 {
-"title": "Seconded National Experts 2026-2028",
-"org": "AMLA",
-"url": "https://agencies-network.europa.eu/seconded-national-experts-2026-2028_en",
-"source": "euan",
-"org_name": "Anti-Money Laundering Authority",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
-"grade": "",
-"deadline": "2028-12-31T23:59+01:00",
-"city": "Frankfurt",
-"country": "Germany",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "euan"
-},
-{
-"title": "Seconded National Experts - all profiles (EUSPA/2024/SNE/001)",
-"org": "EUSPA",
-"url": "https://agencies-network.europa.eu/seconded-national-experts-all-profiles-euspa2024sne001_en",
-"source": "euan",
-"org_name": "EU Agency for the Space Programme",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
-"grade": "",
-"deadline": "2029-12-31T12:00+01:00",
-"city": "Prague",
-"country": "Czechia",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "euan"
-},
-{
-"title": "Seconded National Experts - Security Accreditation Board (EUSPA/2024/SNE/002)",
-"org": "EUSPA",
-"url": "https://agencies-network.europa.eu/seconded-national-experts-security-accreditation-board-euspa2024sne002_en",
-"source": "euan",
-"org_name": "EU Agency for the Space Programme",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
-"grade": "",
-"deadline": "2029-12-31T12:00+01:00",
-"city": "Prague",
-"country": "Czechia",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "euan"
-},
-{
-"title": "Seconded National Expert",
-"org": "EBA",
-"url": "https://www.eba.europa.eu/call-expression-interest-seconded-national-experts",
-"source": "euan",
-"org_name": "European Banking Authority",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
-"grade": "",
-"deadline": "2031-12-31T23:59+01:00",
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "euan"
-},
-{
-"title": "Seconded National Experts (Various Profiles - 202609SNE)",
-"org": "EIOPA",
-"url": "https://agencies-network.europa.eu/seconded-national-experts-various-profiles-202609sne_en",
-"source": "euan",
-"org_name": "European Insurance and Occupational Pensions Authority",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
+"title": "Regulatory Counsel (Growth)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-growth-c8ea8615-c57a-4be3-a593-520a74ab6b73/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
 "grade": "",
 "deadline": null,
-"city": "Frankfurt",
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Cyprus - Remote",
+"country": "Cyprus",
+"type": "remote"
+},
+{
+"city": "Ireland - Remote",
+"country": "Ireland",
+"type": "remote"
+},
+{
+"city": "Lithuania - Remote",
+"country": "Lithuania",
+"type": "remote"
+},
+{
+"city": "Poland - Remote",
+"country": "Poland",
+"type": "remote"
+},
+{
+"city": "Portugal - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Spain - Remote",
+"country": "Spain",
+"type": "remote"
+},
+{
+"city": "UAE - Remote",
+"country": "United Arab Emirates",
+"type": "remote"
+},
+{
+"city": "UK - Remote",
+"country": "United Kingdom",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (Wealth & Trading)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-wealth-trading-7aae2e29-a1d8-4cc3-805a-0971777d8ef9/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Spain - Remote",
+"country": "Spain",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Spain - Remote",
+"country": "Spain",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (Credit)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-credit-150ec124-d278-4206-b834-6644a91f9929/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
 "country": "Germany",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "euan"
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Berlin",
+"country": "Germany",
+"type": "office"
+},
+{
+"city": "Germany - Remote",
+"country": "Germany",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (Credit)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-credit-2711e283-055f-4d35-959e-46304379659d/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "Poland",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Krakow",
+"country": "Poland",
+"type": "office"
+},
+{
+"city": "Poland - Remote",
+"country": "Poland",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (Premium)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-premium-ec035aef-40d9-4e75-b043-db15d016243d/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Barcelona",
+"country": "Spain",
+"type": "office"
+},
+{
+"city": "Dubai",
+"country": "United Arab Emirates",
+"type": "office"
+},
+{
+"city": "Krakow",
+"country": "Poland",
+"type": "office"
+},
+{
+"city": "Poland - Remote",
+"country": "Poland",
+"type": "remote"
+},
+{
+"city": "Porto - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Portugal - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Spain - Remote",
+"country": "Spain",
+"type": "remote"
+},
+{
+"city": "UAE - Remote",
+"country": "United Arab Emirates",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (AI Product)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-ai-product-c4a05881-f50f-4b4e-a498-fb867412e733/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "London",
+"country": "United Kingdom",
+"type": "office"
+},
+{
+"city": "UK - Remote",
+"country": "United Kingdom",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Legal Counsel",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-legal-counsel-8f9dce24-708b-4104-b85d-537a4d597b42/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Barcelona",
+"country": "Spain",
+"type": "office"
+},
+{
+"city": "Dublin",
+"country": "Ireland",
+"type": "office"
+},
+{
+"city": "Ireland - Remote",
+"country": "Ireland",
+"type": "remote"
+},
+{
+"city": "Lisbon",
+"country": "Portugal",
+"type": "office"
+},
+{
+"city": "London",
+"country": "United Kingdom",
+"type": "office"
+},
+{
+"city": "Portugal - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Spain - Remote",
+"country": "Spain",
+"type": "remote"
+},
+{
+"city": "UK - Remote",
+"country": "United Kingdom",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-6a4b8701-1207-40fe-a6d1-8a89c3b2371c/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "Romania",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Bucharest",
+"country": "Romania",
+"type": "office"
+},
+{
+"city": "Romania - Remote",
+"country": "Romania",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-30e4f21a-67c0-42f3-b347-57ac55409563/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Barcelona",
+"country": "Spain",
+"type": "office"
+},
+{
+"city": "Bucharest",
+"country": "Romania",
+"type": "office"
+},
+{
+"city": "Krakow",
+"country": "Poland",
+"type": "office"
+},
+{
+"city": "Lisbon",
+"country": "Portugal",
+"type": "office"
+},
+{
+"city": "Lithuania - Remote",
+"country": "Lithuania",
+"type": "remote"
+},
+{
+"city": "Madrid",
+"country": "Spain",
+"type": "office"
+},
+{
+"city": "Poland - Remote",
+"country": "Poland",
+"type": "remote"
+},
+{
+"city": "Portugal - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Romania - Remote",
+"country": "Romania",
+"type": "remote"
+},
+{
+"city": "Spain - Remote",
+"country": "Spain",
+"type": "remote"
+},
+{
+"city": "Vilnius",
+"country": "Lithuania",
+"type": "office"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (Crypto)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-crypto-cf87b0ca-0166-46ef-a858-23e2abf2d3d6/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "London",
+"country": "United Kingdom",
+"type": "office"
+},
+{
+"city": "UK - Remote",
+"country": "United Kingdom",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Counsel (Crypto)",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-counsel-crypto-1f418ce6-39d5-4539-9a32-f6a112e2684d/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Barcelona",
+"country": "Spain",
+"type": "office"
+},
+{
+"city": "Lisbon",
+"country": "Portugal",
+"type": "office"
+},
+{
+"city": "London",
+"country": "United Kingdom",
+"type": "office"
+},
+{
+"city": "Madrid",
+"country": "Spain",
+"type": "office"
+},
+{
+"city": "Porto - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Portugal - Remote",
+"country": "Portugal",
+"type": "remote"
+},
+{
+"city": "Spain - Remote",
+"country": "Spain",
+"type": "remote"
+},
+{
+"city": "UK - Remote",
+"country": "United Kingdom",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Regulatory Affairs Manager",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/regulatory-affairs-manager-e23edd86-e479-4154-858b-e8c74ec8e197/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Lithuania - Remote",
+"country": "Lithuania",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "Lithuania - Remote",
+"country": "Lithuania",
+"type": "remote"
+}
+]
+},
+"source_group": "revolut"
+},
+{
+"title": "Brand Experience Specialist",
+"org": "Revolut",
+"url": "https://www.revolut.com/careers/position/brand-experience-specialist-bce922fc-c273-4846-8a0a-9eef5c6fbbd1/",
+"source": "revolut",
+"org_name": "Revolut",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "RevStore - Barcelona",
+"country": "Spain",
+"first_seen": "2026-12-15T14:16+00:00",
+"extra": {
+"locations": [
+{
+"city": "RevStore - Barcelona",
+"country": "Spain",
+"type": "office"
+}
+]
+},
+"source_group": "revolut"
 },
 {
 "title": "Adjoint(e) chef.fe du bureau affaires européennes et internatio: chef(fe) pôle international",
@@ -3756,6 +4099,141 @@
 "source_group": "france_csp"
 },
 {
+"title": "Médecin",
+"org": "OECD",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167247624",
+"source": "smartrecruiters",
+"org_name": "Organisation for Economic Co-operation and Development",
+"sector": "Other international organisations",
+"contract": "Part-time",
+"grade": "",
+"deadline": null,
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "ats"
+},
+{
+"title": "Medical Doctor",
+"org": "OECD",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167246870",
+"source": "smartrecruiters",
+"org_name": "Organisation for Economic Co-operation and Development",
+"sector": "Other international organisations",
+"contract": "Part-time",
+"grade": "",
+"deadline": null,
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "ats"
+},
+{
+"title": "Compensation and Benefits Officer",
+"org": "OECD",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167241611",
+"source": "smartrecruiters",
+"org_name": "Organisation for Economic Co-operation and Development",
+"sector": "Other international organisations",
+"contract": "Full-time",
+"grade": "",
+"deadline": null,
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "ats"
+},
+{
+"title": "Chargé(e) des Rémunération et des Avantages Sociaux",
+"org": "OECD",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167244579",
+"source": "smartrecruiters",
+"org_name": "Organisation for Economic Co-operation and Development",
+"sector": "Other international organisations",
+"contract": "Full-time",
+"grade": "",
+"deadline": null,
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "ats"
+},
+{
+"title": "Information System Support Specialists",
+"org": "OECD",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167108635",
+"source": "smartrecruiters",
+"org_name": "Organisation for Economic Co-operation and Development",
+"sector": "Other international organisations",
+"contract": "Full-time",
+"grade": "",
+"deadline": null,
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "ats"
+},
+{
+"title": "Gestionnaires de projet – Stratégie relative à l’environnement de travail et maintenance des sites",
+"org": "OECD",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167102870",
+"source": "smartrecruiters",
+"org_name": "Organisation for Economic Co-operation and Development",
+"sector": "Other international organisations",
+"contract": "Full-time",
+"grade": "",
+"deadline": null,
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "ats"
+},
+{
+"title": "Project Managers – Workplace Strategy and Site Maintenance Units",
+"org": "OECD",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167103409",
+"source": "smartrecruiters",
+"org_name": "Organisation for Economic Co-operation and Development",
+"sector": "Other international organisations",
+"contract": "Full-time",
+"grade": "",
+"deadline": null,
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "ats"
+},
+{
+"title": "Ingénieur·e(s) de projet",
+"org": "OECD",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167103259",
+"source": "smartrecruiters",
+"org_name": "Organisation for Economic Co-operation and Development",
+"sector": "Other international organisations",
+"contract": "Full-time",
+"grade": "",
+"deadline": null,
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "ats"
+},
+{
+"title": "Project Engineers",
+"org": "OECD",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167103089",
+"source": "smartrecruiters",
+"org_name": "Organisation for Economic Co-operation and Development",
+"sector": "Other international organisations",
+"contract": "Full-time",
+"grade": "",
+"deadline": null,
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "ats"
+},
+{
 "title": "Financial Analyst and Project Coordinator – Temporary",
 "org": "OECD",
 "url": "https://jobs.smartrecruiters.com/OECD/744000166904579",
@@ -3804,21 +4282,6 @@
 "title": "Spécialistes en support informatique",
 "org": "OECD",
 "url": "https://jobs.smartrecruiters.com/OECD/744000165760096",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
-"title": "Information System Support Specialists",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000165759779",
 "source": "smartrecruiters",
 "org_name": "Organisation for Economic Co-operation and Development",
 "sector": "Other international organisations",
@@ -3909,66 +4372,6 @@
 "title": "Economist/Policy Analyst – Digital Policy - Connectivity Services and Infrastructures",
 "org": "OECD",
 "url": "https://jobs.smartrecruiters.com/OECD/744000164260919",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
-"title": "Transport Policy Analysts",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000163524534",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
-"title": "Analystes des politiques de transport",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000163522695",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
-"title": "Analyste des politiques",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000163501943",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
-"title": "Policy Analyst",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000163507269",
 "source": "smartrecruiters",
 "org_name": "Organisation for Economic Co-operation and Development",
 "sector": "Other international organisations",
@@ -4300,6 +4703,438 @@
 "country": "United States",
 "first_seen": "2026-12-12T10:34+00:00",
 "source_group": "pac_brussels"
+},
+{
+"title": "Executive Vice President, Legal Affairs & Crisis",
+"org": "Orchestra",
+"url": "https://pac.org/job/executive-vice-president-legal-affairs-crisis",
+"source": "pac_dc",
+"org_name": "Orchestra",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "New York",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Vice President, Policy Communications (Healthcare)",
+"org": "BerlinRosen",
+"url": "https://pac.org/job/vice-president-policy-communications-healthcare",
+"source": "pac_dc",
+"org_name": "BerlinRosen",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "New York",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Associate Director, Federal Affairs",
+"org": "GIFFORDS",
+"url": "https://pac.org/job/associate-director-federal-affairs",
+"source": "pac_dc",
+"org_name": "GIFFORDS",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Litigation Attorney",
+"org": "GIFFORDS",
+"url": "https://pac.org/job/litigation-attorney-6",
+"source": "pac_dc",
+"org_name": "GIFFORDS",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "State Policy Attorney or Senior State Policy Attorney",
+"org": "GIFFORDS",
+"url": "https://pac.org/job/state-policy-attorney-or-senior-state-policy-attorney",
+"source": "pac_dc",
+"org_name": "GIFFORDS",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Senior Director, Public Affairs – Financial Services",
+"org": "FTI Consulting",
+"url": "https://pac.org/job/senior-director-public-affairs-financial-services",
+"source": "pac_dc",
+"org_name": "FTI Consulting",
+"sector": "Public affairs consultancies",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Policy Analyst, Asian Studies Center",
+"org": "The Heritage Foundation",
+"url": "https://pac.org/job/policy-analyst-asian-studies-center",
+"source": "pac_dc",
+"org_name": "The Heritage Foundation",
+"sector": "NGOs and advocacy",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Executive Director, Government Relations",
+"org": "JPMorganChase",
+"url": "https://pac.org/job/executive-director-government-relations-2",
+"source": "pac_dc",
+"org_name": "JPMorganChase",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Senior Manager, Public Relations",
+"org": "Marriott International",
+"url": "https://pac.org/job/senior-manager-public-relations-7",
+"source": "pac_dc",
+"org_name": "Marriott International",
+"sector": "NGOs and advocacy",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Bethesda, MD",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Senior Policy Representative, Federal Taxation",
+"org": "National Association of REALTORSÂ® (NAR)",
+"url": "https://pac.org/job/senior-policy-representative-federal-taxation-2",
+"source": "pac_dc",
+"org_name": "National Association of REALTORSÂ® (NAR)",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Communications Coordinator",
+"org": "Prevent Cancer Foundation (PCF)",
+"url": "https://pac.org/job/communications-coordinator-19",
+"source": "pac_dc",
+"org_name": "Prevent Cancer Foundation (PCF)",
+"sector": "NGOs and advocacy",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Director, Earned Media (Conservative Relations)",
+"org": "Rational 360",
+"url": "https://pac.org/job/director-earned-media-conservative-relations",
+"source": "pac_dc",
+"org_name": "Rational 360",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Vice President, Healthcare",
+"org": "Ruder Finn",
+"url": "https://pac.org/job/vice-president-healthcare",
+"source": "pac_dc",
+"org_name": "Ruder Finn",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "New York",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Digital Content and Creative Director",
+"org": "Democratic National Committee (DNC)",
+"url": "https://pac.org/job/digital-content-and-creative-director",
+"source": "pac_dc",
+"org_name": "Democratic National Committee (DNC)",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Senior Communications Manager",
+"org": "Childrenâs Law Center",
+"url": "https://pac.org/job/senior-communications-manager-13",
+"source": "pac_dc",
+"org_name": "Childrenâs Law Center",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Director/Senior Director of Advocacy",
+"org": "Center for Climate and Energy Solutions (C2ES)",
+"url": "https://pac.org/job/director-senior-director-of-advocacy",
+"source": "pac_dc",
+"org_name": "Center for Climate and Energy Solutions (C2ES)",
+"sector": "Think tanks",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Director, LGBTQI+ Policy",
+"org": "Center for American Progress (CAP)",
+"url": "https://pac.org/job/director-lgbtqi-policy",
+"source": "pac_dc",
+"org_name": "Center for American Progress (CAP)",
+"sector": "Think tanks",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Managing Director, Health Policy",
+"org": "Center for American Progress (CAP)",
+"url": "https://pac.org/job/managing-director-health-policy",
+"source": "pac_dc",
+"org_name": "Center for American Progress (CAP)",
+"sector": "Think tanks",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Director, Creative Communications",
+"org": "Americans for the Arts (AFTA)",
+"url": "https://pac.org/job/director-creative-communications",
+"source": "pac_dc",
+"org_name": "Americans for the Arts (AFTA)",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Communications Coordinator, Delivery",
+"org": "Amazon",
+"url": "https://pac.org/job/communications-coordinator-delivery",
+"source": "pac_dc",
+"org_name": "Amazon",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Seattle",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Manager, Communications",
+"org": "The Aluminum Association (TAA)",
+"url": "https://pac.org/job/manager-communications-17",
+"source": "pac_dc",
+"org_name": "The Aluminum Association (TAA)",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Director, Creative Services & Program Partnerships",
+"org": "The Aspen Institute",
+"url": "https://pac.org/job/director-creative-services-program-partnerships",
+"source": "pac_dc",
+"org_name": "The Aspen Institute",
+"sector": "Think tanks",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Sr Director Websites & User Experience",
+"org": "Patient Advocate Foundation",
+"url": "https://pac.org/job/sr-director-websites-user-experience",
+"source": "pac_dc",
+"org_name": "Patient Advocate Foundation",
+"sector": "NGOs and advocacy",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Hampton",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Vice President of Policy",
+"org": "Rails to Trails Conservancy",
+"url": "https://pac.org/job/vice-president-of-policy-3",
+"source": "pac_dc",
+"org_name": "Rails to Trails Conservancy",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-16T05:00+00:00",
+"extra": {
+"posted": "12/15/2026"
+},
+"source_group": "pac_dc"
 },
 {
 "title": "Government Affairs Manager",
@@ -4943,24 +5778,6 @@
 "first_seen": "2026-12-12T14:01+00:00",
 "extra": {
 "posted": "12/11/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Assistant/Associate Director of Government Affairs",
-"org": "J Street",
-"url": "https://pac.org/job/assistant-associate-director-of-government-affairs",
-"source": "pac_dc",
-"org_name": "J Street",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "12/10/2026"
 },
 "source_group": "pac_dc"
 },
@@ -6243,7 +7060,7 @@
 "source_group": "pac_dc"
 },
 {
-"title": "Director – ​Renewing American Innovation​",
+"title": "Director – âRenewing American Innovationâ",
 "org": "CSIS",
 "url": "https://pac.org/job/director-renewing-american-innovation",
 "source": "pac_dc",
@@ -6563,420 +7380,6 @@
 "first_seen": "2026-12-12T14:01+00:00",
 "extra": {
 "posted": "12/01/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Strategy Engagement & Communications Program Manager",
-"org": "Society for Human Resource Management (SHRM)",
-"url": "https://pac.org/job/strategy-engagement-communications-program-manager",
-"source": "pac_dc",
-"org_name": "Society for Human Resource Management (SHRM)",
-"sector": "NGOs and advocacy",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Alexandria, VA",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "12/01/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "PAC and Grassroots Manager",
-"org": "Building Owners and Managers Association (BOMA) International",
-"url": "https://pac.org/job/pac-and-grassroots-manager-3",
-"source": "pac_dc",
-"org_name": "Building Owners and Managers Association (BOMA) International",
-"sector": "NGOs and advocacy",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "12/01/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Director of State and Local Affairs",
-"org": "Building Owners and Managers Association (BOMA) International",
-"url": "https://pac.org/job/director-of-state-and-local-affairs-3",
-"source": "pac_dc",
-"org_name": "Building Owners and Managers Association (BOMA) International",
-"sector": "NGOs and advocacy",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "12/01/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Vice President, Paid Media & Digital Strategy",
-"org": "Avoq",
-"url": "https://pac.org/job/vice-president-paid-media-digital-strategy",
-"source": "pac_dc",
-"org_name": "Avoq",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "New York",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/30/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Senior Director, Federal Policy",
-"org": "Corporate Energy Buyers Association (CEBA)",
-"url": "https://pac.org/job/senior-director-federal-policy-3",
-"source": "pac_dc",
-"org_name": "Corporate Energy Buyers Association (CEBA)",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/30/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Director, State & Local Affairs",
-"org": "American Institute of Architects (AIA)",
-"url": "https://pac.org/job/director-state-local-affairs",
-"source": "pac_dc",
-"org_name": "American Institute of Architects (AIA)",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/30/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Director, ArchiPac",
-"org": "American Institute of Architects (AIA)",
-"url": "https://pac.org/job/director-archipac-2",
-"source": "pac_dc",
-"org_name": "American Institute of Architects (AIA)",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/30/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Senior Legislative Affairs Associate, Defense",
-"org": "BETA Technologies",
-"url": "https://pac.org/job/senior-legislative-affairs-associate-defense",
-"source": "pac_dc",
-"org_name": "BETA Technologies",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/27/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Public Policy Manager",
-"org": "Truth Initiative",
-"url": "https://pac.org/job/public-policy-manager-23",
-"source": "pac_dc",
-"org_name": "Truth Initiative",
-"sector": "NGOs and advocacy",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/27/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Director of Government Affairs",
-"org": "DZYNE Technologies",
-"url": "https://pac.org/job/director-of-government-affairs-54",
-"source": "pac_dc",
-"org_name": "DZYNE Technologies",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/27/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Senior Manager, Government Relations",
-"org": "Overland AI",
-"url": "https://pac.org/job/senior-manager-government-relations-9",
-"source": "pac_dc",
-"org_name": "Overland AI",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/27/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Policy & Government Affairs Lead",
-"org": "Distributed Spectrum (DS)",
-"url": "https://pac.org/job/policy-government-affairs-lead",
-"source": "pac_dc",
-"org_name": "Distributed Spectrum (DS)",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "New York",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/27/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Trade Policy Specialist",
-"org": "Toyota Tsusho America, Inc. (TAI)",
-"url": "https://pac.org/job/trade-policy-specialist",
-"source": "pac_dc",
-"org_name": "Toyota Tsusho America, Inc. (TAI)",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/27/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Analyst, Public Affairs",
-"org": "SixAM Strategies",
-"url": "https://pac.org/job/analyst-public-affairs-3",
-"source": "pac_dc",
-"org_name": "SixAM Strategies",
-"sector": "Public affairs consultancies",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Arlington, VA",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/27/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Associate Director, State Government Affairs",
-"org": "FINRA",
-"url": "https://pac.org/job/associate-director-state-government-affairs-5",
-"source": "pac_dc",
-"org_name": "FINRA",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/27/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Director, Public Affairs (West)",
-"org": "EdgeConneX",
-"url": "https://pac.org/job/director-public-affairs-west-2",
-"source": "pac_dc",
-"org_name": "EdgeConneX",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Herndon",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/27/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Manager, Federal Affairs",
-"org": "DoorDash",
-"url": "https://pac.org/job/manager-federal-affairs-6",
-"source": "pac_dc",
-"org_name": "DoorDash",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/27/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Head of Government Affairs",
-"org": "Astrolab",
-"url": "https://pac.org/job/head-of-government-affairs-18",
-"source": "pac_dc",
-"org_name": "Astrolab",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/27/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Federal Campaigns Associate",
-"org": "Environment America",
-"url": "https://pac.org/job/federal-campaigns-associate",
-"source": "pac_dc",
-"org_name": "Environment America",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/26/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Federal Campaigns Director",
-"org": "Environment America",
-"url": "https://pac.org/job/federal-campaigns-director",
-"source": "pac_dc",
-"org_name": "Environment America",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/26/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Director, Global Program Advocacy and Communications, Health",
-"org": "Gates Foundation",
-"url": "https://pac.org/job/director-global-program-advocacy-and-communications-health",
-"source": "pac_dc",
-"org_name": "Gates Foundation",
-"sector": "NGOs and advocacy",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Seattle",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/26/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Senior Director of Government Affairs",
-"org": "National Alliance of Forest Owners (NAFO)",
-"url": "https://pac.org/job/senior-director-of-government-affairs-5",
-"source": "pac_dc",
-"org_name": "National Alliance of Forest Owners (NAFO)",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/26/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Assistant Director of Government Relations",
-"org": "Powers Pyles Sutter & Verville, PC",
-"url": "https://pac.org/job/assistant-director-of-government-relations",
-"source": "pac_dc",
-"org_name": "Powers Pyles Sutter & Verville, PC",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "11/26/2026"
 },
 "source_group": "pac_dc"
 },
@@ -7575,42 +7978,6 @@
 "source_group": "pac_international"
 },
 {
-"title": "Senior Manager, Civil Aviation, Environmental and Global Policy",
-"org": "Aerospace Industries Association (AIA)",
-"url": "https://pac.org/job/senior-manager-civil-aviation-environmental-and-global-policy",
-"source": "pac_international",
-"org_name": "Aerospace Industries Association (AIA)",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "10/01/2026"
-},
-"source_group": "pac_international"
-},
-{
-"title": "Senior Director, International Affairs",
-"org": "Aerospace Industries Association (AIA)",
-"url": "https://pac.org/job/senior-director-international-affairs",
-"source": "pac_international",
-"org_name": "Aerospace Industries Association (AIA)",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "10/01/2026"
-},
-"source_group": "pac_international"
-},
-{
 "title": "Manager, US Institutional Relations",
 "org": "Council on International Educational Exchange (CIEE)",
 "url": "https://pac.org/job/manager-us-institutional-relations",
@@ -7719,6 +8086,21 @@
 "source_group": "who"
 },
 {
+"title": "Associate, Quality Engineer (Software)",
+"org": "EBRD",
+"url": "https://jobs.ebrd.com/job/Sofia-Associate%2C-Quality-Engineer-%28Software%29/1466411133/",
+"source": "ebrd",
+"org_name": "European Bank for Reconstruction and Development",
+"sector": "Development banks",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Sofia",
+"country": "United Kingdom",
+"first_seen": "2026-12-16T05:00+00:00",
+"source_group": "ebrd"
+},
+{
 "title": "Principal, Philanthropic Donors",
 "org": "EBRD",
 "url": "https://jobs.ebrd.com/job/London-Principal%2C-Philanthropic-Donors/1466001333/",
@@ -7749,9 +8131,9 @@
 "source_group": "ebrd"
 },
 {
-"title": "Analyst, Service Now Engineer",
+"title": "Associate, SLM & ITSM Data Insights Manager",
 "org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Service-Now-Engineer/1222742001/",
+"url": "https://jobs.ebrd.com/job/Sofia-Associate%2C-SLM-&-ITSM-Data-Insights-Manager/1433453433/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
 "sector": "Development banks",
@@ -7764,9 +8146,9 @@
 "source_group": "ebrd"
 },
 {
-"title": "Associate, SLM & ITSM Data Insights Manager",
+"title": "Analyst, Service Now Engineer",
 "org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Associate%2C-SLM-&-ITSM-Data-Insights-Manager/1433453433/",
+"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Service-Now-Engineer/1222742001/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
 "sector": "Development banks",
@@ -7812,21 +8194,6 @@
 "title": "Principal, Corporate Strategy",
 "org": "EBRD",
 "url": "https://jobs.ebrd.com/job/London-Principal%2C-Corporate-Strategy/1462703933/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "London",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T06:03+00:00",
-"source_group": "ebrd"
-},
-{
-"title": "Associate Banker - Energy Eurasia",
-"org": "EBRD",
-"url": "https://jobs.ebrd.com/job/London-Associate-Banker-Energy-Eurasia/1462160033/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
 "sector": "Development banks",
@@ -7959,21 +8326,6 @@
 "source_group": "ebrd"
 },
 {
-"title": "QA Automation Engineer",
-"org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-QA-Automation-Engineer/1262141301/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Sofia",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T06:03+00:00",
-"source_group": "ebrd"
-},
-{
 "title": "Managing Director, Chief Accountability Officer",
 "org": "EBRD",
 "url": "https://jobs.ebrd.com/job/London-Managing-Director%2C-Chief-Accountability-Officer/1458459633/",
@@ -7987,533 +8339,6 @@
 "country": "United Kingdom",
 "first_seen": "2026-12-15T06:03+00:00",
 "source_group": "ebrd"
-},
-{
-"title": "Regulatory Counsel (Growth)",
-"org": "Revolut",
-"url": "https://www.revolut.com/careers/position/regulatory-counsel-growth-c8ea8615-c57a-4be3-a593-520a74ab6b73/",
-"source": "revolut",
-"org_name": "Revolut",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "London",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T14:16+00:00",
-"extra": {
-"locations": [
-{
-"city": "Cyprus - Remote",
-"country": "Cyprus",
-"type": "remote"
-},
-{
-"city": "Ireland - Remote",
-"country": "Ireland",
-"type": "remote"
-},
-{
-"city": "Lithuania - Remote",
-"country": "Lithuania",
-"type": "remote"
-},
-{
-"city": "Poland - Remote",
-"country": "Poland",
-"type": "remote"
-},
-{
-"city": "Portugal - Remote",
-"country": "Portugal",
-"type": "remote"
-},
-{
-"city": "Spain - Remote",
-"country": "Spain",
-"type": "remote"
-},
-{
-"city": "UAE - Remote",
-"country": "United Arab Emirates",
-"type": "remote"
-},
-{
-"city": "UK - Remote",
-"country": "United Kingdom",
-"type": "remote"
-}
-]
-},
-"source_group": "revolut"
-},
-{
-"title": "Regulatory Counsel (Wealth & Trading)",
-"org": "Revolut",
-"url": "https://www.revolut.com/careers/position/regulatory-counsel-wealth-trading-7aae2e29-a1d8-4cc3-805a-0971777d8ef9/",
-"source": "revolut",
-"org_name": "Revolut",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Spain - Remote",
-"country": "Spain",
-"first_seen": "2026-12-15T14:16+00:00",
-"extra": {
-"locations": [
-{
-"city": "Spain - Remote",
-"country": "Spain",
-"type": "remote"
-}
-]
-},
-"source_group": "revolut"
-},
-{
-"title": "Regulatory Counsel (Credit)",
-"org": "Revolut",
-"url": "https://www.revolut.com/careers/position/regulatory-counsel-credit-150ec124-d278-4206-b834-6644a91f9929/",
-"source": "revolut",
-"org_name": "Revolut",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "London",
-"country": "Germany",
-"first_seen": "2026-12-15T14:16+00:00",
-"extra": {
-"locations": [
-{
-"city": "Berlin",
-"country": "Germany",
-"type": "office"
-},
-{
-"city": "Germany - Remote",
-"country": "Germany",
-"type": "remote"
-}
-]
-},
-"source_group": "revolut"
-},
-{
-"title": "Regulatory Counsel (Credit)",
-"org": "Revolut",
-"url": "https://www.revolut.com/careers/position/regulatory-counsel-credit-2711e283-055f-4d35-959e-46304379659d/",
-"source": "revolut",
-"org_name": "Revolut",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "London",
-"country": "Poland",
-"first_seen": "2026-12-15T14:16+00:00",
-"extra": {
-"locations": [
-{
-"city": "Krakow",
-"country": "Poland",
-"type": "office"
-},
-{
-"city": "Poland - Remote",
-"country": "Poland",
-"type": "remote"
-}
-]
-},
-"source_group": "revolut"
-},
-{
-"title": "Regulatory Counsel (Premium)",
-"org": "Revolut",
-"url": "https://www.revolut.com/careers/position/regulatory-counsel-premium-ec035aef-40d9-4e75-b043-db15d016243d/",
-"source": "revolut",
-"org_name": "Revolut",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "London",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T14:16+00:00",
-"extra": {
-"locations": [
-{
-"city": "Barcelona",
-"country": "Spain",
-"type": "office"
-},
-{
-"city": "Dubai",
-"country": "United Arab Emirates",
-"type": "office"
-},
-{
-"city": "Krakow",
-"country": "Poland",
-"type": "office"
-},
-{
-"city": "Poland - Remote",
-"country": "Poland",
-"type": "remote"
-},
-{
-"city": "Porto - Remote",
-"country": "Portugal",
-"type": "remote"
-},
-{
-"city": "Portugal - Remote",
-"country": "Portugal",
-"type": "remote"
-},
-{
-"city": "Spain - Remote",
-"country": "Spain",
-"type": "remote"
-},
-{
-"city": "UAE - Remote",
-"country": "United Arab Emirates",
-"type": "remote"
-}
-]
-},
-"source_group": "revolut"
-},
-{
-"title": "Regulatory Counsel (AI Product)",
-"org": "Revolut",
-"url": "https://www.revolut.com/careers/position/regulatory-counsel-ai-product-c4a05881-f50f-4b4e-a498-fb867412e733/",
-"source": "revolut",
-"org_name": "Revolut",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "London",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T14:16+00:00",
-"extra": {
-"locations": [
-{
-"city": "London",
-"country": "United Kingdom",
-"type": "office"
-},
-{
-"city": "UK - Remote",
-"country": "United Kingdom",
-"type": "remote"
-}
-]
-},
-"source_group": "revolut"
-},
-{
-"title": "Regulatory Legal Counsel",
-"org": "Revolut",
-"url": "https://www.revolut.com/careers/position/regulatory-legal-counsel-8f9dce24-708b-4104-b85d-537a4d597b42/",
-"source": "revolut",
-"org_name": "Revolut",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "London",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T14:16+00:00",
-"extra": {
-"locations": [
-{
-"city": "Barcelona",
-"country": "Spain",
-"type": "office"
-},
-{
-"city": "Dublin",
-"country": "Ireland",
-"type": "office"
-},
-{
-"city": "Ireland - Remote",
-"country": "Ireland",
-"type": "remote"
-},
-{
-"city": "Lisbon",
-"country": "Portugal",
-"type": "office"
-},
-{
-"city": "London",
-"country": "United Kingdom",
-"type": "office"
-},
-{
-"city": "Portugal - Remote",
-"country": "Portugal",
-"type": "remote"
-},
-{
-"city": "Spain - Remote",
-"country": "Spain",
-"type": "remote"
-},
-{
-"city": "UK - Remote",
-"country": "United Kingdom",
-"type": "remote"
-}
-]
-},
-"source_group": "revolut"
-},
-{
-"title": "Regulatory Counsel",
-"org": "Revolut",
-"url": "https://www.revolut.com/careers/position/regulatory-counsel-6a4b8701-1207-40fe-a6d1-8a89c3b2371c/",
-"source": "revolut",
-"org_name": "Revolut",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "London",
-"country": "Romania",
-"first_seen": "2026-12-15T14:16+00:00",
-"extra": {
-"locations": [
-{
-"city": "Bucharest",
-"country": "Romania",
-"type": "office"
-},
-{
-"city": "Romania - Remote",
-"country": "Romania",
-"type": "remote"
-}
-]
-},
-"source_group": "revolut"
-},
-{
-"title": "Regulatory Counsel",
-"org": "Revolut",
-"url": "https://www.revolut.com/careers/position/regulatory-counsel-30e4f21a-67c0-42f3-b347-57ac55409563/",
-"source": "revolut",
-"org_name": "Revolut",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "London",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T14:16+00:00",
-"extra": {
-"locations": [
-{
-"city": "Barcelona",
-"country": "Spain",
-"type": "office"
-},
-{
-"city": "Bucharest",
-"country": "Romania",
-"type": "office"
-},
-{
-"city": "Krakow",
-"country": "Poland",
-"type": "office"
-},
-{
-"city": "Lisbon",
-"country": "Portugal",
-"type": "office"
-},
-{
-"city": "Lithuania - Remote",
-"country": "Lithuania",
-"type": "remote"
-},
-{
-"city": "Madrid",
-"country": "Spain",
-"type": "office"
-},
-{
-"city": "Poland - Remote",
-"country": "Poland",
-"type": "remote"
-},
-{
-"city": "Portugal - Remote",
-"country": "Portugal",
-"type": "remote"
-},
-{
-"city": "Romania - Remote",
-"country": "Romania",
-"type": "remote"
-},
-{
-"city": "Spain - Remote",
-"country": "Spain",
-"type": "remote"
-},
-{
-"city": "Vilnius",
-"country": "Lithuania",
-"type": "office"
-}
-]
-},
-"source_group": "revolut"
-},
-{
-"title": "Regulatory Counsel (Crypto)",
-"org": "Revolut",
-"url": "https://www.revolut.com/careers/position/regulatory-counsel-crypto-cf87b0ca-0166-46ef-a858-23e2abf2d3d6/",
-"source": "revolut",
-"org_name": "Revolut",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "London",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T14:16+00:00",
-"extra": {
-"locations": [
-{
-"city": "London",
-"country": "United Kingdom",
-"type": "office"
-},
-{
-"city": "UK - Remote",
-"country": "United Kingdom",
-"type": "remote"
-}
-]
-},
-"source_group": "revolut"
-},
-{
-"title": "Regulatory Counsel (Crypto)",
-"org": "Revolut",
-"url": "https://www.revolut.com/careers/position/regulatory-counsel-crypto-1f418ce6-39d5-4539-9a32-f6a112e2684d/",
-"source": "revolut",
-"org_name": "Revolut",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "London",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T14:16+00:00",
-"extra": {
-"locations": [
-{
-"city": "Barcelona",
-"country": "Spain",
-"type": "office"
-},
-{
-"city": "Lisbon",
-"country": "Portugal",
-"type": "office"
-},
-{
-"city": "London",
-"country": "United Kingdom",
-"type": "office"
-},
-{
-"city": "Madrid",
-"country": "Spain",
-"type": "office"
-},
-{
-"city": "Porto - Remote",
-"country": "Portugal",
-"type": "remote"
-},
-{
-"city": "Portugal - Remote",
-"country": "Portugal",
-"type": "remote"
-},
-{
-"city": "Spain - Remote",
-"country": "Spain",
-"type": "remote"
-},
-{
-"city": "UK - Remote",
-"country": "United Kingdom",
-"type": "remote"
-}
-]
-},
-"source_group": "revolut"
-},
-{
-"title": "Regulatory Affairs Manager",
-"org": "Revolut",
-"url": "https://www.revolut.com/careers/position/regulatory-affairs-manager-e23edd86-e479-4154-858b-e8c74ec8e197/",
-"source": "revolut",
-"org_name": "Revolut",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Lithuania - Remote",
-"country": "Lithuania",
-"first_seen": "2026-12-15T14:16+00:00",
-"extra": {
-"locations": [
-{
-"city": "Lithuania - Remote",
-"country": "Lithuania",
-"type": "remote"
-}
-]
-},
-"source_group": "revolut"
-},
-{
-"title": "Brand Experience Specialist",
-"org": "Revolut",
-"url": "https://www.revolut.com/careers/position/brand-experience-specialist-bce922fc-c273-4846-8a0a-9eef5c6fbbd1/",
-"source": "revolut",
-"org_name": "Revolut",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "RevStore - Barcelona",
-"country": "Spain",
-"first_seen": "2026-12-15T14:16+00:00",
-"extra": {
-"locations": [
-{
-"city": "RevStore - Barcelona",
-"country": "Spain",
-"type": "office"
-}
-]
-},
-"source_group": "revolut"
 }
 ],
 "review_jobs": [
@@ -8587,18 +8412,15 @@
 "Australia",
 "Azerbaijan",
 "BE",
-"Brazil",
 "Cabo Verde",
 "Cambodia",
 "Cameroon",
 "Colombia",
 "Congo",
-"Czechia",
 "Ecuador",
 "Egypt",
 "Estonia",
 "Fiji",
-"Guinea",
 "Hong Kong",
 "Hungary",
 "Iceland",
@@ -8607,6 +8429,7 @@
 "Kazakhstan",
 "Lebanon",
 "Libya",
+"Lithuania",
 "Malaysia",
 "Malta",
 "Mexico",
@@ -8617,18 +8440,21 @@
 "Norway",
 "Oman",
 "Pakistan",
+"Romania",
 "Saudi Arabia",
 "Slovakia",
 "Slovenia",
 "Solomon Islands",
 "South Africa",
 "South Korea",
+"Spain",
 "Sri Lanka",
 "Sudan",
 "Sweden",
 "Türkiye",
 "Uganda",
 "Ukraine",
+"Uruguay",
 "Uzbekistan",
 "Vanuatu",
 "West and Central Africa Region"

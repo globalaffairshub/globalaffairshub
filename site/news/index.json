@@ -1,13 +1,21 @@
 {
-"updated": "2026-12-16T19:22+00:00",
+"updated": "2026-12-16T21:21+00:00",
 "countries": {
-"AL": {
-"name": "Albania",
-"count": 8
+"ZW": {
+"name": "Zimbabwe",
+"count": 2
 },
-"GR": {
-"name": "Greece",
-"count": 16
+"AR": {
+"name": "Argentina",
+"count": 17
+},
+"AM": {
+"name": "Armenia",
+"count": 15
+},
+"AU": {
+"name": "Australia",
+"count": 24
 },
 "ZM": {
 "name": "Zambia",
@@ -44,10 +52,6 @@
 "SD": {
 "name": "Sudan",
 "count": 9
-},
-"AR": {
-"name": "Argentina",
-"count": 10
 },
 "IN": {
 "name": "India",
@@ -293,6 +297,10 @@
 "name": "Mozambique",
 "count": 1
 },
+"GR": {
+"name": "Greece",
+"count": 16
+},
 "ID": {
 "name": "Indonesia",
 "count": 17
@@ -369,10 +377,6 @@
 "name": "Senegal",
 "count": 0
 },
-"ZW": {
-"name": "Zimbabwe",
-"count": 2
-},
 "ME": {
 "name": "Montenegro",
 "count": 1
@@ -401,10 +405,6 @@
 "name": "Colombia",
 "count": 13
 },
-"AU": {
-"name": "Australia",
-"count": 18
-},
 "UY": {
 "name": "Uruguay",
 "count": 3
@@ -425,10 +425,6 @@
 "name": "Brazil",
 "count": 12
 },
-"AM": {
-"name": "Armenia",
-"count": 10
-},
 "GY": {
 "name": "Guyana",
 "count": 3
@@ -440,6 +436,10 @@
 "LT": {
 "name": "Lithuania",
 "count": 12
+},
+"AL": {
+"name": "Albania",
+"count": 8
 },
 "DK": {
 "name": "Denmark",

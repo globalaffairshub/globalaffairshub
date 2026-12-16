@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T19:22+00:00",
+"updated": "2026-12-16T21:21+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -29,6 +29,16 @@
 "source": "European Commission",
 "region": "Europe",
 "date": "2026-12-16T13:51+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Joint press release following the EU-India Leaders' Meeting",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-16T13:24+00:00",
 "topics": [
 "Institutions & policy"
 ]
@@ -131,16 +141,6 @@
 "date": "2026-12-15T23:00+00:00",
 "topics": [
 "Trade & economy"
-]
-},
-{
-"title": "Commission decides to refer Spain to the Court of Justice of the European Union for breach of the public procurement rules in relation to two motorway concessions",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-15T23:00+00:00",
-"topics": [
-"Institutions & policy"
 ]
 },
 {

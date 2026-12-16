@@ -1,7 +1,65 @@
 {
 "country": "United Arab Emirates",
 "code": "AE",
-"updated": "2026-12-14T06:47+00:00",
-"local": [],
-"intl": []
+"updated": "2026-12-16T13:38+00:00",
+"local": [
+{
+"title": "Oman launches development bonds to raise $260mln",
+"url": "https://www.zawya.com/en/capital-markets/oman-launches-development-bonds-to-raise-260mln-2976690",
+"source": "zawya.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "دبي مصنع الشركات المليارية ومغناطيس عمالقة المستقبل",
+"url": "https://www.albayan.ae/economy/1571832",
+"source": "albayan.ae",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "مسؤول في « الفيدرالي » يدعو إلى زيادات إضافية في أسعار الفائدة خلال الربيع",
+"url": "https://www.albayan.ae/economy/business/world-economy/1571837",
+"source": "albayan.ae",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "عبدالله بن زايد يجري اتصالاً هاتفياً مع وزير خارجية الكويت",
+"url": "https://www.albayan.ae/news/uae/1571841",
+"source": "albayan.ae",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "مؤشر الدولار بأعلى مستوى في 21 شهراً",
+"url": "https://www.albayan.ae/economy/business/world-economy/1571835",
+"source": "albayan.ae",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Arabic"
+}
+],
+"intl": [
+{
+"title": "Crucial bidding milestone reached on multibillion - dollar UAE gas project",
+"url": "https://www.upstreamonline.com/field-development/crucial-bidding-milestone-reached-on-multibillion-dollar-uae-gas-project/2-1-2088928",
+"source": "upstreamonline.com",
+"date": "2026-12-16T05:30+00:00",
+"lang": "English"
+},
+{
+"title": "Extortion | Inside Trump plan to sell off Cuba oil , land",
+"url": "https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/",
+"source": "spokesman.com",
+"date": "2026-12-16T05:30+00:00",
+"lang": "English"
+},
+{
+"title": "Iran claims drone attack on air base in Kuwait used by US forces , and other Mideast news – WTOP News",
+"url": "https://wtop.com/national/2026/12/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/",
+"source": "wtop.com",
+"date": "2026-12-14T17:45+00:00",
+"lang": "English"
+}
+]
 }

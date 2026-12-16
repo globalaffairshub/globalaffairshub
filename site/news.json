@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T11:27+00:00",
+"updated": "2026-12-16T13:38+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -24,6 +24,16 @@
 ],
 "items": [
 {
+"title": "Press release - More trade with Indonesia, less dependence on China",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-16T11:20+00:00",
+"topics": [
+"Trade & economy"
+]
+},
+{
 "title": "European Commission welcomes Switzerland's vote to rejoin Erasmus+ programme in 2027",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2851",
 "source": "European Commission",
@@ -34,7 +44,7 @@
 ]
 },
 {
-"title": "Opening remarks by Commissioner Serafin during the European Parliament debate \"Preparation of the European Council meeting of 17-18 December 2026\" in Strasbourg",
+"title": "Remarks by Commissioner Serafin during the European Parliament debate \"Preparation of the upcoming European Council meetings\" in Strasbourg",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850",
 "source": "European Commission",
 "region": "Europe",
@@ -84,6 +94,26 @@
 ]
 },
 {
+"title": "Commission decides to refer Portugal to the Court of Justice of the European Union for failing to transpose the Directive on reducing reporting requirements for businesses",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2691",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-15T23:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Commission decides to refer Spain to the Court of Justice of the European Union for breach of the public procurement rules in relation to two motorway concessions",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-15T23:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
 "title": "Commission proposes new rules for western Mediterranean to give fishers more stable planning conditions",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2847",
 "source": "European Commission",
@@ -94,7 +124,7 @@
 ]
 },
 {
-"title": "Commission presents fairer and simpler VAT rules for travel agents and passenger transport",
+"title": "Commission presents fairer and simpler VAT rules for travel agents and passenger transport*",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2846",
 "source": "European Commission",
 "region": "Europe",
@@ -111,26 +141,6 @@
 "date": "2026-12-15T23:00+00:00",
 "topics": [
 "Institutions & policy"
-]
-},
-{
-"title": "Commission decides to refer Portugal to the Court of Justice of the European Union for failing to ensure adequate treatment of waste",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2626",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-15T23:00+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Commission approves plans worth over €2.6 billion to help cut energy and transport costs in Croatia and the Netherlands",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2844",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-15T23:00+00:00",
-"topics": [
-"Energy & climate"
 ]
 },
 {
@@ -250,16 +260,6 @@
 "source": "European Parliament",
 "region": "Europe",
 "date": "2026-12-14T17:53+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Press release - Sakharov Prize 2026: press conference on Tuesday at 11.15",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49389/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-14T17:06+00:00",
 "topics": [
 "Institutions & policy"
 ]

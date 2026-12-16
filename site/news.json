@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T21:21+00:00",
+"updated": "2026-12-16T23:13+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,36 @@
 }
 ],
 "items": [
+{
+"title": "Press release - Metsola to EU leaders: “Our resolve and support to Ukraine must continue”",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49438/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-16T22:33+00:00",
+"topics": [
+"Foreign affairs & security"
+]
+},
+{
+"title": "Press release - EU priorities for 2027: competitiveness, resilience and affordability",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49385/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-16T21:33+00:00",
+"topics": [
+"Human rights & development"
+]
+},
+{
+"title": "EU priorities for 2027: competitiveness, resilience and affordability",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2864",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-16T16:02+00:00",
+"topics": [
+"Human rights & development"
+]
+},
 {
 "title": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861",
@@ -134,16 +164,6 @@
 ]
 },
 {
-"title": "EU and India sign landmark Free Trade Agreement",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-15T23:00+00:00",
-"topics": [
-"Trade & economy"
-]
-},
-{
 "title": "Press release - Hungary: MEPs no longer see a clear risk of a serious breach of EU values",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49333/",
 "source": "European Parliament",
@@ -240,26 +260,6 @@
 "source": "European Parliament",
 "region": "Europe",
 "date": "2026-12-14T18:33+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Press release - Industrial Accelerator Act: quotes from key MEPs",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49398/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-14T18:33+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Press release - Opening: 14-17 December plenary session",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49326/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-14T17:53+00:00",
 "topics": [
 "Institutions & policy"
 ]

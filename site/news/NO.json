@@ -1,36 +1,85 @@
 {
 "country": "Norway",
 "code": "NO",
-"updated": "2026-12-13T19:58+00:00",
+"updated": "2026-12-15T23:55+00:00",
 "local": [
 {
-"title": "Zelenskyj , Norge | Zelenskyj : Norge blir Ukrainas talerør på G20 - toppmøtet",
-"url": "https://www.nordlys.no/nyheter/zelenskyj-norge-blir-ukrainas-taleror-pa-g20-toppmotet/s/80-95-333755",
-"source": "nordlys.no",
-"date": "2026-12-13T16:45+00:00",
+"title": "Når blodet tar slutt , Beredskap | Krise for blodberedskapen : Slår alarm om sykehusene",
+"url": "https://www.fremover.no/krise-for-blodberedskapen-slar-alarm-om-sykehusene/s/80-17-38685",
+"source": "fremover.no",
+"date": "2026-12-15T15:30+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Larvik - selskap får utvinningsrett på sjeldne jordarter : – Stor dag",
+"url": "https://www.dagsavisen.no/nyheter/larvik-selskap-far-utvinningsrett-pa-sjeldne-jordarter-stor-dag/10683273",
+"source": "dagsavisen.no",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Støre om jule - våpenhvile : – Ikke nok",
+"url": "https://www.dagsavisen.no/nyheter/store-om-jule-vapenhvile-ikke-nok/10683242",
+"source": "dagsavisen.no",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Toppledere strømmer til Trumps luksus - G20 : – Skal fokusere på fred og ikke krig",
+"url": "https://www.dagsavisen.no/nyheter/toppledere-strommer-til-trumps-luksus-g20-skal-fokusere-pa-fred-og-ikke-krig/10683311",
+"source": "dagsavisen.no",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Debatt om sykmelding : Elisabeth Sandne erfaringer bør være en vekker for alle oss som har lederansvar",
+"url": "https://www.dagsavisen.no/debatt/jo-si-fra-til-arbeidsgiver/10681990",
+"source": "dagsavisen.no",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Støre på G20 : – Tar opp Ukraina",
+"url": "https://www.dagsavisen.no/notice/10682940",
+"source": "dagsavisen.no",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "KI i Politisk preik : – Ikke en ubetydelig sjanse for at den sprenger i dine egne hender",
+"url": "https://www.dagsavisen.no/nyheter/ki-i-politisk-preik-ikke-en-ubetydelig-sjanse-for-at-den-sprenger-i-dine-egne-hender/10682698",
+"source": "dagsavisen.no",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Politisk ansvar kan ikke delegeres - framtidinord . no",
+"url": "https://www.framtidinord.no/meninger/o/z0rGrO/politisk-ansvar-kan-ikke-delegeres",
+"source": "framtidinord.no",
+"date": "2026-12-14T17:45+00:00",
 "lang": "Norwegian"
 }
 ],
 "intl": [
 {
-"title": "Where was Tiger Kumar found ? Chennai escaped Bengal tiger T37 finally captured alive after 8 days of evading forest officials and search teams",
-"url": "https://www.indiatimes.com/trending/where-was-tiger-kumar-found-chennais-escaped-bengal-tiger-t37-finally-captured-alive-after-8-days-of-evading-forest-officials-and-search-teams/articleshow/136700308.html",
-"source": "indiatimes.com",
-"date": "2026-12-13T16:45+00:00",
+"title": "Trump will press G20 leaders for more energy production , make AI pitch",
+"url": "https://www.troyrecord.com/2026/12/15/trump-g20-summit-ai/",
+"source": "troyrecord.com",
+"date": "2026-12-15T15:30+00:00",
 "lang": "English"
 },
 {
-"title": "U . S . Security Assistance To Ukraine Since 2022 - Analysis",
-"url": "https://www.eurasiareview.com/13122026-u-s-security-assistance-to-ukraine-since-2022-analysis/",
-"source": "eurasiareview.com",
-"date": "2026-12-13T03:00+00:00",
+"title": "Nobel Peace Prize Laureate Navi Pillay legal philosophy is shaped by an ethics of shared humanity",
+"url": "https://scroll.in/article/1097725/nobel-peace-prize-laureate-navi-pillays-legal-philosophy-is-shaped-by-an-ethics-of-shared-humanity",
+"source": "scroll.in",
+"date": "2026-12-14T17:45+00:00",
 "lang": "English"
 },
 {
-"title": "Explain cost of Mindef LCS delays , minister told",
-"url": "https://www.freemalaysiatoday.com/category/nation/2026/12/12/explain-cost-of-mindef-s-lcs-delays-minister-told",
-"source": "freemalaysiatoday.com",
-"date": "2026-12-12T01:30+00:00",
+"title": "Norway commits additional $5 million to boost food security in South Sudan",
+"url": "https://www.radiotamazuj.org/en/news/article/norway-commits-additional-5-million-to-boost-food-security-in-south-sudan",
+"source": "radiotamazuj.org",
+"date": "2026-12-14T17:45+00:00",
 "lang": "English"
 }
 ]

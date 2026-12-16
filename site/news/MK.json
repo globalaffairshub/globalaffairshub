@@ -1,34 +1,90 @@
 {
 "country": "North Macedonia",
 "code": "MK",
-"updated": "2026-12-13T17:41+00:00",
+"updated": "2026-12-15T23:55+00:00",
 "local": [
 {
-"title": "На секои 26 секунди пристигнувал нов пациент по експлозиите во Србија , откри министерот за здравство",
-"url": "https://makfax.com.mk/svet/region/na-sekoi-26-sekundi-pristignuval-nov-pacient-po-eksploziite-vo-srbija-otkri-ministerot-za-zdravstvo/",
-"source": "makfax.com.mk",
-"date": "2026-12-13T16:45+00:00",
+"title": "Четиринаесет лица загинаа во експлозија во фабриката Прва искра во Барич",
+"url": "https://time.mk/ai/462a6c0ba1/mk/",
+"source": "time.mk",
+"date": "2026-12-14T17:45+00:00",
 "lang": "Macedonian"
 },
 {
-"title": "Николоски : Започнуваме со изградба на нов канализационен систем во Градошорци , преку 63 милиони инвестираме во општина Василево , најавуваме инвестиции од дополнителни 80 милиони денари",
-"url": "https://makfax.com.mk/makedonija/nikoloski-zapochnuvame-so-izgradba-na-nov-kanalizacionen-sistem-vo-gradoshorci-preku-63-milioni-investirame-vo-opshtina-vasilevo-najavuvame-investicii-od-dopolnitelni-80-milioni-denari/",
-"source": "makfax.com.mk",
-"date": "2026-12-13T16:45+00:00",
+"title": "Хоџа поднесе оставка од здравствени причини , Мицкоски го предложи Бујамин Беља за нов министер за животна средина",
+"url": "https://press24.mk/hodja-podnese-ostavka-od-zdravstveni-prichini-mickoski-go-predlozhi-bujamin-belja-za-nov-minister-za-zhivotna-sredina/",
+"source": "press24.mk",
+"date": "2026-12-14T17:45+00:00",
 "lang": "Macedonian"
 },
 {
-"title": "Четврт век на чело на „ Прва Искра во Барич , веќе бил под лупа на обвинителството : Кој е Станоје Биочанин , директорот на фабриката во која се случи експлозијата ?",
-"url": "https://makfax.com.mk/svet/region/chetvrt-vek-na-chelo-na-prva-iskra-vo-barich-veke-bil-pod-lupa-na-obvinitelstvoto-koj-e-stanoje-biochanin-direktorot-na-fabrikata-vo-koja-se-sluchi-eksplozijata/",
-"source": "makfax.com.mk",
-"date": "2026-12-13T16:45+00:00",
+"title": "Владата ја продолжи мерката за намалена акциза на горивата до 28 декември",
+"url": "https://press24.mk/vladata-ja-prodolzhi-merkata-za-namalena-akciza-na-gorivata-do-28-dekemvri/",
+"source": "press24.mk",
+"date": "2026-12-14T17:45+00:00",
 "lang": "Macedonian"
 },
 {
-"title": "Чупиќ : Во Барич уште има одредени детонации кои ја прават ситуацијата и понатаму небезбедна , не се препорачува враќање на граѓаните",
-"url": "https://makfax.com.mk/svet/region/chupik-vo-barich-ushte-ima-odredeni-detonacii-koi-ja-pravat-situacijata-i-ponatamu-nebezbedna-ne-se-preporachuva-vrakanje-na-graganite/",
-"source": "makfax.com.mk",
-"date": "2026-12-13T16:45+00:00",
+"title": "Француските пратениците двапати гласаа против предлогот на левицата за недоверба на владата",
+"url": "https://kurir.mk/vesti/svet/frantsuskite-pratenitsite-dvapati-glasaa-protiv-predlogot-na-levitsata-za-nedoverba-na-vladata/",
+"source": "kurir.mk",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Macedonian"
+},
+{
+"title": "Dy linja të reja ajrore nga Ohri , fluturime direkte drejt Polonisë dhe Lituanisë nga qershori 2027",
+"url": "https://portalb.mk/dy-linja-te-reja-ajrore-nga-ohri-fluturime-direkte-drejt-polonise-dhe-lituanise-nga-qershori-2027/",
+"source": "portalb.mk",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Albanian"
+},
+{
+"title": "Варади : „ Визер вработува околу 400 македонски државјани",
+"url": "https://press24.mk/varadi-vizer-vrabotuva-okolu-400-makedonski-drzhavjani/",
+"source": "press24.mk",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Macedonian"
+},
+{
+"title": "Намалувањето на акцизата за горивата важи до 28 декември – 365",
+"url": "https://365.com.mk/namaluvanjeto-na-akcizata-za-gorivata-prodolzhuva-do-28-dekemvri/",
+"source": "365.com.mk",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Macedonian"
+},
+{
+"title": "Николоски : Македонските аеродроми бележат нов рекорден раст со над 4 милиони патнции",
+"url": "https://press24.mk/nikoloski-makedonskite-aerodromi-belezhat-nov-rekorden-rast-so-nad-4-milioni-patncii/",
+"source": "press24.mk",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Macedonian"
+},
+{
+"title": "ЕУ го осуди „ јасниот образец на непријателски активности на Русија – Курир",
+"url": "https://kurir.mk/vesti/svet/eu-go-osudi-jasniot-obrazets-na-neprijatelski-aktivnosti-na-rusija/",
+"source": "kurir.mk",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Macedonian"
+},
+{
+"title": "Мисајловски : Пристигна првиот од двата нови хеликоптери за македонската Армија",
+"url": "https://press24.mk/misajlovski-pristigna-prviot-od-dvata-novi-helikopteri-za-makedonskata-armija/",
+"source": "press24.mk",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Macedonian"
+},
+{
+"title": "Европскиот комесар не ја исклучува саботажата во фабриката во Србија : Можно е да станува збор и за терористички напад",
+"url": "https://press24.mk/evropskiot-komesar-ne-ja-iskluchuva-sabotazhata-vo-fabrikata-vo-srbija-mozhno-e-da-stanuva-zbor-i-za-teroristichki-napad/",
+"source": "press24.mk",
+"date": "2026-12-14T17:45+00:00",
+"lang": "Macedonian"
+},
+{
+"title": "Србија ќе бара помош од ЕУ по катастрофата во Бариќ – 365",
+"url": "https://365.com.mk/srbija-kje-go-aktivira-mehanizmot-za-civilna-zashtita-na-eu-po-katastrofata/",
+"source": "365.com.mk",
+"date": "2026-12-14T17:45+00:00",
 "lang": "Macedonian"
 }
 ],

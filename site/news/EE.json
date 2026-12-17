@@ -1,21 +1,36 @@
 {
 "country": "Estonia",
 "code": "EE",
-"updated": "2026-12-14T23:53+00:00",
-"local": [],
+"updated": "2026-12-17T09:28+00:00",
+"local": [
+{
+"title": "OTSEBLOGI | Zelenskõi : olen valmis ametist lahkuma , kui Venemaa lõpetab sõja",
+"url": "https://www.ohtuleht.ee/1173871/otseblogi-zelenskoi-olen-valmis-ametist-lahkuma-kui-venemaa-lopetab-soja",
+"source": "ohtuleht.ee",
+"date": "2026-12-16T05:30+00:00",
+"lang": "Estonian"
+}
+],
 "intl": [
 {
-"title": "Russia almost certainly does not want war with NATO",
-"url": "http://www.theuknews.com/news/279503243/russia-almost-certainly-does-not-want-war-with-nato-uk-intelligence",
-"source": "theuknews.com",
-"date": "2026-12-14T17:45+00:00",
+"title": "Boiling Over in Ukraine",
+"url": "https://www.theamericanconservative.com/boiling-over-in-ukraine/",
+"source": "theamericanconservative.com",
+"date": "2026-12-16T07:30+00:00",
 "lang": "English"
 },
 {
-"title": "British hacking claims fit a pattern",
-"url": "http://www.theuknews.com/news/279502930/british-hacking-claims-fit-a-pattern-kremlin",
-"source": "theuknews.com",
-"date": "2026-12-14T17:45+00:00",
+"title": "Tesla self - driving system approved for whole of EU – Ghanamma . com",
+"url": "https://www.ghanamma.com/2026/12/16/teslas-self-driving-system-approved-for-whole-of-eu-9/",
+"source": "ghanamma.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "Technology is transforming warfare at a bewildering pace . Were doomed if we let Russia out - invent us : LOUIS MOSLEY",
+"url": "https://www.dailymail.com/opinion/uk/article-16371871/Technology-transforming-warfare-bewildering-pace-doomed-let-Russia-invent-LOUIS-MOSLEY.html",
+"source": "dailymail.com",
+"date": "2026-12-16T07:30+00:00",
 "lang": "English"
 }
 ]

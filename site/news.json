@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T07:43+00:00",
+"updated": "2026-12-17T09:28+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,26 @@
 }
 ],
 "items": [
+{
+"title": "Press release - Regional funds post-2028: MEPs want funding in housing, urban and rural areas",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49240/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-17T08:57+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Press release - EP TODAY",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49324/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-17T07:33+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Press release - Metsola to EU leaders: “Our resolve and support to Ukraine must continue”",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49438/",
@@ -239,27 +259,6 @@
 "source": "European Parliament",
 "region": "Europe",
 "date": "2026-12-15T07:33+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Press release - Fisheries Committee insists on future EU budget support for small-scale fishing",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261123IPR49036/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-14T18:53+00:00",
-"topics": [
-"Trade & economy",
-"Agriculture & food"
-]
-},
-{
-"title": "Press release - Made in EU: MEPs propose changes to landmark EU industry protection law",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-14T18:33+00:00",
 "topics": [
 "Institutions & policy"
 ]

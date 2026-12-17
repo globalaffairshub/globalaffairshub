@@ -1,91 +1,176 @@
 {
 "country": "Mexico",
 "code": "MX",
-"updated": "2026-12-15T18:01+00:00",
-"local": [],
+"updated": "2026-12-17T23:12+00:00",
+"local": [
+{
+"title": "Indagatoria de la ASF contra Samuel García por corrupción",
+"url": "https://todotexcoco.com/indagatoria_de_la_asf_contra_samuel_garcia_por_corrupcion_avanza-e3TAwNDk5ODk.html",
+"source": "todotexcoco.com",
+"date": "2026-12-17T10:00+00:00",
+"lang": "Spanish"
+},
+{
+"title": "ASF defiende investigaciones sobre Nuevo León y confirma intervención de la UIF",
+"url": "https://lopezdoriga.com/nacional/asf-defiende-investigaciones-sobre-nuevo-leon-y-confirma-intervencion-de-la-uif/",
+"source": "lopezdoriga.com",
+"date": "2026-12-17T10:00+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Samuel García ordena cerrar todas las oficinas del gobierno de Nuevo León",
+"url": "https://lopezdoriga.com/nacional/samuel-garcia-ordena-cerrar-todas-las-oficinas-de-gobierno-de-nuevo-leon/",
+"source": "lopezdoriga.com",
+"date": "2026-12-17T10:00+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Mexican president urges continued humanitarian aid to Cuba",
+"url": "http://www.mexicostar.com/news/279508687/mexican-president-urges-continued-humanitarian-aid-to-cuba",
+"source": "mexicostar.com",
+"date": "2026-12-17T10:00+00:00",
+"lang": "English"
+},
+{
+"title": "PAN concluye recepción de registros para candidaturas a alcaldías de Chihuahua , Juárez , Delicias y Cuauhtémoc - Entre Líneas",
+"url": "https://entrelineas.com.mx/pan-chihuahua-concluye-recepcion-de-registros-para-candidaturas-a-alcaldias-de-chihuahua-juarez-delicias-y-cuauhtemoc/",
+"source": "entrelineas.com.mx",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Evalúan especialistas utilidad clínica real de pruebas comerciales de microbiota",
+"url": "https://www.elpuntocritico.com/vida-y-estilo/9-tips-salud-vida-belleza/225811-evaluan-especialistas-utilidad-clinica-real-de-pruebas-comerciales-de-microbiota",
+"source": "elpuntocritico.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Lanza Corea del Sur tres modelos nacionales de inteligencia artificial",
+"url": "https://www.elpuntocritico.com/vida-y-estilo/11-ciencia-a-tecnologia/225813-lanza-corea-del-sur-tres-modelos-nacionales-de-inteligencia-artificial",
+"source": "elpuntocritico.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Suman Gobierno de Cuautitlán Izcalli y vecinos esfuerzos por Laguna de La Piedad",
+"url": "https://www.elpuntocritico.com/world/93-estado-de-mexico/225804-suman-gobierno-de-cuautitlan-izcalli-y-vecinos-esfuerzos-por-laguna-de-la-piedad",
+"source": "elpuntocritico.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Paquete Fiscal 2027 : ¿ Cuánto dinero tendrá para gastar la CDMX ?",
+"url": "https://www.record.com.mx/historia/paquete-fiscal-2027-cuanto-dinero-tendra-para-gastar-la-cdmx-2026121620530871034",
+"source": "record.com.mx",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Canadá pide guardar dinero en efectivo ante posibles ciberataques con inteligencia artificial",
+"url": "https://www.excelsior.com.mx/internacional/canada-pide-guardar-dinero-efectivo-posibles-ciberataques-con-inteligencia-artificial",
+"source": "excelsior.com.mx",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Condena primer ministro israelí ataques racistas ocurridos en Jerusalén",
+"url": "https://www.elpuntocritico.com/internacionales/4-politica-internacional/225799-condena-primer-ministro-israeli-ataques-racistas-ocurridos-en-jerusalen",
+"source": "elpuntocritico.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Encabeza Secretario Luis Aguirre graduación de 16 cadetes de Policía de Seguridad y Custodia Penitenciaria en Palacio de Gobierno - Entre Líneas",
+"url": "https://entrelineas.com.mx/encabeza-secretario-luis-aguirre-graduacion-de-16-cadetes-de-policia-de-seguridad-y-custodia-penitenciaria-en-palacio-de-gobierno/",
+"source": "entrelineas.com.mx",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Spanish"
+}
+],
 "intl": [
 {
-"title": "New Mexico Supreme Court forms commission over public defender shortage",
-"url": "https://www.abqjournal.com/news/as-public-defender-shortage-worsens-new-mexico-supreme-court-forms-commission-to-study-issue/3180559",
-"source": "abqjournal.com",
-"date": "2026-12-15T04:30+00:00",
+"title": "Trump vetoes Epstein transparency bill , as lawmakers look to override",
+"url": "https://www.kpcw.org/npr-news/2026-12-16/trump-vetoes-epstein-transparency-bill-as-lawmakers-look-to-override",
+"source": "kpcw.org",
+"date": "2026-12-17T10:00+00:00",
 "lang": "English"
 },
 {
-"title": "24 states sue Trump administration over prediction markets",
-"url": "https://www.wjcl.com/article/states-sue-trump-administration-prediction-markets/74701551",
-"source": "wjcl.com",
-"date": "2026-12-15T04:30+00:00",
+"title": "Trump vetoes Jeffrey Epstein files bill – NBC Bay Area",
+"url": "https://www.nbcbayarea.com/news/national-international/trump-veto-jeffrey-epstein-files-bill/4192337/",
+"source": "nbcbayarea.com",
+"date": "2026-12-17T10:00+00:00",
 "lang": "English"
 },
 {
-"title": "Lea County animal control accused of shooting hundreds of dogs and cats",
-"url": "https://www.abqjournal.com/news/inhumane-and-off-the-books/3180455",
-"source": "abqjournal.com",
-"date": "2026-12-15T04:30+00:00",
+"title": "Mexican President Sheinbaum Counters Trump Ballet Remark with Her Academic Credentials at G20",
+"url": "https://www.khaama.com/mexican-president-sheinbaum-counters-trumps-ballet-remark-with-her-academic-credentials-at-g20/",
+"source": "khaama.com",
+"date": "2026-12-17T10:00+00:00",
 "lang": "English"
 },
 {
-"title": "Judge orders FEMA to remove immigration enforcement rules in grants",
-"url": "https://www.wsbradio.com/news/politics/judge-again-orders/DC3GATLX5E4VDCEP7FWZD3BJNQ/",
-"source": "wsbradio.com",
-"date": "2026-12-15T04:30+00:00",
+"title": "Mexican president urges continued humanitarian aid to Cuba",
+"url": "http://www.mexicostar.com/news/279508687/mexican-president-urges-continued-humanitarian-aid-to-cuba",
+"source": "mexicostar.com",
+"date": "2026-12-17T10:00+00:00",
 "lang": "English"
 },
 {
-"title": "Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants",
-"url": "https://www.wjcl.com/article/judge-orders-dhs-fema-to-drop-grant-immigration-conditions/74702812",
-"source": "wjcl.com",
-"date": "2026-12-15T04:30+00:00",
-"lang": "English"
-},
-{
-"title": "Microsoft , UNM announce $42 . 5 million Albuquerque quantum computing center",
-"url": "https://www.abqjournal.com/business/microsoft-returns-to-its-new-mexico-roots-as-officials-announce-new-quantum-center/3180897",
-"source": "abqjournal.com",
-"date": "2026-12-15T04:30+00:00",
-"lang": "English"
-},
-{
-"title": "California Supreme Court presses lawyers on governor bid to commute hundreds of death sentences",
-"url": "https://www.republicanherald.com/2026/12/14/california-death-penalty/",
-"source": "republicanherald.com",
-"date": "2026-12-15T03:30+00:00",
-"lang": "English"
-},
-{
-"title": "Colombia Races to Pass Its Tax Rescue Bill",
-"url": "https://www.riotimesonline.com/colombia-races-to-pass-tax-rescue-bill/",
-"source": "riotimesonline.com",
-"date": "2026-12-14T17:45+00:00",
-"lang": "English"
-},
-{
-"title": "New federal school choice tax credit takes effect in 2027 – what parents should know",
-"url": "https://www.kten.com/news/politics/new-federal-school-choice-tax-credit-takes-effect-in-2027-what-parents-should-know/article_e63da9d9-ab59-568a-a82a-2bdfa634c943.html",
+"title": "States sue AI companies to block out - of - control models | Business",
+"url": "https://www.kten.com/news/business/states-sue-ai-companies-to-block-out-of-control-models/article_162261cc-8772-596f-acfc-2a96ba09f60c.html",
 "source": "kten.com",
-"date": "2026-12-14T17:45+00:00",
+"date": "2026-12-16T21:15+00:00",
 "lang": "English"
 },
 {
-"title": "The Latest : World leaders begin first session of G20 summit",
-"url": "http://www.goskagit.com/news/nation/the-latest-world-leaders-begin-first-session-of-g20-summit/article_9c71fa7f-0b57-58bd-83d9-a4fa8b67817c.html",
-"source": "goskagit.com",
-"date": "2026-12-14T17:45+00:00",
+"title": "Minnesota waits to see if the immigration officer charged in Alex Pretti death turns himself in",
+"url": "https://www.kten.com/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself/article_9738e439-8ac3-5af3-be02-2335022054c8.html",
+"source": "kten.com",
+"date": "2026-12-16T21:15+00:00",
 "lang": "English"
 },
 {
-"title": "Mexican president says all countries can prosper without hindering each other development",
-"url": "https://www.trend.az/world/4257612.html",
-"source": "trend.az",
-"date": "2026-12-14T17:45+00:00",
+"title": "Cuban Leader Criticizes Superpower Influence Over Global Affairs Amid Russian Revelations",
+"url": "https://www.cubaheadlines.com/articles/348345",
+"source": "cubaheadlines.com",
+"date": "2026-12-16T21:15+00:00",
 "lang": "English"
 },
 {
-"title": "NASA , energy , patent agencies hit by new AI hacking wave | Honolulu Star - Advertiser",
-"url": "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/",
-"source": "staradvertiser.com",
-"date": "2026-12-14T17:45+00:00",
+"title": "What The Old Farmers Almanac Says About A Utah White Christmas",
+"url": "https://983thesnake.com/ixp/1127/p/old-farmers-almanac-utah-snow/",
+"source": "983thesnake.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "English"
+},
+{
+"title": "Trump sent military lawyers to immigration courts . Theyve ordered more than 10 , 000 deportations .",
+"url": "https://www.marinecorpstimes.com/news/pentagon-congress/2026/12/16/trump-sent-military-lawyers-to-immigration-courts-theyve-ordered-more-than-10000-deportations/",
+"source": "marinecorpstimes.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "English"
+},
+{
+"title": "The White House is tracking how AI is changing US jobs",
+"url": "https://www.marinij.com/2026/12/16/trump-ai-jobs-si-workforce-hub/",
+"source": "marinij.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "English"
+},
+{
+"title": "New Mexico refiles charges accusing actor Timothy Busfield of criminal sexual contact with a child",
+"url": "https://www.manilatimes.net/2026/12/16/entertainment-lifestyle/show-times/new-mexico-refiles-charges-accusing-actor-timothy-busfield-of-criminal-sexual-contact-with-a-child/2491101",
+"source": "manilatimes.net",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "Brazil , Canada and Mexico agree to deepen trade ties and fight organized crime",
+"url": "https://www.manilatimes.net/2026/12/16/world/americas-emea/brazil-canada-and-mexico-agree-to-deepen-trade-ties-and-fight-organized-crime/2491121",
+"source": "manilatimes.net",
+"date": "2026-12-16T07:30+00:00",
 "lang": "English"
 }
 ]

@@ -1,22 +1,72 @@
 {
 "country": "Morocco",
 "code": "MA",
-"updated": "2026-12-15T20:00+00:00",
+"updated": "2026-12-17T23:12+00:00",
 "local": [
 {
-"title": "منظمة حقوقية ترفض دفاع بنكيران عن ظاهرة تزويج القاصرات في المغرب",
-"url": "https://www.hespress.com/%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%AD%D9%82%D9%88%D9%82%D9%8A%D8%A9-%D8%AA%D8%B1%D9%81%D8%B6-%D8%AF%D9%81%D8%A7%D8%B9-%D8%A8%D9%86%D9%83%D9%8A%D8%B1%D8%A7%D9%86-%D8%B9%D9%86-%D8%B8%D8%A7%D9%87%D8%B1-1855495.html",
+"title": "Folytatja az egyeztetéseket a Magyar Szövetség és a KDH",
+"url": "https://felvidek.ma/2026/12/17/folytatja-az-egyezteteseket-a-magyar-szovetseg-es-a-kdh/",
+"source": "felvidek.ma",
+"date": "2026-12-17T10:00+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "حصاد 2026 .. حروب تهز العالم وتحولات تصنع التاريخ",
+"url": "https://www.hespress.com/%D8%AD%D8%B5%D8%A7%D8%AF-2026-%D8%AD%D8%B1%D9%88%D8%A8-%D8%AA%D9%87%D8%B2-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%88%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%AA%D8%B5%D9%86%D8%B9-%D8%A7%D9%84%D8%AA-1857194.html",
 "source": "hespress.com",
-"date": "2026-12-14T17:45+00:00",
+"date": "2026-12-17T10:00+00:00",
 "lang": "Arabic"
 },
 {
-"title": "غالياني رئيسا جديدا للجامعة الإيطالية عن 82 عاما",
-"url": "https://www.almountakhab.com/node/13234067",
-"source": "almountakhab.com",
-"date": "2026-12-14T17:45+00:00",
+"title": "عبوب يقدم المشروع الرياضي للرجاء",
+"url": "https://www.hespress.com/%D8%B9%D8%A8%D9%88%D8%A8-%D9%8A%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A-%D9%84%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-1857030.html",
+"source": "hespress.com",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Arabic"
+},
+{
+"title": "Développement durable : le Maroc mise sur une vision de long terme alliant résilience et inclusion",
+"url": "https://www.lavieeco.com/au-royaume/developpement-durable-le-maroc-mise-sur-une-vision-de-long-terme-alliant-resilience-et-inclusion/",
+"source": "lavieeco.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "French"
+},
+{
+"title": "20 سنة سجنا لبريطاني خطط لاغتيال الملك تشارلز الثالث",
+"url": "https://www.hespress.com/20-%D8%B3%D9%86%D8%A9-%D8%B3%D8%AC%D9%86%D8%A7-%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A-%D8%AE%D8%B7%D8%B7-%D9%84%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%AA-1857047.html",
+"source": "hespress.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "El Mansouri reçoit le ministre des Affaires étrangères du Koweït",
+"url": "https://www.lavieeco.com/pouvoirs/el-mansouri-recoit-le-ministre-des-affaires-etrangeres-du-koweit/",
+"source": "lavieeco.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "French"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
+"url": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
+"source": "nbcbayarea.com",
+"date": "2026-12-17T10:00+00:00",
+"lang": "English"
+},
+{
+"title": "PH ranks 3rd in Asean , 15th globally in open data",
+"url": "https://newsbytes.ph/2026/12/17/ph-ranks-3rd-in-asean-15th-globally-in-open-data/",
+"source": "newsbytes.ph",
+"date": "2026-12-17T10:00+00:00",
+"lang": "English"
+},
+{
+"title": "Following the Netanyahu era , Israel new government is hoping to reset its global image . Will it work ?",
+"url": "https://kvia.com/news/us-world/cnn-world/2026/12/16/following-the-netanyahu-era-israels-new-government-is-hoping-to-reset-its-global-image-will-it-work/",
+"source": "kvia.com",
+"date": "2026-12-17T10:00+00:00",
+"lang": "English"
+}
+]
 }

@@ -1,7 +1,7 @@
 {
 "country": "Bolivia",
 "code": "BO",
-"updated": "2026-12-14T16:21+00:00",
+"updated": "2026-12-17T01:39+00:00",
 "local": [
 {
 "title": "La Cámara de Diputados aprueba créditos que suman $us 1 , 345 millones",
@@ -25,5 +25,13 @@
 "lang": "Spanish"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "Global cocaine consumption rises to a record high",
+"url": "https://www.dw.com/en/europe-us-and-australia-increasingly-buy-cocaine-from-latin-america/a-80231650",
+"source": "dw.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+}
+]
 }

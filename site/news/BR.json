@@ -1,92 +1,177 @@
 {
 "country": "Brazil",
 "code": "BR",
-"updated": "2026-12-14T16:21+00:00",
+"updated": "2026-12-17T01:39+00:00",
 "local": [
 {
-"title": "CVE - 2026 - 120154 no PostgreSQL : como validar a atualizao em bancos com políticas por linha",
-"url": "https://forum.imasters.com.br/post/cve-2026-120154-no-postgresql-como-validar-a-atualizacao-em-bancos-com-politicas-por-linha",
-"source": "forum.imasters.com.br",
-"date": "2026-12-13T16:45+00:00",
+"title": "Os deputados cotados para o secretariado do novo governo Elmano de Freitas - Inácio Aguiar",
+"url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/inacio-aguiar/os-deputados-cotados-para-o-secretariado-do-novo-governo-elmano-de-freitas-1.3812276",
+"source": "diariodonordeste.verdesmares.com.br",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Portuguese"
 },
 {
-"title": "Como ajustar a startup probe do Kubernetes quando um catálogo demora a carregar",
-"url": "https://forum.imasters.com.br/post/como-ajustar-a-startup-probe-do-kubernetes-quando-um-catalogo-demora-a-carregar",
-"source": "forum.imasters.com.br",
-"date": "2026-12-13T16:45+00:00",
+"title": "Aleto inaugura Galeria dos Presidentes e homenageia ex - senador",
+"url": "https://surgiu.com.br/2026/12/16/assembleia-legislativa-do-tocantins-inaugura-galeria-dos-presidentes-e-neto-aires-representa-vicentinho/",
+"source": "surgiu.com.br",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Portuguese"
 },
 {
-"title": "Governo de São Paulo destina 16 , 8 mil itens de ajuda a vítimas de temporais - 13 / 12 / 2026",
-"url": "https://www.dgabc.com.br/Noticia/4374041/governo-de-sao-paulo-destina-16-8-mil-itens-de-ajuda-a-vitimas-de-temporais",
-"source": "dgabc.com.br",
-"date": "2026-12-13T16:45+00:00",
+"title": "Israel aprova expansão de assentamentos na Cisjordânia , considerados ilegais pela comunidade internacional",
+"url": "https://g1.globo.com/mundo/noticia/2026/12/16/israel-aprova-expansao-de-assentamentos-na-cisjordania-considerados-ilegais-pela-comunidade-internacional.ghtml",
+"source": "g1.globo.com",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Portuguese"
 },
 {
-"title": "Entenda o que muda com o pacote de ajuste fiscal",
-"url": "https://portalodia.com/noticias/brasil/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal-600003953.html",
+"title": "Campanha de Popularizao do Teatro e Dança antecipa venda de ingressos",
+"url": "https://www.em.com.br/cultura/2026/12/7555580-campanha-de-popularizacao-do-teatro-e-danca-antecipa-venda-de-ingressos.html",
+"source": "em.com.br",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Quais concursos públicos são mais esperados em 2027 ? Veja lista e status de cada um - Papo Carreira",
+"url": "https://diariodonordeste.verdesmares.com.br/papo-carreira/quais-concursos-publicos-sao-mais-esperados-em-2027-veja-lista-e-status-de-cada-um-1.3812220",
+"source": "diariodonordeste.verdesmares.com.br",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Prefeitura de Fortaleza prevê ponte estaiada em nova legislao e mantém projeto do Governo Cid - PontoPoder",
+"url": "https://diariodonordeste.verdesmares.com.br/pontopoder/prefeitura-de-fortaleza-preve-ponte-estaiada-em-nova-legislacao-e-mantem-projeto-do-governo-cid-1.3812350",
+"source": "diariodonordeste.verdesmares.com.br",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "PROMOES | Patota Bar e Restaurante - Voucher de R$100",
+"url": "https://servico.globoradio.globo.com/promocao/42052/inscricao",
+"source": "servico.globoradio.globo.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "El Niño faz dengue avançar pela América Latina - 16 / 12 / 2026 - Equilíbrio e Saúde",
+"url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/o-que-o-el-nino-tem-a-ver-com-o-avanco-da-dengue-pela-america-latina.shtml",
+"source": "folha.uol.com.br",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Araguaína recebe kits para fortalecer cuidados na primeira infância",
+"url": "https://surgiu.com.br/2026/12/16/araguaina-recebe-kits-para-fortalecer-cuidados-na-primeira-infancia/",
+"source": "surgiu.com.br",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Quem mandar CLT virar MEI cometerá fraude , afirma ministro do Trabalho sobre começo da escala 5x2",
+"url": "https://gauchazh.clicrbs.com.br/politica/noticia/2026/12/quem-mandar-clt-virar-mei-cometera-fraude-afirma-ministro-do-trabalho-sobre-comeco-da-escala-5x2-cmxq6t66n00lj01he16mpvsif.html",
+"source": "gauchazh.clicrbs.com.br",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Carnaval 2027 no Piauí terá edital de R$ 400 mil ; veja como participar",
+"url": "https://portalodia.com/noticias/cultura/carnaval-2027-no-piaui-tera-edital-de-r-400-mil-veja-como-participar-600004356.html",
 "source": "portalodia.com",
-"date": "2026-12-13T16:45+00:00",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Portuguese"
 },
 {
-"title": "Aldeia Marakanã recebe caciques do país em apoio à demarcao",
-"url": "https://www.alagoas24horas.com.br/1780433/aldeia-marakana-recebe-caciques-do-pais-em-apoio-a-demarcacao/",
-"source": "alagoas24horas.com.br",
-"date": "2026-12-13T16:45+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "Bad Bunny cita falta de agenda e não vai à posse de Lula",
-"url": "https://www.brasil247.com/cultura/bad-bunny-cita-falta-de-agenda-e-nao-vai-a-posse-de-lula/",
-"source": "brasil247.com",
-"date": "2026-12-13T16:45+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "MidiaNews | Emendas impositivas",
-"url": "https://www.midianews.com.br/fogo-amigo/emendas-impositivas/536306",
-"source": "midianews.com.br",
-"date": "2026-12-13T16:45+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "Atos convocados por Netanyahu contra novo governo terminam em confronto , diz agência - 13 / 12 / 2026",
-"url": "https://www.dgabc.com.br/Noticia/4374045/atos-convocados-por-netanyahu-contra-novo-governo-terminam-em-confronto-diz-agencia",
-"source": "dgabc.com.br",
-"date": "2026-12-13T16:45+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "Assinaturas de IA para PME com 20 funcionários custam de R$ 8 , 4 mil a R$ 52 , 8 mil por ano , aponta simulao",
-"url": "https://imasters.com.br/noticia/assinaturas-de-ia-para-pme-com-20-funcionarios-custam-de-r-84-mil-a-r-528-mil-por-ano-aponta-simulacao",
-"source": "imasters.com.br",
-"date": "2026-12-13T16:45+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "PL ensaia acordo com Tereza Cristina pela presidência do Senado",
-"url": "https://www.brasil247.com/brasilia/pl-ensaia-acordo-com-tereza-cristina-pela-presidencia-do-senado/",
-"source": "brasil247.com",
-"date": "2026-12-13T16:45+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "Plataforma de IA da UnB para consultas com surdos fica em 2º lugar",
-"url": "https://www.correiobraziliense.com.br/euestudante/trabalho-e-formacao/2026/12/7551913-plataforma-de-ia-da-unb-para-consultas-com-surdos-fica-em-2-lugar.html",
-"source": "correiobraziliense.com.br",
-"date": "2026-12-13T16:45+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "Lula embarca para Miami para reunião do G20 e defende multilateralismo",
-"url": "https://www.correiobraziliense.com.br/politica/2026/12/7553701-lula-embarca-para-miami-para-reuniao-do-g20-e-defende-multilateralismo.html",
-"source": "correiobraziliense.com.br",
-"date": "2026-12-13T16:45+00:00",
+"title": "Tadeu Leite se despede da presidência da ALMG a caminho do TCE - MG",
+"url": "https://www.em.com.br/politica/2026/12/7555572-tadeu-leite-se-despede-da-presidencia-da-almg-a-caminho-do-tce-mg.html",
+"source": "em.com.br",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Portuguese"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "Tinubu departs Miami for Nigeria after G20 Summit in United States - Blueprint Newspapers Limited",
+"url": "https://blueprint.ng/tinubu-departs-miami-for-nigeria-after-g20-summit-in-united-states/",
+"source": "blueprint.ng",
+"date": "2026-12-16T21:15+00:00",
+"lang": "English"
+},
+{
+"title": "Cuban Leader Criticizes Superpower Influence Over Global Affairs Amid Russian Revelations",
+"url": "https://www.cubaheadlines.com/articles/348345",
+"source": "cubaheadlines.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "English"
+},
+{
+"title": "Sowore loses chance to testify as court forecloses defence in trial over calling Tinubu criminal",
+"url": "https://www.premiumtimesng.com/news/top-news/933009-sowore-loses-chance-to-testify-as-court-forecloses-defence-in-trial-over-calling-tinubu-criminal.html",
+"source": "premiumtimesng.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "English"
+},
+{
+"title": "Brazil , Canada and Mexico agree to deepen trade ties and fight organized crime",
+"url": "https://www.manilatimes.net/2026/12/16/world/americas-emea/brazil-canada-and-mexico-agree-to-deepen-trade-ties-and-fight-organized-crime/2491121",
+"source": "manilatimes.net",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "Geespace and Bansat get spectrum to launch satellite IoT in Colombia",
+"url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21292-geespace-and-bansat-get-spectrum-to-launch-satellite-iot-in-colombia.html",
+"source": "developingtelecoms.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "US trade deals with India and Vietnam signed at G20 – Ghanamma . com",
+"url": "https://www.ghanamma.com/2026/12/16/us-trade-deals-with-india-and-vietnam-signed-at-g20-14/",
+"source": "ghanamma.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "UK Burnham to extend BBC licence fee to all households at lower rate",
+"url": "https://cyprus-mail.com/2026/12/16/uks-burnham-to-extend-bbc-licence-fee-to-all-households-at-lower-rate",
+"source": "cyprus-mail.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "Brazilian President Lula says G20 Summit ignored climate change , warns against fossil fuel dependence",
+"url": "https://www.orissapost.com/brazilian-president-lula-says-g20-summit-ignored-climate-change-warns-against-fossil-fuel-dependence/",
+"source": "orissapost.com",
+"date": "2026-12-16T05:30+00:00",
+"lang": "English"
+},
+{
+"title": "Febrac disputes EU curbs on Brazilian poultry and honey",
+"url": "https://www.thepoultrysite.com/news/2026/12/febrac-disputes-eu-curbs-on-brazilian-poultry-and-honey",
+"source": "thepoultrysite.com",
+"date": "2026-12-16T05:30+00:00",
+"lang": "English"
+},
+{
+"title": "World leaders look past Trump at G20 that put him at center",
+"url": "https://www.spokesman.com/stories/2026/dec/15/world-leaders-look-past-trump-at-g20-that-put-him-/",
+"source": "spokesman.com",
+"date": "2026-12-16T05:30+00:00",
+"lang": "English"
+},
+{
+"title": "Silvio Rodríguez Suggests Limited Influence of Fidel Castro on Soviet Model in Cuba",
+"url": "https://www.cubaheadlines.com/articles/348115",
+"source": "cubaheadlines.com",
+"date": "2026-12-15T04:30+00:00",
+"lang": "English"
+},
+{
+"title": "Melania Trump , Brigitte Macron and more first ladies at the 2026 G20 Summit in Miami",
+"url": "https://www.hola.com/us/celebrities/20261214940919/melania-trump-brigitte-macron-first-ladies-g20-summit-miami-photos/",
+"source": "hola.com",
+"date": "2026-12-15T04:30+00:00",
+"lang": "English"
+}
+]
 }

@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-17T09:28+00:00",
+"updated": "2026-12-17T11:18+00:00",
 "sources": [
 {
 "name": "ec_press",
 "ok": true,
-"count": 9
+"count": 10
 },
 {
 "name": "ep_press",
@@ -24,6 +24,36 @@
 ],
 "items": [
 {
+"title": "Factsheet - Standard Eurobarometer Autumn 2026 'First Results'",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2872",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-17T09:51+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Factsheet - Standard Eurobarometer Autumn 2026 Infographic",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2871",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-17T09:49+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the European Union'",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2870",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-17T09:41+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
 "title": "Press release - Regional funds post-2028: MEPs want funding in housing, urban and rural areas",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49240/",
 "source": "European Parliament",
@@ -34,6 +64,38 @@
 ]
 },
 {
+"title": "Commission proposes amendments to support farmers facing energy crisis and water scarcity",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-17T08:49+00:00",
+"topics": [
+"Energy & climate",
+"Foreign affairs & security",
+"Agriculture & food"
+]
+},
+{
+"title": "Questions and Answers on the 22nd package of sanctions against Russia",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-17T08:34+00:00",
+"topics": [
+"Foreign affairs & security"
+]
+},
+{
+"title": "EU adopts 22nd package of sanctions against Russia",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-17T08:28+00:00",
+"topics": [
+"Foreign affairs & security"
+]
+},
+{
 "title": "Press release - EP TODAY",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49324/",
 "source": "European Parliament",
@@ -41,6 +103,47 @@
 "date": "2026-12-17T07:33+00:00",
 "topics": [
 "Institutions & policy"
+]
+},
+{
+"title": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-16T23:00+00:00",
+"topics": [
+"Trade & economy",
+"Energy & climate"
+]
+},
+{
+"title": "Factsheet - EU solidarity with Ukraine",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_22_3862",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-16T23:00+00:00",
+"topics": [
+"Foreign affairs & security"
+]
+},
+{
+"title": "Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2860",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-16T23:00+00:00",
+"topics": [
+"Foreign affairs & security"
+]
+},
+{
+"title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-16T23:00+00:00",
+"topics": [
+"Digital & tech"
 ]
 },
 {
@@ -64,56 +167,6 @@
 ]
 },
 {
-"title": "Statement by President von der Leyen with President Costa and Taoiseach Martin following the European Council meeting of December 2026",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2865",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-16T17:38+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "EU priorities for 2027: competitiveness, resilience and affordability",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2864",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-16T16:02+00:00",
-"topics": [
-"Human rights & development"
-]
-},
-{
-"title": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-16T13:51+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Joint press release following the EU-India Leaders' Meeting",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-16T13:24+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "President von der Leyen participates in the G20 Summit in Miami strengthening the EU's geopolitical position",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2856",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-16T13:15+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
 "title": "Press release - More trade with Indonesia, less dependence on China",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/",
 "source": "European Parliament",
@@ -124,51 +177,11 @@
 ]
 },
 {
-"title": "European Commission welcomes Switzerland's vote to rejoin Erasmus+ programme in 2027",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2851",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-16T10:25+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Remarks by Commissioner Serafin during the European Parliament debate \"Preparation of the upcoming European Council meetings\" in Strasbourg",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-16T09:15+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
 "title": "Press release - Corporate cars and vans: increasing the share of clean vehicles",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49329/",
 "source": "European Parliament",
 "region": "Europe",
 "date": "2026-12-16T09:03+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Commission publishes guidelines on trusted flaggers under Digital Services Act",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2849",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-16T08:59+00:00",
-"topics": [
-"Digital & tech"
-]
-},
-{
-"title": "Commission adopts first list of non-OECD countries that can receive certain non-hazardous waste from the EU under Waste Shipment Regulation",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2848",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-16T07:55+00:00",
 "topics": [
 "Institutions & policy"
 ]

@@ -1,7 +1,7 @@
 {
 "country": "Guatemala",
 "code": "GT",
-"updated": "2026-12-15T04:15+00:00",
+"updated": "2026-12-17T11:18+00:00",
 "local": [
 {
 "title": "Patricia Gámez anuncia su renuncia al CANG luego de ser proclamada candidata vicepresidencial por Firmes",
@@ -18,5 +18,13 @@
 "lang": "Spanish"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "Trump sent military lawyers to immigration courts . Theyve ordered more than 10 , 000 deportations .",
+"url": "https://www.marinecorpstimes.com/news/pentagon-congress/2026/12/16/trump-sent-military-lawyers-to-immigration-courts-theyve-ordered-more-than-10000-deportations/",
+"source": "marinecorpstimes.com",
+"date": "2026-12-16T21:15+00:00",
+"lang": "English"
+}
+]
 }

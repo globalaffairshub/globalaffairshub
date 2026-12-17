@@ -1,71 +1,37 @@
 {
 "country": "Chile",
 "code": "CL",
-"updated": "2026-12-14T19:59+00:00",
+"updated": "2026-12-17T05:15+00:00",
 "local": [
 {
-"title": "Gabriel Boric insta a la oposición a presentar propuestas concretas : Echar la culpa al gobierno anterior no soluciona nada – Publimetro Chile",
-"url": "https://www.publimetro.cl/noticias/2026/12/11/gabriel-boric-insta-a-la-oposicion-a-presentar-propuestas-concretas-echar-la-culpa-al-gobierno-anterior-no-soluciona-nada/",
-"source": "publimetro.cl",
-"date": "2026-12-12T01:30+00:00",
+"title": "Cuba anuncia indulto para 709 presos por Navidad en medio de diálogo con el Vaticano",
+"url": "https://www.latercera.com/mundo/noticia/cuba-anuncia-indulto-para-709-presos-por-navidad-en-medio-de-dialogo-con-el-vaticano/",
+"source": "latercera.com",
+"date": "2026-12-16T05:30+00:00",
 "lang": "Spanish"
 },
 {
-"title": "Gobierno refuerza la frontera norte con zanjas y camellones : obras superan los 42 kilómetros",
-"url": "https://www.radioagricultura.cl/noticias/nacional/gobierno-refuerza-la-frontera-norte-con-zanjas-y-camellones-obras-superan-los-42-kilometros_20261210/",
-"source": "radioagricultura.cl",
-"date": "2026-12-10T15:00+00:00",
-"lang": "Spanish"
-},
-{
-"title": "El Canto del Chucao : un emprendimiento familiar de ecoturismo a orillas del Lago Ranco",
-"url": "https://www.diariolaguino.cl/noticia/turismo/2026/12/el-canto-del-chucao-un-emprendimiento-familiar-de-ecoturismo-a-orillas-del-lago-ranco",
-"source": "diariolaguino.cl",
-"date": "2026-12-10T15:00+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Apuestas online : 25 plataformas pagan US$19 , 7 millones en IVA Digital y aPAL pide avanzar en regulación",
-"url": "https://www.radioagricultura.cl/noticias/nacional/apuestas-online-25-plataformas-pagan-us197-millones-en-iva-digital-y-apal-pide-avanzar-en-regulacion_20261210/",
-"source": "radioagricultura.cl",
-"date": "2026-12-10T15:00+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Estados Unidos y Corea del Sur reafirman compromiso para desnuclearizar a Corea del Norte",
-"url": "https://www.radioagricultura.cl/noticias/internacional/estados-unidos-y-corea-del-sur-reafirman-compromiso-para-desnuclearizar-a-corea-del-norte_20261210/",
-"source": "radioagricultura.cl",
-"date": "2026-12-10T15:00+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Gobierno no suelta a Mirosevic : Arrau acusa falta de voluntad para tramitar agenda de seguridad",
-"url": "https://www.elmostrador.cl/noticias/pais/2026/12/10/gobierno-no-suelta-a-mirosevic-arrau-acusa-falta-de-voluntad-para-tramitar-agenda-de-seguridad/",
-"source": "elmostrador.cl",
-"date": "2026-12-10T15:00+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Arenas sale en defensa de Quiroz por polémica frase : acusa falta de ética de las personas",
-"url": "https://www.elmostrador.cl/noticias/pais/2026/12/10/arenas-sale-en-defensa-de-quiroz-por-polemica-frase-acusa-falta-de-etica-de-las-personas/",
-"source": "elmostrador.cl",
-"date": "2026-12-10T15:00+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Exministro Ward tras cambio de gabinete : Un funcionamiento mejor no pasa necesariamente por un cambio de nombres",
-"url": "https://www.radioagricultura.cl/noticias/politica/exministro-ward-tras-cambio-de-gabinete-un-funcionamiento-mejor-no-pasa-necesariamente-por-un-cambio-de-nombres_20261210/",
-"source": "radioagricultura.cl",
-"date": "2026-12-10T15:00+00:00",
-"lang": "Spanish"
-},
-{
-"title": "« Lo peor de lo peor » de ICE : las violaciones a los derechos humanos de Armando Fernández Larios",
-"url": "https://www.ciperchile.cl/2026/12/10/lo-peor-de-lo-peor-de-ice-las-violaciones-a-los-derechos-humanos-de-armando-fernandez-larios/",
-"source": "ciperchile.cl",
-"date": "2026-12-10T15:00+00:00",
+"title": "Trump celebra excarcelaciones en Venezuela y presume de extraer millones de barriles de su petróleo",
+"url": "https://www.latercera.com/mundo/noticia/trump-celebra-excarcelaciones-en-venezuela-y-presume-de-extraer-millones-de-barriles-de-su-petroleo/",
+"source": "latercera.com",
+"date": "2026-12-16T05:30+00:00",
 "lang": "Spanish"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "Geespace and Bansat get spectrum to launch satellite IoT in Colombia",
+"url": "https://developingtelecoms.com/telecom-technology/satellite-communications-networks/21292-geespace-and-bansat-get-spectrum-to-launch-satellite-iot-in-colombia.html",
+"source": "developingtelecoms.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "Swedish Lawmaker Calls for International Tribunal to Prosecute Cuban Regime Leaders",
+"url": "https://www.cubaheadlines.com/articles/348254",
+"source": "cubaheadlines.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+}
+]
 }

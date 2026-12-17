@@ -1,8 +1,16 @@
 {
 "country": "Ecuador",
 "code": "EC",
-"updated": "2026-12-14T23:53+00:00",
-"local": [],
+"updated": "2026-12-17T07:43+00:00",
+"local": [
+{
+"title": "El ejército israelí afirma que atacó por error un puesto de la ONU en Siria",
+"url": "https://www.extra.ec/noticia/mundo/ejercito-israeli-afirma-ataco-error-puesto-onu-siria-171080.html",
+"source": "extra.ec",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Spanish"
+}
+],
 "intl": [
 {
 "title": "Race for Next UN Secretary - General and Battle for its Future",

@@ -1,36 +1,65 @@
 {
 "country": "Czechia",
 "code": "CZ",
-"updated": "2026-12-14T21:43+00:00",
+"updated": "2026-12-17T07:43+00:00",
 "local": [
 {
-"title": "Čekání pokračuje . Špindlerův Mlýn odložil volbu nového starosty",
-"url": "https://krkonossky.denik.cz/zpravy-region/cekani-pokracuje-spindleruv-mlyn-odlozil-volbu-noveho-starosty/",
-"source": "krkonossky.denik.cz",
-"date": "2026-12-14T17:45+00:00",
+"title": "Do brněnské vily Tugendhat se z Ameriky vrátily vzácné historické židle",
+"url": "https://www.metro.cz/kraje/jihomoravsky-kraj/vila-tugendhat-historicke-zidle-nabytek-navraceni-ludwig-miese-van-der-rohe.A261216_193218_metro-brno-zpravy_air",
+"source": "metro.cz",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Czech"
 },
 {
-"title": "Palestinský stát v příštích letech nevznikne , prohlásil nový šéf izraelské diplomacie",
-"url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-palestinsky-stat-v-pristich-letech-nevznikne-prohlasil-novy-sef-izraelske-diplomacie-40613606",
+"title": "Kanada , Mexiko a Brazílie se spojily proti Trumpovým clům | Svět",
+"url": "https://www.lidovky.cz/svet/brazilie-kanada-mexiko-washington.A261216_080024_ln_zahranici_rkj",
+"source": "lidovky.cz",
+"date": "2026-12-16T07:30+00:00",
+"lang": "Czech"
+},
+{
+"title": "Zvláštní ochrana psa a kočky ? Poslanci rozhodnou o trestech za týrání zvířat | Česko",
+"url": "https://www.lidovky.cz/domov/zprisneni-postihu-za-tyrani-zvirat-a-za-tyrani-cloveka-ve-spolecne-domacnosti.A261216_065501_ln_domov_rkj",
+"source": "lidovky.cz",
+"date": "2026-12-16T07:30+00:00",
+"lang": "Czech"
+},
+{
+"title": "Trump tvrdí , že Putin chce mírovou dohodu , zatímco Zelenskyj nikoli | Svět",
+"url": "https://www.lidovky.cz/svet/trump-po-summitu-g20-putin-chce-mir-zelenskyj-ma-odstoupit-a-vypsat-volby.A261216_065508_ln_zahranici_rkj",
+"source": "lidovky.cz",
+"date": "2026-12-16T07:30+00:00",
+"lang": "Czech"
+},
+{
+"title": "V Indii vzniká největší muzeum světa . Vystavovat bude na 100 tisících metrech čtverečních",
+"url": "https://www.novinky.cz/clanek/cestovani-v-indii-vznika-nejvetsi-muzeum-sveta-vystavovat-bude-na-100-tisicich-metrech-ctverecnich-40613913",
 "source": "novinky.cz",
-"date": "2026-12-13T16:45+00:00",
+"date": "2026-12-16T05:30+00:00",
 "lang": "Czech"
 },
 {
-"title": "Šest set tisíc voličů ANO nechce jít k volbám a STAN mají rekordní preference , aniž bych tušil , co vlastně chtějí dělat | 13 . 12 . 2026 | Boris Cvek",
-"url": "https://www.blisty.cz/art/138113-sest-set-tisic-volicu-ano-nechce-jit-k-volbam-a-stan-maji-rekordni-preference-aniz-bych-tusil-co-vlastne-chteji-delat.html",
-"source": "blisty.cz",
-"date": "2026-12-13T16:45+00:00",
+"title": "Zvláštní ochrana psa a kočky ? Poslanci rozhodnou o trestech za týrání zvířat",
+"url": "https://www.impuls.cz/zpravy/domaci/zvlastni-ochrana-psa-a-kocky-poslanci-rozhoduji-trestech-za-tyrani-zvirat/",
+"source": "impuls.cz",
+"date": "2026-12-16T05:30+00:00",
 "lang": "Czech"
 },
 {
-"title": "Světoví politikové přijíždějí do Miami na summit G20 , jehož hostitelem je Trump - uprostřed problémů | 13 . 12 . 2026",
-"url": "https://www.blisty.cz/art/138103-svetovi-politikove-prijizdeji-do-miami-na-summit-g20-jehoz-hostitelem-je-trump-uprostred-problemu.html",
-"source": "blisty.cz",
-"date": "2026-12-13T03:00+00:00",
+"title": "Cenové stropy na paliva ve středu opět klesnou , benzin se přiblíží 39 Kč / l",
+"url": "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-paliva-ve-stredu-opet-klesnou-benzin-se-priblizi-39-kcl/2915416",
+"source": "ceskenoviny.cz",
+"date": "2026-12-15T15:30+00:00",
 "lang": "Czech"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "Boiling Over in Ukraine",
+"url": "https://www.theamericanconservative.com/boiling-over-in-ukraine/",
+"source": "theamericanconservative.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+}
+]
 }

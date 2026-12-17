@@ -1,7 +1,23 @@
 {
 "country": "Cabo Verde",
 "code": "CV",
-"updated": "2026-12-14T18:03+00:00",
-"local": [],
-"intl": []
+"updated": "2026-12-17T03:22+00:00",
+"local": [
+{
+"title": "Autoridades cabo - verdianas e angolanas confiantes no sucesso da retoma dos voos da TAAG entre Luanda e Praia – A Nao – Jornal Independente",
+"url": "https://www.anacao.cv/noticia/2026/12/16/autoridades-cabo-verdianas-e-angolanas-confiantes-no-sucesso-da-retoma-dos-voos-da-taag-entre-luanda-e-praia/",
+"source": "anacao.cv",
+"date": "2026-12-16T05:30+00:00",
+"lang": "Portuguese"
+}
+],
+"intl": [
+{
+"title": "Create seats in Parliament for diaspora Ghanaians – DREC – Ghanamma . com",
+"url": "https://www.ghanamma.com/2026/12/16/create-seats-in-parliament-for-diaspora-ghanaians-drec-41/",
+"source": "ghanamma.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+}
+]
 }

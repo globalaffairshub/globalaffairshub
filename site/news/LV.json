@@ -1,14 +1,85 @@
 {
 "country": "Latvia",
 "code": "LV",
-"updated": "2026-12-15T14:34+00:00",
-"local": [],
+"updated": "2026-12-17T19:26+00:00",
+"local": [
+{
+"title": "Ināra Ostrovska : Es iemācījos piedot un iet tālāk",
+"url": "https://latgaleslaiks.lv/sabiedriba/2023-01-25-inara-ostrovska-es-iemacijos-piedot-un-iet-talak/",
+"source": "latgaleslaiks.lv",
+"date": "2026-12-17T10:00+00:00",
+"lang": "Latvian"
+},
+{
+"title": "Aizdomās par skaidras naudas pieprasīšanu turētais neiroķirurgs Valeinis turpina darbu Stradiņos kā klīnikas virsārsts",
+"url": "https://www.lsm.lv/raksts/zinas/latvija/16.12.2026-aizdomas-par-skaidras-naudas-pieprasisanu-turetais-neirokirurgs-valeinis-turpina-darbu-stradinos-ka-klinikas-virsarsts.a676498/",
+"source": "lsm.lv",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Latvian"
+},
+{
+"title": "Īsi pirms atvēršanas iglu ciemats Lapzemē iekuļas ķezā ; klientiem nāksies atdot 1 , 5 miljonus eiro",
+"url": "https://www.delfi.lv/life/56010800/notikumi/120146803/isi-pirms-atversanas-iglu-ciemats-lapzeme-iekulas-keza-klientiem-naksies-atdot-1-5-miljonus-eiro",
+"source": "delfi.lv",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Latvian"
+},
+{
+"title": "Eksperts par G20 samitu : Trampam nesanāk būt par vidutāju Ukrainas un Krievijas miera sarunās",
+"url": "https://www.lsm.lv/raksts/zinas/arzemes/16.12.2026-eksperts-par-g20-samitu-trampam-nesanak-but-par-vidutaju-ukrainas-un-krievijas-miera-sarunas.a676521/",
+"source": "lsm.lv",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Latvian"
+},
+{
+"title": "Tūkstotis jaunu darbavietu pierobežā – uzņēmēji un pašvaldības atbalsta ministra ieceri , bet uzsver šķēršļus",
+"url": "https://www.lsm.lv/raksts/zinas/ekonomika/16.12.2026-tukstotis-jaunu-darbavietu-pierobeza-uznemeji-un-pasvaldibas-atbalsta-ministra-ieceri-bet-uzsver-skerslus.a676500/",
+"source": "lsm.lv",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Latvian"
+},
+{
+"title": "Eiropas Savienība un Indija paraksta brīvās tirdzniecības nolīgumu",
+"url": "https://www.lsm.lv/raksts/zinas/ekonomika/16.12.2026-eiropas-savieniba-un-indija-paraksta-brivas-tirdzniecibas-noligumu.a676527/",
+"source": "lsm.lv",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Latvian"
+},
+{
+"title": "Bindes un Pūķa atlaišanu no LMT rosināja nevis zviedru « Telia », bet Latvijas puse",
+"url": "https://www.lsm.lv/raksts/zinas/ekonomika/16.12.2026-bindes-un-puka-atlaisanu-no-lmt-rosinaja-nevis-zviedru-telia-bet-latvijas-puse.a676543/",
+"source": "lsm.lv",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Latvian"
+},
+{
+"title": "Ziņas vieglajā valodā 16 . decembrī",
+"url": "https://www.lsm.lv/raksts/zinas/zinas-vieglaja-valoda/16.12.2026-zinas-vieglaja-valoda-16-decembri.a676536/",
+"source": "lsm.lv",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Latvian"
+}
+],
 "intl": [
 {
-"title": "Security Council , 10295th Meeting ( AM ) Ukraine",
-"url": "http://www.theuknews.com/news/279503240/security-council-10295th-meeting-am-ukraine",
-"source": "theuknews.com",
-"date": "2026-12-14T17:45+00:00",
+"title": "PH ranks 3rd in Asean , 15th globally in open data",
+"url": "https://newsbytes.ph/2026/12/17/ph-ranks-3rd-in-asean-15th-globally-in-open-data/",
+"source": "newsbytes.ph",
+"date": "2026-12-17T10:00+00:00",
+"lang": "English"
+},
+{
+"title": "Boiling Over in Ukraine",
+"url": "https://www.theamericanconservative.com/boiling-over-in-ukraine/",
+"source": "theamericanconservative.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "Tesla self - driving system approved for whole of EU – Ghanamma . com",
+"url": "https://www.ghanamma.com/2026/12/16/teslas-self-driving-system-approved-for-whole-of-eu-9/",
+"source": "ghanamma.com",
+"date": "2026-12-16T07:30+00:00",
 "lang": "English"
 }
 ]

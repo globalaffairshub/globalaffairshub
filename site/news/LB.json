@@ -1,36 +1,72 @@
 {
 "country": "Lebanon",
 "code": "LB",
-"updated": "2026-12-15T14:34+00:00",
+"updated": "2026-12-17T19:26+00:00",
 "local": [
 {
-"title": "آلاف في تل أبيب في تظاهرتين مؤيدة لحكومة آيزنكوت ومعارضة لها",
-"url": "https://cedarnews.net/bbc/1275885/%D8%A2%D9%84%D8%A7%D9%81-%D9%81%D9%8A-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8-%D9%81%D9%8A-%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D8%AA%D9%8A%D9%86-%D9%85%D8%A4%D9%8A%D8%AF%D8%A9-%D9%84%D8%AD%D9%83%D9%88%D9%85/",
-"source": "cedarnews.net",
-"date": "2026-12-13T03:00+00:00",
+"title": "« حراك العاملين في أوجيرو » يطالب بانتخاب مجلس النقابة بكامل أعضائه في كانون الثاني – قناة المنار",
+"url": "https://www.almanar.com.lb/article/1459092/",
+"source": "almanar.com.lb",
+"date": "2026-12-16T07:30+00:00",
 "lang": "Arabic"
 },
 {
-"title": "Canada , U . S . unlikely to sign trade deal at G20 : sources",
-"url": "https://cedarnews.net/newstasks/1275912/canada-u-s-unlikely-sign-trade-deal/",
+"title": "Arizona City Police Ordered to Cease Dis - First Liberty",
+"url": "https://cedarnews.net/newstasks/1290250/arizona-city-ordered-police-cease-dis-first/",
 "source": "cedarnews.net",
-"date": "2026-12-13T03:00+00:00",
+"date": "2026-12-16T07:30+00:00",
 "lang": "English"
 },
 {
-"title": "George W . Bush Presidential Center releases new immigration policy recommendations",
-"url": "https://cedarnews.net/newstasks/1275900/george-w-bush-presidential-center-releases-new/",
-"source": "cedarnews.net",
-"date": "2026-12-13T03:00+00:00",
-"lang": "English"
+"title": "لندن تفتح تحقيقا في تسريب مذكرة دبلوماسية وصفت ترمب بـ الطائر الغاضب – قناة المنار",
+"url": "https://www.almanar.com.lb/article/1459037/",
+"source": "almanar.com.lb",
+"date": "2026-12-16T07:30+00:00",
+"lang": "Arabic"
 },
 {
-"title": "Polityczna burza na Węgrzech . Demonstracje w Budapeszcie",
-"url": "https://cedarnews.net/polski/1275878/polityczna-burza-wegrzech-demonstracje-budapeszcie/",
+"title": "لبنان على رادار المُستثمرين الإماراتيّين ... وموعدٌ مفصليّ في أبوظبي",
+"url": "https://www.saidaonline.com/322831",
+"source": "saidaonline.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "Arabic"
+},
+{
+"title": "Lapsen läheiset ihmissuhteet on turvattava myös ristiriitatilanteissa",
+"url": "https://cedarnews.net/suomi/1290303/lapsen-laheiset-ihmissuhteet-turvattava-ristiriitatilanteissa/",
 "source": "cedarnews.net",
-"date": "2026-12-13T03:00+00:00",
-"lang": "Polish"
+"date": "2026-12-16T07:30+00:00",
+"lang": "Finnish"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
+"url": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
+"source": "nbcbayarea.com",
+"date": "2026-12-17T10:00+00:00",
+"lang": "English"
+},
+{
+"title": "Following the Netanyahu era , Israel new government is hoping to reset its global image . Will it work ?",
+"url": "https://kvia.com/news/us-world/cnn-world/2026/12/16/following-the-netanyahu-era-israels-new-government-is-hoping-to-reset-its-global-image-will-it-work/",
+"source": "kvia.com",
+"date": "2026-12-17T10:00+00:00",
+"lang": "English"
+},
+{
+"title": "Mattarella : Borders cannot be redrawn with weapons , the future of Europe is at stake . Let the EU not just be a garrison , let it act",
+"url": "https://www.odnako.org/mattarella-borders-cannot-be-redrawn-with-weapons-the-future-of-europe-is-at-stake-let-the-eu-not-just-be-a-garrison-let-it-act/",
+"source": "odnako.org",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border",
+"url": "https://www.africa-newsroom.com/press/ethiopian-migrants-abused-at-every-border",
+"source": "africa-newsroom.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+}
+]
 }

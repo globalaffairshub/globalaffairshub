@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T15:24+00:00",
+"updated": "2026-12-17T17:17+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -24,11 +24,31 @@
 ],
 "items": [
 {
+"title": "Statement by Executive Vice-President Virkkunen and Commissioners Brunner and Šuica ahead of International Migrants Day",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2879",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-17T16:50+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
 "title": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877",
 "source": "European Commission",
 "region": "Europe",
 "date": "2026-12-17T14:35+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Statement by President von der Leyen with Serbian Acting President Aleksandar Čupić",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2876",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-17T14:28+00:00",
 "topics": [
 "Institutions & policy"
 ]
@@ -143,27 +163,6 @@
 "date": "2026-12-17T07:33+00:00",
 "topics": [
 "Institutions & policy"
-]
-},
-{
-"title": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-16T23:00+00:00",
-"topics": [
-"Trade & economy",
-"Energy & climate"
-]
-},
-{
-"title": "Factsheet - EU solidarity with Ukraine",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_22_3862",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-16T23:00+00:00",
-"topics": [
-"Foreign affairs & security"
 ]
 },
 {

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T19:26+00:00",
+"updated": "2026-12-17T21:18+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -166,6 +166,16 @@
 ]
 },
 {
+"title": "Delivering on immunization recovery: Big Catch-Up results, lessons and way forward",
+"url": "https://www.who.int/publications/i/item/9789240127050",
+"source": "World Health Organization",
+"region": "Global",
+"date": "2026-12-17T00:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
 "title": "Press release - Metsola to EU leaders: “Our resolve and support to Ukraine must continue”",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49438/",
 "source": "European Parliament",
@@ -291,16 +301,6 @@
 "source": "World Health Organization",
 "region": "Global",
 "date": "2026-12-11T00:00+00:00",
-"topics": [
-"Health"
-]
-},
-{
-"title": "World malaria report 2026",
-"url": "https://www.who.int/publications/i/item/9789240127111",
-"source": "World Health Organization",
-"region": "Global",
-"date": "2026-12-09T00:00+00:00",
 "topics": [
 "Health"
 ]

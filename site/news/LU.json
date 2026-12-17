@@ -1,50 +1,78 @@
 {
 "country": "Luxembourg",
 "code": "LU",
-"updated": "2026-12-15T16:17+00:00",
+"updated": "2026-12-17T21:18+00:00",
 "local": [
 {
-"title": "Luxembourg Announces National Strategy for Industry of the Future",
-"url": "https://www.chronicle.lu/category/business-1/65245",
+"title": "Logement au Luxembourg : Luc Frieden veut finaliser toutes les réformes",
+"url": "https://www.lessentiel.lu/fr/story/politique-au-luxembourg-luc-frieden-veut-terminer-le-travail-sur-le-logement-103686506",
+"source": "lessentiel.lu",
+"date": "2026-12-16T21:15+00:00",
+"lang": "French"
+},
+{
+"title": "Luxembourg : les aides sur l électricité , le gaz et le gasoil prolongées jusquen 2027",
+"url": "https://www.lessentiel.lu/fr/story/au-luxembourg-des-aides-prolongees-pour-attenuer-les-prix-de-l-energie-103686764",
+"source": "lessentiel.lu",
+"date": "2026-12-16T21:15+00:00",
+"lang": "French"
+},
+{
+"title": "Budget 2027 du Luxembourg : les députés valident le texte avec 35 voix",
+"url": "https://www.lessentiel.lu/fr/story/politique-au-luxembourg-l-etat-tient-son-budget-pour-l-annee-2027-103686521",
+"source": "lessentiel.lu",
+"date": "2026-12-16T21:15+00:00",
+"lang": "French"
+},
+{
+"title": "Luxembourg Announces 10 Innovation Projects Selected for Co - Funding",
+"url": "https://www.chronicle.lu/category/innovation/65298",
 "source": "chronicle.lu",
-"date": "2026-12-14T17:45+00:00",
+"date": "2026-12-16T21:15+00:00",
 "lang": "English"
 },
 {
-"title": "Luxembourg Students Take Part in Landmine Awareness Public Speaking Competition",
-"url": "https://www.chronicle.lu/category/living-in-luxembourg/65243",
-"source": "chronicle.lu",
-"date": "2026-12-14T17:45+00:00",
-"lang": "English"
+"title": "François Hollande espère le crash de Glucksmann , mais les sondages le contredisent",
+"url": "https://www.lessentiel.lu/fr/story/france-2027-hollande-attend-le-crash-de-glucksmann-qui-n-arrive-pas-103686783",
+"source": "lessentiel.lu",
+"date": "2026-12-16T21:15+00:00",
+"lang": "French"
 },
 {
-"title": "LIST Announces Intellectual Property Transfer Agreement With Spinoff StrayProtect",
-"url": "https://www.chronicle.lu/category/business-1/65248",
-"source": "chronicle.lu",
-"date": "2026-12-14T17:45+00:00",
-"lang": "English"
+"title": "Julie Martinez : l élue agressée craint pour sa grossesse à haut risque",
+"url": "https://www.lessentiel.lu/fr/story/france-l-elue-agressee-ne-sait-pas-si-sa-grossesse-ira-jusqu-au-bout-103686744",
+"source": "lessentiel.lu",
+"date": "2026-12-16T21:15+00:00",
+"lang": "French"
 }
 ],
 "intl": [
 {
-"title": "Luxembourg Announces National Strategy for Industry of the Future",
-"url": "https://www.chronicle.lu/category/business-1/65245",
-"source": "chronicle.lu",
-"date": "2026-12-14T17:45+00:00",
+"title": "How a logistics genius helped turn back the Nazi offensive in the Battle of the Bulge",
+"url": "https://www.marinecorpstimes.com/veterans/military-history/2026/12/16/how-a-logistics-genius-helped-turn-back-the-nazi-offensive-in-the-battle-of-the-bulge/",
+"source": "marinecorpstimes.com",
+"date": "2026-12-16T21:15+00:00",
 "lang": "English"
 },
 {
-"title": "Luxembourg Students Take Part in Landmine Awareness Public Speaking Competition",
-"url": "https://www.chronicle.lu/category/living-in-luxembourg/65243",
+"title": "Luxembourg Announces 10 Innovation Projects Selected for Co - Funding",
+"url": "https://www.chronicle.lu/category/innovation/65298",
 "source": "chronicle.lu",
-"date": "2026-12-14T17:45+00:00",
+"date": "2026-12-16T21:15+00:00",
 "lang": "English"
 },
 {
-"title": "LIST Announces Intellectual Property Transfer Agreement With Spinoff StrayProtect",
-"url": "https://www.chronicle.lu/category/business-1/65248",
-"source": "chronicle.lu",
-"date": "2026-12-14T17:45+00:00",
+"title": "Nano One Materials Corp .: Nano One to Establish Development Company in the European Union To Advance LFP Cathode Production Project In Europe",
+"url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398409-nano-one-materials-corp-nano-one-to-establish-development-company-in-the-european-union-to-advance-lfp-cathode-production-project-in-europe-004.htm",
+"source": "finanznachrichten.de",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+},
+{
+"title": "Nano One to Establish Development Company in the European Union To Advance LFP Cathode Production Project In Europe",
+"url": "https://financialpost.com/press-releases/business-wire/nano-one-to-establish-development-company-in-the-european-union-to-advance-lfp-cathode-production-project-in-europe/",
+"source": "financialpost.com",
+"date": "2026-12-16T07:30+00:00",
 "lang": "English"
 }
 ]

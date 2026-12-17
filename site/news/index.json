@@ -1,32 +1,20 @@
 {
-"updated": "2026-12-17T17:17+00:00",
+"updated": "2026-12-17T21:18+00:00",
 "countries": {
-"IL": {
-"name": "Israel",
-"count": 24
+"LT": {
+"name": "Lithuania",
+"count": 12
 },
-"IT": {
-"name": "Italy",
-"count": 24
+"LU": {
+"name": "Luxembourg",
+"count": 10
 },
-"JP": {
-"name": "Japan",
-"count": 24
+"MY": {
+"name": "Malaysia",
+"count": 21
 },
-"JO": {
-"name": "Jordan",
-"count": 8
-},
-"KZ": {
-"name": "Kazakhstan",
-"count": 7
-},
-"KE": {
-"name": "Kenya",
-"count": 17
-},
-"XK": {
-"name": "Kosovo",
+"ML": {
+"name": "Mali",
 "count": 1
 },
 "ZM": {
@@ -56,6 +44,10 @@
 "NO": {
 "name": "Norway",
 "count": 11
+},
+"KZ": {
+"name": "Kazakhstan",
+"count": 7
 },
 "SD": {
 "name": "Sudan",
@@ -115,7 +107,7 @@
 },
 "LY": {
 "name": "Libya",
-"count": 2
+"count": 1
 },
 "DE": {
 "name": "Germany",
@@ -197,9 +189,17 @@
 "name": "South Africa",
 "count": 23
 },
+"XK": {
+"name": "Kosovo",
+"count": 1
+},
 "MX": {
 "name": "Mexico",
 "count": 12
+},
+"IL": {
+"name": "Israel",
+"count": 24
 },
 "UG": {
 "name": "Uganda",
@@ -228,6 +228,10 @@
 "NP": {
 "name": "Nepal",
 "count": 5
+},
+"IT": {
+"name": "Italy",
+"count": 24
 },
 "MM": {
 "name": "Myanmar",
@@ -267,7 +271,7 @@
 },
 "LV": {
 "name": "Latvia",
-"count": 1
+"count": 11
 },
 "SS": {
 "name": "South Sudan",
@@ -333,10 +337,6 @@
 "name": "Georgia",
 "count": 12
 },
-"LU": {
-"name": "Luxembourg",
-"count": 6
-},
 "EG": {
 "name": "Egypt",
 "count": 14
@@ -344,10 +344,6 @@
 "SG": {
 "name": "Singapore",
 "count": 11
-},
-"ML": {
-"name": "Mali",
-"count": 1
 },
 "VE": {
 "name": "Venezuela",
@@ -357,9 +353,17 @@
 "name": "North Macedonia",
 "count": 12
 },
+"JO": {
+"name": "Jordan",
+"count": 8
+},
 "IE": {
 "name": "Ireland",
 "count": 15
+},
+"JP": {
+"name": "Japan",
+"count": 24
 },
 "GT": {
 "name": "Guatemala",
@@ -383,7 +387,7 @@
 },
 "LB": {
 "name": "Lebanon",
-"count": 4
+"count": 9
 },
 "LK": {
 "name": "Sri Lanka",
@@ -392,10 +396,6 @@
 "YE": {
 "name": "Yemen",
 "count": 8
-},
-"MY": {
-"name": "Malaysia",
-"count": 20
 },
 "CO": {
 "name": "Colombia",
@@ -437,10 +437,6 @@
 "name": "United Arab Emirates",
 "count": 8
 },
-"LT": {
-"name": "Lithuania",
-"count": 12
-},
 "AL": {
 "name": "Albania",
 "count": 8
@@ -476,6 +472,10 @@
 "BG": {
 "name": "Bulgaria",
 "count": 14
+},
+"KE": {
+"name": "Kenya",
+"count": 17
 },
 "GB": {
 "name": "United Kingdom",

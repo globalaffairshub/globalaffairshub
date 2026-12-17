@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-17T11:18+00:00",
+"updated": "2026-12-17T13:41+00:00",
 "sources": [
 {
 "name": "ec_press",
 "ok": true,
-"count": 10
+"count": 9
 },
 {
 "name": "ep_press",
@@ -23,6 +23,36 @@
 }
 ],
 "items": [
+{
+"title": "Press release - Human rights violations in Tunisia, the West Bank and Afghanistan",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49336/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-17T12:54+00:00",
+"topics": [
+"Human rights & development"
+]
+},
+{
+"title": "Press release - From online shopping to cloud services: EU and South Korea cut digital barriers",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49337/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-17T11:23+00:00",
+"topics": [
+"Digital & tech"
+]
+},
+{
+"title": "Press release - Made in Europe: MEPs ready to start negotiations",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49430/",
+"source": "European Parliament",
+"region": "Europe",
+"date": "2026-12-17T11:23+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Factsheet - Standard Eurobarometer Autumn 2026 'First Results'",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2872",
@@ -137,16 +167,6 @@
 ]
 },
 {
-"title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-16T23:00+00:00",
-"topics": [
-"Digital & tech"
-]
-},
-{
 "title": "Press release - Metsola to EU leaders: “Our resolve and support to Ukraine must continue”",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49438/",
 "source": "European Parliament",
@@ -242,36 +262,6 @@
 "source": "European Parliament",
 "region": "Europe",
 "date": "2026-12-15T12:13+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Press release - New EU payment rules for better protection against fraud and hidden fees",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49330/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-15T12:13+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Press release - European Parliament approves new law to combat child sexual abuse",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49331/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-15T11:53+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Press release - EP TODAY",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49322/",
-"source": "European Parliament",
-"region": "Europe",
-"date": "2026-12-15T07:33+00:00",
 "topics": [
 "Institutions & policy"
 ]

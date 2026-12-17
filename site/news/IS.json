@@ -1,15 +1,30 @@
 {
 "country": "Iceland",
 "code": "IS",
-"updated": "2026-12-15T06:10+00:00",
+"updated": "2026-12-17T13:41+00:00",
 "local": [
 {
-"title": "Vann fyrir moldríkt fólk ur en hann varð al­rmdur á s­landi",
-"url": "https://www.visir.is/g/20262976136d/vann-fyrir-moldrikt-folk-adur-en-hann-vard-alraemdur-a-islandi",
+"title": "Ekki réttur land­eig­anda að láta hreinsa rotró tafar­laust",
+"url": "https://www.visir.is/g/20262978247d/ekki-rettur-landeiganda-ad-lata-hreinsa-rotthro-tafarlaust",
 "source": "visir.is",
-"date": "2026-12-12T01:30+00:00",
+"date": "2026-12-17T10:00+00:00",
+"lang": "Icelandic"
+},
+{
+"title": "Svíar búa sig undir það versta – Kaupa mat sem geymist í 25 ár",
+"url": "https://www.dv.is/frettir/2026/12/16/sviar-bua-sig-undir-thad-versta-kaupa-mat-sem-geymist-i-25-ar",
+"source": "dv.is",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Icelandic"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "Pulsar Helium Reviews a Transformational 2026",
+"url": "https://financialpost.com/press-releases/globe-newswire/pulsar-helium-reviews-a-transformational-2026/",
+"source": "financialpost.com",
+"date": "2026-12-16T07:30+00:00",
+"lang": "English"
+}
+]
 }

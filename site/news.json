@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T13:41+00:00",
+"updated": "2026-12-17T15:24+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,16 @@
 }
 ],
 "items": [
+{
+"title": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-17T14:35+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Press release - Human rights violations in Tunisia, the West Bank and Afghanistan",
 "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49336/",
@@ -149,16 +159,6 @@
 {
 "title": "Factsheet - EU solidarity with Ukraine",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_22_3862",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-16T23:00+00:00",
-"topics": [
-"Foreign affairs & security"
-]
-},
-{
-"title": "Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2860",
 "source": "European Commission",
 "region": "Europe",
 "date": "2026-12-16T23:00+00:00",

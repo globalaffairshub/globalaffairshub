@@ -1,25 +1,17 @@
 {
-"updated": "2026-12-18T17:18+00:00",
+"updated": "2026-12-18T19:27+00:00",
 "countries": {
-"TZ": {
-"name": "Tanzania",
-"count": 4
+"UA": {
+"name": "Ukraine",
+"count": 24
 },
-"TH": {
-"name": "Thailand",
-"count": 6
+"AE": {
+"name": "United Arab Emirates",
+"count": 9
 },
-"TN": {
-"name": "Tunisia",
-"count": 2
-},
-"TR": {
-"name": "Türkiye",
-"count": 14
-},
-"UG": {
-"name": "Uganda",
-"count": 2
+"GB": {
+"name": "United Kingdom",
+"count": 20
 },
 "ES": {
 "name": "Spain",
@@ -49,6 +41,10 @@
 "name": "Malta",
 "count": 1
 },
+"TN": {
+"name": "Tunisia",
+"count": 2
+},
 "EG": {
 "name": "Egypt",
 "count": 14
@@ -68,10 +64,6 @@
 "ET": {
 "name": "Ethiopia",
 "count": 1
-},
-"GB": {
-"name": "United Kingdom",
-"count": 20
 },
 "BG": {
 "name": "Bulgaria",
@@ -137,6 +129,10 @@
 "name": "Greece",
 "count": 16
 },
+"UG": {
+"name": "Uganda",
+"count": 2
+},
 "AM": {
 "name": "Armenia",
 "count": 15
@@ -152,6 +148,10 @@
 "MM": {
 "name": "Myanmar",
 "count": 5
+},
+"TZ": {
+"name": "Tanzania",
+"count": 4
 },
 "LV": {
 "name": "Latvia",
@@ -213,6 +213,10 @@
 "name": "Serbia",
 "count": 15
 },
+"TH": {
+"name": "Thailand",
+"count": 6
+},
 "ID": {
 "name": "Indonesia",
 "count": 24
@@ -241,10 +245,6 @@
 "name": "New Zealand",
 "count": 16
 },
-"AE": {
-"name": "United Arab Emirates",
-"count": 8
-},
 "LT": {
 "name": "Lithuania",
 "count": 12
@@ -256,10 +256,6 @@
 "SE": {
 "name": "Sweden",
 "count": 13
-},
-"UA": {
-"name": "Ukraine",
-"count": 24
 },
 "MY": {
 "name": "Malaysia",
@@ -336,6 +332,10 @@
 "SY": {
 "name": "Syria",
 "count": 10
+},
+"TR": {
+"name": "Türkiye",
+"count": 14
 },
 "RO": {
 "name": "Romania",

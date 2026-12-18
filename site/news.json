@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T15:23+00:00",
+"updated": "2026-12-18T17:18+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -24,6 +24,16 @@
 ],
 "items": [
 {
+"title": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-18T14:01+00:00",
+"topics": [
+"Agriculture & food"
+]
+},
+{
 "title": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
 "source": "European Commission",
@@ -36,6 +46,16 @@
 ]
 },
 {
+"title": "Commission approves Boston Scientific's acquisition of Penumbra, subject to conditions",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2863",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-17T23:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
 "title": "Commission updates EU steel tariff quota distribution",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
 "source": "European Commission",
@@ -43,6 +63,16 @@
 "date": "2026-12-17T23:00+00:00",
 "topics": [
 "Trade & economy"
+]
+},
+{
+"title": "Solidarity with Ukraine",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_24_6565",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-17T23:00+00:00",
+"topics": [
+"Foreign affairs & security"
 ]
 },
 {
@@ -101,36 +131,6 @@
 "source": "European Parliament",
 "region": "Europe",
 "date": "2026-12-17T11:23+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Factsheet - Standard Eurobarometer Autumn 2026 'First Results'",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2872",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-17T09:51+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Factsheet - Standard Eurobarometer Autumn 2026 Infographic",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2871",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-17T09:49+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the European Union'",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2870",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-17T09:41+00:00",
 "topics": [
 "Institutions & policy"
 ]

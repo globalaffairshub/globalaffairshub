@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-18T09:27+00:00",
+"updated": "2026-12-18T11:18+00:00",
 "sources": [
 {
 "name": "ec_press",
 "ok": true,
-"count": 9
+"count": 8
 },
 {
 "name": "ep_press",
@@ -23,6 +23,28 @@
 }
 ],
 "items": [
+{
+"title": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-18T09:59+00:00",
+"topics": [
+"Trade & economy",
+"Energy & climate",
+"Foreign affairs & security"
+]
+},
+{
+"title": "Commission updates EU steel tariff quota distribution",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-17T23:00+00:00",
+"topics": [
+"Trade & economy"
+]
+},
 {
 "title": "Statement by Executive Vice-President Virkkunen and Commissioners Brunner and Šuica ahead of International Migrants Day",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2879",
@@ -121,38 +143,6 @@
 "date": "2026-12-17T08:57+00:00",
 "topics": [
 "Institutions & policy"
-]
-},
-{
-"title": "Commission proposes amendments to support farmers facing energy crisis and water scarcity",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-17T08:49+00:00",
-"topics": [
-"Energy & climate",
-"Foreign affairs & security",
-"Agriculture & food"
-]
-},
-{
-"title": "Questions and Answers on the 22nd package of sanctions against Russia",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-17T08:34+00:00",
-"topics": [
-"Foreign affairs & security"
-]
-},
-{
-"title": "EU adopts 22nd package of sanctions against Russia",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-17T08:28+00:00",
-"topics": [
-"Foreign affairs & security"
 ]
 },
 {

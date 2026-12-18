@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-17T05:03+00:00",
-"count": 487,
+"updated": "2026-12-18T05:04+00:00",
+"count": 491,
 "sources": [
 {
 "name": "revolut",
@@ -12,7 +12,7 @@
 {
 "name": "euan",
 "ok": true,
-"count": 46,
+"count": 44,
 "error": ""
 },
 {
@@ -51,7 +51,7 @@
 {
 "name": "who",
 "ok": true,
-"count": 52,
+"count": 59,
 "error": ""
 },
 {
@@ -76,13 +76,13 @@
 {
 "name": "osce",
 "ok": true,
-"count": 10,
+"count": 14,
 "error": ""
 },
 {
 "name": "eeas",
 "ok": true,
-"count": 36,
+"count": 65,
 "error": ""
 },
 {
@@ -112,134 +112,11 @@
 {
 "name": "pac_international",
 "ok": true,
-"count": 41,
+"count": 38,
 "error": ""
 }
 ],
 "jobs": [
-{
-"title": "Secretary in the Trade & Agriculture Section",
-"org": "EU Delegations",
-"url": "https://www.eeas.europa.eu/delegations/united-states-america/secretary-trade-agriculture-section_en",
-"source": "eeas",
-"org_name": "EU delegations and offices worldwide (EEAS)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-17",
-"city": "Worldwide",
-"country": "",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "eeas"
-},
-{
-"title": "VACANCY ANNOUNCEMENT FOR THE POST OF HUMAN RESOURCES OFFICER - REF. ECHO/HRO/NRO",
-"org": "EU Delegations",
-"url": "https://www.eeas.europa.eu/delegations/kenya/vacancy-announcement-post-human-resources-officer-ref-echohronro_en",
-"source": "eeas",
-"org_name": "EU delegations and offices worldwide (EEAS)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-17",
-"city": "Worldwide",
-"country": "",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "eeas"
-},
-{
-"title": "Head of Situational Assessment Sector",
-"org": "FRONTEX",
-"url": "https://agencies-network.europa.eu/head-situational-assessment-sector_en",
-"source": "euan",
-"org_name": "European Border and Coast Guard Agency",
-"sector": "EU agencies and bodies",
-"contract": "Temporary agent",
-"grade": "",
-"deadline": "2026-12-17T12:00+01:00",
-"city": "Warsaw",
-"country": "Poland",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "euan"
-},
-{
-"title": "Corporate Services Officer (ICE26-022963)",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27874-Corporate-Services-Officer-ICE26-022963/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-17T23:55+00:00",
-"city": "Reykjavik",
-"country": "Iceland",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "Residence Officer (S3) – Two Vacancies (Full-time and Part-time) - Geneva (CHEG26-024848)",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27968-Residence-Officer-S3-Two-Vacancies-Full-time-and-Part-time-Geneva-CHEG26-024848/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-17T23:55+01:00",
-"city": "Geneva",
-"country": "Switzerland",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "Directeur adjoint du Paris Defence & Strategy Forum, chargé des affaires publiques",
-"org": "Fonction publique française",
-"url": "https://choisirleservicepublic.gouv.fr/offre-emploi/DEF_19-00070773/",
-"source": "france_csp",
-"org_name": "Fonction publique française",
-"sector": "Governments and parliaments",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-17T23:59+01:00",
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-13T06:28+00:00",
-"source_group": "france_csp"
-},
-{
-"title": "Agent de coordination en politiques publiques",
-"org": "Fonction publique française",
-"url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MINT_BA085ATC-128732/",
-"source": "france_csp",
-"org_name": "Fonction publique française",
-"sector": "Governments and parliaments",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-17T23:59+01:00",
-"city": "Vendée",
-"country": "France",
-"first_seen": "2026-12-13T06:28+00:00",
-"source_group": "france_csp"
-},
-{
-"title": "National Consultant - Baseline Analysis of Paediatric Medicines Needs, Availability and Use in Malaysia",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605281&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-17T23:59+01:00",
-"city": "Kuala Lumpur",
-"country": "Malaysia",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
 {
 "title": "Call EoI Temporary Agent under Article 2(b) of the CEOS as Administrative Assistant to the Managing Director (AST2) MD-PSD, Peace, Security and Defence",
 "org": "EEAS",
@@ -297,21 +174,6 @@
 "deadline": "2026-12-18",
 "city": "Worldwide",
 "country": "Hong Kong",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "eeas"
-},
-{
-"title": "3-2026 KSC/SPO - Call for Contributions for the Kosovo Specialist Chambers and Specialist Prosecutor's Office (KSC-SPO)",
-"org": "EEAS",
-"url": "https://www.eeas.europa.eu/eeas/3-2026-kscspo-call-contributions-kosovo-specialist-chambers-and-specialist-prosecutors-office-ksc_en",
-"source": "eeas",
-"org_name": "European External Action Service",
-"sector": "EU institutions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-18",
-"city": "Brussels",
-"country": "Belgium",
 "first_seen": "2026-12-12T14:01+00:00",
 "source_group": "eeas"
 },
@@ -470,21 +332,6 @@
 "country": "Kazakhstan",
 "first_seen": "2026-12-12T14:01+00:00",
 "source_group": "fcdo_embassies"
-},
-{
-"title": "National Consultant: Technical Support for School Dormitory and Meal Financing Reforms, 40 days, Ulaanbaatar, Mongolia",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/national-consultant-technical-support-for-school-dormitory-and-meal-financing-reforms-40-days-ulaanbaatar-mongolia-mongolia",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-20T23:55+08:00",
-"city": "Ulaanbaatar",
-"country": "Mongolia",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "unicef"
 },
 {
 "title": "JPN (Tokyo) - Political Administrative Support Officer (Bilateral), AO",
@@ -655,6 +502,21 @@
 "source_group": "fcdo_embassies"
 },
 {
+"title": "National Consultant: Technical Review, Editing and Proofreading of Social Protection Reports for Publication, 3 weeks, Ulaanbaatar, Mongolia",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/national-consultant-technical-review-editing-and-proofreading-of-social-protection-reports-for-publication-3-weeks-ulaanbaatar-mongolia-mongolia",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-21T23:55+08:00",
+"city": "Ulaanbaatar",
+"country": "Mongolia",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "unicef"
+},
+{
 "title": "VNT - Office and Estates Assistant, AA",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27892-VNT-Office-and-Estates-Assistant-AA/en-GB",
@@ -724,21 +586,6 @@
 "title": "3-2026 - Call for Contribution for Visiting Experts – European Union Partnership Mission Moldova (EUPM Moldova)",
 "org": "EEAS",
 "url": "https://www.eeas.europa.eu/eupm-moldova/3-2026-call-contribution-visiting-experts-european-union-partnership-mission-moldova-eupm-moldova_en",
-"source": "eeas",
-"org_name": "European External Action Service",
-"sector": "EU institutions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-22",
-"city": "Brussels",
-"country": "Belgium",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "eeas"
-},
-{
-"title": "EUPM Moldova 3-2026 - Call for Contribution for Visiting Experts – European Union Partnership Mission Moldova",
-"org": "EEAS",
-"url": "https://www.eeas.europa.eu/eeas/eupm-moldova-3-2026-call-contribution-visiting-experts-european-union-partnership-mission-moldova_en",
 "source": "eeas",
 "org_name": "European External Action Service",
 "sector": "EU institutions",
@@ -1054,21 +901,6 @@
 "source_group": "euan"
 },
 {
-"title": "Partnerships Specialist (Experience), P3, Temporary Appointment (364 days), PFP, Rome, Italy, #00139721",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/partnerships-specialist-experience-p3-temporary-appointment-364-days-pfp-rome-italy-00139721-italy",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "P3",
-"deadline": "2026-12-23T23:55+01:00",
-"city": "New York",
-"country": "United States",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "unicef"
-},
-{
 "title": "27988 - Post Security Manager (PTA)",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27988-27988-Post-Security-Manager-PTA/en-GB",
@@ -1084,21 +916,6 @@
 "source_group": "fcdo_embassies"
 },
 {
-"title": "Evaluation Specialist (Impact), P-3, TA (364 days), #00139097, Evaluation Office, Nairobi, Kenya",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/evaluation-specialist-impact-p-3-ta-364-days-00139097-evaluation-office-nairobi-kenya-kenya",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "P-3",
-"deadline": "2026-12-23T23:55+03:00",
-"city": "Nairobi",
-"country": "Kenya",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "unicef"
-},
-{
 "title": "SRR -Transport Manager (EO)",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27997-SRR-Transport-Manager-EO/en-GB",
@@ -1112,21 +929,6 @@
 "country": "Saudi Arabia",
 "first_seen": "2026-12-12T14:01+00:00",
 "source_group": "fcdo_embassies"
-},
-{
-"title": "Chief Child Protection (P-5), FT, #011368, Yangon, Myanmar - APR",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/chief-child-protection-p-5-ft-011368-yangon-myanmar-apr-myanmar",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "P-5",
-"deadline": "2026-12-23T23:55+06:00",
-"city": "Yangon",
-"country": "Myanmar",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "unicef"
 },
 {
 "title": "Senior Policy Expert - PRSP SRRR TA-56-2026",
@@ -1261,6 +1063,36 @@
 "source_group": "fcdo_embassies"
 },
 {
+"title": "Health Officer (NO-1), TA (364 days), #134619, Cox's Bazaar – Bangladesh, APR",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/health-officer-no-1-ta-364-days-134619-cox-s-bazaar-bangladesh-apr-bangladesh",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-24T23:55+06:00",
+"city": "Cox's Bazaar",
+"country": "Bangladesh",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "unicef"
+},
+{
+"title": "Health Specialist (Urban PHC) (NO-3), TA (364 days), #134675, Dhaka – Bangladesh, APR",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/health-specialist-urban-phc-no-3-ta-364-days-134675-dhaka-bangladesh-apr-bangladesh",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-24T23:55+06:00",
+"city": "Dhaka",
+"country": "Bangladesh",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "unicef"
+},
+{
 "title": "BDSUS – Royal Air Force (RAF) Team Support Officer, Washington DC",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28002-BDSUS-Royal-Air-Force-RAF-Team-Support-Officer-Washington-DC/en-GB",
@@ -1361,6 +1193,24 @@
 "country": "",
 "first_seen": "2026-12-12T14:01+00:00",
 "source_group": "fcdo_embassies"
+},
+{
+"title": "International Consultant to support Cholera Response",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605576&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-25T23:59+01:00",
+"city": "Cairo",
+"country": "Egypt",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
 },
 {
 "title": "International Consultant – Respiratory Virus Surveillance Data Management template",
@@ -1468,6 +1318,24 @@
 "source_group": "fcdo_embassies"
 },
 {
+"title": "National Consultant to strengthen the knowledge, skills and capabilities of general health professionals in Jordan",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605572&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-26T23:59+01:00",
+"city": "Amman",
+"country": "Jordan",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
+},
+{
 "title": "International Consultant-Immunization Strengthening",
 "org": "WHO",
 "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605234&lang=en",
@@ -1484,36 +1352,6 @@
 "location_source": "who_duty_station"
 },
 "source_group": "who"
-},
-{
-"title": "National consultant to support implementation of Gavi 6.0 (2026–2030).UNICEF- Rwanda Health and Nutrition section, Kigali-Office based , 11.5 Months 597588",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/national-consultant-to-support-implementation-of-gavi-6-0-2026-2030-unicef-rwanda-health-and-nutrition-section-kigali-office-based-11-5-months-597588-rwanda",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-27T23:55+02:00",
-"city": "New York",
-"country": "United States",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "unicef"
-},
-{
-"title": "Re-advertisement: Senior Operations Associate, G-7, Temporary Position, Global Programme Division - Strategic Operations, 364 days, Bangkok COE, #00137558",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/re-advertisement-senior-operations-associate-g-7-temporary-position-global-programme-division-strategic-operations-364-days-bangkok-coe-00137558-thailand",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "G-7",
-"deadline": "2026-12-27T23:55+07:00",
-"city": "New York",
-"country": "United States",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "unicef"
 },
 {
 "title": "Consular Officer, ETD Centre - British Embassy Mexico City",
@@ -1544,21 +1382,6 @@
 "country": "",
 "first_seen": "2026-12-13T06:28+00:00",
 "source_group": "eeas"
-},
-{
-"title": "Nutrition Specialist (NO-3), TA (364 days), #00139781, Abuja, Nigeria, West and Central Africa Region (WCAR)",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/nutrition-specialist-no-3-ta-364-days-00139781-abuja-nigeria-west-and-central-africa-region-wcar-nigeria",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-28T23:55+01:00",
-"city": "Nigeria",
-"country": "West and Central Africa Region",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "unicef"
 },
 {
 "title": "International Inward Investment Specialist (BEL26-024613)",
@@ -1619,6 +1442,21 @@
 "country": "India",
 "first_seen": "2026-12-15T06:03+00:00",
 "source_group": "fcdo_embassies"
+},
+{
+"title": "Public Partnership Specialist (Humanitarian Financing) (P-3), TA (364 days), #00139779, Public Partnerships & Resource Mobilization, New York, USA",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/public-partnership-specialist-humanitarian-financing-p-3-ta-364-days-00139779-public-partnerships-resource-mobilization-new-york-usa-united-states-new-york",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "P-3",
+"deadline": "2026-12-28T23:55-05:00",
+"city": "Public Partnerships & Resource Mobilization",
+"country": "New York",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "unicef"
 },
 {
 "title": "Directeur de l'événementiel, du protocole, des relations institutionnelles et de la[...]",
@@ -1765,21 +1603,6 @@
 "source_group": "fcdo_embassies"
 },
 {
-"title": "Chief People and Culture (P-5), FT, #00064139, Aden, Yemen, ECAMENA",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/chief-people-and-culture-p-5-ft-00064139-aden-yemen-ecamena-yemen",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "P-5",
-"deadline": "2026-12-30T23:55+03:00",
-"city": "Yemen",
-"country": "ECAMENA",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "unicef"
-},
-{
 "title": "Operations Associate (Assets and Fleet)",
 "org": "WHO",
 "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605417&lang=en",
@@ -1864,19 +1687,49 @@
 "source_group": "fcdo_embassies"
 },
 {
-"title": "INTERNATIONAL only - Child protection specialist – Protection prevention toolkit development, Child Protection, Cox Bazaar, Bangladesh, 6 months (Office based with trip)",
+"title": "Programme Associate (G-6), FT, #00052141, Maseru, Lesotho, East and South Africa Region (ESAR)",
 "org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/international-only-child-protection-specialist-protection-prevention-toolkit-development-child-protection-cox-bazaar-bangladesh-6-months-office-based-with-trip-bangladesh",
+"url": "https://jobs.unicef.org/jobs/programme-associate-g-6-ft-00052141-maseru-lesotho-east-and-south-africa-region-esar-lesotho",
 "source": "unicef",
 "org_name": "UN Children's Fund",
 "sector": "UN system",
 "contract": "",
-"grade": "",
-"deadline": "2026-12-31T23:55+06:00",
-"city": "New York",
-"country": "United States",
-"first_seen": "2026-12-17T05:03+00:00",
+"grade": "G-6",
+"deadline": "2026-12-31T23:55+02:00",
+"city": "Lesotho",
+"country": "East and South Africa Region",
+"first_seen": "2026-12-18T05:04+00:00",
 "source_group": "unicef"
+},
+{
+"title": "28048 - Housekeeper (ANT)",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28048-28048-Housekeeper-ANT/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-31T23:55+03:00",
+"city": "Antananarivo",
+"country": "",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "fcdo_embassies"
+},
+{
+"title": "Security Guard, Grade - S2, New Delhi",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28045-Security-Guard-Grade-S2-New-Delhi/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-31T23:55+05:30",
+"city": "New Delhi",
+"country": "India",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "fcdo_embassies"
 },
 {
 "title": "Science and Technology Policy Officer, Science and Technology Network, Washington DC",
@@ -2014,6 +1867,24 @@
 "source_group": "euan"
 },
 {
+"title": "Consultant - Implementation of WHO's air quality and health programme activities in the Western Pacific Region, Seoul ,",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605226&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-01T23:59+01:00",
+"city": "Seoul",
+"country": "South Korea",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
+},
+{
 "title": "Regional Adviser",
 "org": "WHO",
 "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605254&lang=en",
@@ -2125,6 +1996,21 @@
 "source_group": "fcdo_embassies"
 },
 {
+"title": "National consultant for Assessment of Institutional Capacity and Partnerships for Teacher Education in Karamoja , UNICEF Learning Section Kampala, 2.5 Months Remote with travel 597675",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/national-consultant-for-assessment-of-institutional-capacity-and-partnerships-for-teacher-education-in-karamoja-unicef-learning-section-kampala-2-5-months-remote-with-travel-597675-uganda",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-03T23:55+03:00",
+"city": "New York",
+"country": "United States",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "unicef"
+},
+{
 "title": "OMN - Corporate Services Support Assistant (AA)",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28018-OMN-Corporate-Services-Support-Assistant-AA/en-GB",
@@ -2183,6 +2069,36 @@
 "country": "Canada",
 "first_seen": "2026-12-12T14:01+00:00",
 "source_group": "fcdo_embassies"
+},
+{
+"title": "Programme Officer (Health, Nutrition and WASH), (NO-1), FT, #138742, Merida, Yucatan – Mexico, LACR",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/programme-officer-health-nutrition-and-wash-no-1-ft-138742-merida-yucatan-mexico-lacr-mexico",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-03T23:55-06:00",
+"city": "Yucatan",
+"country": "Mexico",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "unicef"
+},
+{
+"title": "Child Protection (in Emergencies) Officer (NO-1), TA (10 months), #00138855, Tegucigalpa – Honduras, LACR",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/child-protection-in-emergencies-officer-no-1-ta-10-months-00138855-tegucigalpa-honduras-lacr-honduras-5810a724-55ee-4ef1-8513-1d07a5fa44ac",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-03T23:55-06:00",
+"city": "Tegucigalpa",
+"country": "Honduras",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "unicef"
 },
 {
 "title": "TW - Head of Investment, SEO (Maternity Cover)",
@@ -2303,6 +2219,21 @@
 "extra": {
 "deadline_zone": "Australia/Perth"
 }
+},
+{
+"title": "Secretary in the Political, Press and Information Section",
+"org": "EU Delegations",
+"url": "https://www.eeas.europa.eu/delegations/paraguay/secretary-political-press-and-information-section_en",
+"source": "eeas",
+"org_name": "EU delegations and offices worldwide (EEAS)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-04",
+"city": "Worldwide",
+"country": "",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "eeas"
 },
 {
 "title": "Head of Sector Operational Reporting, Training and Expertise (26/EJ/08)",
@@ -2635,6 +2566,36 @@
 "source_group": "euan"
 },
 {
+"title": "Health & Nutrition Officer (NO-1), TA (364 days), #140005, Tuxla, Chiapas – Mexico, LACR",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/health-nutrition-officer-no-1-ta-364-days-140005-tuxla-chiapas-mexico-lacr-mexico",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-06T23:55-06:00",
+"city": "Chiapas",
+"country": "Mexico",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "unicef"
+},
+{
+"title": "WASH Officer, (NO-1), Temporary, 364 days, #140006, Tuxtla, Chiapas – Mexico, LACR",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/wash-officer-no-1-temporary-364-days-140006-tuxtla-chiapas-mexico-lacr-mexico",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-06T23:55-06:00",
+"city": "Chiapas",
+"country": "Mexico",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "unicef"
+},
+{
 "title": "Head, Business Management Systems (vacancy 261886)",
 "org": "NATO",
 "url": "https://nato.int/content/dam/nato/vacancies/pdf/Head%2C%20Business%20Management%20Systems.pdf",
@@ -2803,6 +2764,24 @@
 "source_group": "euan"
 },
 {
+"title": "Director of Health Systems & Life Course",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605544&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-09T23:59+01:00",
+"city": "Cairo",
+"country": "Egypt",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
+},
+{
 "title": "Extension of Advertisement :Roster-Technical Officer (Polio Eradication and Vaccine-Preventable Diseases)",
 "org": "WHO",
 "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604323&lang=en",
@@ -2837,6 +2816,21 @@
 "extra": {
 "deadline_zone": "Australia/Canberra"
 }
+},
+{
+"title": "BUDGET AND ACCOUNTS OFFICER LOCAL AGENT GROUP I JOB POSITION NUMBER 231201– FINANCE AND CONTRACTS AND AUDIT SECTION",
+"org": "EU Delegations",
+"url": "https://www.eeas.europa.eu/delegations/jordan/budget-and-accounts-officer-local-agent-group-i-job-position-number-231201-finance-and-contracts-and_en",
+"source": "eeas",
+"org_name": "EU delegations and offices worldwide (EEAS)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-10",
+"city": "Worldwide",
+"country": "",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "eeas"
 },
 {
 "title": "Digital Learning Platform Officer",
@@ -2998,6 +2992,21 @@
 "source_group": "eeas"
 },
 {
+"title": "SECRETARY - LOCAL AGENT GROUP III",
+"org": "EU Delegations",
+"url": "https://www.eeas.europa.eu/delegations/moldova/secretary-local-agent-group-iii_en",
+"source": "eeas",
+"org_name": "EU delegations and offices worldwide (EEAS)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-12",
+"city": "Worldwide",
+"country": "",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "eeas"
+},
+{
 "title": "Financial Assistant - F4E/TA/AST4/2026/0300",
 "org": "F4E JU - Fusion For Energy - The European Joint Undertaking For ITER And The Development Of Fusion Energy",
 "url": "https://agencies-network.europa.eu/financial-assistant-f4etaast420260300_en",
@@ -3073,6 +3082,21 @@
 "source_group": "euan"
 },
 {
+"title": "Project Manager for Digital Learning / Training Management Solutions (AD7), RCT-2026-00074",
+"org": "FRONTEX",
+"url": "https://agencies-network.europa.eu/project-manager-digital-learning-training-management-solutions-ad7-rct-2026-00074_en",
+"source": "euan",
+"org_name": "European Border and Coast Guard Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-13T12:00+01:00",
+"city": "Warsaw",
+"country": "Poland",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "euan"
+},
+{
 "title": "Trainee at the Political, Press and Information section of the EU Delegation to Cabo Verde",
 "org": "EU Delegations",
 "url": "https://www.eeas.europa.eu/delegations/cabo-verde/trainee-political-press-and-information-section-eu-delegation-cabo-verde_en",
@@ -3118,6 +3142,78 @@
 "source_group": "euan"
 },
 {
+"title": "Roster for Team Leader (Health Systems)",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605558&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-15T23:59+01:00",
+"city": "Multiple locations",
+"country": "",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
+},
+{
+"title": "Team Lead (WHO Health Emergencies)",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605555&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-17T23:59+01:00",
+"city": "Port Moresby",
+"country": "Papua New Guinea",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
+},
+{
+"title": "HR Assistant",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605347&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-17T23:59+01:00",
+"city": "Budapest",
+"country": "Hungary",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
+},
+{
+"title": "HR Assistant",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605442&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-17T23:59+01:00",
+"city": "Lyon",
+"country": "France",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
+},
+{
 "title": "HR Officer",
 "org": "WHO",
 "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605320&lang=en",
@@ -3134,6 +3230,21 @@
 "location_source": "who_duty_station"
 },
 "source_group": "who"
+},
+{
+"title": "EUPM Armenia 4-2026 Call for Contributions – European Union Partnership Mission in the Republic of Armenia (EUPM Armenia)",
+"org": "EEAS",
+"url": "https://www.eeas.europa.eu/eeas/eupm-armenia-4-2026-call-contributions-european-union-partnership-mission-republic-armenia-eupm_en",
+"source": "eeas",
+"org_name": "European External Action Service",
+"sector": "EU institutions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-18",
+"city": "Brussels",
+"country": "Belgium",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "eeas"
 },
 {
 "title": "Chargé(e) de mission - Gestion administrative et évaluation des politiques publiques",
@@ -3166,21 +3277,6 @@
 "source_group": "euan"
 },
 {
-"title": "Individual Consultancy Services: Long Term Agreement (LTA) for Engagement of Senior Individual Consultants in Emergency Preparedness and Response in Brazil – Social Assistance and Child Protection",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/individual-consultancy-services-long-term-agreement-lta-for-engagement-of-senior-individual-consultants-in-emergency-preparedness-and-response-in-brazil-social-assistance-and-child-protection",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2027-01-20T23:55-03:00",
-"city": "New York",
-"country": "United States",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "unicef"
-},
-{
 "title": "CDT - 2027 - 2028 Traineeship Call",
 "org": "CdT",
 "url": "https://agencies-network.europa.eu/cdt-2027-2028-traineeship-call_en",
@@ -3196,6 +3292,21 @@
 "source_group": "euan"
 },
 {
+"title": "Stage subventionné pour jeunes diplômés au sein de la Délégation de l’UE en République du Congo",
+"org": "EU Delegations",
+"url": "https://www.eeas.europa.eu/delegations/congo-brazzaville/stage-subventionne-pour-jeunes-diplomes-au-sein-de-la-delegation-de-lue-en-republique-du-congo_en",
+"source": "eeas",
+"org_name": "EU delegations and offices worldwide (EEAS)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-21",
+"city": "Worldwide",
+"country": "",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "eeas"
+},
+{
 "title": "Security Officer (AD5), Ref. eu-LISA/26/TA/AD5/6.1",
 "org": "eu-LISA",
 "url": "https://erecruitment.eulisa.europa.eu/en/our-jobs/security-officer-240",
@@ -3208,6 +3319,81 @@
 "city": "Tallinn",
 "country": "Estonia",
 "first_seen": "2026-12-12T14:01+00:00",
+"source_group": "euan"
+},
+{
+"title": "Scientific coordination analyst",
+"org": "EUDA",
+"url": "https://agencies-network.europa.eu/scientific-coordination-analyst_en",
+"source": "euan",
+"org_name": "EU Drugs Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-22T23:59+01:00",
+"city": "Lisbon",
+"country": "Portugal",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "euan"
+},
+{
+"title": "API & Integration Expert - EASA/FG IV/2026/1161",
+"org": "EASA",
+"url": "https://agencies-network.europa.eu/api-integration-expert-easafg-iv20261161_en",
+"source": "euan",
+"org_name": "EU Aviation Safety Agency",
+"sector": "EU agencies and bodies",
+"contract": "Contract agent",
+"grade": "",
+"deadline": "2027-01-26T23:59+01:00",
+"city": "Cologne",
+"country": "Germany",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "euan"
+},
+{
+"title": "Data Governance Officer - EASA/FG IV/2026/1160",
+"org": "EASA",
+"url": "https://agencies-network.europa.eu/data-governance-officer-easafg-iv20261160_en",
+"source": "euan",
+"org_name": "EU Aviation Safety Agency",
+"sector": "EU agencies and bodies",
+"contract": "Contract agent",
+"grade": "",
+"deadline": "2027-01-26T23:59+01:00",
+"city": "Cologne",
+"country": "Germany",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "euan"
+},
+{
+"title": "Production Organisation Expert - EASA/AD/2026/1153",
+"org": "EASA",
+"url": "https://agencies-network.europa.eu/production-organisation-expert-easaad20261153_en",
+"source": "euan",
+"org_name": "EU Aviation Safety Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-28T23:59+01:00",
+"city": "Cologne",
+"country": "Germany",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "euan"
+},
+{
+"title": "IT Officer - Artificial Intelligence - EASA/AD/2026/1144",
+"org": "EASA",
+"url": "https://agencies-network.europa.eu/it-officer-artificial-intelligence-easaad20261144_en",
+"source": "euan",
+"org_name": "EU Aviation Safety Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-28T23:59+01:00",
+"city": "Cologne",
+"country": "Germany",
+"first_seen": "2026-12-18T05:04+00:00",
 "source_group": "euan"
 },
 {
@@ -3256,21 +3442,6 @@
 "source_group": "euan"
 },
 {
-"title": "023g - Project Officer Cyber Defence Workforce Development",
-"org": "EDA",
-"url": "https://agencies-network.europa.eu/023g-project-officer-cyber-defence-workforce-development_en",
-"source": "euan",
-"org_name": "European Defence Agency",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
-"grade": "",
-"deadline": "2027-02-11T23:59+01:00",
-"city": "Brussels",
-"country": "Belgium",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "euan"
-},
-{
 "title": "Temporary Staff pool, NATO HQ (job 261428)",
 "org": "NATO",
 "url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=261428",
@@ -3287,81 +3458,6 @@
 "extra": {
 "deadline_zone": "Europe/Brussels"
 }
-},
-{
-"title": "Seconded National Experts 2026-2028",
-"org": "AMLA",
-"url": "https://agencies-network.europa.eu/seconded-national-experts-2026-2028_en",
-"source": "euan",
-"org_name": "Anti-Money Laundering Authority",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
-"grade": "",
-"deadline": "2028-12-31T23:59+01:00",
-"city": "Frankfurt",
-"country": "Germany",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "euan"
-},
-{
-"title": "Seconded National Experts - all profiles (EUSPA/2024/SNE/001)",
-"org": "EUSPA",
-"url": "https://agencies-network.europa.eu/seconded-national-experts-all-profiles-euspa2024sne001_en",
-"source": "euan",
-"org_name": "EU Agency for the Space Programme",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
-"grade": "",
-"deadline": "2029-12-31T12:00+01:00",
-"city": "Prague",
-"country": "Czechia",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "euan"
-},
-{
-"title": "Seconded National Experts - Security Accreditation Board (EUSPA/2024/SNE/002)",
-"org": "EUSPA",
-"url": "https://agencies-network.europa.eu/seconded-national-experts-security-accreditation-board-euspa2024sne002_en",
-"source": "euan",
-"org_name": "EU Agency for the Space Programme",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
-"grade": "",
-"deadline": "2029-12-31T12:00+01:00",
-"city": "Prague",
-"country": "Czechia",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "euan"
-},
-{
-"title": "Seconded National Expert",
-"org": "EBA",
-"url": "https://www.eba.europa.eu/call-expression-interest-seconded-national-experts",
-"source": "euan",
-"org_name": "European Banking Authority",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
-"grade": "",
-"deadline": "2031-12-31T23:59+01:00",
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "euan"
-},
-{
-"title": "Seconded National Experts (Various Profiles - 202609SNE)",
-"org": "EIOPA",
-"url": "https://agencies-network.europa.eu/seconded-national-experts-various-profiles-202609sne_en",
-"source": "euan",
-"org_name": "European Insurance and Occupational Pensions Authority",
-"sector": "EU agencies and bodies",
-"contract": "Seconded national expert",
-"grade": "",
-"deadline": null,
-"city": "Frankfurt",
-"country": "Germany",
-"first_seen": "2026-12-17T05:03+00:00",
-"source_group": "euan"
 },
 {
 "title": "Regulatory Counsel (Growth)",
@@ -4251,9 +4347,9 @@
 "source_group": "france_csp"
 },
 {
-"title": "Ingénieur·e de projet",
+"title": "Spécialistes en support informatique",
 "org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000167399106",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167642369",
 "source": "smartrecruiters",
 "org_name": "Organisation for Economic Co-operation and Development",
 "sector": "Other international organisations",
@@ -4262,13 +4358,73 @@
 "deadline": null,
 "city": "Paris",
 "country": "France",
-"first_seen": "2026-12-17T05:03+00:00",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "ats"
+},
+{
+"title": "Information System Support Specialists",
+"org": "OECD",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167642119",
+"source": "smartrecruiters",
+"org_name": "Organisation for Economic Co-operation and Development",
+"sector": "Other international organisations",
+"contract": "Full-time",
+"grade": "",
+"deadline": null,
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-18T05:04+00:00",
 "source_group": "ats"
 },
 {
 "title": "Project Engineer",
 "org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000167380076",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167619530",
+"source": "smartrecruiters",
+"org_name": "Organisation for Economic Co-operation and Development",
+"sector": "Other international organisations",
+"contract": "Full-time",
+"grade": "",
+"deadline": null,
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "ats"
+},
+{
+"title": "Gestionnaires de projet – Stratégie relative à l’environnement de travail et maintenance des sites",
+"org": "OECD",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167617100",
+"source": "smartrecruiters",
+"org_name": "Organisation for Economic Co-operation and Development",
+"sector": "Other international organisations",
+"contract": "Full-time",
+"grade": "",
+"deadline": null,
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "ats"
+},
+{
+"title": "Project Managers – Workplace Strategy and Site Maintenance Units",
+"org": "OECD",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167619409",
+"source": "smartrecruiters",
+"org_name": "Organisation for Economic Co-operation and Development",
+"sector": "Other international organisations",
+"contract": "Full-time",
+"grade": "",
+"deadline": null,
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "ats"
+},
+{
+"title": "Ingénieur·e de projet",
+"org": "OECD",
+"url": "https://jobs.smartrecruiters.com/OECD/744000167399106",
 "source": "smartrecruiters",
 "org_name": "Organisation for Economic Co-operation and Development",
 "sector": "Other international organisations",
@@ -4341,51 +4497,6 @@
 "source_group": "ats"
 },
 {
-"title": "Information System Support Specialists",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000167108635",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-16T05:00+00:00",
-"source_group": "ats"
-},
-{
-"title": "Gestionnaires de projet – Stratégie relative à l’environnement de travail et maintenance des sites",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000167102870",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-16T05:00+00:00",
-"source_group": "ats"
-},
-{
-"title": "Project Managers – Workplace Strategy and Site Maintenance Units",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000167103409",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-16T05:00+00:00",
-"source_group": "ats"
-},
-{
 "title": "Financial Analyst and Project Coordinator – Temporary",
 "org": "OECD",
 "url": "https://jobs.smartrecruiters.com/OECD/744000166904579",
@@ -4423,21 +4534,6 @@
 "org_name": "Organisation for Economic Co-operation and Development",
 "sector": "Other international organisations",
 "contract": "Contract",
-"grade": "",
-"deadline": null,
-"city": "Paris",
-"country": "France",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "ats"
-},
-{
-"title": "Spécialistes en support informatique",
-"org": "OECD",
-"url": "https://jobs.smartrecruiters.com/OECD/744000165760096",
-"source": "smartrecruiters",
-"org_name": "Organisation for Economic Co-operation and Development",
-"sector": "Other international organisations",
-"contract": "Full-time",
 "grade": "",
 "deadline": null,
 "city": "Paris",
@@ -4581,6 +4677,21 @@
 "source_group": "osce"
 },
 {
+"title": "Project Officer (P3)",
+"org": "OSCE",
+"url": "https://vacancies.osce.org/jobs/project-officer-p3-5209",
+"source": "osce",
+"org_name": "Organization for Security and Co-operation in Europe",
+"sector": "Other international organisations",
+"contract": "",
+"grade": "P3",
+"deadline": null,
+"city": "Vienna",
+"country": "Austria",
+"first_seen": "2026-12-18T05:04+00:00",
+"source_group": "osce"
+},
+{
 "title": "National Civil Society and Gender Officer, NP1",
 "org": "OSCE",
 "url": "https://vacancies.osce.org/jobs/national-civil-society-and-gender-officer-np1-5204",
@@ -4656,9 +4767,9 @@
 "source_group": "osce"
 },
 {
-"title": "Associate Programme Officer, Roma and Sinti Issues (S)",
+"title": "Junior Professional Officer Programme 2027–2029 (S)",
 "org": "OSCE",
-"url": "https://vacancies.osce.org/jobs/associate-programme-officer-roma-and-sinti-issues-s-5187",
+"url": "https://vacancies.osce.org/jobs/junior-professional-officer-programme-2027%E2%80%932029-s-5202",
 "source": "osce",
 "org_name": "Organization for Security and Co-operation in Europe",
 "sector": "Other international organisations",
@@ -4667,13 +4778,13 @@
 "deadline": null,
 "city": "Vienna",
 "country": "Austria",
-"first_seen": "2026-12-12T10:34+00:00",
+"first_seen": "2026-12-18T05:04+00:00",
 "source_group": "osce"
 },
 {
-"title": "ICT Assistant",
+"title": "National Media Legislation Officer (NP1)",
 "org": "OSCE",
-"url": "https://vacancies.osce.org/jobs/ict-assistant-5174",
+"url": "https://vacancies.osce.org/jobs/national-media-legislation-officer-np1-5206",
 "source": "osce",
 "org_name": "Organization for Security and Co-operation in Europe",
 "sector": "Other international organisations",
@@ -4682,7 +4793,7 @@
 "deadline": null,
 "city": "Vienna",
 "country": "Austria",
-"first_seen": "2026-12-12T10:34+00:00",
+"first_seen": "2026-12-18T05:04+00:00",
 "source_group": "osce"
 },
 {
@@ -4827,6 +4938,132 @@
 "source_group": "pac_brussels"
 },
 {
+"title": "Health Justice Policy Analyst",
+"org": "National Partnership for Women & Families",
+"url": "https://pac.org/job/health-justice-policy-analyst",
+"source": "pac_dc",
+"org_name": "National Partnership for Women & Families",
+"sector": "Public affairs consultancies",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"posted": "12/17/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Tooling Policy Specialist, Legal Content Policy and Standards",
+"org": "Google",
+"url": "https://pac.org/job/tooling-policy-specialist-legal-content-policy-and-standards",
+"source": "pac_dc",
+"org_name": "Google",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Austin",
+"country": "United States",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"posted": "12/17/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Director, Government Affairs and Public Policy, YouTube Product Public Policy",
+"org": "Google",
+"url": "https://pac.org/job/director-government-affairs-and-public-policy-youtube-product-public-policy",
+"source": "pac_dc",
+"org_name": "Google",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"posted": "12/17/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Director, Government Relations",
+"org": "Anti-Defamation League (ADL)",
+"url": "https://pac.org/job/director-government-relations-59",
+"source": "pac_dc",
+"org_name": "Anti-Defamation League (ADL)",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"posted": "12/17/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Economic Security Policy Analyst",
+"org": "Amentum",
+"url": "https://pac.org/job/economic-security-policy-analyst",
+"source": "pac_dc",
+"org_name": "Amentum",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"posted": "12/17/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Senior Policy Analyst",
+"org": "Amentum",
+"url": "https://pac.org/job/senior-policy-analyst-11",
+"source": "pac_dc",
+"org_name": "Amentum",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Bethesda, MD",
+"country": "United States",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"posted": "12/17/2026"
+},
+"source_group": "pac_dc"
+},
+{
+"title": "Trade Policy Analyst",
+"org": "Amentum",
+"url": "https://pac.org/job/trade-policy-analyst-6",
+"source": "pac_dc",
+"org_name": "Amentum",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
+"country": "United States",
+"first_seen": "2026-12-18T05:04+00:00",
+"extra": {
+"posted": "12/17/2026"
+},
+"source_group": "pac_dc"
+},
+{
 "title": "Virginia Policy Advocate",
 "org": "Southern Environmental Law Center (SELC)",
 "url": "https://pac.org/job/virginia-policy-advocate",
@@ -4864,10 +5101,10 @@
 },
 {
 "title": "Digital Specialist",
-"org": "Laborers’ International Union of North America (LIUNA)",
+"org": "Laborersâ International Union of North America (LIUNA)",
 "url": "https://pac.org/job/digital-specialist-2",
 "source": "pac_dc",
-"org_name": "Laborers’ International Union of North America (LIUNA)",
+"org_name": "Laborersâ International Union of North America (LIUNA)",
 "sector": "Companies and trade associations",
 "contract": "",
 "grade": "",
@@ -5062,10 +5299,10 @@
 },
 {
 "title": "Senior Policy Representative, Federal Taxation",
-"org": "National Association of REALTORS® (NAR)",
+"org": "National Association of REALTORSÂ® (NAR)",
 "url": "https://pac.org/job/senior-policy-representative-federal-taxation-2",
 "source": "pac_dc",
-"org_name": "National Association of REALTORS® (NAR)",
+"org_name": "National Association of REALTORSÂ® (NAR)",
 "sector": "Companies and trade associations",
 "contract": "",
 "grade": "",
@@ -5152,10 +5389,10 @@
 },
 {
 "title": "Senior Communications Manager",
-"org": "Children’s Law Center",
+"org": "Childrenâs Law Center",
 "url": "https://pac.org/job/senior-communications-manager-13",
 "source": "pac_dc",
-"org_name": "Children’s Law Center",
+"org_name": "Childrenâs Law Center",
 "sector": "Companies and trade associations",
 "contract": "",
 "grade": "",
@@ -6985,10 +7222,10 @@
 },
 {
 "title": "Associate Director, Congressional Affairs",
-"org": "Alzheimer's Association®",
+"org": "Alzheimer's AssociationÂ®",
 "url": "https://pac.org/job/associate-director-congressional-affairs-3",
 "source": "pac_dc",
-"org_name": "Alzheimer's Association®",
+"org_name": "Alzheimer's AssociationÂ®",
 "sector": "Companies and trade associations",
 "contract": "",
 "grade": "",
@@ -7380,132 +7617,6 @@
 "source_group": "pac_dc"
 },
 {
-"title": "Senior Director of Government Affairs (Job ID: 2026-3924)",
-"org": "Brookings",
-"url": "https://pac.org/job/senior-director-of-government-affairs-job-id-2026-3924",
-"source": "pac_dc",
-"org_name": "Brookings Institution",
-"sector": "Think tanks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "12/01/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Senior Campaign Lead, Democracy",
-"org": "American Civil Liberties Union (ACLU)",
-"url": "https://pac.org/job/senior-campaign-lead-democracy",
-"source": "pac_dc",
-"org_name": "American Civil Liberties Union (ACLU)",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "12/01/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Senior Staff Attorney, AI Whistleblower Protection Program",
-"org": "National Whistleblower Center (NWC)",
-"url": "https://pac.org/job/senior-staff-attorney-ai-whistleblower-protection-program",
-"source": "pac_dc",
-"org_name": "National Whistleblower Center (NWC)",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "12/01/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Communications Manager",
-"org": "National Whistleblower Center (NWC)",
-"url": "https://pac.org/job/communications-manager-52",
-"source": "pac_dc",
-"org_name": "National Whistleblower Center (NWC)",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "12/01/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Senior Director, Global Communications (ACE & Global Content Protection Enforcement)",
-"org": "Motion Picture Association (MPA)",
-"url": "https://pac.org/job/senior-director-global-communications-ace-global-content-protection-enforcement",
-"source": "pac_dc",
-"org_name": "Motion Picture Association (MPA)",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "12/01/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "Manager, External Communications",
-"org": "Early Warning Services®",
-"url": "https://pac.org/job/manager-external-communications-3",
-"source": "pac_dc",
-"org_name": "Early Warning Services®",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "12/01/2026"
-},
-"source_group": "pac_dc"
-},
-{
-"title": "VP, Government Affairs",
-"org": "Day & Zimmermann",
-"url": "https://pac.org/job/vp-government-affairs-8",
-"source": "pac_dc",
-"org_name": "Day & Zimmermann",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Arlington, VA",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "12/01/2026"
-},
-"source_group": "pac_dc"
-},
-{
 "title": "Associate Director, Global Regulatory Strategy, Dx/CDx/Medical Devices",
 "org": "BeOne",
 "url": "https://pac.org/job/associate-director-global-regulatory-strategy-dx-cdx-medical-devices",
@@ -7552,6 +7663,24 @@
 "grade": "",
 "deadline": null,
 "city": "Boston, MA",
+"country": "United States",
+"first_seen": "2026-12-12T14:01+00:00",
+"extra": {
+"posted": "12/01/2026"
+},
+"source_group": "pac_international"
+},
+{
+"title": "Senior Director, Global Communications (ACE & Global Content Protection Enforcement)",
+"org": "Motion Picture Association (MPA)",
+"url": "https://pac.org/job/senior-director-global-communications-ace-global-content-protection-enforcement",
+"source": "pac_international",
+"org_name": "Motion Picture Association (MPA)",
+"sector": "Companies and trade associations",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Washington DC",
 "country": "United States",
 "first_seen": "2026-12-12T14:01+00:00",
 "extra": {
@@ -8064,60 +8193,6 @@
 "source_group": "pac_international"
 },
 {
-"title": "Regional Regulatory Compliance Lead-Americas",
-"org": "CAE",
-"url": "https://pac.org/job/regional-regulatory-compliance-lead-americas",
-"source": "pac_international",
-"org_name": "CAE",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Lake Nona, FL",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "10/03/2026"
-},
-"source_group": "pac_international"
-},
-{
-"title": "International Regulatory & Policy Manager",
-"org": "Yoti",
-"url": "https://pac.org/job/international-regulatory-policy-manager",
-"source": "pac_international",
-"org_name": "Yoti",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Remote",
-"country": "",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "10/03/2026"
-},
-"source_group": "pac_international"
-},
-{
-"title": "Global Regulatory Affairs Director – Inflammation and Rare Disease",
-"org": "Amgen",
-"url": "https://pac.org/job/global-regulatory-affairs-director-inflammation-and-rare-disease",
-"source": "pac_international",
-"org_name": "Amgen",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Remote",
-"country": "",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "10/03/2026"
-},
-"source_group": "pac_international"
-},
-{
 "title": "Manager, US Institutional Relations",
 "org": "Council on International Educational Exchange (CIEE)",
 "url": "https://pac.org/job/manager-us-institutional-relations",
@@ -8567,19 +8642,21 @@
 "Australia",
 "Azerbaijan",
 "BE",
+"Bangladesh",
 "Cabo Verde",
 "Cambodia",
 "Colombia",
 "Congo",
-"Czechia",
-"ECAMENA",
+"East and South Africa Region",
 "Egypt",
 "Estonia",
 "Fiji",
+"Honduras",
 "Hong Kong",
 "Hungary",
 "Iceland",
 "Israel",
+"Jordan",
 "Kazakhstan",
 "Lebanon",
 "Libya",
@@ -8590,10 +8667,12 @@
 "Moldova",
 "Mongolia",
 "Myanmar",
+"New York",
 "Nigeria",
 "Norway",
 "Oman",
 "Pakistan",
+"Papua New Guinea",
 "Romania",
 "Saudi Arabia",
 "Slovakia",
@@ -8611,7 +8690,6 @@
 "Uruguay",
 "Uzbekistan",
 "Vanuatu",
-"West and Central Africa Region",
 "Yemen"
 ]
 }

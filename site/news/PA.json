@@ -1,50 +1,65 @@
 {
 "country": "Panama",
 "code": "PA",
-"updated": "2026-12-15T23:55+00:00",
+"updated": "2026-12-18T05:12+00:00",
 "local": [
 {
-"title": "Comunidad de las Democracias pide a Panamá mantenerse en la Presidencia",
-"url": "https://www.critica.com.pa/nacional/comunidad-de-las-democracias-pide-panama-mantenerse-en-la-presidencia-521682",
-"source": "critica.com.pa",
-"date": "2026-12-15T04:30+00:00",
+"title": "Extienden por seis meses más el tope al precio del agua embotellada en Azuero",
+"url": "https://www.panamaamerica.com.pa/provincias/extienden-por-seis-meses-mas-el-tope-al-precio-del-agua-embotellada-en-azuero-1283466",
+"source": "panamaamerica.com.pa",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Spanish"
 },
 {
-"title": "Delcy Rodríguez indulta a más de mil vinculados al conflicto político",
-"url": "https://www.critica.com.pa/mundo/delcy-rodriguez-indulta-mas-de-mil-vinculados-al-conflicto-politico-521683",
-"source": "critica.com.pa",
-"date": "2026-12-15T04:30+00:00",
+"title": "Jaguares en Panamá : estudio revela cuántos sobreviven y las amenazas que enfrentan",
+"url": "https://www.panamaamerica.com.pa/sociedad/jaguares-en-panama-estudio-revela-cuantos-sobreviven-y-las-amenazas-que-enfrentan-1283472",
+"source": "panamaamerica.com.pa",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Spanish"
 },
 {
-"title": "Marruecos donará 2 mil toneladas de fertilizantes a Panamá en 2027",
-"url": "https://www.critica.com.pa/nacional/marruecos-donara-2-mil-toneladas-de-fertilizantes-panama-en-2027-521691",
-"source": "critica.com.pa",
-"date": "2026-12-15T04:30+00:00",
+"title": "Advierten que extinción de dominio podría usarse para persecución política",
+"url": "https://www.panamaamerica.com.pa/judicial/advierten-que-extincion-de-dominio-podria-usarse-para-persecucion-politica-1283455",
+"source": "panamaamerica.com.pa",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Spanish"
 },
 {
-"title": "Indígenas , empresarios y ambientalistas se sientan a dialogar sobre la mina",
-"url": "https://www.critica.com.pa/nacional/indigenas-empresarios-y-ambientalistas-se-sientan-dialogar-sobre-la-mina-521700",
-"source": "critica.com.pa",
-"date": "2026-12-15T04:30+00:00",
+"title": "Panamá Oeste : Meduca confirma demolición parcial de la escuela La Ermita en San Carlos tras daños del sismo",
+"url": "https://www.panamaamerica.com.pa/provincias/panama-oeste-meduca-confirma-demolicion-parcial-de-la-escuela-la-ermita-en-san-carlos-tras-danos-del-sismo-1283479",
+"source": "panamaamerica.com.pa",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Spanish"
 },
 {
-"title": "Panamá alza la voz contra la amenaza de las armas nucleares",
-"url": "https://www.critica.com.pa/nacional/panama-alza-la-voz-contra-la-amenaza-de-las-armas-nucleares-521701",
-"source": "critica.com.pa",
-"date": "2026-12-15T04:30+00:00",
+"title": "Gobierno decreta horario especial de oficinas públicas para Navidad y Año Nuevo con excepciones",
+"url": "https://www.telemetro.com/nacionales/gobierno-decreta-horario-especial-oficinas-publicas-navidad-y-ano-nuevo-excepciones-n6101633",
+"source": "telemetro.com",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Spanish"
 },
 {
-"title": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua",
-"url": "https://www.critica.com.pa/mundo/colombia-rompe-relaciones-diplomaticas-con-cuba-y-nicaragua-521699",
-"source": "critica.com.pa",
-"date": "2026-12-15T04:30+00:00",
+"title": "¡ Avanza la recuperación tras el sismo en Azuero ! Damnificados en Macaracas cuentan con código QR para dar seguimiento a sus casos",
+"url": "https://www.panamaamerica.com.pa/provincias/avanza-la-recuperacion-tras-el-sismo-en-azuero-damnificados-en-macaracas-cuentan-con-codigo-qr-para-dar-seguimiento-sus-casos-1283471",
+"source": "panamaamerica.com.pa",
+"date": "2026-12-16T21:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Martinelli cuestiona los años de sanciones contra la familia Waked",
+"url": "https://www.panamaamerica.com.pa/sociedad/martinelli-cuestiona-los-anos-de-sanciones-contra-la-familia-waked-1283480",
+"source": "panamaamerica.com.pa",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Spanish"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "World leaders look past Trump at G20 that put him at center",
+"url": "https://www.spokesman.com/stories/2026/dec/15/world-leaders-look-past-trump-at-g20-that-put-him-/",
+"source": "spokesman.com",
+"date": "2026-12-16T05:30+00:00",
+"lang": "English"
+}
+]
 }

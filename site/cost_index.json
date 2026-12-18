@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T05:15+00:00",
+"updated": "2026-12-18T05:12+00:00",
 "source": "World Bank: PPP conversion factor (household consumption) / official exchange rate",
 "countries": {
 "AF": {
@@ -289,8 +289,8 @@
 },
 "GQ": {
 "name": "Equatorial Guinea",
-"level": 47,
-"year": "2024"
+"level": 45,
+"year": "2025"
 },
 "ER": {
 "name": "Eritrea",
@@ -540,7 +540,7 @@
 "LY": {
 "name": "Libya",
 "level": 34,
-"year": "2025"
+"year": "2024"
 },
 "LT": {
 "name": "Lithuania",
@@ -654,8 +654,8 @@
 },
 "NP": {
 "name": "Nepal",
-"level": 25,
-"year": "2025"
+"level": 24,
+"year": "2021"
 },
 "NL": {
 "name": "Netherlands",
@@ -844,7 +844,7 @@
 },
 "SO": {
 "name": "Somalia, Fed. Rep.",
-"level": 45,
+"level": 0,
 "year": "2021"
 },
 "ZA": {
@@ -904,7 +904,7 @@
 },
 "SY": {
 "name": "Syrian Arab Republic",
-"level": 20,
+"level": 0,
 "year": "2021"
 },
 "TJ": {

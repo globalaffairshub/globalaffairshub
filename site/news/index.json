@@ -1,17 +1,17 @@
 {
-"updated": "2026-12-18T19:27+00:00",
+"updated": "2026-12-18T21:15+00:00",
 "countries": {
-"UA": {
-"name": "Ukraine",
+"US": {
+"name": "United States",
 "count": 24
 },
-"AE": {
-"name": "United Arab Emirates",
-"count": 9
+"UY": {
+"name": "Uruguay",
+"count": 3
 },
-"GB": {
-"name": "United Kingdom",
-"count": 20
+"UZ": {
+"name": "Uzbekistan",
+"count": 6
 },
 "ES": {
 "name": "Spain",
@@ -65,6 +65,10 @@
 "name": "Ethiopia",
 "count": 1
 },
+"GB": {
+"name": "United Kingdom",
+"count": 20
+},
 "BG": {
 "name": "Bulgaria",
 "count": 14
@@ -104,10 +108,6 @@
 "YE": {
 "name": "Yemen",
 "count": 8
-},
-"UY": {
-"name": "Uruguay",
-"count": 3
 },
 "PH": {
 "name": "Philippines",
@@ -201,10 +201,6 @@
 "name": "Mexico",
 "count": 24
 },
-"UZ": {
-"name": "Uzbekistan",
-"count": 6
-},
 "CH": {
 "name": "Switzerland",
 "count": 15
@@ -245,6 +241,10 @@
 "name": "New Zealand",
 "count": 16
 },
+"AE": {
+"name": "United Arab Emirates",
+"count": 9
+},
 "LT": {
 "name": "Lithuania",
 "count": 12
@@ -256,6 +256,10 @@
 "SE": {
 "name": "Sweden",
 "count": 13
+},
+"UA": {
+"name": "Ukraine",
+"count": 24
 },
 "MY": {
 "name": "Malaysia",
@@ -360,10 +364,6 @@
 "DO": {
 "name": "Dominican Republic",
 "count": 8
-},
-"US": {
-"name": "United States",
-"count": 24
 },
 "SO": {
 "name": "Somalia",

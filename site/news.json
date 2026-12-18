@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T19:27+00:00",
+"updated": "2026-12-18T21:15+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -43,6 +43,17 @@
 "Trade & economy",
 "Energy & climate",
 "Foreign affairs & security"
+]
+},
+{
+"title": "Mental health, human rights and legislation: guidance and practice",
+"url": "https://www.who.int/publications/i/item/9789240080737",
+"source": "World Health Organization",
+"region": "Global",
+"date": "2026-12-18T00:00+00:00",
+"topics": [
+"Health",
+"Human rights & development"
 ]
 },
 {
@@ -283,16 +294,6 @@
 "date": "2026-12-11T00:00+00:00",
 "topics": [
 "Institutions & policy"
-]
-},
-{
-"title": "WHO guidelines on the clinical management of sepsis",
-"url": "https://www.who.int/publications/i/item/9789240127418",
-"source": "World Health Organization",
-"region": "Global",
-"date": "2026-12-11T00:00+00:00",
-"topics": [
-"Health"
 ]
 },
 {

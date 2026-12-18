@@ -1,85 +1,113 @@
 {
 "country": "Norway",
 "code": "NO",
-"updated": "2026-12-15T23:55+00:00",
+"updated": "2026-12-18T03:24+00:00",
 "local": [
 {
-"title": "Når blodet tar slutt , Beredskap | Krise for blodberedskapen : Slår alarm om sykehusene",
-"url": "https://www.fremover.no/krise-for-blodberedskapen-slar-alarm-om-sykehusene/s/80-17-38685",
-"source": "fremover.no",
-"date": "2026-12-15T15:30+00:00",
+"title": "God morgen , Sarpsborg , Vær | God morgen , Sarpsborg !",
+"url": "https://www.sa.no/god-morgen-sarpsborg/sa/30-46-28104",
+"source": "sa.no",
+"date": "2026-12-17T10:00+00:00",
 "lang": "Norwegian"
 },
 {
-"title": "Larvik - selskap får utvinningsrett på sjeldne jordarter : – Stor dag",
-"url": "https://www.dagsavisen.no/nyheter/larvik-selskap-far-utvinningsrett-pa-sjeldne-jordarter-stor-dag/10683273",
+"title": "Norges Bank holder styrings­renten uendret på 4 , 5 prosent",
+"url": "https://www.rbnett.no/nyheter/norgeogverden/n/lMz43e/norges-bank-holder-styringsrenten-uendret-paa-4-5-prosent",
+"source": "rbnett.no",
+"date": "2026-12-17T10:00+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Vil utvide kravene til attest for arbeid med barn og unge",
+"url": "https://www.kommunal-rapport.no/nyheter/vil-utvide-kravene-til-attest-for-arbeid-med-barn-og-unge/887785",
+"source": "kommunal-rapport.no",
+"date": "2026-12-17T10:00+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Liza frykter hun må si nei til over 30 familier før jul : – Det gjør jævlig vondt",
+"url": "https://www.dagsavisen.no/nyheter/liza-frykter-hun-ma-si-nei-til-over-30-familier-for-jul-det-gjor-jaevlig-vondt/10687124",
 "source": "dagsavisen.no",
-"date": "2026-12-14T17:45+00:00",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Norwegian"
 },
 {
-"title": "Støre om jule - våpenhvile : – Ikke nok",
-"url": "https://www.dagsavisen.no/nyheter/store-om-jule-vapenhvile-ikke-nok/10683242",
+"title": "Regjeringen trosser sparebankutvalget – avskaffer ikke kundeutbytte",
+"url": "https://www.dagsavisen.no/nyheter/regjeringen-trosser-sparebankutvalget-avskaffer-ikke-kundeutbytte/10688301",
 "source": "dagsavisen.no",
-"date": "2026-12-14T17:45+00:00",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Norwegian"
 },
 {
-"title": "Toppledere strømmer til Trumps luksus - G20 : – Skal fokusere på fred og ikke krig",
-"url": "https://www.dagsavisen.no/nyheter/toppledere-strommer-til-trumps-luksus-g20-skal-fokusere-pa-fred-og-ikke-krig/10683311",
+"title": "EU satser på gjenvinning : – Europa vant ikke det geologiske lotteriet",
+"url": "https://www.dagsavisen.no/nyheter/eu-satser-pa-gjenvinning-europa-vant-ikke-det-geologiske-lotteriet/10686968",
 "source": "dagsavisen.no",
-"date": "2026-12-14T17:45+00:00",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Norwegian"
 },
 {
-"title": "Debatt om sykmelding : Elisabeth Sandne erfaringer bør være en vekker for alle oss som har lederansvar",
-"url": "https://www.dagsavisen.no/debatt/jo-si-fra-til-arbeidsgiver/10681990",
+"title": "Zelenskyj møter EU - lederne",
+"url": "https://www.dagsavisen.no/notice/10688370",
 "source": "dagsavisen.no",
-"date": "2026-12-14T17:45+00:00",
+"date": "2026-12-16T21:15+00:00",
 "lang": "Norwegian"
 },
 {
-"title": "Støre på G20 : – Tar opp Ukraina",
-"url": "https://www.dagsavisen.no/notice/10682940",
-"source": "dagsavisen.no",
-"date": "2026-12-14T17:45+00:00",
+"title": "Høyre vil ta grep : – Veldig dårlig integreringspolitikk",
+"url": "https://www.nettavisen.no/nyheter/hoyre-vil-ta-grep-veldig-darlig-integreringspolitikk/s/80-95-342001",
+"source": "nettavisen.no",
+"date": "2026-12-16T07:30+00:00",
 "lang": "Norwegian"
 },
 {
-"title": "KI i Politisk preik : – Ikke en ubetydelig sjanse for at den sprenger i dine egne hender",
-"url": "https://www.dagsavisen.no/nyheter/ki-i-politisk-preik-ikke-en-ubetydelig-sjanse-for-at-den-sprenger-i-dine-egne-hender/10682698",
-"source": "dagsavisen.no",
-"date": "2026-12-14T17:45+00:00",
-"lang": "Norwegian"
-},
-{
-"title": "Politisk ansvar kan ikke delegeres - framtidinord . no",
-"url": "https://www.framtidinord.no/meninger/o/z0rGrO/politisk-ansvar-kan-ikke-delegeres",
-"source": "framtidinord.no",
-"date": "2026-12-14T17:45+00:00",
+"title": "En av fem har rente - nerver : Frykter ny kalddusj",
+"url": "https://www.nettavisen.no/okonomi/en-av-fem-har-rente-nerver-frykter-ny-kalddusj/s/80-95-338978",
+"source": "nettavisen.no",
+"date": "2026-12-16T07:30+00:00",
 "lang": "Norwegian"
 }
 ],
 "intl": [
 {
-"title": "Trump will press G20 leaders for more energy production , make AI pitch",
-"url": "https://www.troyrecord.com/2026/12/15/trump-g20-summit-ai/",
-"source": "troyrecord.com",
-"date": "2026-12-15T15:30+00:00",
+"title": "How the Milwaukee mosque attacker was made in Britain",
+"url": "https://www.middleeasteye.net/opinion/how-anti-muslim-terrorism-increasingly-being-made-britain",
+"source": "middleeasteye.net",
+"date": "2026-12-17T10:00+00:00",
 "lang": "English"
 },
 {
-"title": "Nobel Peace Prize Laureate Navi Pillay legal philosophy is shaped by an ethics of shared humanity",
-"url": "https://scroll.in/article/1097725/nobel-peace-prize-laureate-navi-pillays-legal-philosophy-is-shaped-by-an-ethics-of-shared-humanity",
-"source": "scroll.in",
-"date": "2026-12-14T17:45+00:00",
+"title": "New travel rules will make holidays in EU more expensive in 2027",
+"url": "https://www.dailypost.co.uk/news/uk-world-news/new-travel-rules-make-holidays-35067304",
+"source": "dailypost.co.uk",
+"date": "2026-12-17T10:00+00:00",
 "lang": "English"
 },
 {
-"title": "Norway commits additional $5 million to boost food security in South Sudan",
-"url": "https://www.radiotamazuj.org/en/news/article/norway-commits-additional-5-million-to-boost-food-security-in-south-sudan",
-"source": "radiotamazuj.org",
-"date": "2026-12-14T17:45+00:00",
+"title": "Norway Central Bank Holds Key Interest Rate , Keeps Options Open for Further Hikes",
+"url": "https://www.morningstar.com/news/dow-jones/202612171722/norways-central-bank-holds-key-interest-rate-keeps-options-open-for-further-hikes",
+"source": "morningstar.com",
+"date": "2026-12-17T10:00+00:00",
+"lang": "English"
+},
+{
+"title": "Interest rates LIVE : Bank of England to announce major decision at 12pm | Personal Finance | Finance",
+"url": "https://www.express.co.uk/finance/personalfinance/2274806/interest-rates-live-bank-england",
+"source": "express.co.uk",
+"date": "2026-12-17T10:00+00:00",
+"lang": "English"
+},
+{
+"title": "Norway parliament formally ousts head of Nobel Peace Prize body",
+"url": "https://www.thestar.com.my/news/world/2026/12/17/norway039s-parliament-formally-ousts-head-of-nobel-peace-prize-body",
+"source": "thestar.com.my",
+"date": "2026-12-16T21:15+00:00",
+"lang": "English"
+},
+{
+"title": "5 Best TV Shows Like The Institute",
+"url": "https://www.tvline.com/2343042/best-tv-shows-like-the-institute/",
+"source": "tvline.com",
+"date": "2026-12-16T07:30+00:00",
 "lang": "English"
 }
 ]

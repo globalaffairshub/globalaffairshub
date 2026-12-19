@@ -1,92 +1,72 @@
 {
 "country": "Croatia",
 "code": "HR",
-"updated": "2026-12-17T05:15+00:00",
+"updated": "2026-12-19T09:15+00:00",
 "local": [
 {
-"title": "DP - ov državni tajnik : Vlajčić je smijenjen zbog domoljubnih stavova",
-"url": "https://www.index.hr/vijesti/clanak/dpov-drzavni-tajnik-vlajcic-je-smijenjen-zbog-domoljubnih-stavova/2869610.aspx",
-"source": "index.hr",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Croatian"
-},
-{
-"title": "Italija zabranjuje društvene mreže mlađima od 13 godina . Oporba se buni",
-"url": "https://www.index.hr/vijesti/clanak/italija-zabranjuje-drustvene-mreze-mladjima-od-13-godina/2869613.aspx",
-"source": "index.hr",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Croatian"
-},
-{
-"title": "Raspala se koalicija HDZ - a i DP - a , raskol u DP - u . Oglasio se Plenković",
-"url": "https://www.index.hr/vijesti/clanak/pratimo-raspad-koalicije-dp-upravo-odlucuje-hoce-li-ostati-u-vladi/2869292.aspx?index_ref=homepage_comment_box_d&commentId=12737343",
-"source": "index.hr",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Croatian"
-},
-{
-"title": "Vlajčić predao dužnost državnom tajniku",
-"url": "https://www.glasistre.hr/politika/2026/12/16/vlajcic-predao-duznost-drzavnom-tajniku-1093405",
+"title": "Jedni se moraju dobro pomučiti , a drugima sve ide od ruke : Kakvu sreću ima vaš znak ?",
+"url": "https://www.glasistre.hr/lifestyle/2026/12/19/jedni-se-moraju-dobro-pomuciti-a-drugima-sve-ide-od-ruke-kakvu-srecu-ima-vas-znak-1093553",
 "source": "glasistre.hr",
-"date": "2026-12-16T21:15+00:00",
+"date": "2026-12-19T01:00+00:00",
 "lang": "Bosnian"
 },
 {
-"title": "Čipovi , preljub i prisega : šef Nvidije proširio sve dulju listu svojih priležnica i jednom Slovenkom",
-"url": "https://www.bug.hr/komentar/cipovi-preljub-i-prisega-sef-nvidije-prosirio-sve-dulju-listu-svojih-65225",
-"source": "bug.hr",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Croatian"
-},
-{
-"title": "Zelenski : Božićno primirje može biti odskočna daska prema trajnom miru",
-"url": "https://www.index.hr/vijesti/clanak/zelenski-bozicno-primirje-moze-biti-odskocna-daska-prema-trajnom-miru/2869612.aspx",
-"source": "index.hr",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Croatian"
-},
-{
-"title": "Nova pravila za povrat poreza na prvu nekretninu : Dulji rok prijave , odvojene cijene garaža i iznimke od povrata novca",
-"url": "https://www.monitor.hr/nova-pravila-za-povrat-poreza-na-prvu-nekretninu-dulji-rok-prijave-odvojene-cijene-garaza-i-iznimke-od-povrata-novca/",
+"title": "Srbija čeka mandatara do 23 . prosinca , a četiri dana kasnije bira novog predsjednika",
+"url": "https://www.monitor.hr/srbija-ceka-mandatara-do-23-prosinca-a-cetiri-dana-kasnije-bira-novog-predsjednika/",
 "source": "monitor.hr",
-"date": "2026-12-16T21:15+00:00",
+"date": "2026-12-17T10:00+00:00",
 "lang": "Croatian"
 },
 {
-"title": "Janša : Slovenija je spremna pomoći , ali Hrvatska prvo mora priznati da taj problem postoji",
-"url": "https://www.tportal.hr/vijesti/clanak/jansa-slovenija-je-spremna-pomoci-ali-hrvatska-prvo-mora-priznati-da-taj-problem-postoji-20261216",
-"source": "tportal.hr",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Bosnian"
-},
-{
-"title": "Usvojen proračun od 11 , 5 milijuna eura : Kajin - To je domaćinski proračun , jednostavno trošiš onoliko koliko imaš",
-"url": "https://www.glasistre.hr/istra/2026/12/16/usvojen-proracun-od-115-milijuna-eura-kajin-to-je-domacinski-proracun-jednostavno-trosis-onoli-1093396",
-"source": "glasistre.hr",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Croatian"
-},
-{
-"title": "Puhovski o iznenadnom novom Plenkovićevom čovjeku : Pojavio se obrambeni igrač HDZ - a koji unosi nered",
-"url": "https://www.dnevno.hr/vijesti/puhovski-o-iznenadnom-novom-plenkovicevom-covjeku-pojavio-se-obrambeni-igrac-hdz-a-koji-unosi-nered-3498701/",
-"source": "dnevno.hr",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Croatian"
-},
-{
-"title": "Hrvatska glazbena industrija okreće novu stranicu : Predstavljen plan razvoja do 2032 .",
-"url": "https://www.tportal.hr/vijesti/clanak/hrvatska-glazbena-industrija-okrece-novu-stranicu-predstavljen-plan-razvoja-do-2032-20261216",
-"source": "tportal.hr",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Croatian"
-},
-{
-"title": "Dodik stigao na hrvatski božićni prijem u Banjoj Luci",
-"url": "https://www.index.hr/vijesti/clanak/hrvatski-dopredsjednik-rs-organizirao-bozicni-prijem-dosli-dodik-i-covic/2869607.aspx",
+"title": "Bačić : Imat ćemo 76 ili 77 ruku",
+"url": "https://www.index.hr/vijesti/clanak/bacic-imat-cemo-76-ili-77-ruku/2869774.aspx",
 "source": "index.hr",
-"date": "2026-12-16T21:15+00:00",
+"date": "2026-12-17T10:00+00:00",
+"lang": "Croatian"
+},
+{
+"title": "Mirovina vam ne prelazi 300 eura ? Ova županija isplaćuje božićnice od 145 eura",
+"url": "https://www.tportal.hr/vijesti/clanak/mirovina-vam-ne-prelazi-300-eura-ova-zupanija-isplacuje-bozicnice-od-145-eura-20261217",
+"source": "tportal.hr",
+"date": "2026-12-17T10:00+00:00",
+"lang": "Croatian"
+},
+{
+"title": "Kuća Svetvinčenat , 310m2 | INDEX OGLASI",
+"url": "https://www.index.hr/oglasi/nekretnine/prodaja-kuca/oglas/kuca-svetvincenat-310m2/7754811",
+"source": "index.hr",
+"date": "2026-12-17T10:00+00:00",
+"lang": "Croatian"
+},
+{
+"title": "Dva zastupnika napustila Penavu",
+"url": "https://www.index.hr/vijesti/clanak/glavni-tajnik-dpa-dvojica-zastupnika-javila-da-izlaze-iz-naseg-kluba/2869740.aspx?index_ref=homepage_comment_box_d&commentId=12740106",
+"source": "index.hr",
+"date": "2026-12-17T10:00+00:00",
+"lang": "Croatian"
+},
+{
+"title": "Jedan H & M - ov top izazvao je globalnu pomamu . Ne čudi nas",
+"url": "https://www.index.hr/shopping/clanak/jedan-hmov-top-izazvao-je-globalnu-pomamu-ne-cudi-nas/2869785.aspx?index_tid=1260839&index_ref=naslovnica_magazin_ostalo_d_3",
+"source": "index.hr",
+"date": "2026-12-17T10:00+00:00",
+"lang": "Croatian"
+},
+{
+"title": "Kardiolog : Mnogi ovaj simptom srčanog udara zamijene s probavnim smetnjama",
+"url": "https://www.index.hr/fit/clanak/kardiolog-mnogi-ovaj-simptom-srcanog-udara-zamijene-s-probavnim-smetnjama/2869771.aspx",
+"source": "index.hr",
+"date": "2026-12-17T10:00+00:00",
 "lang": "Croatian"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "A Swiss at the top of the Council of Europe",
+"url": "https://www.swissinfo.ch/eng/swiss-democracy/a-swiss-at-the-top-of-the-council-of-europe/81366532",
+"source": "swissinfo.ch",
+"date": "2026-12-17T10:00+00:00",
+"lang": "English"
+}
+]
 }

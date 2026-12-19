@@ -1,14 +1,36 @@
 {
 "country": "Ethiopia",
 "code": "ET",
-"updated": "2026-12-17T09:28+00:00",
-"local": [],
+"updated": "2026-12-19T13:23+00:00",
+"local": [
+{
+"title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+"url": "https://www.thereporterethiopia.com/54105/",
+"source": "thereporterethiopia.com",
+"date": "2026-12-19T08:30+00:00",
+"lang": "English"
+},
+{
+"title": "Ethiopian Logistics Transformation And Regional Integration : Beyond Infrastructure Toward A Connectivity - Driven Regional Economy",
+"url": "https://www.thereporterethiopia.com/54103/",
+"source": "thereporterethiopia.com",
+"date": "2026-12-19T08:30+00:00",
+"lang": "English"
+}
+],
 "intl": [
 {
-"title": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border",
-"url": "https://www.africa-newsroom.com/press/ethiopian-migrants-abused-at-every-border",
-"source": "africa-newsroom.com",
-"date": "2026-12-16T07:30+00:00",
+"title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+"url": "https://www.thereporterethiopia.com/54105/",
+"source": "thereporterethiopia.com",
+"date": "2026-12-19T08:30+00:00",
+"lang": "English"
+},
+{
+"title": "Ethiopian Logistics Transformation And Regional Integration : Beyond Infrastructure Toward A Connectivity - Driven Regional Economy",
+"url": "https://www.thereporterethiopia.com/54103/",
+"source": "thereporterethiopia.com",
+"date": "2026-12-19T08:30+00:00",
 "lang": "English"
 }
 ]

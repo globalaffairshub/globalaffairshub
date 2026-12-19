@@ -1,33 +1,37 @@
 {
-"updated": "2026-12-19T11:11+00:00",
+"updated": "2026-12-19T13:23+00:00",
 "countries": {
-"CL": {
-"name": "Chile",
-"count": 3
-},
-"CN": {
-"name": "China",
-"count": 22
-},
-"CO": {
-"name": "Colombia",
-"count": 14
-},
-"CR": {
-"name": "Costa Rica",
-"count": 1
-},
-"CY": {
-"name": "Cyprus",
-"count": 13
-},
-"ES": {
-"name": "Spain",
-"count": 17
+"CZ": {
+"name": "Czechia",
+"count": 6
 },
 "DK": {
 "name": "Denmark",
 "count": 20
+},
+"DO": {
+"name": "Dominican Republic",
+"count": 8
+},
+"EC": {
+"name": "Ecuador",
+"count": 2
+},
+"EG": {
+"name": "Egypt",
+"count": 10
+},
+"EE": {
+"name": "Estonia",
+"count": 2
+},
+"ET": {
+"name": "Ethiopia",
+"count": 4
+},
+"ES": {
+"name": "Spain",
+"count": 17
 },
 "SI": {
 "name": "Slovenia",
@@ -53,14 +57,6 @@
 "name": "Tunisia",
 "count": 2
 },
-"EG": {
-"name": "Egypt",
-"count": 14
-},
-"EC": {
-"name": "Ecuador",
-"count": 2
-},
 "LU": {
 "name": "Luxembourg",
 "count": 10
@@ -68,10 +64,6 @@
 "GH": {
 "name": "Ghana",
 "count": 24
-},
-"ET": {
-"name": "Ethiopia",
-"count": 1
 },
 "GB": {
 "name": "United Kingdom",
@@ -84,6 +76,10 @@
 "SN": {
 "name": "Senegal",
 "count": 4
+},
+"CL": {
+"name": "Chile",
+"count": 3
 },
 "IS": {
 "name": "Iceland",
@@ -104,10 +100,6 @@
 "KZ": {
 "name": "Kazakhstan",
 "count": 7
-},
-"CZ": {
-"name": "Czechia",
-"count": 8
 },
 "YE": {
 "name": "Yemen",
@@ -173,6 +165,10 @@
 "name": "Cameroon",
 "count": 2
 },
+"CO": {
+"name": "Colombia",
+"count": 14
+},
 "BE": {
 "name": "Belgium",
 "count": 18
@@ -184,6 +180,14 @@
 "KR": {
 "name": "South Korea",
 "count": 18
+},
+"CN": {
+"name": "China",
+"count": 22
+},
+"CY": {
+"name": "Cyprus",
+"count": 13
 },
 "MZ": {
 "name": "Mozambique",
@@ -293,9 +297,9 @@
 "name": "Poland",
 "count": 17
 },
-"EE": {
-"name": "Estonia",
-"count": 4
+"CR": {
+"name": "Costa Rica",
+"count": 1
 },
 "SD": {
 "name": "Sudan",
@@ -356,10 +360,6 @@
 "PK": {
 "name": "Pakistan",
 "count": 24
-},
-"DO": {
-"name": "Dominican Republic",
-"count": 8
 },
 "US": {
 "name": "United States",

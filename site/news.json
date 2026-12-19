@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-19T13:23+00:00",
+"updated": "2026-12-19T15:11+00:00",
 "sources": [
 {
 "name": "ec_press",
 "ok": true,
-"count": 8
+"count": 9
 },
 {
 "name": "ep_press",
@@ -23,6 +23,16 @@
 }
 ],
 "items": [
+{
+"title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-19T14:10+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",

@@ -1,29 +1,21 @@
 {
-"updated": "2026-12-19T17:12+00:00",
+"updated": "2026-12-19T21:10+00:00",
 "countries": {
-"GH": {
-"name": "Ghana",
-"count": 24
+"IE": {
+"name": "Ireland",
+"count": 8
 },
-"GT": {
-"name": "Guatemala",
-"count": 3
+"IL": {
+"name": "Israel",
+"count": 8
 },
-"GY": {
-"name": "Guyana",
-"count": 3
+"IT": {
+"name": "Italy",
+"count": 15
 },
-"HT": {
-"name": "Haiti",
-"count": 4
-},
-"HU": {
-"name": "Hungary",
-"count": 14
-},
-"IS": {
-"name": "Iceland",
-"count": 4
+"JP": {
+"name": "Japan",
+"count": 17
 },
 "MA": {
 "name": "Morocco",
@@ -81,6 +73,10 @@
 "name": "Armenia",
 "count": 14
 },
+"IS": {
+"name": "Iceland",
+"count": 4
+},
 "RO": {
 "name": "Romania",
 "count": 15
@@ -101,6 +97,10 @@
 "name": "Cambodia",
 "count": 3
 },
+"HU": {
+"name": "Hungary",
+"count": 14
+},
 "KE": {
 "name": "Kenya",
 "count": 17
@@ -115,15 +115,11 @@
 },
 "ID": {
 "name": "Indonesia",
-"count": 24
+"count": 20
 },
 "PE": {
 "name": "Peru",
 "count": 12
-},
-"IE": {
-"name": "Ireland",
-"count": 15
 },
 "DZ": {
 "name": "Algeria",
@@ -181,6 +177,10 @@
 "name": "Ukraine",
 "count": 24
 },
+"GT": {
+"name": "Guatemala",
+"count": 3
+},
 "LV": {
 "name": "Latvia",
 "count": 11
@@ -225,10 +225,6 @@
 "name": "Bolivia",
 "count": 4
 },
-"JP": {
-"name": "Japan",
-"count": 24
-},
 "VN": {
 "name": "Vietnam",
 "count": 14
@@ -248,10 +244,6 @@
 "XK": {
 "name": "Kosovo",
 "count": 1
-},
-"IT": {
-"name": "Italy",
-"count": 24
 },
 "HR": {
 "name": "Croatia",
@@ -305,10 +297,6 @@
 "name": "Bosnia and Herzegovina",
 "count": 0
 },
-"IL": {
-"name": "Israel",
-"count": 24
-},
 "NO": {
 "name": "Norway",
 "count": 15
@@ -357,6 +345,10 @@
 "name": "Cabo Verde",
 "count": 2
 },
+"GH": {
+"name": "Ghana",
+"count": 24
+},
 "MX": {
 "name": "Mexico",
 "count": 24
@@ -364,6 +356,10 @@
 "GR": {
 "name": "Greece",
 "count": 16
+},
+"HT": {
+"name": "Haiti",
+"count": 4
 },
 "CM": {
 "name": "Cameroon",
@@ -464,6 +460,10 @@
 "NP": {
 "name": "Nepal",
 "count": 12
+},
+"GY": {
+"name": "Guyana",
+"count": 3
 },
 "DE": {
 "name": "Germany",

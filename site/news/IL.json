@@ -1,176 +1,64 @@
 {
 "country": "Israel",
 "code": "IL",
-"updated": "2026-12-17T17:17+00:00",
+"updated": "2026-12-19T21:10+00:00",
 "local": [
 {
-"title": "בנימין נתניהו בתגובה ראשונה לסערה סביבו",
-"url": "https://www.srugim.co.il/101019162-%D7%91%D7%A0%D7%99%D7%9E%D7%99%D7%9F-%D7%A0%D7%AA%D7%A0%D7%99%D7%94%D7%95-%D7%91%D7%AA%D7%92%D7%95%D7%91%D7%94-%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%94-%D7%9C%D7%A1%D7%A2%D7%A8%D7%94",
-"source": "srugim.co.il",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Hebrew"
+"title": "( محدث موسع ) الاحتلال يغلق مداخل ومخارج قرى وبلدات ومدن في الضفة الغربية ويشدد إجراءاته العسكرية",
+"url": "https://www.wafa.ps/news/2026/12/19/%D9%85%D8%AD%D8%AF%D8%AB-%D9%85%D9%88%D8%B3%D8%B9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%BA%D9%84%D9%82-%D9%85%D8%AF%D8%A7%D8%AE%D9%84-%D9%88%D9%85%D8%AE%D8%A7%D8%B1%D8%AC-%D9%82%D8%B1%D9%89",
+"source": "wafa.ps",
+"date": "2026-12-19T08:30+00:00",
+"lang": "Arabic"
 },
 {
-"title": "נקבע מועד : זה היום בו איזנקוט וטראמפ יפגשו לראשונה",
-"url": "https://www.srugim.co.il/101019164-%D7%A0%D7%A7%D7%91%D7%A2-%D7%9E%D7%95%D7%A2%D7%93-%D7%96%D7%94-%D7%94%D7%99%D7%95%D7%9D-%D7%91%D7%95-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%95%D7%98%D7%A8%D7%90%D7%9E%D7%A4",
-"source": "srugim.co.il",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Hebrew"
-},
-{
-"title": "יאיא פינק תוקף את נפתלי בנט : בושה",
-"url": "https://www.srugim.co.il/101019156-%D7%99%D7%90%D7%99%D7%90-%D7%A4%D7%99%D7%A0%D7%A7-%D7%AA%D7%95%D7%A7%D7%A3-%D7%90%D7%AA-%D7%A0%D7%A4%D7%AA%D7%9C%D7%99-%D7%91%D7%A0%D7%98-%D7%91%D7%95%D7%A9%D7%94",
-"source": "srugim.co.il",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Hebrew"
-},
-{
-"title": "Avigdor Liberman names Shaked to replace Baram as Defense Ministry director - general",
-"url": "http://www.jpost.com/israel-news/politics-and-diplomacy/article-918482",
-"source": "jpost.com",
-"date": "2026-12-17T10:00+00:00",
-"lang": "English"
-},
-{
-"title": "ראש האופוזיציה נתניהו מגנה בתוקף מעשי אלימות : חייבים להיפסק מיד",
-"url": "https://www.srugim.co.il/newsflash/148029",
-"source": "srugim.co.il",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Hebrew"
-},
-{
-"title": "IDF Northern Command suspends artillery fire pending deadly UN strike probe",
-"url": "http://www.jpost.com/israel-news/defense-news/article-918487",
-"source": "jpost.com",
-"date": "2026-12-17T10:00+00:00",
-"lang": "English"
-},
-{
-"title": "Trump Eyeing Red Cross Headquarters For West Wing Expansion Or Trump Library Museum",
-"url": "https://www.i24news.tv/en/news/international/americas/artc-trump-eyeing-red-cross-headquarters-for-west-wing-expansion-or-trump-library-museum",
-"source": "i24news.tv",
-"date": "2026-12-17T10:00+00:00",
-"lang": "English"
-},
-{
-"title": "איציק בונצל במסר למפגינים : אתם לא רצויים כאן",
-"url": "https://www.srugim.co.il/101019161-%D7%90%D7%99%D7%A6%D7%99%D7%A7-%D7%91%D7%95%D7%A0%D7%A6%D7%9C-%D7%91%D7%9E%D7%A1%D7%A8-%D7%9C%D7%9E%D7%A4%D7%92%D7%99%D7%A0%D7%99%D7%9D-%D7%90%D7%AA%D7%9D-%D7%9C%D7%90-%D7%A8%D7%A6%D7%95%D7%99%D7%99%D7%9D",
-"source": "srugim.co.il",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Hebrew"
-},
-{
-"title": "ליברמן אישר הקמת 3 , 028 יחידות דיור אושרו ביהודה ושומרון – כולל ב - 3 יישובים …",
-"url": "https://www.srugim.co.il/101019158-%D7%9C%D7%99%D7%91%D7%A8%D7%9E%D7%9F-%D7%90%D7%99%D7%A9%D7%A8-%D7%94%D7%A7%D7%9E%D7%AA-3028-%D7%99%D7%97%D7%99%D7%93%D7%95%D7%AA-%D7%93%D7%99%D7%95%D7%A8-%D7%90%D7%95%D7%A9%D7%A8%D7%95",
-"source": "srugim.co.il",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Hebrew"
-},
-{
-"title": "שר האוצר האמריקאי בסנט : איראן בשלב המהיר של פשיטת הרגל , הכלכלה קרסה",
-"url": "https://www.srugim.co.il/newsflash/148037",
-"source": "srugim.co.il",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Hebrew"
-},
-{
-"title": "ההדחה הדרמטית של גדי איזנקוט : היה שם חוסר אמון",
-"url": "https://www.srugim.co.il/101019147-%D7%94%D7%94%D7%93%D7%97%D7%94-%D7%94%D7%93%D7%A8%D7%9E%D7%98%D7%99%D7%AA-%D7%A9%D7%9C-%D7%92%D7%93%D7%99-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%94%D7%99%D7%94-%D7%A9%D7%9D-%D7%97%D7%95%D7%A1%D7%A8",
-"source": "srugim.co.il",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Hebrew"
-},
-{
-"title": "Germany Greenlights Elbit Missiles And German Production Line In Potential €7 Billion Deal",
-"url": "https://www.i24news.tv/en/news/israel/defense/artc-germany-greenlights-elbit-missiles-and-german-production-line-in-potential-7-billion-deal",
-"source": "i24news.tv",
-"date": "2026-12-17T10:00+00:00",
+"title": "Who Choosing Who - Antony Loewenstein",
+"url": "https://antonyloewenstein.com/whos-choosing-who/",
+"source": "antonyloewenstein.com",
+"date": "2026-12-19T01:00+00:00",
 "lang": "English"
 }
 ],
 "intl": [
 {
-"title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
-"url": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
-"source": "nbcbayarea.com",
-"date": "2026-12-17T10:00+00:00",
+"title": "World News : Phased UNIFIL exit backed",
+"url": "https://www.gdnonline.com:443/Details/1416257",
+"source": "gdnonline.com",
+"date": "2026-12-19T01:00+00:00",
 "lang": "English"
 },
 {
-"title": "Avigdor Liberman names Shaked to replace Baram as Defense Ministry director - general",
-"url": "http://www.jpost.com/israel-news/politics-and-diplomacy/article-918482",
-"source": "jpost.com",
-"date": "2026-12-17T10:00+00:00",
+"title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro ouster in Venezuela",
+"url": "https://www.wmur.com/article/us-soldier-convicted-wire-fraud-polymarket-bets-maduro-venezuela/74747476",
+"source": "wmur.com",
+"date": "2026-12-19T01:00+00:00",
 "lang": "English"
 },
 {
-"title": "Much work remains in Israel - The Mining Journal",
-"url": "https://www.miningjournal.net/opinion/letters-to-the-editor/2026/12/much-work-remains-in-israel/",
-"source": "miningjournal.net",
-"date": "2026-12-17T10:00+00:00",
+"title": "Who Choosing Who - Antony Loewenstein",
+"url": "https://antonyloewenstein.com/whos-choosing-who/",
+"source": "antonyloewenstein.com",
+"date": "2026-12-19T01:00+00:00",
 "lang": "English"
 },
 {
-"title": "The Right Needs More Than Another Election Postmortem",
-"url": "https://townhall.com/columnists/ajrice/2026/12/17/the-right-needs-more-than-another-election-postmortem-n2688164",
-"source": "townhall.com",
-"date": "2026-12-17T10:00+00:00",
+"title": "Eisenkot says Israel wont leave Gaza for foreseeable future",
+"url": "https://www.channelnewsasia.com/world/israel-gaza-war-hamas-eisenkot-6726461",
+"source": "channelnewsasia.com",
+"date": "2026-12-19T01:00+00:00",
 "lang": "English"
 },
 {
-"title": "Four Nepalese UN peacekeepers killed in Israeli fire on Golan position",
-"url": "https://kenya-today.com/report-four-nepalese-un-peacekeepers-killed-in-israeli-fire-on-golan-position-44234/",
-"source": "kenya-today.com",
-"date": "2026-12-17T10:00+00:00",
+"title": "Lebanon peacekeepers to continue missions during 2027 drawdown : UN Security Council",
+"url": "https://www.channelnewsasia.com/world/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council-6726326",
+"source": "channelnewsasia.com",
+"date": "2026-12-19T01:00+00:00",
 "lang": "English"
 },
 {
-"title": "Israel advances plans for more than 4 , 000 West Bank homes",
-"url": "http://www.argentinastar.com/news/279508912/israel-advances-plans-for-more-than-4-000-west-bank-homes",
-"source": "argentinastar.com",
-"date": "2026-12-17T10:00+00:00",
-"lang": "English"
-},
-{
-"title": "Swiss Watch Exports Surged in November , Highlighting Luxury Divide",
-"url": "https://www.morningstar.com/news/dow-jones/202612171740/swiss-watch-exports-surged-in-november-highlighting-luxury-divide",
-"source": "morningstar.com",
-"date": "2026-12-17T10:00+00:00",
-"lang": "English"
-},
-{
-"title": "An Incredibly Attractive Environment : How Trump Policies Have Changed the Manufacturing Landscape",
-"url": "https://townhall.com/columnists/henrypayne/2026/12/17/an-incredibly-attractive-environment-how-trump-policies-have-changed-the-manufacturing-landscape-n2688165",
-"source": "townhall.com",
-"date": "2026-12-17T10:00+00:00",
-"lang": "English"
-},
-{
-"title": "Germany Greenlights Elbit Missiles And German Production Line In Potential €7 Billion Deal",
-"url": "https://www.i24news.tv/en/news/israel/defense/artc-germany-greenlights-elbit-missiles-and-german-production-line-in-potential-7-billion-deal",
-"source": "i24news.tv",
-"date": "2026-12-17T10:00+00:00",
-"lang": "English"
-},
-{
-"title": "Women First : Lieberman Taps Fmr . Justice Minister Ayelet Shaked As Defense Ministry Director - general",
-"url": "https://www.i24news.tv/en/news/israel/politics/artc-women-s-first-lieberman-taps-fmr-justice-minister-ayelet-shaked-as-defense-ministry-director-general",
-"source": "i24news.tv",
-"date": "2026-12-17T10:00+00:00",
-"lang": "English"
-},
-{
-"title": "House rejects defense policy bill , raising concern it may fail for the first time",
-"url": "https://www.nbcnews.com/politics/congress/house-rejects-defense-policy-bill-raising-concern-may-fail-first-time-rcna615102",
-"source": "nbcnews.com",
-"date": "2026-12-17T10:00+00:00",
-"lang": "English"
-},
-{
-"title": "My angels did nothing wrong : A Tunisian grandmother fight to bring her grandchildren home",
-"url": "https://www.middleeasteye.net/news/tunisia-grandmother-fight-bring-back-family-syria",
-"source": "middleeasteye.net",
-"date": "2026-12-17T10:00+00:00",
+"title": "Ruth Patir ( M ) otherland premieres in the US at the Jewish Museum this December",
+"url": "https://artdaily.com/news/204219/Ruth-Patir-s---M-otherland--premieres-in-the-US-at-the-Jewish-Museum-this-December",
+"source": "artdaily.com",
+"date": "2026-12-19T01:00+00:00",
 "lang": "English"
 }
 ]

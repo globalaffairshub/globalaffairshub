@@ -1,14 +1,22 @@
 {
 "country": "Malta",
 "code": "MT",
-"updated": "2026-12-17T23:12+00:00",
-"local": [],
+"updated": "2026-12-20T03:17+00:00",
+"local": [
+{
+"title": "Today front pages - December 19 , 2026",
+"url": "https://timesofmalta.com/article/today-front-pages-december-19-2026.1138816",
+"source": "timesofmalta.com",
+"date": "2026-12-19T08:30+00:00",
+"lang": "English"
+}
+],
 "intl": [
 {
-"title": "Who Owns The Riches Beneath The Oceans ? - Analysis",
-"url": "https://www.eurasiareview.com/13122026-who-owns-the-riches-beneath-the-oceans-analysis/",
-"source": "eurasiareview.com",
-"date": "2026-12-13T03:00+00:00",
+"title": "Today front pages - December 19 , 2026",
+"url": "https://timesofmalta.com/article/today-front-pages-december-19-2026.1138816",
+"source": "timesofmalta.com",
+"date": "2026-12-19T08:30+00:00",
 "lang": "English"
 }
 ]

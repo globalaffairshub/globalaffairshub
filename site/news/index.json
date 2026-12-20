@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T05:05+00:00",
+"updated": "2026-12-20T05:16+00:00",
 "countries": {
 "MD": {
 "name": "Moldova",
@@ -11,7 +11,19 @@
 },
 "MA": {
 "name": "Morocco",
-"count": 9
+"count": 6
+},
+"MZ": {
+"name": "Mozambique",
+"count": 3
+},
+"MM": {
+"name": "Myanmar",
+"count": 5
+},
+"NP": {
+"name": "Nepal",
+"count": 2
 },
 "ET": {
 "name": "Ethiopia",
@@ -152,10 +164,6 @@
 "YE": {
 "name": "Yemen",
 "count": 1
-},
-"MM": {
-"name": "Myanmar",
-"count": 5
 },
 "TN": {
 "name": "Tunisia",
@@ -377,10 +385,6 @@
 "name": "Malaysia",
 "count": 17
 },
-"MZ": {
-"name": "Mozambique",
-"count": 2
-},
 "ES": {
 "name": "Spain",
 "count": 17
@@ -456,10 +460,6 @@
 "CA": {
 "name": "Canada",
 "count": 24
-},
-"NP": {
-"name": "Nepal",
-"count": 12
 },
 "GY": {
 "name": "Guyana",

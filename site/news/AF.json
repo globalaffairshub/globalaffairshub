@@ -1,29 +1,36 @@
 {
 "country": "Afghanistan",
 "code": "AF",
-"updated": "2026-12-18T23:11+00:00",
+"updated": "2026-12-20T23:20+00:00",
 "local": [
 {
-"title": "ICRC Supplies Hospitals in Three Afghan Provinces",
-"url": "https://www.khaama.com/icrc-medical-supplies-afghanistan-winter-hospitals/",
+"title": "در پی درگیری میان نیروهای امنیتی بنگلادیش و هواداران شیخ حسینه هفت نفر کشته شدند",
+"url": "https://www.khaama.com/persian/archives/179450",
 "source": "khaama.com",
-"date": "2026-12-17T10:00+00:00",
-"lang": "English"
+"date": "2026-12-20T12:15+00:00",
+"lang": "Persian"
 },
 {
-"title": "Mexican President Sheinbaum Counters Trump Ballet Remark with Her Academic Credentials at G20",
-"url": "https://www.khaama.com/mexican-president-sheinbaum-counters-trumps-ballet-remark-with-her-academic-credentials-at-g20/",
+"title": "انتروپیک دسترسی افغانستان به هوش مصنوعی کلود را محدود کرد",
+"url": "https://www.khaama.com/persian/archives/179437",
 "source": "khaama.com",
-"date": "2026-12-17T10:00+00:00",
-"lang": "English"
+"date": "2026-12-20T12:15+00:00",
+"lang": "Persian"
 }
 ],
 "intl": [
 {
-"title": "ICRC Supplies Hospitals in Three Afghan Provinces",
-"url": "https://www.khaama.com/icrc-medical-supplies-afghanistan-winter-hospitals/",
-"source": "khaama.com",
-"date": "2026-12-17T10:00+00:00",
+"title": "Brutal job market hits Black women hardest , with long - term unemployment soaring",
+"url": "https://www.wboc.com/news/national/brutal-job-market-hits-black-women-hardest-with-long-term-unemployment-soaring/article_1fc1cfc4-da5e-504a-80f8-d96b1b0b6346.html",
+"source": "wboc.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "For job - seeking Black women , difficult market prolongs unemployment",
+"url": "https://www.wsbradio.com/news/business/brutal-job-market/DM5XG5B4OQYMJGX7YAGOZS2UUI/",
+"source": "wsbradio.com",
+"date": "2026-12-20T17:45+00:00",
 "lang": "English"
 }
 ]

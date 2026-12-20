@@ -1,28 +1,36 @@
 {
 "country": "Sudan",
 "code": "SD",
-"updated": "2026-12-18T15:23+00:00",
-"local": [],
+"updated": "2026-12-20T17:34+00:00",
+"local": [
+{
+"title": "مفوضية اللاجئين : مليون سوداني لجأوا إلى تشاد و 90 ألفًا وصلوا خلال 2026 – صحيفة التغيير السودانية , اخبار السودان",
+"url": "https://www.altaghyeer.info/ar/2026/12/18/%D9%85%D9%81%D9%88%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D9%84%D8%A7%D8%AC%D8%A6%D9%8A%D9%86-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%84%D8%AC%D8%A3%D9%88%D8%A7-%D8%A5%D9%84/",
+"source": "altaghyeer.info",
+"date": "2026-12-19T01:00+00:00",
+"lang": "Arabic"
+}
+],
 "intl": [
 {
-"title": "UNMISS supports efforts to strengthen early warning systems to improve civilian protection in Abiemnhom",
-"url": "https://unmiss.unmissions.org/en/news/unmiss-supports-efforts-to-strengthen-early-warning-systems-to-improve-civilian-protection-in-abiemnhom",
-"source": "unmiss.unmissions.org",
-"date": "2026-12-17T10:00+00:00",
+"title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+"url": "https://www.thereporterethiopia.com/54105/",
+"source": "thereporterethiopia.com",
+"date": "2026-12-19T08:30+00:00",
 "lang": "English"
 },
 {
-"title": "PRESS RELEASE : UNMISS documents increase in civilian harm in South Sudan",
-"url": "https://unmiss.unmissions.org/en/press-releases/press-release-unmiss-documents-increase-in-civilian-harm-in-south-sudan",
-"source": "unmiss.unmissions.org",
-"date": "2026-12-17T10:00+00:00",
+"title": "Ethiopian Logistics Transformation And Regional Integration : Beyond Infrastructure Toward A Connectivity - Driven Regional Economy",
+"url": "https://www.thereporterethiopia.com/54103/",
+"source": "thereporterethiopia.com",
+"date": "2026-12-19T08:30+00:00",
 "lang": "English"
 },
 {
-"title": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict",
-"url": "https://allafrica.com/stories/202612170109.html",
-"source": "allafrica.com",
-"date": "2026-12-17T10:00+00:00",
+"title": "Rubio lays groundwork to deport Somali refugees from US",
+"url": "https://www.businessday.co.za/world/americas/2026-12-19-rubio-lays-groundwork-to-deport-somali-refugees-from-us/",
+"source": "businessday.co.za",
+"date": "2026-12-19T08:30+00:00",
 "lang": "English"
 }
 ]

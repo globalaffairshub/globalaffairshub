@@ -1,99 +1,50 @@
 {
 "country": "Sweden",
 "code": "SE",
-"updated": "2026-12-18T15:23+00:00",
+"updated": "2026-12-20T17:34+00:00",
 "local": [
 {
-"title": "Jag orkar inte fyra år till där allt handlar om SD – Arbetet",
-"url": "https://arbetet.se/2026/12/17/jag-orkar-inte-fyra-ar-till-dar-allt-handlar-om-sd/",
-"source": "arbetet.se",
-"date": "2026-12-17T10:00+00:00",
+"title": "Äldreomsorgen fokus i Ulf Kristerssons jultal",
+"url": "https://www.svd.se/a/0v4b6E/aldreomsorgen-fokus-i-ulf-kristerssons-jultal",
+"source": "svd.se",
+"date": "2026-12-20T12:15+00:00",
 "lang": "Swedish"
 },
 {
-"title": "Så mycket vill de höja din lön",
-"url": "https://arbetet.se/2026/12/17/sa-mycket-vill-de-hoja-din-lon-har-ar-kommunals-viktigaste-krav/",
-"source": "arbetet.se",
-"date": "2026-12-17T10:00+00:00",
+"title": "Vänsterns antifascism är mest skrik | Mattias Svensson",
+"url": "https://www.svd.se/a/9BEoWq/vansterns-antifascism-ar-mest-skrik",
+"source": "svd.se",
+"date": "2026-12-20T12:15+00:00",
 "lang": "Swedish"
 },
 {
-"title": "Direkt – Kriget i Ukraina – Rutte i möte med Zelenskyj",
-"url": "https://www.dn.se/direkt/ukraina/2026-12-17/rutte-i-mote-med-zelenskyj/",
-"source": "dn.se",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Swedish"
-},
-{
-"title": "Susanne Nyström : Därför tror Alexander Stubb att katastrofen är oundviklig",
-"url": "https://www.dn.se/ledare/susanne-nystrom-darfor-tror-alexander-stubb-att-katastrofen-ar-oundviklig/",
-"source": "dn.se",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Swedish"
-},
-{
-"title": "Privata bolag får dubbel ersättning – trots att färre studenter får jobb",
-"url": "https://arbetet.se/2026/12/17/privata-bolag-far-dubbel-ersattning-trots-att-farre-studenter-far-jobb/",
-"source": "arbetet.se",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Swedish"
-},
-{
-"title": "Unika draget för kortare arbetstid i vården – så ska facken samarbeta – Arbetet",
-"url": "https://arbetet.se/2026/12/17/gar-ihop-for-kortare-arbetstid-i-varden-kommunal-och-vardforbundet-samarbetar/",
-"source": "arbetet.se",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Swedish"
-},
-{
-"title": "M störst i ny mätning – två partier under spärren",
-"url": "https://www.expressen.se/nyheter/politik/m-storst-i-ny-matning-tva-partier-under-sparren/",
+"title": "Flygplats i Paris inför passagerarskatt",
+"url": "https://www.expressen.se/nyheter/expressen-direkt/?post=64db51fc-e08a-434e-811f-f66183befb68",
 "source": "expressen.se",
-"date": "2026-12-17T10:00+00:00",
+"date": "2026-12-20T12:15+00:00",
 "lang": "Swedish"
 },
 {
-"title": "Klart : Vattenfall blir ensam ägare till Gotlands Energi",
-"url": "https://www.nyteknik.se/energi/klart-vattenfall-blir-ensam-aegare-till-gotlands-energi/4523581",
-"source": "nyteknik.se",
-"date": "2026-12-17T10:00+00:00",
+"title": "Sopmaffia med koppling till Sverige avslöjad – sju gripna",
+"url": "https://www.tv4.se/artikel/6cVnup1feIapIqYoMvn6Nr/sopmaffia-med-koppling-till-sverige-avsloejad-180-misstaenkta",
+"source": "tv4.se",
+"date": "2026-12-20T12:15+00:00",
 "lang": "Swedish"
 },
 {
-"title": "Europas hemliga sabotageoperationer mot Putin",
-"url": "https://www.expressen.se/nyheter/varlden/europas-hemliga-sabotageoperationer-mot-putin/",
-"source": "expressen.se",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Swedish"
-},
-{
-"title": "DEBATT : Benny borde klaga på S – inte kungen",
-"url": "https://www.expressen.se/debatt/debatt-benny-borde-klaga-pa-s-inte-kungen/",
-"source": "expressen.se",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Swedish"
-},
-{
-"title": "Här flyr Svensk Fågels vd",
-"url": "https://www.aftonbladet.se/nyheter/a/KLp8o6/har-flyr-svensk-fagels-vd",
-"source": "aftonbladet.se",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Swedish"
-},
-{
-"title": "Kristersson kritisk mot Stubbs AI - varning",
-"url": "https://www.aftonbladet.se/nyheter/a/kM3vQa/kristersson-kritisk-mot-stubbs-ai-varning",
-"source": "aftonbladet.se",
-"date": "2026-12-16T21:15+00:00",
+"title": "Ukrainsk vädjan till barnfamiljer : Fly på julafton",
+"url": "https://www.svd.se/a/Oy3mRk/ukrainsk-vadjan-till-barnfamiljer-fly-pa-julafton",
+"source": "svd.se",
+"date": "2026-12-20T12:15+00:00",
 "lang": "Swedish"
 }
 ],
 "intl": [
 {
-"title": "Swedish teacher fined for taping children mouths shut",
-"url": "https://www.cp24.com/news/world/2026/12/16/swedish-teacher-fined-for-taping-childrens-mouths-shut/",
-"source": "cp24.com",
-"date": "2026-12-16T21:15+00:00",
+"title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
+"url": "https://wsau.com/2026/12/19/russian-state-backed-blockbuster-glorifies-tsar-praised-by-putin-for-war-of-conquest/",
+"source": "wsau.com",
+"date": "2026-12-19T08:30+00:00",
 "lang": "English"
 }
 ]

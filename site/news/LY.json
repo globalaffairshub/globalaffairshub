@@ -1,14 +1,29 @@
 {
 "country": "Libya",
 "code": "LY",
-"updated": "2026-12-17T19:26+00:00",
-"local": [],
+"updated": "2026-12-20T01:30+00:00",
+"local": [
+{
+"title": "عضو ديوان المحاسبة رافع الشاوش ينتقد عدم وجود تخطيط وأهداف مُحددة : الحكومتان في طرابلس وبن",
+"url": "https://www.libyaakhbar.com/breaking/2941949.html",
+"source": "libyaakhbar.com",
+"date": "2026-12-19T01:00+00:00",
+"lang": "Arabic"
+},
+{
+"title": "الخميسي : تركّز الدولار في أيدي قلة يضعف المنافسة ويخلق امتيازات على حساب بقية السوق",
+"url": "https://www.libyaakhbar.com/libya-news/2941952.html",
+"source": "libyaakhbar.com",
+"date": "2026-12-19T01:00+00:00",
+"lang": "Arabic"
+}
+],
 "intl": [
 {
-"title": "My angels did nothing wrong : A Tunisian grandmother fight to bring her grandchildren home",
-"url": "https://www.middleeasteye.net/news/tunisia-grandmother-fight-bring-back-family-syria",
-"source": "middleeasteye.net",
-"date": "2026-12-17T10:00+00:00",
+"title": "Drowned infants wash ashore as 15 migrants die off Lampedusa",
+"url": "https://www.channelnewsasia.com/world/migrants-drowned-infants-lampedusa-italy-boats-6726186",
+"source": "channelnewsasia.com",
+"date": "2026-12-19T01:00+00:00",
 "lang": "English"
 }
 ]

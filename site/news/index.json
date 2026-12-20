@@ -1,21 +1,25 @@
 {
-"updated": "2026-12-20T07:35+00:00",
+"updated": "2026-12-20T11:10+00:00",
 "countries": {
-"NL": {
-"name": "Netherlands",
-"count": 5
+"PL": {
+"name": "Poland",
+"count": 8
 },
-"NZ": {
-"name": "New Zealand",
-"count": 6
+"PT": {
+"name": "Portugal",
+"count": 14
 },
-"NE": {
-"name": "Niger",
-"count": 5
+"QA": {
+"name": "Qatar",
+"count": 3
 },
-"NG": {
-"name": "Nigeria",
-"count": 10
+"RO": {
+"name": "Romania",
+"count": 7
+},
+"RW": {
+"name": "Rwanda",
+"count": 1
 },
 "MA": {
 "name": "Morocco",
@@ -45,10 +49,6 @@
 "name": "Costa Rica",
 "count": 1
 },
-"QA": {
-"name": "Qatar",
-"count": 4
-},
 "ML": {
 "name": "Mali",
 "count": 1
@@ -77,10 +77,6 @@
 "name": "Iceland",
 "count": 4
 },
-"RO": {
-"name": "Romania",
-"count": 15
-},
 "BE": {
 "name": "Belgium",
 "count": 18
@@ -105,10 +101,6 @@
 "name": "Kenya",
 "count": 3
 },
-"RW": {
-"name": "Rwanda",
-"count": 1
-},
 "SY": {
 "name": "Syria",
 "count": 10
@@ -119,7 +111,7 @@
 },
 "PE": {
 "name": "Peru",
-"count": 12
+"count": 2
 },
 "IE": {
 "name": "Ireland",
@@ -148,10 +140,6 @@
 "IN": {
 "name": "India",
 "count": 24
-},
-"PL": {
-"name": "Poland",
-"count": 17
 },
 "TR": {
 "name": "Türkiye",
@@ -215,7 +203,7 @@
 },
 "PK": {
 "name": "Pakistan",
-"count": 24
+"count": 3
 },
 "LY": {
 "name": "Libya",
@@ -295,7 +283,7 @@
 },
 "PH": {
 "name": "Philippines",
-"count": 24
+"count": 4
 },
 "DK": {
 "name": "Denmark",
@@ -315,7 +303,7 @@
 },
 "NO": {
 "name": "Norway",
-"count": 15
+"count": 10
 },
 "SA": {
 "name": "Saudi Arabia",
@@ -323,7 +311,7 @@
 },
 "PA": {
 "name": "Panama",
-"count": 8
+"count": 2
 },
 "DO": {
 "name": "Dominican Republic",
@@ -417,6 +405,10 @@
 "name": "Finland",
 "count": 8
 },
+"NG": {
+"name": "Nigeria",
+"count": 10
+},
 "CN": {
 "name": "China",
 "count": 22
@@ -437,6 +429,10 @@
 "name": "Singapore",
 "count": 12
 },
+"NZ": {
+"name": "New Zealand",
+"count": 6
+},
 "GE": {
 "name": "Georgia",
 "count": 4
@@ -444,6 +440,10 @@
 "ZA": {
 "name": "South Africa",
 "count": 17
+},
+"NE": {
+"name": "Niger",
+"count": 5
 },
 "AR": {
 "name": "Argentina",
@@ -477,9 +477,9 @@
 "name": "Australia",
 "count": 24
 },
-"PT": {
-"name": "Portugal",
-"count": 14
+"NL": {
+"name": "Netherlands",
+"count": 5
 }
 }
 }

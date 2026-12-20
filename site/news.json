@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T09:15+00:00",
+"updated": "2026-12-20T11:10+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,16 @@
 }
 ],
 "items": [
+{
+"title": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-20T09:51+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
@@ -112,16 +122,6 @@
 "source": "European Commission",
 "region": "Europe",
 "date": "2026-12-17T14:35+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Statement by President von der Leyen with Serbian Acting President Aleksandar Čupić",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2876",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-17T14:28+00:00",
 "topics": [
 "Institutions & policy"
 ]

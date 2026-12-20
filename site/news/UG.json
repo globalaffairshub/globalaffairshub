@@ -1,21 +1,36 @@
 {
 "country": "Uganda",
 "code": "UG",
-"updated": "2026-12-18T17:18+00:00",
-"local": [],
+"updated": "2026-12-20T21:28+00:00",
+"local": [
+{
+"title": "Beware of Guilt by Association : Commercial Cases Should Not Be Turned into Espionage Stories",
+"url": "https://chimpreports.com/beware-of-guilt-by-association-commercial-cases-should-not-be-turned-into-espionage-stories/",
+"source": "chimpreports.com",
+"date": "2026-12-19T08:30+00:00",
+"lang": "English"
+}
+],
 "intl": [
 {
-"title": "Uganda and COMESA Seek New Funding Models to Bridge Digital Connectivity Gaps",
-"url": "https://kenya-today.com/report-uganda-and-comesa-seek-new-funding-models-to-bridge-digital-connectivity-gaps-44393/",
-"source": "kenya-today.com",
-"date": "2026-12-17T10:00+00:00",
+"title": "Drum - Tidbit - Post Courier",
+"url": "https://www.postcourier.com.pg/drum21-12-26/",
+"source": "postcourier.com.pg",
+"date": "2026-12-20T17:45+00:00",
 "lang": "English"
 },
 {
-"title": "Museveni son calls for repeal of Uganda draconian anti - gay laws | Global development",
-"url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-"source": "theguardian.com",
-"date": "2026-12-17T10:00+00:00",
+"title": "Ethiopian Logistics Transformation And Regional Integration : Beyond Infrastructure Toward A Connectivity - Driven Regional Economy",
+"url": "https://www.thereporterethiopia.com/54103/",
+"source": "thereporterethiopia.com",
+"date": "2026-12-19T08:30+00:00",
+"lang": "English"
+},
+{
+"title": "Cancer in Kenya and the financial burden patients face : I feel like a beggar",
+"url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo",
+"source": "bbc.co.uk",
+"date": "2026-12-19T01:00+00:00",
 "lang": "English"
 }
 ]

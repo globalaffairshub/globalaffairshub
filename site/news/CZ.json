@@ -1,41 +1,69 @@
 {
 "country": "Czechia",
 "code": "CZ",
-"updated": "2026-12-19T13:23+00:00",
+"updated": "2026-12-21T13:44+00:00",
 "local": [
 {
-"title": "Pardubické novinky - Domácí - Schillerová vyčíslila přínos kontrol . Miliardy zatím jen v odhadech",
-"url": "https://www.pardubickenovinky.cz/zpravy/politika/schillerova-vycislila-prinos-kontrol-miliardy-zatim-jen-v-odhadech/",
-"source": "pardubickenovinky.cz",
-"date": "2026-12-19T08:30+00:00",
+"title": "Zrušení poplatků za ČT a rozhlas : Opozice uvidí návrh v lednu",
+"url": "https://www.frekvence1.cz/clanky/zpravy-ctk/koalice-da-navrh-ke-zruseni-poplatku-ct-a-cro-k-dispozici-i-opozici.shtml",
+"source": "frekvence1.cz",
+"date": "2026-12-21T13:15+00:00",
 "lang": "Czech"
 },
 {
-"title": "Pardubické novinky - Domácí - Umělá inteligence slibuje produktivitu . Kde jsou výsledky ?",
-"url": "https://www.pardubickenovinky.cz/zpravy/byznys/umela-inteligence-slibuje-produktivitu-kde-jsou-vysledky/",
-"source": "pardubickenovinky.cz",
-"date": "2026-12-19T08:30+00:00",
+"title": "Revoluce před převzetím moci : Studentská lista na cestě od barikád k vládě",
+"url": "https://denikreferendum.cz/clanek/239734-revoluce-pred-prevzetim-moci-studentska-lista-na-ceste-od-barikad-k-vlade",
+"source": "denikreferendum.cz",
+"date": "2026-12-21T13:15+00:00",
 "lang": "Czech"
 },
 {
-"title": "První zprávy - Domácí - Co se skrývá za protesty na Letné ? Martínek rozebírá miliardové zájmy",
-"url": "https://www.prvnizpravy.cz/zpravy/politika/co-se-skryva-za-protesty-na-letne-martinek-rozebira-miliardove-zajmy/",
-"source": "prvnizpravy.cz",
-"date": "2026-12-19T08:30+00:00",
+"title": "Trump už dva roky šikanuje Evropu – ale to nejhorší už možná máme za sebou | 21 . 12 . 2026",
+"url": "https://www.blisty.cz/art/138307-trump-uz-dva-roky-sikanuje-evropu-ale-to-nejhorsi-uz-mozna-mame-za-sebou.html",
+"source": "blisty.cz",
+"date": "2026-12-21T13:15+00:00",
 "lang": "Czech"
 },
 {
-"title": "Pardubické novinky - Domácí - Co se skrývá za protesty na Letné ? Martínek rozebírá miliardové zájmy",
-"url": "https://www.pardubickenovinky.cz/zpravy/politika/co-se-skryva-za-protesty-na-letne-martinek-rozebira-miliardove-zajmy/",
-"source": "pardubickenovinky.cz",
-"date": "2026-12-19T08:30+00:00",
+"title": "Do Srbska mají dorazit vyšetřovatelé z Eurojustu , nabízí se i Rusko",
+"url": "https://www.ceskenoviny.cz/zpravy/do-srbska-maji-dorazit-vysetrovatele-z-eurojustu-nabizi-se-i-rusko/2918422",
+"source": "ceskenoviny.cz",
+"date": "2026-12-21T13:15+00:00",
 "lang": "Czech"
 },
 {
-"title": "Pardubické novinky - Domácí - Proč Zalužnyj rezignoval a jaké má plány",
-"url": "https://www.pardubickenovinky.cz/zpravy/zpravy/proc-zaluznyj-rezignoval-a-jake-ma-plany/",
-"source": "pardubickenovinky.cz",
-"date": "2026-12-19T08:30+00:00",
+"title": "Polsko zmařilo útok na sklad v Gdaňsku , viní z něj ruskou GRU",
+"url": "https://www.idnes.cz/zpravy/zahranicni/polsko-zmarilo-utok-na-sklad-v-gdansku-vini-z-nej-ruskou-gru.A261221_110701_zahranicni_ijan",
+"source": "idnes.cz",
+"date": "2026-12-21T13:15+00:00",
+"lang": "Czech"
+},
+{
+"title": "Konec poplatků nemusí znamenat ztrátu nezávislosti . Vedení Rady ČT se zastalo Chudárka",
+"url": "https://www.idnes.cz/zpravy/domaci/predsednictvo-rady-ct-podporilo-chudarka-v-jednanich-o-financovani-televize.A261221_102355_domaci_aoc",
+"source": "idnes.cz",
+"date": "2026-12-21T13:15+00:00",
+"lang": "Czech"
+},
+{
+"title": "Le Penová slibuje Ukrajině další zbraně a výcvik , ne však peníze navíc",
+"url": "https://www.idnes.cz/zpravy/zahranicni/le-penova-slibuje-ukrajine-dalsi-zbrane-a-vycvik-ne-vsak-penize-navic.A261221_103932_zahranicni_ijan",
+"source": "idnes.cz",
+"date": "2026-12-21T13:15+00:00",
+"lang": "Czech"
+},
+{
+"title": "Británie má fašistickou ministryni vnitra . V údajně labouristické vládě | 21 . 12 . 2026",
+"url": "https://www.blisty.cz/art/138306-britanie-ma-fasistickou-ministryni-vnitra-v-udajne-labouristicke-vlade.html",
+"source": "blisty.cz",
+"date": "2026-12-21T13:15+00:00",
+"lang": "Czech"
+},
+{
+"title": "Vláda posoudí prodloužení opatření u pohonných hmot , projedná i kyberútok na MV",
+"url": "https://zpravy.tiscali.cz/vlada-posoudi-prodlouzeni-opatreni-u-pohonnych-hmot-projedna-i-kyberutok-na-mv-831950",
+"source": "zpravy.tiscali.cz",
+"date": "2026-12-21T06:15+00:00",
 "lang": "Czech"
 }
 ],

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T21:20+00:00",
+"updated": "2026-12-21T23:15+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,16 @@
 }
 ],
 "items": [
+{
+"title": "Statement by the Commission on the adoption by the US Congress of the MATCH Act",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-21T16:36+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "President von der Leyen visits Serbia to express solidarity following the devastating explosion in Barič.",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890",
@@ -122,16 +132,6 @@
 "source": "World Health Organization",
 "region": "Global",
 "date": "2026-12-18T00:00+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Commission approves Boston Scientific's acquisition of Penumbra, subject to conditions",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2863",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-17T23:00+00:00",
 "topics": [
 "Institutions & policy"
 ]

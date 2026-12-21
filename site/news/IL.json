@@ -1,64 +1,176 @@
 {
 "country": "Israel",
 "code": "IL",
-"updated": "2026-12-19T21:10+00:00",
+"updated": "2026-12-21T23:15+00:00",
 "local": [
 {
-"title": "( محدث موسع ) الاحتلال يغلق مداخل ومخارج قرى وبلدات ومدن في الضفة الغربية ويشدد إجراءاته العسكرية",
-"url": "https://www.wafa.ps/news/2026/12/19/%D9%85%D8%AD%D8%AF%D8%AB-%D9%85%D9%88%D8%B3%D8%B9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D8%BA%D9%84%D9%82-%D9%85%D8%AF%D8%A7%D8%AE%D9%84-%D9%88%D9%85%D8%AE%D8%A7%D8%B1%D8%AC-%D9%82%D8%B1%D9%89",
-"source": "wafa.ps",
-"date": "2026-12-19T08:30+00:00",
+"title": "تدريب جنود سوريين في السعودية للقتال باليمن .. ما حقيقة الفيديو المتداول ؟",
+"url": "https://www.aljazeera.net/news/2026/12/21/%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%AC%D9%86%D9%88%D8%AF-%D8%B3%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D9%82%D8%AA%D8%A7%D9%84",
+"source": "aljazeera.net",
+"date": "2026-12-21T13:15+00:00",
 "lang": "Arabic"
 },
 {
-"title": "Who Choosing Who - Antony Loewenstein",
-"url": "https://antonyloewenstein.com/whos-choosing-who/",
-"source": "antonyloewenstein.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "7 ملفات على طاولة اللقاء المرتقب .. ماذا يريد ترمب من آيزنكوت ؟ – تلفزيون الفجر",
+"url": "https://alfajertv.com/news/worldnews/751558.html",
+"source": "alfajertv.com",
+"date": "2026-12-21T13:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "بارو يعلن دخول غزة و رفع الحصار ومصادر إسرائيلية : لم يتجاوز معبر كرم أبو سالم | أخبار",
+"url": "https://www.aljazeera.net/news/2026/12/21/%D8%A8%D8%A7%D8%B1%D9%88-%D9%8A%D8%B9%D9%84%D9%86-%D8%AF%D8%AE%D9%88%D9%84-%D8%BA%D8%B2%D8%A9-%D9%88%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1-%D9%88%D9%85%D8%B5%D8%A7%D8%AF%D8%B1",
+"source": "aljazeera.net",
+"date": "2026-12-21T13:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "المغرب يعين سفيرة لدى إسرائيل ويرفع التمثيل الدبلوماسي إلى مستوى السفارات",
+"url": "https://alquds.com/ar/posts/530557-morocco-israel-raise-diplomatic-ties",
+"source": "alquds.com",
+"date": "2026-12-21T13:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "الاستخبارات الروسية : أوروبا تتحسب لصراع عسكري مع موسكو بحلول 2030",
+"url": "https://www.aljazeera.net/news/2026/12/21/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%AA%D8%AA%D8%AD%D8%B3%D8%A8",
+"source": "aljazeera.net",
+"date": "2026-12-21T13:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "سلامة : الدين العام الفلسطيني يصل إلى 17 مليار دولار والرواتب مرهونة بأموال المقاصة",
+"url": "https://alquds.com/ar/posts/530549-palestinian-public-debt-hits-17-billion",
+"source": "alquds.com",
+"date": "2026-12-21T13:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "Netanyahu promete luchar en las calles hasta derribar a Eisenkot",
+"url": "https://itongadol.com/israel/netanyahu-promete-luchar-en-las-calles-hasta-derribar-a-eisenkot",
+"source": "itongadol.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Hezbollah Holds Largest Rally Yet Against Disarming Attempts by Lebanese Government",
+"url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-20/ty-article/hezbollah-holds-largest-rally-yet-decrying-disarming-attempts-by-lebanese-govt/000001a2-93a7-deb3-adbe-d7e7176f0000",
+"source": "haaretz.com",
+"date": "2026-12-20T17:45+00:00",
 "lang": "English"
+},
+{
+"title": "At major Beirut rally , Hezbollah chief says protest movement has no limits",
+"url": "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
+"source": "al-monitor.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "French FM urges Israel to withdraw troops from Lebanon , slams settlement expansion",
+"url": "https://www.al-monitor.com/originals/2026/12/french-fm-urges-israel-withdraw-troops-lebanon-slams-settlement-expansion",
+"source": "al-monitor.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Liberman afirmó que trabajará para elevar el servicio militar obligatorio a 36 meses",
+"url": "https://itongadol.com/israel/liberman-afirmo-que-trabajara-para-elevar-el-servicio-militar-obligatorio-a-36-meses",
+"source": "itongadol.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "יחידת האבטחה בתחבורה הציבורית תחזור לפעילות מיידי",
+"url": "https://www.mako.co.il/special-mako-news/Article-068acdc24f392a1033.htm",
+"source": "mako.co.il",
+"date": "2026-12-20T17:45+00:00",
+"lang": "Hebrew"
 }
 ],
 "intl": [
 {
-"title": "World News : Phased UNIFIL exit backed",
-"url": "https://www.gdnonline.com:443/Details/1416257",
-"source": "gdnonline.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "France FM enters Gaza briefly , first for a foreign minister since war | World",
+"url": "http://en.ammonnews.net/article/98395",
+"source": "en.ammonnews.net",
+"date": "2026-12-21T13:15+00:00",
 "lang": "English"
 },
 {
-"title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro ouster in Venezuela",
-"url": "https://www.wmur.com/article/us-soldier-convicted-wire-fraud-polymarket-bets-maduro-venezuela/74747476",
-"source": "wmur.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "Israel Is a Terrorist State . Hope You Have a Great Day ! Deleted Posts Reveal How New York Magazine Top Staff Are Consumed By Hatred of Israel , Capitalism , and the NYPD",
+"url": "https://freebeacon.com/media/israel-is-a-terrorist-state-hope-you-have-a-great-day-deleted-posts-reveal-how-new-york-magazines-top-staff-are-consumed-by-hatred-of-israel-capitalism-and-the-nypd/",
+"source": "freebeacon.com",
+"date": "2026-12-21T13:15+00:00",
 "lang": "English"
 },
 {
-"title": "Who Choosing Who - Antony Loewenstein",
-"url": "https://antonyloewenstein.com/whos-choosing-who/",
-"source": "antonyloewenstein.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "Democrats blast Trump for bypassing Congress on $7B Israel arms sale",
+"url": "https://aa.com.tr/en/americas/democrats-blast-trump-for-bypassing-congress-on-7b-israel-arms-sale/4165777",
+"source": "aa.com.tr",
+"date": "2026-12-21T13:15+00:00",
 "lang": "English"
 },
 {
-"title": "Eisenkot says Israel wont leave Gaza for foreseeable future",
-"url": "https://www.channelnewsasia.com/world/israel-gaza-war-hamas-eisenkot-6726461",
-"source": "channelnewsasia.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "Israel names 1st ambassador to Morocco in reciprocal appointments",
+"url": "https://aa.com.tr/en/middle-east/israel-names-1st-ambassador-to-morocco-in-reciprocal-appointments/4166019",
+"source": "aa.com.tr",
+"date": "2026-12-21T13:15+00:00",
 "lang": "English"
 },
 {
-"title": "Lebanon peacekeepers to continue missions during 2027 drawdown : UN Security Council",
-"url": "https://www.channelnewsasia.com/world/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council-6726326",
-"source": "channelnewsasia.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "Protests Rock Israel as Eisenkot Leaves for Washington ; Assassination in Iran",
+"url": "https://cbn.com/news/israel/protests-rock-israel-eisenkot-leaves-washington-assassination-iran",
+"source": "cbn.com",
+"date": "2026-12-21T13:15+00:00",
 "lang": "English"
 },
 {
-"title": "Ruth Patir ( M ) otherland premieres in the US at the Jewish Museum this December",
-"url": "https://artdaily.com/news/204219/Ruth-Patir-s---M-otherland--premieres-in-the-US-at-the-Jewish-Museum-this-December",
-"source": "artdaily.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "GOP - led Congress tackles its last priorities . And , Israel protests turn violent",
+"url": "https://www.wglt.org/2026-12-21/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+"source": "wglt.org",
+"date": "2026-12-21T13:15+00:00",
+"lang": "English"
+},
+{
+"title": "Morning news brief",
+"url": "https://www.ypradio.org/2026-12-21/morning-news-brief",
+"source": "ypradio.org",
+"date": "2026-12-21T13:15+00:00",
+"lang": "English"
+},
+{
+"title": "A new generation of conservatives face an uncertain future after Trump",
+"url": "https://www.ypradio.org/npr-news/2026-12-21/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
+"source": "ypradio.org",
+"date": "2026-12-21T13:15+00:00",
+"lang": "English"
+},
+{
+"title": "French Foreign Minister Breaks Gaza Blockade , Facilitates Humanitarian Aid Entry",
+"url": "https://dailypioneer.com/world/french-foreign-minister-enters-gaza-says-netanyahu-era-blockade-has-been-broken",
+"source": "dailypioneer.com",
+"date": "2026-12-21T13:15+00:00",
+"lang": "English"
+},
+{
+"title": "France Barrot says enters Gaza briefly , first foreign minister since war",
+"url": "https://www.newindianexpress.com/world/2026/Dec/21/frances-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
+"source": "newindianexpress.com",
+"date": "2026-12-21T13:15+00:00",
+"lang": "English"
+},
+{
+"title": "Istanbul Galata Bridge to host Gaza solidarity rally Jan . 1",
+"url": "https://aa.com.tr/en/turkiye/istanbul-s-galata-bridge-to-host-gaza-solidarity-rally-jan-1/4166014",
+"source": "aa.com.tr",
+"date": "2026-12-21T13:15+00:00",
+"lang": "English"
+},
+{
+"title": "Analyst Says R4 And E4 Groups Can Support Regional Peace Efforts – News Makers",
+"url": "https://newsmakers.pk/analyst-says-r4-and-e4-groups-can-support-regional-peace-efforts/",
+"source": "newsmakers.pk",
+"date": "2026-12-21T13:15+00:00",
 "lang": "English"
 }
 ]

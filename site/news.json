@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T15:28+00:00",
+"updated": "2026-12-21T17:22+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -41,6 +41,16 @@
 "date": "2026-12-20T23:00+00:00",
 "topics": [
 "Human rights & development"
+]
+},
+{
+"title": "Commission unconditionally approves Toyota's acquisition of joint control of cellcentric alongside Daimler Truck and Volvo",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2884",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-20T23:00+00:00",
+"topics": [
+"Institutions & policy"
 ]
 },
 {
@@ -104,16 +114,6 @@
 "date": "2026-12-17T23:00+00:00",
 "topics": [
 "Institutions & policy"
-]
-},
-{
-"title": "Commission updates EU steel tariff quota distribution",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-17T23:00+00:00",
-"topics": [
-"Trade & economy"
 ]
 },
 {

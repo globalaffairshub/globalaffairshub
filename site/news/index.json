@@ -1,33 +1,37 @@
 {
-"updated": "2026-12-21T15:28+00:00",
+"updated": "2026-12-21T17:22+00:00",
 "countries": {
-"DK": {
-"name": "Denmark",
-"count": 5
+"FJ": {
+"name": "Fiji",
+"count": 1
 },
-"DO": {
-"name": "Dominican Republic",
-"count": 10
+"FI": {
+"name": "Finland",
+"count": 6
 },
-"EC": {
-"name": "Ecuador",
-"count": 5
+"FR": {
+"name": "France",
+"count": 24
 },
-"EG": {
-"name": "Egypt",
-"count": 15
-},
-"EE": {
-"name": "Estonia",
-"count": 2
-},
-"ET": {
-"name": "Ethiopia",
+"GE": {
+"name": "Georgia",
 "count": 3
+},
+"DE": {
+"name": "Germany",
+"count": 24
+},
+"GH": {
+"name": "Ghana",
+"count": 24
 },
 "MA": {
 "name": "Morocco",
 "count": 6
+},
+"ET": {
+"name": "Ethiopia",
+"count": 3
 },
 "BG": {
 "name": "Bulgaria",
@@ -60,6 +64,10 @@
 "SS": {
 "name": "South Sudan",
 "count": 3
+},
+"EC": {
+"name": "Ecuador",
+"count": 5
 },
 "CH": {
 "name": "Switzerland",
@@ -133,6 +141,10 @@
 "name": "Somalia",
 "count": 1
 },
+"EE": {
+"name": "Estonia",
+"count": 2
+},
 "KG": {
 "name": "Kyrgyzstan",
 "count": 1
@@ -201,6 +213,10 @@
 "name": "Sri Lanka",
 "count": 3
 },
+"EG": {
+"name": "Egypt",
+"count": 15
+},
 "AE": {
 "name": "United Arab Emirates",
 "count": 4
@@ -236,10 +252,6 @@
 "MT": {
 "name": "Malta",
 "count": 2
-},
-"FR": {
-"name": "France",
-"count": 10
 },
 "XK": {
 "name": "Kosovo",
@@ -289,6 +301,10 @@
 "name": "Philippines",
 "count": 4
 },
+"DK": {
+"name": "Denmark",
+"count": 5
+},
 "RS": {
 "name": "Serbia",
 "count": 13
@@ -312,6 +328,10 @@
 "PA": {
 "name": "Panama",
 "count": 2
+},
+"DO": {
+"name": "Dominican Republic",
+"count": 10
 },
 "LT": {
 "name": "Lithuania",
@@ -344,10 +364,6 @@
 "CV": {
 "name": "Cabo Verde",
 "count": 2
-},
-"GH": {
-"name": "Ghana",
-"count": 24
 },
 "MX": {
 "name": "Mexico",
@@ -393,14 +409,6 @@
 "name": "Albania",
 "count": 11
 },
-"FJ": {
-"name": "Fiji",
-"count": 2
-},
-"FI": {
-"name": "Finland",
-"count": 8
-},
 "NG": {
 "name": "Nigeria",
 "count": 10
@@ -428,10 +436,6 @@
 "NZ": {
 "name": "New Zealand",
 "count": 6
-},
-"GE": {
-"name": "Georgia",
-"count": 4
 },
 "ZA": {
 "name": "South Africa",
@@ -464,10 +468,6 @@
 "GY": {
 "name": "Guyana",
 "count": 3
-},
-"DE": {
-"name": "Germany",
-"count": 14
 },
 "AU": {
 "name": "Australia",

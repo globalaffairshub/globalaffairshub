@@ -1,7 +1,50 @@
 {
 "country": "Iraq",
 "code": "IQ",
-"updated": "2026-12-19T19:19+00:00",
-"local": [],
+"updated": "2026-12-21T21:20+00:00",
+"local": [
+{
+"title": "تكافؤ الفرص الاقتصادية بوصفه شرطًا للعدالة الاجتماعية",
+"url": "https://annabaa.org/arabic/studies/48368",
+"source": "annabaa.org",
+"date": "2026-12-20T12:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "في ذكرى أمير المؤمنين : هشاشة الإيمان تضيع فرصة محاربة الفساد",
+"url": "https://annabaa.org/arabic/ahlalbayt/48369",
+"source": "annabaa.org",
+"date": "2026-12-20T12:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "الحجة لصالح الدبلوماسية المائية الإقليمية الحيوية",
+"url": "https://annabaa.org/arabic/views/48362",
+"source": "annabaa.org",
+"date": "2026-12-20T12:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "ثراء الحياة .. كيف نعيد ترتيب العلاقة بين العمل والمال والوقت ؟",
+"url": "https://annabaa.org/arabic/community/48365",
+"source": "annabaa.org",
+"date": "2026-12-20T12:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "كتائب حزب الله تستعرض حضورها بعد إعلان الزيدي خلو الجرف من الفصائل !",
+"url": "https://almadapaper.net/465845/",
+"source": "almadapaper.net",
+"date": "2026-12-20T12:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "العراق وبلجيكا .. جغرافيا الحروب التي تتقاطع فيها القوى المتنافسة",
+"url": "https://annabaa.org/arabic/reports/48367",
+"source": "annabaa.org",
+"date": "2026-12-20T12:15+00:00",
+"lang": "Arabic"
+}
+],
 "intl": []
 }

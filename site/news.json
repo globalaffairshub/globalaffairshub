@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T08:02+00:00",
+"updated": "2026-12-21T09:37+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -24,7 +24,17 @@
 ],
 "items": [
 {
-"title": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions",
+"title": "President von der Leyen visits Serbia to express solidarity following the devastating explosion in Barič.",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-21T08:56+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions in Jordan",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
 "source": "European Commission",
 "region": "Europe",
@@ -112,16 +122,6 @@
 "source": "European Commission",
 "region": "Europe",
 "date": "2026-12-17T16:50+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-17T14:35+00:00",
 "topics": [
 "Institutions & policy"
 ]

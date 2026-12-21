@@ -1,78 +1,113 @@
 {
 "country": "Egypt",
 "code": "EG",
-"updated": "2026-12-19T13:23+00:00",
+"updated": "2026-12-21T15:28+00:00",
 "local": [
 {
-"title": "الجامعة العربية ترحب بقرار مجلس الأمن بشأن اليونيفيل في لبنان",
-"url": "https://www.shorouknews.com/news/view.aspx?cdate=19122026&id=857653c9-54b3-4e1a-b0bb-5ad717188fd3",
+"title": "وزير الصناعة يفتتح فعاليات منتدى الأعمال المصري الموريتاني بمشاركة موسعة من رجال الأعمال",
+"url": "https://www.shorouknews.com/news/view.aspx?cdate=21122026&id=a715847d-9c88-4443-a1b3-61883930a411",
 "source": "shorouknews.com",
-"date": "2026-12-19T08:30+00:00",
+"date": "2026-12-21T13:15+00:00",
 "lang": "Arabic"
 },
 {
-"title": "صندوق النقد الدولي : الآفاق الاقتصادية لباكستان يكتنفها عدم اليقين",
-"url": "https://www.shorouknews.com/news/view.aspx?cdate=19122026&id=731c46b8-31db-4f76-8e95-6c29de928547",
+"title": "ملادينوف : نزع سلاح غزة والانتقال لإدارة مدنية أمران جوهريان لأمن إسرائيل",
+"url": "https://www.shorouknews.com/news/view.aspx?cdate=21122026&id=07e86075-966a-4de1-8f93-ac2fd1bed9a8",
 "source": "shorouknews.com",
-"date": "2026-12-19T08:30+00:00",
+"date": "2026-12-21T13:15+00:00",
 "lang": "Arabic"
 },
 {
-"title": "قرعة علنية تحسم فوز المستشار محمد صدقي بمقعد نائب رئيس نادي طنطا الرياضي ( فيديو )",
-"url": "https://www.vetogate.com/5794231",
-"source": "vetogate.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "الرعاية الصحية تدرب كوادرها بالمنيا على الاستخدام الآمن والمسئول للذكاء الاصطناعي",
+"url": "https://www.shorouknews.com/news/view.aspx?cdate=21122026&id=efccdb99-4781-44ee-aa70-3b3d8bf5b728",
+"source": "shorouknews.com",
+"date": "2026-12-21T13:15+00:00",
 "lang": "Arabic"
 },
 {
-"title": "فرصة لطلاب الجامعات الحكومية والأهلية ، 700 منحة دراسية بجامعة كيان ، الشروط وموعد التقديم",
-"url": "https://www.vetogate.com/5794212",
-"source": "vetogate.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "قناة النيل للأخبار | آيزنكوت وملادينوف يبحثان تنفيذ خطة ترامب بشأن غزة",
+"url": "https://www.nile.eg/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%85%D9%84%D8%A7%D8%AF%D9%8A%D9%86%D9%88%D9%81-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%AE%D8%B7%D8%A9-%D8%AA%D8%B1",
+"source": "nile.eg",
+"date": "2026-12-21T13:15+00:00",
 "lang": "Arabic"
 },
 {
-"title": "في تسجيل مسرب لآيزنكوت ، مهلة لحماس وتهديد بـ احتلال غزة",
-"url": "https://www.vetogate.com/5794248",
+"title": "ارتفاع البيضاء والبلدي ، أسعار الفراخ اليوم الإثنين 21 ديسمبر 2026",
+"url": "https://www.vetogate.com/5795215",
 "source": "vetogate.com",
-"date": "2026-12-19T01:00+00:00",
+"date": "2026-12-21T06:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "نتنياهو يلغي مؤتمرا صحفيا بشأن إيران كان مقررا له مساء اليوم الأحد",
+"url": "https://www.vetogate.com/5795453",
+"source": "vetogate.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "ليبيا .. هجوم سيبراني على شركة اتصالات يعطل الوصول لمواقع حكومية",
+"url": "https://www.shorouknews.com/news/view.aspx?cdate=20122026&id=22678308-7d20-42d5-ba06-3c9bd29e835b",
+"source": "shorouknews.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "مضاعفة الضرائب خلال 3 سنوات .. هل تُمهّد زيادة الجباية لموجة تضخمية جديدة في مصر ؟",
+"url": "https://www.fj-p.com/439978/%D9%85%D8%B6%D8%A7%D8%B9%D9%81%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8-%D8%AE%D9%84%D8%A7%D9%84-3-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%87%D9%84-%D8%AA%D9%8F%D9%85%D9%87%D9%91%D8%AF-%D8%B2/",
+"source": "fj-p.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "هشام طلعت مصطفى : مدينتي حققت للدولة 100 مليار جنيه مقابل 9 . 9 مليار قيمة الأرض",
+"url": "https://www.vetogate.com/5795439",
+"source": "vetogate.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "وزير التعليم العالي : تطوير البنية التحتية والتكنولوجية وتحديث البرامج الأكاديمية بالجامعات",
+"url": "https://www.vetogate.com/5795448",
+"source": "vetogate.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "أستاذة علوم سياسية : المنطقة تعيش حالة من الهدوء الظاهري وسط استمرار المواجهة بين طهران وواشنطن وتل أبيب",
+"url": "https://www.shorouknews.com/news/view.aspx?cdate=20122026&id=00bad8fc-8ea5-4b44-abcd-ddd4265812e5",
+"source": "shorouknews.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "حكومة الاحتلال تتجه لتمديد الخدمة العسكرية إلى 36 شهرا - جريدة الأهالي المصرية",
+"url": "https://alahalygate.com/archives/375816",
+"source": "alahalygate.com",
+"date": "2026-12-20T17:45+00:00",
 "lang": "Arabic"
 }
 ],
 "intl": [
 {
-"title": "Breaking with Netanyahu , Israel new government launches Oct . 7 inquiry",
-"url": "https://www.wfdd.org/national/2026-12-14/breaking-with-netanyahu-israels-new-government-launches-oct-7-inquiry",
-"source": "wfdd.org",
-"date": "2026-12-14T17:45+00:00",
+"title": "Renowned Egyptian singer Mohamed Mounir dies at 72",
+"url": "https://www.clickorlando.com/entertainment/2026/12/21/renowned-egyptian-singer-mohamed-mounir-dies-at-72/",
+"source": "clickorlando.com",
+"date": "2026-12-21T13:15+00:00",
 "lang": "English"
 },
 {
-"title": "Egypt Plans US$50 Million Battery Factory",
-"url": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
-"source": "riotimesonline.com",
-"date": "2026-12-14T17:45+00:00",
+"title": "Mozambique : Government Advances Talks On Social Housing Project With Egyptian Company",
+"url": "https://allafrica.com/stories/202612210344.html",
+"source": "allafrica.com",
+"date": "2026-12-21T13:15+00:00",
 "lang": "English"
 },
 {
-"title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
-"url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
-"source": "whec.com",
-"date": "2026-12-13T16:45+00:00",
-"lang": "English"
-},
-{
-"title": "Race for Next UN Secretary - General and Battle for its Future",
-"url": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/",
-"source": "thenewsnigeria.com.ng",
-"date": "2026-12-13T16:45+00:00",
-"lang": "English"
-},
-{
-"title": "Who Owns The Riches Beneath The Oceans ? - Analysis",
-"url": "https://www.eurasiareview.com/13122026-who-owns-the-riches-beneath-the-oceans-analysis/",
-"source": "eurasiareview.com",
-"date": "2026-12-13T03:00+00:00",
+"title": "Drum - Tidbit - Post Courier",
+"url": "https://www.postcourier.com.pg/drum21-12-26/",
+"source": "postcourier.com.pg",
+"date": "2026-12-20T17:45+00:00",
 "lang": "English"
 }
 ]

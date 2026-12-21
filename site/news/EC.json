@@ -1,22 +1,43 @@
 {
 "country": "Ecuador",
 "code": "EC",
-"updated": "2026-12-19T13:23+00:00",
+"updated": "2026-12-21T15:28+00:00",
 "local": [
 {
-"title": "Diario Correo | El diario de todos",
-"url": "https://diariocorreo.com.ec/142982/ciudad/el-gobierno-nacional-fortalece-la-atencion-a-pacientes-con-cancer-mediante-un-convenio-entre-el-iess-y-solca-machala",
-"source": "diariocorreo.com.ec",
-"date": "2026-12-19T01:00+00:00",
+"title": "Canciller de Ecuadoragradece la cooperación internacional para afrontar el evento El Niño",
+"url": "https://confirmado.net/china-ayuda-humanitaria-ecuador-emergencia-fenomeno-el-nino/",
+"source": "confirmado.net",
+"date": "2026-12-20T17:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Reabren la vía a Montañita , pero se mantendrá el paso vehicular controlado",
+"url": "https://www.eluniverso.com/comunidad/ecuador/reabren-la-via-a-montanita-pero-se-mantendra-el-paso-vehicular-controlado-nota/",
+"source": "eluniverso.com",
+"date": "2026-12-20T12:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Alfredo Saltos Guale : Del Monte abandona fincas | Columnistas | Opinión",
+"url": "https://www.eluniverso.com/opinion/columnistas/del-monte-abandona-fincas-nota/",
+"source": "eluniverso.com",
+"date": "2026-12-20T12:15+00:00",
 "lang": "Spanish"
 }
 ],
 "intl": [
 {
-"title": "Cheers and Jeers : Chestnuts Roasting FRIDAY !",
-"url": "https://www.dailykos.com/stories/2026/12/18/800143265/community/cheers-and-jeers-chestnuts-roasting-friday/",
-"source": "dailykos.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "Canada sees non - US exports rise as it diversifies global trade",
+"url": "https://www.thenews.com.pk/latest/1428449-canada-sees-non-us-exports-rise-as-it-diversifies-global-trade",
+"source": "thenews.com.pk",
+"date": "2026-12-20T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Non - U . S . exports soar as Canada works to diversify its global trade tries",
+"url": "https://www.niagarafallsreview.ca/business/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_002124d2-596e-5da4-86b3-cd93591f980e.html",
+"source": "niagarafallsreview.ca",
+"date": "2026-12-20T12:15+00:00",
 "lang": "English"
 }
 ]

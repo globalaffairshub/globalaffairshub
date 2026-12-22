@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T09:29+00:00",
+"updated": "2026-12-22T11:22+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -24,6 +24,56 @@
 ],
 "items": [
 {
+"title": "Entry into force or application of EU legislation - Key milestones (1 - 31 January 2027)",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2909",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-22T09:29+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Factsheet - EU solidarity with Ukraine",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_22_3862",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-21T23:00+00:00",
+"topics": [
+"Foreign affairs & security"
+]
+},
+{
+"title": "Commission disburses more than €29 billion to Belgium, Cyprus, Ireland, Lithuania, Malta, Portugal, Spain and Slovenia under NextGenerationEU",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2905",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-21T23:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Commission approves Czech State aid for construction and operation of two new nuclear units in Dukovany",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-21T23:00+00:00",
+"topics": [
+"Human rights & development"
+]
+},
+{
+"title": "Commission partially registers a European Citizens' Initiative on the extension of the scope of the European Disability Card",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2886",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-21T23:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
 "title": "Statement by the Commission on the adoption by the US Congress of the MATCH Act",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902",
 "source": "European Commission",
@@ -31,6 +81,16 @@
 "date": "2026-12-21T16:36+00:00",
 "topics": [
 "Institutions & policy"
+]
+},
+{
+"title": "Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2898",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-21T14:51+00:00",
+"topics": [
+"Foreign affairs & security"
 ]
 },
 {
@@ -51,68 +111,6 @@
 "date": "2026-12-21T00:00+00:00",
 "topics": [
 "Health"
-]
-},
-{
-"title": "Commission clears €3 billion French compensation for La Poste's three public service missions under State aid rules",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-20T23:00+00:00",
-"topics": [
-"Human rights & development"
-]
-},
-{
-"title": "Commission unconditionally approves Toyota's acquisition of joint control of cellcentric alongside Daimler Truck and Volvo",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2884",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-20T23:00+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions in Jordan",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-20T09:51+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-19T14:10+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-18T14:01+00:00",
-"topics": [
-"Agriculture & food"
-]
-},
-{
-"title": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-18T09:59+00:00",
-"topics": [
-"Trade & economy",
-"Energy & climate",
-"Foreign affairs & security"
 ]
 },
 {

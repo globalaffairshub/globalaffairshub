@@ -1,25 +1,33 @@
 {
-"updated": "2026-12-22T01:47+00:00",
+"updated": "2026-12-22T03:29+00:00",
 "countries": {
-"KZ": {
-"name": "Kazakhstan",
-"count": 5
+"LB": {
+"name": "Lebanon",
+"count": 19
 },
-"KE": {
-"name": "Kenya",
-"count": 5
-},
-"XK": {
-"name": "Kosovo",
+"LY": {
+"name": "Libya",
 "count": 7
 },
-"KG": {
-"name": "Kyrgyzstan",
-"count": 3
+"LT": {
+"name": "Lithuania",
+"count": 14
 },
-"LV": {
-"name": "Latvia",
-"count": 4
+"LU": {
+"name": "Luxembourg",
+"count": 5
+},
+"MY": {
+"name": "Malaysia",
+"count": 22
+},
+"ML": {
+"name": "Mali",
+"count": 1
+},
+"MT": {
+"name": "Malta",
+"count": 2
 },
 "MA": {
 "name": "Morocco",
@@ -52,10 +60,6 @@
 "QA": {
 "name": "Qatar",
 "count": 3
-},
-"ML": {
-"name": "Mali",
-"count": 1
 },
 "SS": {
 "name": "South Sudan",
@@ -105,6 +109,10 @@
 "name": "Hungary",
 "count": 13
 },
+"KE": {
+"name": "Kenya",
+"count": 5
+},
 "RW": {
 "name": "Rwanda",
 "count": 1
@@ -137,6 +145,10 @@
 "name": "Estonia",
 "count": 2
 },
+"KG": {
+"name": "Kyrgyzstan",
+"count": 3
+},
 "TZ": {
 "name": "Tanzania",
 "count": 4
@@ -152,10 +164,6 @@
 "TR": {
 "name": "Türkiye",
 "count": 14
-},
-"LU": {
-"name": "Luxembourg",
-"count": 10
 },
 "YE": {
 "name": "Yemen",
@@ -180,6 +188,10 @@
 "GT": {
 "name": "Guatemala",
 "count": 3
+},
+"LV": {
+"name": "Latvia",
+"count": 4
 },
 "CY": {
 "name": "Cyprus",
@@ -209,10 +221,6 @@
 "name": "Pakistan",
 "count": 3
 },
-"LY": {
-"name": "Libya",
-"count": 3
-},
 "AF": {
 "name": "Afghanistan",
 "count": 4
@@ -233,13 +241,13 @@
 "name": "Austria",
 "count": 11
 },
-"MT": {
-"name": "Malta",
-"count": 2
-},
 "FR": {
 "name": "France",
 "count": 24
+},
+"XK": {
+"name": "Kosovo",
+"count": 7
 },
 "IT": {
 "name": "Italy",
@@ -260,10 +268,6 @@
 "ZM": {
 "name": "Zambia",
 "count": 1
-},
-"LB": {
-"name": "Lebanon",
-"count": 10
 },
 "MK": {
 "name": "North Macedonia",
@@ -316,10 +320,6 @@
 "DO": {
 "name": "Dominican Republic",
 "count": 10
-},
-"LT": {
-"name": "Lithuania",
-"count": 12
 },
 "CI": {
 "name": "Côte d'Ivoire",
@@ -377,10 +377,6 @@
 "name": "South Korea",
 "count": 19
 },
-"MY": {
-"name": "Malaysia",
-"count": 17
-},
 "MZ": {
 "name": "Mozambique",
 "count": 3
@@ -416,6 +412,10 @@
 "SK": {
 "name": "Slovakia",
 "count": 1
+},
+"KZ": {
+"name": "Kazakhstan",
+"count": 5
 },
 "JO": {
 "name": "Jordan",

@@ -1,29 +1,57 @@
 {
 "country": "Libya",
 "code": "LY",
-"updated": "2026-12-20T01:30+00:00",
+"updated": "2026-12-22T03:29+00:00",
 "local": [
 {
-"title": "عضو ديوان المحاسبة رافع الشاوش ينتقد عدم وجود تخطيط وأهداف مُحددة : الحكومتان في طرابلس وبن",
-"url": "https://www.libyaakhbar.com/breaking/2941949.html",
+"title": "سارق المقالات والأموال ، والمترشح الرئاسي ، عبدالله ناكر ، في مداخلة مرئية ببرنامج « الليلة » ع",
+"url": "https://www.libyaakhbar.com/breaking/2943666.html",
 "source": "libyaakhbar.com",
-"date": "2026-12-19T01:00+00:00",
+"date": "2026-12-22T01:15+00:00",
 "lang": "Arabic"
 },
 {
-"title": "الخميسي : تركّز الدولار في أيدي قلة يضعف المنافسة ويخلق امتيازات على حساب بقية السوق",
-"url": "https://www.libyaakhbar.com/libya-news/2941952.html",
+"title": "الورفلي : لابد من التفاف حول القائد العام الجديد الفريق أول ركن صدام حفتر",
+"url": "https://www.libyaakhbar.com/libya-news/2943638.html",
 "source": "libyaakhbar.com",
-"date": "2026-12-19T01:00+00:00",
+"date": "2026-12-21T23:30+00:00",
+"lang": "Arabic"
+},
+{
+"title": "البيئة تكشف الأسباب المحتملة للتشققات الأرضية في منطقة زلة",
+"url": "https://www.libyaakhbar.com/libya-news/2943633.html",
+"source": "libyaakhbar.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "Arabic"
+},
+{
+"title": "ليبيا .. الزوبي يبحث مع وزير الخارجية الإيطالي سبل تعزيز التعاون والتنسيق بين البلدين",
+"url": "https://www.libyaakhbar.com/libya-news/2943630.html",
+"source": "libyaakhbar.com",
+"date": "2026-12-21T23:30+00:00",
 "lang": "Arabic"
 }
 ],
 "intl": [
 {
-"title": "Drowned infants wash ashore as 15 migrants die off Lampedusa",
-"url": "https://www.channelnewsasia.com/world/migrants-drowned-infants-lampedusa-italy-boats-6726186",
-"source": "channelnewsasia.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "Analysis : 7 Times Ukraine Shattered Putin Narrative in 2026",
+"url": "https://www.kyivpost.com/analysis/93605",
+"source": "kyivpost.com",
+"date": "2026-12-22T01:15+00:00",
+"lang": "English"
+},
+{
+"title": "Spain traffic authority hit by cyberattack , services disrupted | Cybersecurity News",
+"url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
+"source": "aljazeera.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "English"
+},
+{
+"title": "Cyberattacks disrupt government websites , online services in Australia , Libya",
+"url": "https://aa.com.tr/en/world/cyberattacks-disrupt-government-websites-online-services-in-australia-libya/4165311",
+"source": "aa.com.tr",
+"date": "2026-12-20T17:45+00:00",
 "lang": "English"
 }
 ]

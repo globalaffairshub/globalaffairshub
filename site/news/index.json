@@ -1,29 +1,25 @@
 {
-"updated": "2026-12-22T05:30+00:00",
+"updated": "2026-12-22T07:49+00:00",
 "countries": {
-"MZ": {
-"name": "Mozambique",
-"count": 3
+"NG": {
+"name": "Nigeria",
+"count": 24
 },
-"MM": {
-"name": "Myanmar",
-"count": 5
+"MK": {
+"name": "North Macedonia",
+"count": 1
 },
-"NP": {
-"name": "Nepal",
-"count": 5
+"NO": {
+"name": "Norway",
+"count": 7
 },
-"NL": {
-"name": "Netherlands",
-"count": 19
+"PK": {
+"name": "Pakistan",
+"count": 14
 },
-"NZ": {
-"name": "New Zealand",
-"count": 20
-},
-"NE": {
-"name": "Niger",
-"count": 10
+"PA": {
+"name": "Panama",
+"count": 12
 },
 "MA": {
 "name": "Morocco",
@@ -173,6 +169,10 @@
 "name": "Yemen",
 "count": 8
 },
+"MM": {
+"name": "Myanmar",
+"count": 5
+},
 "TN": {
 "name": "Tunisia",
 "count": 2
@@ -216,10 +216,6 @@
 "AE": {
 "name": "United Arab Emirates",
 "count": 4
-},
-"PK": {
-"name": "Pakistan",
-"count": 3
 },
 "LY": {
 "name": "Libya",
@@ -281,10 +277,6 @@
 "name": "Lebanon",
 "count": 19
 },
-"MK": {
-"name": "North Macedonia",
-"count": 12
-},
 "SN": {
 "name": "Senegal",
 "count": 3
@@ -317,17 +309,9 @@
 "name": "Israel",
 "count": 24
 },
-"NO": {
-"name": "Norway",
-"count": 10
-},
 "SA": {
 "name": "Saudi Arabia",
 "count": 8
-},
-"PA": {
-"name": "Panama",
-"count": 2
 },
 "DO": {
 "name": "Dominican Republic",
@@ -397,6 +381,10 @@
 "name": "Malaysia",
 "count": 22
 },
+"MZ": {
+"name": "Mozambique",
+"count": 3
+},
 "ES": {
 "name": "Spain",
 "count": 13
@@ -416,10 +404,6 @@
 "FI": {
 "name": "Finland",
 "count": 6
-},
-"NG": {
-"name": "Nigeria",
-"count": 10
 },
 "CN": {
 "name": "China",
@@ -441,12 +425,20 @@
 "name": "Singapore",
 "count": 10
 },
+"NZ": {
+"name": "New Zealand",
+"count": 20
+},
 "GE": {
 "name": "Georgia",
 "count": 3
 },
 "ZA": {
 "name": "South Africa",
+"count": 10
+},
+"NE": {
+"name": "Niger",
 "count": 10
 },
 "AR": {
@@ -465,6 +457,10 @@
 "name": "Canada",
 "count": 24
 },
+"NP": {
+"name": "Nepal",
+"count": 5
+},
 "GY": {
 "name": "Guyana",
 "count": 3
@@ -480,6 +476,10 @@
 "PT": {
 "name": "Portugal",
 "count": 14
+},
+"NL": {
+"name": "Netherlands",
+"count": 19
 }
 }
 }

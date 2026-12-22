@@ -1,22 +1,92 @@
 {
 "country": "Panama",
 "code": "PA",
-"updated": "2026-12-20T09:15+00:00",
+"updated": "2026-12-22T07:49+00:00",
 "local": [
 {
-"title": "Se escucha por ahí ...",
-"url": "https://www.critica.com.pa/escucha/se-escucha-por-ahi-521972",
+"title": "José Raúl Mulino asistirá al evento Escudo de las Américas en Mar - a - Lago por invitación de Trump",
+"url": "https://www.panamaamerica.com.pa/sociedad/jose-raul-mulino-asistira-al-evento-escudo-de-las-americas-en-mar-lago-por-invitacion-de-trump-1283711",
+"source": "panamaamerica.com.pa",
+"date": "2026-12-22T04:00+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Panamá culmina con éxito su sexto mandato en el consejo de seguridad de la ONU con misión oficial del canciller Martínez Acha Vásquez a Nueva York – Ministerio de Relaciones exteriores",
+"url": "https://mire.gob.pa/panama-culmina-con-exito-su-sexto-mandato-en-el-consejo-de-seguridad-de-la-onu-con-mision-oficial-del-canciller-martinez-acha-vasquez-a-nueva-york/",
+"source": "mire.gob.pa",
+"date": "2026-12-21T23:30+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Panamá se ofrece como mediador internacional al cerrar su mandato en el Consejo de Seguridad de la ONU",
+"url": "https://www.laestrella.com.pa/panama/nacional/panama-se-ofrece-como-mediador-internacional-al-cerrar-su-mandato-en-el-consejo-de-seguridad-de-la-onu-GJ28127991",
+"source": "laestrella.com.pa",
+"date": "2026-12-21T23:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "¡ Se les aguó el viaje a EE . UU .! Revocan visas en Panamá por influencia china",
+"url": "https://www.critica.com.pa/nacional/se-les-aguo-el-viaje-eeuu-revocan-visas-en-panama-por-influencia-china-522107",
 "source": "critica.com.pa",
-"date": "2026-12-19T08:30+00:00",
+"date": "2026-12-21T23:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Demócratas acusan a Trump de planear una operación militar hacia Cuba",
+"url": "https://www.critica.com.pa/mundo/democratas-acusan-trump-de-planear-una-operacion-militar-hacia-cuba-522108",
+"source": "critica.com.pa",
+"date": "2026-12-21T23:15+00:00",
 "lang": "Spanish"
 }
 ],
 "intl": [
 {
-"title": "World News : Three Black Sea ships hit",
-"url": "https://www.gdnonline.com:443/Details/1416278",
-"source": "gdnonline.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "US Travel Warnings Across Latin America Now",
+"url": "https://www.riotimesonline.com/us-travel-warnings-latin-america-christmas-2026/",
+"source": "riotimesonline.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "Cuba agent Victor Manuel Rocha agrees to lose US citizenship",
+"url": "https://www.inquisitr.com/victor-manuel-rocha-cuba-agent-citizenship/",
+"source": "inquisitr.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "Marco Rubio revokes visas of 9 accused of aiding China",
+"url": "https://www.inquisitr.com/rubio-revokes-visas-chinese-communist-party/",
+"source": "inquisitr.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "21 Indian seafarers safe after Iraq drone attack ; 19 safe after Red Sea tanker hit : Sonowal",
+"url": "http://www.arabherald.com/news/279515808/21-indian-seafarers-safe-after-iraq-drone-attack-19-safe-after-red-sea-tanker-hit-sonowal",
+"source": "arabherald.com",
+"date": "2026-12-21T06:15+00:00",
+"lang": "English"
+},
+{
+"title": "Nigeria : Premium Times Challenges Peter Obi to Publish His Asset Declaration Filings",
+"url": "https://allafrica.com/stories/202612210144.html",
+"source": "allafrica.com",
+"date": "2026-12-21T06:15+00:00",
+"lang": "English"
+},
+{
+"title": "Today in History : December 20 , It a Wonderful Life premieres in New York City",
+"url": "https://www.coloradohometownweekly.com/2026/12/20/today-in-history-december-20-its-a-wonderful-life-premieres-in-new-york-city/",
+"source": "coloradohometownweekly.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Drum - Tidbit - Post Courier",
+"url": "https://www.postcourier.com.pg/drum21-12-26/",
+"source": "postcourier.com.pg",
+"date": "2026-12-20T17:45+00:00",
 "lang": "English"
 }
 ]

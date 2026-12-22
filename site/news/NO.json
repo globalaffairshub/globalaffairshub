@@ -1,78 +1,57 @@
 {
 "country": "Norway",
 "code": "NO",
-"updated": "2026-12-20T09:15+00:00",
+"updated": "2026-12-22T07:49+00:00",
 "local": [
 {
-"title": "God morgen , Sarpsborg , Vær | God morgen , Sarpsborg !",
-"url": "https://www.sa.no/god-morgen-sarpsborg/sa/30-46-28104",
-"source": "sa.no",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Norwegian"
-},
-{
-"title": "Norges Bank holder styrings­renten uendret på 4 , 5 prosent",
-"url": "https://www.rbnett.no/nyheter/norgeogverden/n/lMz43e/norges-bank-holder-styringsrenten-uendret-paa-4-5-prosent",
-"source": "rbnett.no",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Norwegian"
-},
-{
-"title": "Vil utvide kravene til attest for arbeid med barn og unge",
-"url": "https://www.kommunal-rapport.no/nyheter/vil-utvide-kravene-til-attest-for-arbeid-med-barn-og-unge/887785",
-"source": "kommunal-rapport.no",
-"date": "2026-12-17T10:00+00:00",
-"lang": "Norwegian"
-},
-{
-"title": "Liza frykter hun må si nei til over 30 familier før jul : – Det gjør jævlig vondt",
-"url": "https://www.dagsavisen.no/nyheter/liza-frykter-hun-ma-si-nei-til-over-30-familier-for-jul-det-gjor-jaevlig-vondt/10687124",
-"source": "dagsavisen.no",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Norwegian"
-},
-{
-"title": "Regjeringen trosser sparebankutvalget – avskaffer ikke kundeutbytte",
-"url": "https://www.dagsavisen.no/nyheter/regjeringen-trosser-sparebankutvalget-avskaffer-ikke-kundeutbytte/10688301",
-"source": "dagsavisen.no",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Norwegian"
-},
-{
-"title": "EU satser på gjenvinning : – Europa vant ikke det geologiske lotteriet",
-"url": "https://www.dagsavisen.no/nyheter/eu-satser-pa-gjenvinning-europa-vant-ikke-det-geologiske-lotteriet/10686968",
-"source": "dagsavisen.no",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Norwegian"
-},
-{
-"title": "Zelenskyj møter EU - lederne",
-"url": "https://www.dagsavisen.no/notice/10688370",
-"source": "dagsavisen.no",
-"date": "2026-12-16T21:15+00:00",
-"lang": "Norwegian"
-},
-{
-"title": "Høyre vil ta grep : – Veldig dårlig integreringspolitikk",
-"url": "https://www.nettavisen.no/nyheter/hoyre-vil-ta-grep-veldig-darlig-integreringspolitikk/s/80-95-342001",
-"source": "nettavisen.no",
-"date": "2026-12-16T07:30+00:00",
-"lang": "Norwegian"
-},
-{
-"title": "En av fem har rente - nerver : Frykter ny kalddusj",
-"url": "https://www.nettavisen.no/okonomi/en-av-fem-har-rente-nerver-frykter-ny-kalddusj/s/80-95-338978",
-"source": "nettavisen.no",
-"date": "2026-12-16T07:30+00:00",
+"title": "Film , Netflix | Lei av å lete etter film ? Denne guiden velger for deg",
+"url": "https://www.raumnes.no/film/netflix/filmoteket/lei-av-a-lete-etter-film-denne-guiden-velger-for-deg/f/80-95-350215",
+"source": "raumnes.no",
+"date": "2026-12-20T12:15+00:00",
 "lang": "Norwegian"
 }
 ],
 "intl": [
 {
-"title": "Andrew Mahn may be in Russia ; video call adds new twist",
-"url": "https://www.wmur.com/article/andrew-mahn-russia/74746557",
-"source": "wmur.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "Exclusive : Georgia Lone Holdout To US - Swiss Deal On OSCE Leadership",
+"url": "https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html",
+"source": "rferl.org",
+"date": "2026-12-22T04:00+00:00",
+"lang": "English"
+},
+{
+"title": "Hainan expands visa - free access",
+"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
+"source": "ttrweekly.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "English"
+},
+{
+"title": "Jeremy Boreing Blasts Two Dangerous Myths Gaining Ground on the Right",
+"url": "https://townhall.com/news/dmitri-bolt/2026/12/21/jeremy-boreing-tpusa-n2688437",
+"source": "townhall.com",
+"date": "2026-12-21T23:15+00:00",
+"lang": "English"
+},
+{
+"title": "Canada sees non - US exports rise as it diversifies global trade",
+"url": "https://www.thenews.com.pk/latest/1428449-canada-sees-non-us-exports-rise-as-it-diversifies-global-trade",
+"source": "thenews.com.pk",
+"date": "2026-12-20T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Drum - Tidbit - Post Courier",
+"url": "https://www.postcourier.com.pg/drum21-12-26/",
+"source": "postcourier.com.pg",
+"date": "2026-12-20T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "Non - U . S . exports soar as Canada works to diversify its global trade tries",
+"url": "https://www.niagarafallsreview.ca/business/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_002124d2-596e-5da4-86b3-cd93591f980e.html",
+"source": "niagarafallsreview.ca",
+"date": "2026-12-20T12:15+00:00",
 "lang": "English"
 }
 ]

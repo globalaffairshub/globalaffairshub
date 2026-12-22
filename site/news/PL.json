@@ -1,27 +1,90 @@
 {
 "country": "Poland",
 "code": "PL",
-"updated": "2026-12-20T11:10+00:00",
+"updated": "2026-12-22T09:30+00:00",
 "local": [
 {
-"title": "Karol Nawrocki i 500 dni prezydentury . Ekonomista ocenił realizację jego obietnic",
-"url": "https://www.fakt.pl/pieniadze/karol-nawrocki-i-500-dni-prezydentury-ekonomista-ocenil-realizacje-jego-obietnic/9x1smnb",
-"source": "fakt.pl",
-"date": "2026-12-19T08:30+00:00",
+"title": "Udaremniony rosyjski sabotaż . Wyroki za tragedię w escape roomie . 5 ważnych tematów na dziś",
+"url": "https://www.polityka.pl/tygodnikpolityka/kraj/2368283,1,udaremniony-rosyjski-sabotaz-wyroki-za-tragedie-w-escape-roomie-5-waznych-tematow-na-dzis.read",
+"source": "polityka.pl",
+"date": "2026-12-22T06:30+00:00",
 "lang": "Polish"
 },
 {
-"title": "W Chorzowie zakończyła się 59 . Olimpiada Astronomiczna",
-"url": "http://www.urania.edu.pl/wiadomosci/chorzowie-zakonczyla-sie-59-olimpiada-astronomiczna-2236.html",
-"source": "urania.edu.pl",
-"date": "2026-12-19T01:00+00:00",
+"title": "Jak wigilia wyglądała 500 lat temu ? Bylibyście zdziwieni , gdybyście zasiedli do stołu z przodkami",
+"url": "https://www.polityka.pl/podkasty/politykaohistorii/2368227,1,jak-wigilia-wygladala-500-lat-temu-bylibyscie-zdziwieni-gdybyscie-zasiedli-do-stolu-z-przodkami.read",
+"source": "polityka.pl",
+"date": "2026-12-22T06:30+00:00",
 "lang": "Polish"
 },
 {
-"title": "Donald Trump zapowiada przełom na Kubie . Szykuje się coś gwałtownego",
-"url": "https://wiadomosci.onet.pl/swiat/donald-trump-zapowiada-przelom-na-kubie-szykuje-sie-cos-gwaltownego/4kbv5g7",
-"source": "wiadomosci.onet.pl",
-"date": "2026-12-19T01:00+00:00",
+"title": "iOS 27 . 3 . 1 do pobrania . Co nowego z aktualizacją dla iPhone ów ?",
+"url": "https://www.tablety.pl/apple_ios/2026-12-21/ios-27-3-1-do-pobrania-co-nowego-z-aktualizacja-dla-iphoneow/",
+"source": "tablety.pl",
+"date": "2026-12-22T04:00+00:00",
+"lang": "Polish"
+},
+{
+"title": "Podatek od spadków i darowizn w 2026 i 2027 r . - kwoty wolne , stawki , skale i grupy podatkowe , zwolnienie dla najbliższej rodziny",
+"url": "https://ksiegowosc.infor.pl/podatki/podatki-osobiste/spadki-darowizny/6849394,podatek-od-spadkow-i-darowizn-w-2026-i-2027-r-kwoty-wolne-stawki-skale-i-grupy-podatkowe-zwolnienie-dla-najblizszej-rodziny.html",
+"source": "ksiegowosc.infor.pl",
+"date": "2026-12-22T04:00+00:00",
+"lang": "Polish"
+},
+{
+"title": "Inwestorzy nie widzą na horyzoncie ostrego hamowania presji inflacyjnej",
+"url": "https://www.rp.pl/opinie-ekonomiczne/art45665841-janusz-jankowiak-nasza-wielka-ignorancja",
+"source": "rp.pl",
+"date": "2026-12-22T04:00+00:00",
+"lang": "Polish"
+},
+{
+"title": "Niskie pensje kluczowych urzędników . To może zahamować wielkie inwestycje",
+"url": "https://www.rp.pl/gospodarka/art45667021-wielkie-inwestycje-i-male-pensje-panstwo-przegrywa-walke-o-urzednikow",
+"source": "rp.pl",
+"date": "2026-12-22T04:00+00:00",
+"lang": "Polish"
+},
+{
+"title": "Netanjahu ujawnia . Wydał rozkaz ataku na Iran . united states o tym nie wiedziały",
+"url": "https://wiadomosci.wp.pl/netanjahu-ujawnia-wydal-rozkaz-ataku-na-iran-usa-o-tym-nie-wiedzialy-7364184726252000a",
+"source": "wiadomosci.wp.pl",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Polish"
+},
+{
+"title": "Szef rosyjskiego wywiadu mówił o wojskach Europy . Nagle wskazał Polskę",
+"url": "https://wiadomosci.wp.pl/szef-rosyjskiego-wywiadu-mowil-o-wojskach-europy-nagle-wskazal-polske-7364191861848480a",
+"source": "wiadomosci.wp.pl",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Polish"
+},
+{
+"title": "Sztab kryzysowy ws . szpitala w Lesku . Wydano komunikat , oto ustalenia",
+"url": "https://wiadomosci.wp.pl/sztab-kryzysowy-ws-szpitala-w-lesku-wydano-komunikat-oto-ustalenia-7364171710265824a",
+"source": "wiadomosci.wp.pl",
+"date": "2026-12-21T23:30+00:00",
+"lang": "Polish"
+},
+{
+"title": "Kompromitacja Pałacu w piśmie do ABW . Bogucki zaliczył serię literówek",
+"url": "https://wiadomosci.wp.pl/kompromitacja-palacu-w-pismie-do-abw-bogucki-zaliczyl-serie-literowek-7364162405452192a",
+"source": "wiadomosci.wp.pl",
+"date": "2026-12-21T23:30+00:00",
+"lang": "Polish"
+},
+{
+"title": "Przygotowania do dywersji w Gdańsku i na Podkarpaciu na zlecenie Rosji ? ABW zatrzymała czterech Polaków • Kraj i świat • Polskie Radio Rzeszów",
+"url": "https://radio.rzeszow.pl/384948/przygotowania-do-dywersji-w-gdansku-i-na-podkarpaciu-na-zlecenie-rosji-abw-zatrzymala-czterech-polakow/",
+"source": "radio.rzeszow.pl",
+"date": "2026-12-21T13:15+00:00",
+"lang": "Polish"
+},
+{
+"title": "Dodatkowe 288 zł do emerytury . Pieniądze trafią do seniorów do 15 stycznia",
+"url": "https://forsal.pl/gospodarka/aktualnosci/artykuly/11421035,dodatkowe-288-zl-do-emerytury-pieniadze-trafia-do-seniorow-do-15-stycznia.html",
+"source": "forsal.pl",
+"date": "2026-12-21T13:15+00:00",
 "lang": "Polish"
 }
 ],

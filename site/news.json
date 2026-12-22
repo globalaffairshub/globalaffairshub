@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T11:22+00:00",
+"updated": "2026-12-22T13:43+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -54,6 +54,16 @@
 ]
 },
 {
+"title": "Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan*",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2898",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-21T23:00+00:00",
+"topics": [
+"Foreign affairs & security"
+]
+},
+{
 "title": "Commission approves Czech State aid for construction and operation of two new nuclear units in Dukovany",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891",
 "source": "European Commission",
@@ -81,16 +91,6 @@
 "date": "2026-12-21T16:36+00:00",
 "topics": [
 "Institutions & policy"
-]
-},
-{
-"title": "Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2898",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-21T14:51+00:00",
-"topics": [
-"Foreign affairs & security"
 ]
 },
 {

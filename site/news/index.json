@@ -1,25 +1,25 @@
 {
-"updated": "2026-12-22T11:22+00:00",
+"updated": "2026-12-22T13:43+00:00",
 "countries": {
-"PT": {
-"name": "Portugal",
-"count": 14
+"SN": {
+"name": "Senegal",
+"count": 6
 },
-"QA": {
-"name": "Qatar",
-"count": 14
+"RS": {
+"name": "Serbia",
+"count": 20
 },
-"RO": {
-"name": "Romania",
-"count": 15
+"SG": {
+"name": "Singapore",
+"count": 20
 },
-"RW": {
-"name": "Rwanda",
-"count": 4
+"SK": {
+"name": "Slovakia",
+"count": 3
 },
-"SA": {
-"name": "Saudi Arabia",
-"count": 22
+"SI": {
+"name": "Slovenia",
+"count": 7
 },
 "MA": {
 "name": "Morocco",
@@ -37,10 +37,6 @@
 "name": "Moldova",
 "count": 3
 },
-"SI": {
-"name": "Slovenia",
-"count": 2
-},
 "AZ": {
 "name": "Azerbaijan",
 "count": 13
@@ -48,6 +44,10 @@
 "CR": {
 "name": "Costa Rica",
 "count": 1
+},
+"QA": {
+"name": "Qatar",
+"count": 14
 },
 "ML": {
 "name": "Mali",
@@ -77,6 +77,10 @@
 "name": "Iceland",
 "count": 5
 },
+"RO": {
+"name": "Romania",
+"count": 15
+},
 "BE": {
 "name": "Belgium",
 "count": 6
@@ -100,6 +104,10 @@
 "KE": {
 "name": "Kenya",
 "count": 5
+},
+"RW": {
+"name": "Rwanda",
+"count": 4
 },
 "SY": {
 "name": "Syria",
@@ -273,10 +281,6 @@
 "name": "North Macedonia",
 "count": 1
 },
-"SN": {
-"name": "Senegal",
-"count": 3
-},
 "IQ": {
 "name": "Iraq",
 "count": 6
@@ -293,10 +297,6 @@
 "name": "Denmark",
 "count": 5
 },
-"RS": {
-"name": "Serbia",
-"count": 13
-},
 "BA": {
 "name": "Bosnia and Herzegovina",
 "count": 0
@@ -308,6 +308,10 @@
 "NO": {
 "name": "Norway",
 "count": 7
+},
+"SA": {
+"name": "Saudi Arabia",
+"count": 22
 },
 "PA": {
 "name": "Panama",
@@ -413,10 +417,6 @@
 "name": "China",
 "count": 24
 },
-"SK": {
-"name": "Slovakia",
-"count": 1
-},
 "KZ": {
 "name": "Kazakhstan",
 "count": 5
@@ -424,10 +424,6 @@
 "JO": {
 "name": "Jordan",
 "count": 18
-},
-"SG": {
-"name": "Singapore",
-"count": 10
 },
 "NZ": {
 "name": "New Zealand",
@@ -476,6 +472,10 @@
 "AU": {
 "name": "Australia",
 "count": 20
+},
+"PT": {
+"name": "Portugal",
+"count": 14
 },
 "NL": {
 "name": "Netherlands",

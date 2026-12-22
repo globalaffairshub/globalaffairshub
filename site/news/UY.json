@@ -1,29 +1,78 @@
 {
 "country": "Uruguay",
 "code": "UY",
-"updated": "2026-12-20T23:20+00:00",
+"updated": "2026-12-22T23:15+00:00",
 "local": [
 {
-"title": "Modelos y política climática",
-"url": "https://www.elpais.com.uy/opinion/columnistas/modelos-y-politica-climatica",
-"source": "elpais.com.uy",
-"date": "2026-12-19T08:30+00:00",
+"title": "La comparecencia de vecinos de Suárez al Parlamento confirma la falta de respuesta del Estado ante e",
+"url": "https://www.radiomontecarlo.com.uy/2026/12/21/nacionales/la-comparecencia-de-vecinos-de-suarez-al-parlamento-confirma-la-falta-de-respuesta-del-estado-ante-el-incremento-de-los-homicidios-afirmo-pablo-abdala/",
+"source": "radiomontecarlo.com.uy",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Unasev prepara reglamentación para vehículos autónomos ; este martes el proyecto será presentado en Torre Ejecutiva",
+"url": "https://www.subrayado.com.uy/unasev-prepara-reglamentacion-vehiculos-autonomos-este-martes-el-proyecto-sera-presentado-torre-ejecutiva-n1026577",
+"source": "subrayado.com.uy",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Orsi aseguró estar abierto a propuestas para que Fuerzas Armadas contribuyan con la seguridad",
+"url": "https://www.radiomontecarlo.com.uy/articulos/articulos_masinfo.php?secc=articulos&id=115628&path=0.2308",
+"source": "radiomontecarlo.com.uy",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "El ministro del Interior informó que se creará el Comando Metropolitano",
+"url": "https://www.radiomontecarlo.com.uy/2026/12/21/nacionales/ante-ola-de-homicidios-el-ministro-del-interior-informo-que-se-creara-el-comando-metropolitano/",
+"source": "radiomontecarlo.com.uy",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Aumento de tarifas para 2027 : UTE 4 , 6 %, Antel 4 , 2 % y OSE seguramente por encima de la inflación",
+"url": "https://www.subrayado.com.uy/aumento-tarifas-2027-ute-46-antel-42-y-ose-seguramente-encima-la-inflacion-n1026566",
+"source": "subrayado.com.uy",
+"date": "2026-12-21T23:30+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Es un pacto de sometimiento , dijo Kicillof sobre el acuerdo con Estados Unidos que debatirá el Senado argentino | la diaria",
+"url": "https://ladiaria.com.uy/mundo/articulo/2026/12/es-un-pacto-de-sometimiento-dijo-kicillof-sobre-el-acuerdo-con-estados-unidos-que-debatira-el-senado-argentino/",
+"source": "ladiaria.com.uy",
+"date": "2026-12-21T23:30+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Ferro Carril : El lunes no se aprueba un nuevo estatuto ; se cambia sólo el procedimiento para reformarlo",
+"url": "https://www.diariocambio.com.uy/ferro-carril-el-lunes-no-se-aprueba-un-nuevo-estatuto-se-cambia-solo-el-procedimiento-para",
+"source": "diariocambio.com.uy",
+"date": "2026-12-21T13:15+00:00",
 "lang": "Spanish"
 }
 ],
 "intl": [
 {
-"title": "Non - U . S . exports soar as Canada works to diversify its global trade tries",
-"url": "https://www.niagarafallsreview.ca/business/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_002124d2-596e-5da4-86b3-cd93591f980e.html",
-"source": "niagarafallsreview.ca",
-"date": "2026-12-20T12:15+00:00",
+"title": "STARTRADER , Official Sponsor of the EIEV Pulse , Attends the FEI Endurance World Championship 2026",
+"url": "https://www.insidermonkey.com/news/press-releases/startrader-official-sponsor-of-the-eiev-pulse-attends-the-fei-endurance-world-championship-2026-1880449/",
+"source": "insidermonkey.com",
+"date": "2026-12-22T18:15+00:00",
 "lang": "English"
 },
 {
-"title": "Shell Offshore Oil Ambitions in Uruguay Hit Judicial Barrier as Court Orders Suspension of Exploration in Nation Whale and Dolphin Sanctuary – Royal Dutch Shell Plc . com",
-"url": "https://royaldutchshellplc.com/2026/12/19/shells-offshore-oil-ambitions-in-uruguay-hit-judicial-barrier-as-court-orders-suspension-of-exploration-in-nations-whale-and-dolphin-sanctuary/",
-"source": "royaldutchshellplc.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "From rare , ugly doll to a collection of over 300 Neapolitan figurines",
+"url": "https://timesofmalta.com/article/rare-ugly-dolls-collection-300-neapolitan-figurines.1138918",
+"source": "timesofmalta.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "Uruguay Retire - at - 60 Bill Faces Cost Debate",
+"url": "https://www.riotimesonline.com/uruguay-retire-at-60-bill-faces-cost-debate/",
+"source": "riotimesonline.com",
+"date": "2026-12-22T06:30+00:00",
 "lang": "English"
 }
 ]

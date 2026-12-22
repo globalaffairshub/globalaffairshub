@@ -1,37 +1,21 @@
 {
-"updated": "2026-12-22T03:29+00:00",
+"updated": "2026-12-22T05:19+00:00",
 "countries": {
-"LB": {
-"name": "Lebanon",
-"count": 19
+"MX": {
+"name": "Mexico",
+"count": 23
 },
-"LY": {
-"name": "Libya",
-"count": 7
+"MD": {
+"name": "Moldova",
+"count": 3
 },
-"LT": {
-"name": "Lithuania",
-"count": 14
-},
-"LU": {
-"name": "Luxembourg",
-"count": 5
-},
-"MY": {
-"name": "Malaysia",
-"count": 22
-},
-"ML": {
-"name": "Mali",
-"count": 1
-},
-"MT": {
-"name": "Malta",
-"count": 2
+"ME": {
+"name": "Montenegro",
+"count": 8
 },
 "MA": {
 "name": "Morocco",
-"count": 6
+"count": 16
 },
 "ET": {
 "name": "Ethiopia",
@@ -40,10 +24,6 @@
 "BG": {
 "name": "Bulgaria",
 "count": 10
-},
-"MD": {
-"name": "Moldova",
-"count": 1
 },
 "SI": {
 "name": "Slovenia",
@@ -60,6 +40,10 @@
 "QA": {
 "name": "Qatar",
 "count": 3
+},
+"ML": {
+"name": "Mali",
+"count": 1
 },
 "SS": {
 "name": "South Sudan",
@@ -165,6 +149,10 @@
 "name": "Türkiye",
 "count": 14
 },
+"LU": {
+"name": "Luxembourg",
+"count": 5
+},
 "YE": {
 "name": "Yemen",
 "count": 8
@@ -201,10 +189,6 @@
 "name": "Sweden",
 "count": 6
 },
-"ME": {
-"name": "Montenegro",
-"count": 1
-},
 "LK": {
 "name": "Sri Lanka",
 "count": 3
@@ -220,6 +204,10 @@
 "PK": {
 "name": "Pakistan",
 "count": 3
+},
+"LY": {
+"name": "Libya",
+"count": 7
 },
 "AF": {
 "name": "Afghanistan",
@@ -240,6 +228,10 @@
 "AT": {
 "name": "Austria",
 "count": 11
+},
+"MT": {
+"name": "Malta",
+"count": 2
 },
 "FR": {
 "name": "France",
@@ -268,6 +260,10 @@
 "ZM": {
 "name": "Zambia",
 "count": 1
+},
+"LB": {
+"name": "Lebanon",
+"count": 19
 },
 "MK": {
 "name": "North Macedonia",
@@ -321,6 +317,10 @@
 "name": "Dominican Republic",
 "count": 10
 },
+"LT": {
+"name": "Lithuania",
+"count": 14
+},
 "CI": {
 "name": "Côte d'Ivoire",
 "count": 6
@@ -353,10 +353,6 @@
 "name": "Ghana",
 "count": 24
 },
-"MX": {
-"name": "Mexico",
-"count": 12
-},
 "GR": {
 "name": "Greece",
 "count": 14
@@ -376,6 +372,10 @@
 "KR": {
 "name": "South Korea",
 "count": 19
+},
+"MY": {
+"name": "Malaysia",
+"count": 22
 },
 "MZ": {
 "name": "Mozambique",

@@ -1,14 +1,64 @@
 {
 "country": "Montenegro",
 "code": "ME",
-"updated": "2026-12-20T05:16+00:00",
-"local": [],
+"updated": "2026-12-22T05:19+00:00",
+"local": [
+{
+"title": "ДАН - Španska vlada : Oko 4 . 000 maloljetnika bez pratnje ostalo je blokirano u Seuti",
+"url": "https://www.dan.co.me/globus/svijet/spanska-vlada-oko-4-000-maloljetnika-bez-pratnje-ostalo-je-blokirano-u-seuti/",
+"source": "dan.co.me",
+"date": "2026-12-21T23:30+00:00",
+"lang": "Bosnian"
+},
+{
+"title": "Božović : Borba protiv korupcije u Crnoj Gori ne smije stati na jednom ministru",
+"url": "https://www.portalanalitika.me/clanak/bozovic-borba-protiv-korupcije-u-crnoj-gori-ne-smije-stati-na-jednom-ministru",
+"source": "portalanalitika.me",
+"date": "2026-12-21T23:30+00:00",
+"lang": "Serbian"
+},
+{
+"title": "Nizozemska : Predlog o uzdržavanju od veta nije posebno usmjeren protiv Crne Gore",
+"url": "https://www.portalanalitika.me/clanak/nizozemska-predlog-o-uzdrzavanju-od-veta-nije-posebno-usmjeren-protiv-crne-gore",
+"source": "portalanalitika.me",
+"date": "2026-12-21T23:30+00:00",
+"lang": "Serbian"
+},
+{
+"title": "ДАН - Holandija za uzdržavanje od veta novih članica : Predlog nije posebno usmjeren protiv Crne Gore",
+"url": "https://www.dan.co.me/vijesti/politika/holandija-za-uzdrzavanje-od-veta-novih-clanica-predlog-nije-posebno-usmjeren-protiv-crne-gore/",
+"source": "dan.co.me",
+"date": "2026-12-21T23:30+00:00",
+"lang": "Serbian"
+},
+{
+"title": "ДАН - Skupština Srbije : Čupić nastavlja da vrši funkciju v . d . predsjednika Republike do izbora novog šefa države",
+"url": "https://www.dan.co.me/srbija/cupic-obavlja-duznost-predsjednika-srbije-do-stupanja-na-duznost-novog/",
+"source": "dan.co.me",
+"date": "2026-12-21T23:30+00:00",
+"lang": "Serbian"
+}
+],
 "intl": [
 {
-"title": "SC dismisses bid to void LTO - Dermalog LTMS contract",
-"url": "https://newsbytes.ph/2026/12/17/sc-dismisses-bid-to-void-lto-dermalog-ltms-contract/",
-"source": "newsbytes.ph",
-"date": "2026-12-17T10:00+00:00",
+"title": "DHS : California Freed 24K Illegal - alien Criminals Despite Detainers From ICE",
+"url": "https://thenewamerican.com/us/crime/dhs-california-freed-24k-illegal-alien-criminals-despite-detainers-from-ice/",
+"source": "thenewamerican.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "English"
+},
+{
+"title": "Hainan expands visa - free access",
+"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
+"source": "ttrweekly.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "English"
+},
+{
+"title": "Best Albania Tours for Beaches , Mountains , and Cultural Adventures",
+"url": "https://www.luxurytravelmagazine.com/news-articles/best-albania-tours-for-beaches-mountains-and-cultural-adventures",
+"source": "luxurytravelmagazine.com",
+"date": "2026-12-20T17:45+00:00",
 "lang": "English"
 }
 ]

@@ -1,50 +1,120 @@
 {
 "country": "Morocco",
 "code": "MA",
-"updated": "2026-12-20T05:16+00:00",
+"updated": "2026-12-22T05:19+00:00",
 "local": [
 {
-"title": "Cyclomoteurs : nouvelle procédure dimmatriculation et de transfert de propriété ( NARSA ) , H24info",
-"url": "https://h24info.ma/economie/narsa-cyclomoteurs-immatricultaion-1034440/",
-"source": "h24info.ma",
-"date": "2026-12-19T08:30+00:00",
-"lang": "French"
-},
-{
-"title": "طيباس يساند فيليب ديالو في سباق رئاسة الفيفا",
-"url": "https://www.almountakhab.com/node/16234237",
-"source": "almountakhab.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "طهران تبحث عن موطئ قدم بإفريقيا",
+"url": "https://www.hespress.com/%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D9%85%D9%88%D8%B7%D8%A6-%D9%82%D8%AF%D9%85-%D8%A8%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-1859716.html",
+"source": "hespress.com",
+"date": "2026-12-22T04:00+00:00",
 "lang": "Arabic"
 },
 {
-"title": "الفتحيون يستعيدون نغمة الفوز أمام فارس دكالة",
-"url": "https://www.almountakhab.com/node/16234236",
+"title": "ماذا سيحمل وليد الركراكي في جعبته لمشروع رين الفرنسي ؟",
+"url": "https://www.almountakhab.com/node/16234353",
 "source": "almountakhab.com",
-"date": "2026-12-19T01:00+00:00",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "Irak : un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe , H24info",
+"url": "https://h24info.ma/economie/international-economie/irak-kataeb-hezbollah-iraniens/",
+"source": "h24info.ma",
+"date": "2026-12-22T01:15+00:00",
+"lang": "French"
+},
+{
+"title": "Élections 2027 : Laftit présente des projets de loi pour moderniser les scrutins , H24info",
+"url": "https://h24info.ma/maroc/elections-2027-laftit-loi-scrutins/",
+"source": "h24info.ma",
+"date": "2026-12-22T01:15+00:00",
+"lang": "French"
+},
+{
+"title": "رمضان .. المنصوري تعد بخفض اللحوم إلى 85 درهما .. ولجوء لاستيراد الحليب المجفف – أحداث . أنفو",
+"url": "http://www.ahdath.info/%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D9%8A-%D8%AA%D8%B9%D8%AF-%D8%A8%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D9%84%D8%AD%D9%88%D9%85-%D8%A5%D9%84%D9%89-85-%D8%AF%D8%B1/",
+"source": "ahdath.info",
+"date": "2026-12-21T23:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "Ile Maurice : Compensation salariale de près de 21 USD pour tous les salariés du pays dès début 2027 ( Officiel ) – Le Magazine du Manager",
+"url": "https://lemagazinedumanager.com/29057-ile-maurice-compensation-salariale-de-pres-de-21-usd-pour-tous-les-salaries-du-pays-des-debut-2027-officiel.html",
+"source": "lemagazinedumanager.com",
+"date": "2026-12-21T23:15+00:00",
+"lang": "French"
+},
+{
+"title": "Sénégal / Dette interne : Promesse présidentielle autour du calendrier de règlement de la dette de lEtat au titre de lannée 2026 – Le Magazine du Manager",
+"url": "https://lemagazinedumanager.com/29060-senegal-dette-interne-promesse-presidentielle-autour-du-calendrier-de-reglement-de-la-dette-de-letat-au-titre-de-lannee-2026.html",
+"source": "lemagazinedumanager.com",
+"date": "2026-12-21T23:15+00:00",
+"lang": "French"
+},
+{
+"title": "من سحر المسلسلات إلى قسوة الواقع .. حين تتحول جنسية الزوج إلى مصدر للتباهي لدى بعض المغربيات",
+"url": "https://www.akhbarona.com/social/437930.html",
+"source": "akhbarona.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "بعد الانتخابات الإسبانية .. جمعية حقوقية تكشف تسارع وتيرة ترحيل المهاجرين من سبتة المحتلة",
+"url": "https://www.akhbarona.com/social/437927.html",
+"source": "akhbarona.com",
+"date": "2026-12-20T17:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "قضية أستاذ السعادة",
+"url": "https://www.hespress.com/%D9%82%D8%B6%D9%8A%D8%A9-%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D8%AF%D8%A9-1858611.html",
+"source": "hespress.com",
+"date": "2026-12-20T12:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "الأردن ينفذ أكبر عملية إعدام منذ 2017",
+"url": "https://www.hespress.com/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D9%86%D9%81%D8%B0-%D8%A3%D9%83%D8%A8%D8%B1-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D9%85%D9%86%D8%B0-2017-1858770.html",
+"source": "hespress.com",
+"date": "2026-12-20T12:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "حماية الذاكرة الوطنية",
+"url": "https://www.hespress.com/%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-1858620.html",
+"source": "hespress.com",
+"date": "2026-12-20T12:15+00:00",
 "lang": "Arabic"
 }
 ],
 "intl": [
 {
-"title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
-"url": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
-"source": "nbcbayarea.com",
-"date": "2026-12-17T10:00+00:00",
+"title": "FG Hails Pinnick on Morocco 2030 Foundation Appointment – THISDAYLIVE",
+"url": "https://www.thisdaylive.com/2026/12/22/fg-hails-pinnick-on-morocco-2030-foundation-appointment/",
+"source": "thisdaylive.com",
+"date": "2026-12-22T01:15+00:00",
 "lang": "English"
 },
 {
-"title": "PH ranks 3rd in Asean , 15th globally in open data",
-"url": "https://newsbytes.ph/2026/12/17/ph-ranks-3rd-in-asean-15th-globally-in-open-data/",
-"source": "newsbytes.ph",
-"date": "2026-12-17T10:00+00:00",
+"title": "Almost 4 , 000 minors stranded in Ceuta following mass crossing from Morocco",
+"url": "https://www.jpost.com/international/article-918933",
+"source": "jpost.com",
+"date": "2026-12-22T01:15+00:00",
 "lang": "English"
 },
 {
-"title": "Following the Netanyahu era , Israel new government is hoping to reset its global image . Will it work ?",
-"url": "https://kvia.com/news/us-world/cnn-world/2026/12/16/following-the-netanyahu-era-israels-new-government-is-hoping-to-reset-its-global-image-will-it-work/",
-"source": "kvia.com",
-"date": "2026-12-17T10:00+00:00",
+"title": "Israel names 1st ambassador to Morocco in reciprocal appointments",
+"url": "https://aa.com.tr/en/middle-east/israel-names-1st-ambassador-to-morocco-in-reciprocal-appointments/4166019",
+"source": "aa.com.tr",
+"date": "2026-12-21T13:15+00:00",
+"lang": "English"
+},
+{
+"title": "Gen Z is not a generation in any way that were used to thinking about it , researchers say",
+"url": "https://fortune.com/2026/12/20/gen-z-not-a-generation-electric-twin-muthukrishna-warner-harris-poll-ogilvy/",
+"source": "fortune.com",
+"date": "2026-12-20T17:45+00:00",
 "lang": "English"
 }
 ]

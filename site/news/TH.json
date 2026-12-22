@@ -1,57 +1,141 @@
 {
 "country": "Thailand",
 "code": "TH",
-"updated": "2026-12-20T19:25+00:00",
+"updated": "2026-12-22T19:32+00:00",
 "local": [
 {
-"title": "เช็ก ! ระบบขนส่งสาธารณะ เชื่อมต่อทุกเส้นทางรับ ปชช . ร่วมพระราชพิธีฯ สมเด็จพระพันปีหลวง",
-"url": "https://www.thaipbs.or.th/news/content/574172",
-"source": "thaipbs.or.th",
-"date": "2026-12-13T16:45+00:00",
+"title": "ภาวะตลาดหุ้นยุโรป : หุ้นยุโรปปิดบวก กลุ่มกลาโหม - ยานยนต์นำตลาด ลุ้น Santa",
+"url": "https://www.ryt9.com/s/iq/12864191",
+"source": "ryt9.com",
+"date": "2026-12-22T01:15+00:00",
 "lang": "Thai"
 },
 {
-"title": "ความจริง ความเท็จ เมื่อคำพูดกลายเป็นสนามรบ",
-"url": "https://policywatch.thaipbs.or.th/article/government-433",
-"source": "policywatch.thaipbs.or.th",
-"date": "2026-12-13T16:45+00:00",
+"title": "World Today : ประเด็นข่าวต่างประเทศน่าติดตามวันนี้",
+"url": "https://www.ryt9.com/s/iq/12864201",
+"source": "ryt9.com",
+"date": "2026-12-22T01:15+00:00",
 "lang": "Thai"
+},
+{
+"title": "ภาวะตลาดหุ้นลอนดอน : FTSE 100 ปิดบวก 0 . 64 % หุ้นกลาโหม - พลังงานหนุนตลาด",
+"url": "https://www.ryt9.com/s/iq/12864194",
+"source": "ryt9.com",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Thai"
+},
+{
+"title": "ภาวะตลาดหุ้นนิวยอร์ก : ดาวโจนส์ปิดบวก 225 . 20 จุด รับแรงซื้อหุ้นเทคฯ",
+"url": "https://www.ryt9.com/s/iq/12864189",
+"source": "ryt9.com",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Thai"
+},
+{
+"title": "World Markets : สรุปภาวะตลาดหุ้น น้ำมัน ทองคำ",
+"url": "https://www.ryt9.com/s/iq/12864200",
+"source": "ryt9.com",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Thai"
+},
+{
+"title": "ภาวะตลาดเงินนิวยอร์ก : ดอลลาร์อ่อนค่า นลท . ลดถือสกุลเงินปลอดภัยหลังตลาดหุ้นพุ่",
+"url": "https://www.ryt9.com/s/iq/12864199",
+"source": "ryt9.com",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Thai"
+},
+{
+"title": "ภาวะตลาดทองคำนิวยอร์ก : ทองปิดลบ $42 เหตุบอนด์ยีลด์พุ่ง",
+"url": "https://www.ryt9.com/s/iq/12864195",
+"source": "ryt9.com",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Thai"
+},
+{
+"title": "Hainan expands visa - free access",
+"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
+"source": "ttrweekly.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "English"
 }
 ],
 "intl": [
 {
-"title": "US steps up crackdown on Southeast Asia scam networks , says Americans lost USD 18 . 2 billion",
-"url": "http://www.chinanationalnews.com/news/279515168/us-steps-up-crackdown-on-southeast-asia-scam-networks-says-americans-lost-usd-182-billion",
-"source": "chinanationalnews.com",
-"date": "2026-12-20T17:45+00:00",
+"title": "Stalled rule at secretive export control office highlights U . S . AI chips dysfunction",
+"url": "https://www.krcu.org/2026-12-22/stalled-rule-at-secretive-export-control-office-highlights-u-s-ai-chips-dysfunction",
+"source": "krcu.org",
+"date": "2026-12-22T18:15+00:00",
 "lang": "English"
 },
 {
-"title": "We are losing out to Vietnam , Thailand : Goa hotel operator flags growing challenges for Indian tourism",
-"url": "https://www.businesstoday.in/india/story/we-are-losing-out-to-vietnam-thailand-goa-hotel-operator-flags-growing-challenges-for-indian-tourism-574588-2026-12-20",
-"source": "businesstoday.in",
-"date": "2026-12-20T17:45+00:00",
+"title": "Aboitiz Economic Estates named Best Industrial Developer in Asia",
+"url": "https://www.philstar.com/business/2026/12/23/2578513/aboitiz-economic-estates-named-best-industrial-developer-asia",
+"source": "philstar.com",
+"date": "2026-12-22T18:15+00:00",
 "lang": "English"
 },
 {
-"title": "NDLEA arrests Asia - bound businessman who swallowed 67 wraps of cocaine",
-"url": "https://theeagleonline.com.ng/ndlea-arrests-asia-bound-businessman-who-swallowed-67-wraps-of-cocaine/",
-"source": "theeagleonline.com.ng",
-"date": "2026-12-20T17:45+00:00",
+"title": "Cambodia Urges Thailand to Resume Joint Border Survey and Demarcation",
+"url": "https://www.akp.gov.kh/post/detail/390234",
+"source": "akp.gov.kh",
+"date": "2026-12-22T06:30+00:00",
 "lang": "English"
 },
 {
-"title": "Non - U . S . exports soar as Canada works to diversify its global trade tries",
-"url": "https://www.niagarafallsreview.ca/business/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_002124d2-596e-5da4-86b3-cd93591f980e.html",
-"source": "niagarafallsreview.ca",
-"date": "2026-12-20T12:15+00:00",
+"title": "China iconic noodles fuel a million jobs",
+"url": "http://www.mexicostar.com/news/279517824/china-iconic-noodles-fuel-a-million-jobs",
+"source": "mexicostar.com",
+"date": "2026-12-22T06:30+00:00",
 "lang": "English"
 },
 {
-"title": "Tourism Malaysia looking beyond traditional attractions",
-"url": "https://www.thestar.com.my/news/nation/2026/12/19/tourism-malaysia-looking-beyond-traditional-attractions",
-"source": "thestar.com.my",
-"date": "2026-12-19T01:00+00:00",
+"title": "China - built railway offers hope to Malaysia less - developed east coast",
+"url": "https://www.freemalaysiatoday.com/category/nation/2026/12/22/china-built-railway-offers-hope-to-malaysia-s-poor-east-coast",
+"source": "freemalaysiatoday.com",
+"date": "2026-12-22T04:00+00:00",
+"lang": "English"
+},
+{
+"title": "Will South - east Asia currencies find relief in 2027 after bruising year under greenback heat ?",
+"url": "https://www.businesstimes.com.sg/international/asean/will-south-east-asias-currencies-find-relief-2027-after-bruising-year-under-greenbacks-heat",
+"source": "businesstimes.com.sg",
+"date": "2026-12-22T01:15+00:00",
+"lang": "English"
+},
+{
+"title": "Double - digit growth : why Vietnam needs it now",
+"url": "https://vietnamnet.vn/en/double-digit-growth-why-vietnam-needs-it-now-2584552.html",
+"source": "vietnamnet.vn",
+"date": "2026-12-22T01:15+00:00",
+"lang": "English"
+},
+{
+"title": "Illegal US cannabis trade surges in united kingdom",
+"url": "http://www.greekherald.com/news/279513494/illegal-us-cannabis-trade-surges-in-uk",
+"source": "greekherald.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "English"
+},
+{
+"title": "Hainan expands visa - free access",
+"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
+"source": "ttrweekly.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "English"
+},
+{
+"title": "Former Thai PM , army chief Chavalit Yongchaiyudh dies",
+"url": "https://www.newindianexpress.com/world/2026/Dec/21/former-thai-pm-army-chief-chavalit-yongchaiyudh-dies",
+"source": "newindianexpress.com",
+"date": "2026-12-21T13:15+00:00",
+"lang": "English"
+},
+{
+"title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+"url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+"source": "cnbc.com",
+"date": "2026-12-21T13:15+00:00",
 "lang": "English"
 }
 ]

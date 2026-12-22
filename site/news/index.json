@@ -1,17 +1,37 @@
 {
-"updated": "2026-12-22T17:27+00:00",
+"updated": "2026-12-22T19:32+00:00",
 "countries": {
-"LK": {
-"name": "Sri Lanka",
-"count": 14
+"CH": {
+"name": "Switzerland",
+"count": 20
 },
-"SD": {
-"name": "Sudan",
-"count": 13
+"SY": {
+"name": "Syria",
+"count": 24
 },
-"SE": {
-"name": "Sweden",
+"TJ": {
+"name": "Tajikistan",
+"count": 1
+},
+"TZ": {
+"name": "Tanzania",
+"count": 5
+},
+"TH": {
+"name": "Thailand",
 "count": 19
+},
+"TN": {
+"name": "Tunisia",
+"count": 4
+},
+"TR": {
+"name": "Türkiye",
+"count": 19
+},
+"UG": {
+"name": "Uganda",
+"count": 7
 },
 "MA": {
 "name": "Morocco",
@@ -57,14 +77,6 @@
 "name": "Ecuador",
 "count": 5
 },
-"CH": {
-"name": "Switzerland",
-"count": 4
-},
-"TH": {
-"name": "Thailand",
-"count": 7
-},
 "AM": {
 "name": "Armenia",
 "count": 7
@@ -85,10 +97,6 @@
 "name": "Chile",
 "count": 4
 },
-"UG": {
-"name": "Uganda",
-"count": 4
-},
 "KH": {
 "name": "Cambodia",
 "count": 3
@@ -104,10 +112,6 @@
 "RW": {
 "name": "Rwanda",
 "count": 4
-},
-"SY": {
-"name": "Syria",
-"count": 21
 },
 "ID": {
 "name": "Indonesia",
@@ -137,10 +141,6 @@
 "name": "Kyrgyzstan",
 "count": 3
 },
-"TZ": {
-"name": "Tanzania",
-"count": 4
-},
 "IN": {
 "name": "India",
 "count": 24
@@ -148,10 +148,6 @@
 "PL": {
 "name": "Poland",
 "count": 17
-},
-"TR": {
-"name": "Türkiye",
-"count": 14
 },
 "LU": {
 "name": "Luxembourg",
@@ -164,10 +160,6 @@
 "MM": {
 "name": "Myanmar",
 "count": 5
-},
-"TN": {
-"name": "Tunisia",
-"count": 2
 },
 "VE": {
 "name": "Venezuela",
@@ -189,9 +181,17 @@
 "name": "Cyprus",
 "count": 2
 },
+"SE": {
+"name": "Sweden",
+"count": 19
+},
 "ME": {
 "name": "Montenegro",
 "count": 8
+},
+"LK": {
+"name": "Sri Lanka",
+"count": 14
 },
 "EG": {
 "name": "Egypt",
@@ -333,13 +333,13 @@
 "name": "Czechia",
 "count": 10
 },
+"SD": {
+"name": "Sudan",
+"count": 13
+},
 "UY": {
 "name": "Uruguay",
 "count": 3
-},
-"TJ": {
-"name": "Tajikistan",
-"count": 1
 },
 "CV": {
 "name": "Cabo Verde",

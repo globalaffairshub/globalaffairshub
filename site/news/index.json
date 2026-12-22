@@ -1,25 +1,25 @@
 {
-"updated": "2026-12-22T13:43+00:00",
+"updated": "2026-12-22T15:28+00:00",
 "countries": {
-"SN": {
-"name": "Senegal",
-"count": 6
+"SO": {
+"name": "Somalia",
+"count": 15
 },
-"RS": {
-"name": "Serbia",
-"count": 20
+"ZA": {
+"name": "South Africa",
+"count": 24
 },
-"SG": {
-"name": "Singapore",
-"count": 20
+"KR": {
+"name": "South Korea",
+"count": 24
 },
-"SK": {
-"name": "Slovakia",
+"SS": {
+"name": "South Sudan",
 "count": 3
 },
-"SI": {
-"name": "Slovenia",
-"count": 7
+"ES": {
+"name": "Spain",
+"count": 23
 },
 "MA": {
 "name": "Morocco",
@@ -37,6 +37,10 @@
 "name": "Moldova",
 "count": 3
 },
+"SI": {
+"name": "Slovenia",
+"count": 7
+},
 "AZ": {
 "name": "Azerbaijan",
 "count": 13
@@ -52,10 +56,6 @@
 "ML": {
 "name": "Mali",
 "count": 1
-},
-"SS": {
-"name": "South Sudan",
-"count": 3
 },
 "EC": {
 "name": "Ecuador",
@@ -128,10 +128,6 @@
 "DZ": {
 "name": "Algeria",
 "count": 2
-},
-"SO": {
-"name": "Somalia",
-"count": 1
 },
 "EE": {
 "name": "Estonia",
@@ -281,6 +277,10 @@
 "name": "North Macedonia",
 "count": 1
 },
+"SN": {
+"name": "Senegal",
+"count": 6
+},
 "IQ": {
 "name": "Iraq",
 "count": 6
@@ -296,6 +296,10 @@
 "DK": {
 "name": "Denmark",
 "count": 5
+},
+"RS": {
+"name": "Serbia",
+"count": 20
 },
 "BA": {
 "name": "Bosnia and Herzegovina",
@@ -377,10 +381,6 @@
 "name": "Colombia",
 "count": 3
 },
-"KR": {
-"name": "South Korea",
-"count": 19
-},
 "MY": {
 "name": "Malaysia",
 "count": 22
@@ -388,10 +388,6 @@
 "MZ": {
 "name": "Mozambique",
 "count": 3
-},
-"ES": {
-"name": "Spain",
-"count": 13
 },
 "GB": {
 "name": "United Kingdom",
@@ -417,6 +413,10 @@
 "name": "China",
 "count": 24
 },
+"SK": {
+"name": "Slovakia",
+"count": 3
+},
 "KZ": {
 "name": "Kazakhstan",
 "count": 5
@@ -425,6 +425,10 @@
 "name": "Jordan",
 "count": 18
 },
+"SG": {
+"name": "Singapore",
+"count": 20
+},
 "NZ": {
 "name": "New Zealand",
 "count": 20
@@ -432,10 +436,6 @@
 "GE": {
 "name": "Georgia",
 "count": 3
-},
-"ZA": {
-"name": "South Africa",
-"count": 10
 },
 "NE": {
 "name": "Niger",

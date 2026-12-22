@@ -1,15 +1,30 @@
 {
 "country": "Kyrgyzstan",
 "code": "KG",
-"updated": "2026-12-19T23:08+00:00",
+"updated": "2026-12-22T01:47+00:00",
 "local": [
 {
-"title": "Cabinet rejects bill on mandatory premarital medical examination as premature",
-"url": "https://akipress.com/news:936790:Cabinet_rejects_bill_on_mandatory_premarital_medical_examination_as_premature/",
-"source": "akipress.com",
-"date": "2026-12-16T07:30+00:00",
-"lang": "English"
+"title": "DKNews . kz : Зима испытывает Центральную Азию",
+"url": "https://www.stanradar.com/news/full/61206-dknewskz-zima-ispytyvaet-tsentralnuju-aziju.html",
+"source": "stanradar.com",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Russian"
+},
+{
+"title": "Украинский проект « Туран »: бить Россию руками азиатов",
+"url": "https://www.stanradar.com/news/full/51257-ukrainskij-proekt-turan-bit-rossiju-rukami-aziatov.html",
+"source": "stanradar.com",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Russian"
 }
 ],
-"intl": []
+"intl": [
+{
+"title": "Hainan expands visa - free access",
+"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
+"source": "ttrweekly.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "English"
+}
+]
 }

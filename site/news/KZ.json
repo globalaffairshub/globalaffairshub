@@ -1,22 +1,43 @@
 {
 "country": "Kazakhstan",
 "code": "KZ",
-"updated": "2026-12-19T23:08+00:00",
+"updated": "2026-12-22T01:47+00:00",
 "local": [
 {
-"title": "Александр ОЛЕЙНИК : На круги своя , или Иллюзия выбора",
-"url": "https://ng.kz/news/aleksandr-oleynik-na-krugi-svoya-ili-illyuziya-vybora",
-"source": "ng.kz",
-"date": "2026-12-19T08:30+00:00",
+"title": "Горизонты слова",
+"url": "https://kazpravda.kz/n/gorizonty-slova/",
+"source": "kazpravda.kz",
+"date": "2026-12-21T23:15+00:00",
+"lang": "Russian"
+},
+{
+"title": "Сохранить общую историческую память",
+"url": "https://kazpravda.kz/n/sohranit-obshchuyu-istoricheskuyu-pamyat/",
+"source": "kazpravda.kz",
+"date": "2026-12-21T23:15+00:00",
+"lang": "Russian"
+},
+{
+"title": "Евразийский перекресток мировой политики",
+"url": "https://kazpravda.kz/n/evraziyskiy-perekrestok-mirovoy-politiki/",
+"source": "kazpravda.kz",
+"date": "2026-12-21T23:15+00:00",
 "lang": "Russian"
 }
 ],
 "intl": [
 {
-"title": "Tourism Malaysia looking beyond traditional attractions",
-"url": "https://www.thestar.com.my/news/nation/2026/12/19/tourism-malaysia-looking-beyond-traditional-attractions",
-"source": "thestar.com.my",
-"date": "2026-12-19T01:00+00:00",
+"title": "Hainan expands visa - free access",
+"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
+"source": "ttrweekly.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "English"
+},
+{
+"title": "Turkmenistan , China review prospects for further bilateral cooperation",
+"url": "https://www.trend.az/casia/turkmenistan/4260152.html",
+"source": "trend.az",
+"date": "2026-12-21T13:15+00:00",
 "lang": "English"
 }
 ]

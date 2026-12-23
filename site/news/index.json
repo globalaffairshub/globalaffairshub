@@ -1,25 +1,17 @@
 {
-"updated": "2026-12-23T01:46+00:00",
+"updated": "2026-12-23T03:29+00:00",
 "countries": {
-"VN": {
-"name": "Vietnam",
-"count": 14
+"AU": {
+"name": "Australia",
+"count": 20
 },
-"EU": {
-"name": "European Union",
-"count": 12
+"GR": {
+"name": "Greece",
+"count": 16
 },
-"YE": {
-"name": "Yemen",
-"count": 12
-},
-"AR": {
-"name": "Argentina",
-"count": 24
-},
-"AM": {
-"name": "Armenia",
-"count": 13
+"ZM": {
+"name": "Zambia",
+"count": 1
 },
 "MA": {
 "name": "Morocco",
@@ -72,6 +64,10 @@
 "TH": {
 "name": "Thailand",
 "count": 19
+},
+"AM": {
+"name": "Armenia",
+"count": 13
 },
 "IS": {
 "name": "Iceland",
@@ -161,6 +157,10 @@
 "name": "Luxembourg",
 "count": 5
 },
+"YE": {
+"name": "Yemen",
+"count": 12
+},
 "MM": {
 "name": "Myanmar",
 "count": 5
@@ -229,6 +229,10 @@
 "name": "Japan",
 "count": 24
 },
+"VN": {
+"name": "Vietnam",
+"count": 14
+},
 "AT": {
 "name": "Austria",
 "count": 11
@@ -261,10 +265,6 @@
 "name": "Zimbabwe",
 "count": 2
 },
-"ZM": {
-"name": "Zambia",
-"count": 1
-},
 "LB": {
 "name": "Lebanon",
 "count": 19
@@ -280,6 +280,10 @@
 "IQ": {
 "name": "Iraq",
 "count": 6
+},
+"EU": {
+"name": "European Union",
+"count": 12
 },
 "PH": {
 "name": "Philippines",
@@ -356,10 +360,6 @@
 "MX": {
 "name": "Mexico",
 "count": 23
-},
-"GR": {
-"name": "Greece",
-"count": 14
 },
 "HT": {
 "name": "Haiti",
@@ -445,6 +445,10 @@
 "name": "Niger",
 "count": 10
 },
+"AR": {
+"name": "Argentina",
+"count": 24
+},
 "UZ": {
 "name": "Uzbekistan",
 "count": 4
@@ -468,10 +472,6 @@
 "DE": {
 "name": "Germany",
 "count": 24
-},
-"AU": {
-"name": "Australia",
-"count": 20
 },
 "PT": {
 "name": "Portugal",

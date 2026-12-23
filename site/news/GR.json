@@ -1,106 +1,120 @@
 {
 "country": "Greece",
 "code": "GR",
-"updated": "2026-12-21T03:34+00:00",
+"updated": "2026-12-23T03:29+00:00",
 "local": [
 {
-"title": "Λιβύη : Κυβερνοεπίθεση διακόπτει εν μέρει την πρόσβαση σε κυβερνητικούς ιστότοπους",
-"url": "https://www.skai.gr/news/world/livyi-kyvernoepithesi-diakoptei-en-merei-tin-prosvasi-se-kyvernitikous-istotopous",
-"source": "skai.gr",
-"date": "2026-12-20T17:45+00:00",
+"title": "Σπίτι μου ΙΙΙ : Οι δικαιούχοι και τα κριτήρια για την αγορά κατοικίας - Όλα όσα αναφέρει η Κοινή Υπουργική Απόφαση",
+"url": "https://www.enikos.gr/economy/spiti-mou-iii-oi-dikaiouchoi-kai-ta-kritiria-gia-tin-agora-katoikias-ola-osa-anaferei-i-koini-ypourgiki-apofasi/2696514/",
+"source": "enikos.gr",
+"date": "2026-12-22T18:15+00:00",
 "lang": "Greek"
 },
 {
-"title": "Μετρό Αθήνας : Ο Robert Mair παρουσιάζει αύριο την έκθεσή για τη Γραμμή 4",
-"url": "https://www.skai.gr/news/greece/metro-athinas-o-robert-mair-parousiazei-ayrio-tin-ekthesi-gia-ti-grammi-4",
-"source": "skai.gr",
-"date": "2026-12-20T17:45+00:00",
+"title": "Η Τεχνητή Νοημοσύνη άλλαξε τους κανόνες της κυβερνοάμυνας",
+"url": "https://www.tovima.gr/2026/12/22/opinions/i-texniti-noimosyni-allakse-tous-kanones-tis-kyvernoamynas/",
+"source": "tovima.gr",
+"date": "2026-12-22T18:15+00:00",
 "lang": "Greek"
 },
 {
-"title": "Ανοίγουν οι μεγάλες « πληγές » του Ισραήλ στα χέρια του Γκάντι Άιζενκοτ – Απόσυρση των στρατευμάτων από τον Λίβανο ζητεί η Γαλλία",
-"url": "https://www.inewsgr.com/227/anoigoun-oi-megales-pliges-tou-israil-sta-cheria-tou-gkanti-aizenkot--aposyrsi-ton-stratevmaton-apo-ton-livano-zitei-i-gallia.htm",
+"title": "Λιβύη : Το κοινοβούλιο της Τρίπολης απορρίπτει τον διορισμό του Σαντάμ Χαφτάρ ως επικεφαλής του στρατού της Ανατολικής Λιβύης",
+"url": "https://www.tanea.gr/2026/12/22/world/livyi-to-koinovoulio-tis-tripolis-aporriptei-ton-diorismo-tou-santam-xaftar-os-epikefalis-tou-stratou-tis-anatolikis-livyis/",
+"source": "tanea.gr",
+"date": "2026-12-22T18:15+00:00",
+"lang": "Greek"
+},
+{
+"title": "YouTubers υποστηρίζουν ότι έκρυψαν AirTag σε βρετανικό αεροπλανοφόρο και ταξίδεψαν στην Κίνα για να πουλήσουν τη θέση του",
+"url": "https://www.protothema.gr/world/article/1931520/youtubers-upostirizoun-oti-ekrupsan-airtag-se-vretaniko-aeroplanoforo-kai-taxidepsan-stin-kina-gia-na-poulisoun-ti-thesi/",
+"source": "protothema.gr",
+"date": "2026-12-22T18:15+00:00",
+"lang": "Greek"
+},
+{
+"title": "Προειδοποίηση Δημοκρατικών στον Τραμπ για ενδεχόμενη εισβολή στην Κούβα : « Θα ήταν πρόσκληση σε καταστροφή »",
+"url": "https://www.skaikritis.gr/proeidopoiisi-dimokratikon-ston-trab-gia-endechomeni-eisvoli-stin-kouva-tha-itan-prosklisi-se-katastrofi/",
+"source": "skaikritis.gr",
+"date": "2026-12-22T18:15+00:00",
+"lang": "Greek"
+},
+{
+"title": "Ο Τραμπ αγόρασε την έδρα του Ερυθρού Σταυρού για να επεκτείνει τον Λευκό Οίκο - Παράνομη η αγοραπωλησία , λένε οι Δημοκρατικοί",
+"url": "https://www.inewsgr.com/184/o-trab-agorase-tin-edra-tou-erythrou-stavrou-gia-na-epekteinei-ton-lefko-oiko--paranomi-i-agorapolisia-lene-oi-dimokratikoi.htm",
 "source": "inewsgr.com",
-"date": "2026-12-20T17:45+00:00",
+"date": "2026-12-22T18:15+00:00",
 "lang": "Greek"
 },
 {
-"title": "Βρετανία : Ο Μπέρναμ ζητά να σταματήσουν οι μη εξουσιοδοτημένες δηλώσεις σε βάρος του βασιλιά",
-"url": "https://www.news247.gr/kosmos/vretania-o-bernam-zita-na-stamatisoun-oi-mi-exousiodotimenes-diloseis-se-varos-tou-vasilia/",
-"source": "news247.gr",
-"date": "2026-12-20T17:45+00:00",
-"lang": "Greek"
-},
-{
-"title": "Τουρκία : Στους δρόμους με - 14 βαθμούς Κελσίου οι κάτοικοι μετά τον σεισμό των 5 , 7 Ρίχτερ",
-"url": "https://www.madata.gr/epikairotita/world/1002321-toyrkia-stoys-dromoys-me-14-vathmoys-kelsioy-oi-katoikoi-meta-ton-seismo-ton-5-7-richter.html",
-"source": "madata.gr",
-"date": "2026-12-20T17:45+00:00",
-"lang": "Greek"
-},
-{
-"title": "ΗΠΑ : Σάλος με τον FDA - Ενέκρινε κλινική δοκιμή με ενέσεις λευκαντικού σε καρκινοπαθείς",
-"url": "https://www.news247.gr/kosmos/ipa-salos-me-ton-fda-enekrine-kliniki-dokimi-me-eneseis-lefkantikou-se-karkinopatheis/",
-"source": "news247.gr",
-"date": "2026-12-20T17:45+00:00",
-"lang": "Greek"
-},
-{
-"title": "Οι Μαλδίβες διεκδικούν τα νησιά Τσάγκος - Επικαλούνται ιστορικά έγγραφα 500 ετών ( Φωτό )",
-"url": "https://www.skai.gr/news/world/oi-maldives-diekdikoun-ta-nisia-tsagkos-epikalountai-istorika-eggrafa-500-eton-foto",
-"source": "skai.gr",
-"date": "2026-12-20T17:45+00:00",
-"lang": "Greek"
-},
-{
-"title": "Επίσκεψη Φαραντούρη σε Ισραήλ και κατεχόμενα παλαιστινιακά εδάφη",
-"url": "https://www.news247.gr/politiki/episkepsi-farantouri-se-israil-kai-katexomena-palaistiniaka-edafi/",
-"source": "news247.gr",
-"date": "2026-12-20T17:45+00:00",
-"lang": "Greek"
-},
-{
-"title": "ΗΠΑ : Η Γερουσία απαγορεύει τις σεξουαλικές σχέσεις ανάμεσα στα μέλη της και το προσωπικό",
-"url": "https://www.news247.gr/kosmos/ipa-i-gerousia-apagorevei-tis-sexoualikes-sxeseis-anamesa-sta-meli-tis-kai-to-prosopiko/",
-"source": "news247.gr",
-"date": "2026-12-20T17:45+00:00",
-"lang": "Greek"
-},
-{
-"title": "Λιβύη : Κυβερνοεπίθεση στην κρατική εταιρεία τηλεπικοινωνιών - Εκτός λειτουργίας ιστοσελίδες δημόσιων υπηρεσιών",
-"url": "https://www.inewsgr.com/184/livyi-kyvernoepithesi-stin-kratiki-etaireia-tilepikoinonion--ektos-leitourgias-istoselides-dimosion-ypiresion.htm",
+"title": "Παύλος Μαρινάκης για υποκλοπές : « Πάνε να τα φορτώσουν όλα στον Μητσοτάκη » – Τι είπε για τον εκλογικό νόμο",
+"url": "https://www.inewsgr.com/27/pavlos-marinakis-gia-ypoklopes-pane-na-ta-fortosoun-ola-ston-mitsotaki--ti-eipe-gia-ton-eklogiko-nomo.htm",
 "source": "inewsgr.com",
-"date": "2026-12-20T17:45+00:00",
+"date": "2026-12-22T18:15+00:00",
 "lang": "Greek"
 },
 {
-"title": "Η Σ . Ζαχαράκη για Γιάννη Λοβέρδο : Η παράταξή μας και το ελληνικό Κοινοβούλιο χάνουν μια ξεχωριστή φωνή κι εμείς έναν αγαπητό συνάδελφο",
-"url": "https://www.skai.gr/news/politics/i-s-zaxaraki-gia-gianni-loverdo-i-parataksi-mas-kai-to-elliniko-koinovoulio-xanoun-mia-kse",
-"source": "skai.gr",
-"date": "2026-12-20T17:45+00:00",
+"title": "Μαρινάκης : Καμία ενημέρωση Μητσοτάκη από ΕΥΠ για Predator – Κανένα θέμα αλλαγής του εκλογικού νόμου",
+"url": "https://www.inewsgr.com/362/marinakis-kamia-enimerosi-mitsotaki-apo-efp-gia-Predator--kanena-thema-allagis-tou-eklogikou-nomou.htm",
+"source": "inewsgr.com",
+"date": "2026-12-22T18:15+00:00",
 "lang": "Greek"
 },
 {
-"title": "Τριβές στην κυβέρνηση φέρνει ο « έλεγχος » της AfD",
-"url": "https://www.skai.gr/news/world/trives-stin-kyvernisi-fernei-o-elegxos-tis-afd",
-"source": "skai.gr",
-"date": "2026-12-20T17:45+00:00",
+"title": "Σερβία : Στους 20 οι νεκροί από την έκρηξη στο εργοστάσιο πυρομαχικών",
+"url": "https://www.tanea.gr/2026/12/22/world/servia-stous-20-oi-nekroi-apo-tin-ekriksi-sto-ergostasio-pyromaxikon/",
+"source": "tanea.gr",
+"date": "2026-12-22T18:15+00:00",
+"lang": "Greek"
+},
+{
+"title": "Αβέβαιο το μέλλον του ΟΗΕ μετά την κρίση διαδοχής",
+"url": "https://www.skaikritis.gr/avevaio-to-mellon-tou-oie-meta-tin-krisi-diadochis/",
+"source": "skaikritis.gr",
+"date": "2026-12-22T18:15+00:00",
+"lang": "Greek"
+},
+{
+"title": "Ο Πούτιν κρατά τα χαρτιά , ο Τραμπ πιέζει την Ευρώπη – Το νέο γεωπολιτικό παζάρι για την Ουκρανία και το δίλημμα της ΕΕ",
+"url": "https://www.topontiki.gr/2026/12/22/o-poutin-krata-ta-chartia-o-trab-piezi-tin-evropi-to-neo-geopolitiko-pazari-gia-tin-oukrania/",
+"source": "topontiki.gr",
+"date": "2026-12-22T18:15+00:00",
+"lang": "Greek"
+},
+{
+"title": "Κυψέλη : « Ο Λόρδος ήρθε - Εμείς φύγαμε άπραγοι » λέει ο Χάρης Δούκας μετά τη συνάντηση στο υπουργείο Μεταφορών ( βίντεο )",
+"url": "https://www.huffingtonpost.gr/kinonia/kypseli-o-lordos-irthe-emeis-fygame-apragoi-leei-o-charis-doukas-meta-ti-synantisi-sto-ypourgeio-metaforon-vinteo/",
+"source": "huffingtonpost.gr",
+"date": "2026-12-22T18:15+00:00",
 "lang": "Greek"
 }
 ],
 "intl": [
 {
-"title": "Best Albania Tours for Beaches , Mountains , and Cultural Adventures",
-"url": "https://www.luxurytravelmagazine.com/news-articles/best-albania-tours-for-beaches-mountains-and-cultural-adventures",
-"source": "luxurytravelmagazine.com",
-"date": "2026-12-20T17:45+00:00",
+"title": "GIR exchange under pressure : Addressing gaps in the network",
+"url": "https://www.internationalaccountingbulletin.com/analysis/globe-information-return-under-pillar-two/",
+"source": "internationalaccountingbulletin.com",
+"date": "2026-12-22T18:15+00:00",
 "lang": "English"
 },
 {
-"title": "The antifa terrorism threat the Trump administration describes does not exist",
-"url": "https://www.mesabitribune.com/around_the_web/news/the-antifa-terrorism-threat-the-trump-administration-describes-does-not-exist/article_c9e31808-791d-5601-b4d1-c11cfec75048.html",
-"source": "mesabitribune.com",
-"date": "2026-12-20T17:45+00:00",
+"title": "Masterful mosaic found at Alexander the Great royal gym : Greek officials",
+"url": "https://www.rnz.co.nz/news/world/3313919/masterful-mosaic-found-at-alexander-the-great-s-royal-gym-greek-officials",
+"source": "rnz.co.nz",
+"date": "2026-12-22T04:00+00:00",
+"lang": "English"
+},
+{
+"title": "Ancient mosaic unearthed at Greek site linked to Aristotle school",
+"url": "http://www.greekherald.com/news/279517454/ancient-mosaic-unearthed-at-greek-site-linked-to-aristotle-school",
+"source": "greekherald.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "English"
+},
+{
+"title": "Hainan expands visa - free access",
+"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
+"source": "ttrweekly.com",
+"date": "2026-12-21T23:30+00:00",
 "lang": "English"
 }
 ]

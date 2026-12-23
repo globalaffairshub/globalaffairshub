@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T05:31+00:00",
+"updated": "2026-12-23T07:49+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,16 @@
 }
 ],
 "items": [
+{
+"title": "Read-out from delegation trip to Israel*",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-23T06:56+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Entry into force or application of EU legislation - Key milestones (1 - 31 January 2027)",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2909",
@@ -89,16 +99,6 @@
 "source": "European Commission",
 "region": "Europe",
 "date": "2026-12-21T16:36+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "President von der Leyen visits Serbia to express solidarity following the devastating explosion in Barič.",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-21T08:56+00:00",
 "topics": [
 "Institutions & policy"
 ]

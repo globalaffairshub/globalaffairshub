@@ -1,43 +1,99 @@
 {
 "country": "Croatia",
 "code": "HR",
-"updated": "2026-12-21T11:28+00:00",
+"updated": "2026-12-23T13:43+00:00",
 "local": [
 {
-"title": "Hamas optužio novog izraelskog premijera za nastavak Netanyahuove politike",
-"url": "https://www.index.hr/vijesti/clanak/hamas-optuzio-novog-izraelskog-premijera-za-nastavak-netanyahuove-politike/2870953.aspx?index_tid=1264327&index_ref=naslovnica_vijesti_ostalo_d_1",
+"title": "Znate li koja je stranka u Sabor dovukla najviše žetona ?",
+"url": "https://www.index.hr/vijesti/clanak/znate-li-koja-je-stranka-u-sabor-dovukla-najvise-zetona/2871751.aspx?index_tid=1266791&index_ref=naslovnica_vijesti_ostalo_d_1",
 "source": "index.hr",
-"date": "2026-12-20T17:45+00:00",
+"date": "2026-12-22T18:15+00:00",
 "lang": "Croatian"
 },
 {
-"title": "Rihanna svjedočila o napadu : Bojala sam se za život svoje djece",
-"url": "https://www.index.hr/magazin/clanak/rihanna-svjedocila-o-napadu-bojala-sam-se-za-zivot-svoje-djece/2870862.aspx?index_tid=1264010&index_ref=naslovnica_magazin_najnovije_d",
+"title": "Udruga Sjena : Kažnjavaju osobe zbog obilježja njihova invaliditeta",
+"url": "https://www.index.hr/vijesti/clanak/udruga-sjena-kaznjavaju-osobe-zbog-obiljezja-njihova-invaliditeta/2871795.aspx?index_tid=1266920&index_ref=naslovnica_vijesti_najnovije_d",
 "source": "index.hr",
-"date": "2026-12-20T12:15+00:00",
+"date": "2026-12-22T18:15+00:00",
 "lang": "Croatian"
 },
 {
-"title": "VIDEO SDP i Možemo potpisali koaliciju . Naša vizija RH su riječi nadbiskupa Uzinića",
-"url": "https://www.index.hr/vijesti/clanak/uzivo-sdp-i-mozemo-potpisuju-koaliciju/2870843.aspx?index_ref=homepage_comment_box_d&commentId=12762293",
-"source": "index.hr",
-"date": "2026-12-20T12:15+00:00",
+"title": "FOTO OŠ Zamet obilježila 135 godina djelovanja : Škola na kojoj je izrastao identitet cijelog Zameta",
+"url": "https://www.novilist.hr/rijeka-regija/foto-os-zamet-obiljezila-135-godina-djelovanja-skola-na-kojoj-je-izrastao-identitet-cijelog-zameta/",
+"source": "novilist.hr",
+"date": "2026-12-22T04:00+00:00",
 "lang": "Croatian"
 },
 {
-"title": "Benčić nakon sklapanja koalicije sa SDP - om : Za ovo što radi HDZ su neki išli u zatvor",
-"url": "https://www.dnevno.hr/vijesti/hrvatska/bencic-nakon-sklapanja-koalicije-sa-sdp-om-za-ovo-sto-radi-hdz-su-neki-isli-u-zatvor-3502004/",
-"source": "dnevno.hr",
-"date": "2026-12-20T12:15+00:00",
+"title": "Energetski obnovljena zgrada NK Pomorac u Žuknici",
+"url": "https://www.novilist.hr/rijeka-regija/rijeka/energetski-obnovljena-zgrada-nk-pomorac-u-zuknici/",
+"source": "novilist.hr",
+"date": "2026-12-22T04:00+00:00",
+"lang": "Croatian"
+},
+{
+"title": "Dodijeljena odličja Hrvatskog liječničkog zbora za 2025 . godinu , evo laureata",
+"url": "https://www.novilist.hr/rijeka-regija/dodijeljena-odlicja-hrvatskog-lijecnickog-zbora-za-2025-godinu-evo-laureata/",
+"source": "novilist.hr",
+"date": "2026-12-22T04:00+00:00",
+"lang": "Croatian"
+},
+{
+"title": "Stižu velike promjene koje bi mnogim hrvatskim obiteljima mogle olakšati život",
+"url": "https://www.tportal.hr/vijesti/clanak/stizu-velike-promjene-koje-bi-mnogim-hrvatskim-obiteljima-mogle-olaksati-zivot-20261221",
+"source": "tportal.hr",
+"date": "2026-12-22T04:00+00:00",
+"lang": "Croatian"
+},
+{
+"title": "HDZ tvrdi - Partija i Platforma najavom smjene Turudića žele zaštititi vlastite dužnosnike",
+"url": "https://net.hr/danas/vijesti/hdz-tvrdi-partija-i-platforma-najavom-smjene-turudica-zele-zastititi-vlastite-duznosnike-c9ab9f1b-fd8b-11f1-96ed-9600040c8f8e",
+"source": "net.hr",
+"date": "2026-12-21T23:30+00:00",
+"lang": "Croatian"
+},
+{
+"title": "Hajdaš Dončić : Benčić će mi biti jedna od najboljih suradnica",
+"url": "https://www.telegram.hr/politika-kriminal/hajdas-doncic-otkrio-prva-tri-poteza-ako-dode-na-vlast-odgovorio-i-na-pitanje-tko-je-stvarni-lider-u-koaliciji/",
+"source": "telegram.hr",
+"date": "2026-12-21T23:15+00:00",
+"lang": "Croatian"
+},
+{
+"title": "Riječki aerodrom jedva puni avione , a država bi preko njega spašavala Croatia Airlines s 242 milijuna eura gubitka",
+"url": "https://www.novilist.hr/novosti/rijecki-aerodrom-jedva-puni-avione-a-drzava-bi-preko-njega-spasavala-croatia-airlines-s-242-milijuna-eura-gubitka/",
+"source": "novilist.hr",
+"date": "2026-12-21T23:15+00:00",
+"lang": "Croatian"
+},
+{
+"title": "Siniša Hajdaš Dončić nema zlatnu auru karizme",
+"url": "https://www.telegram.hr/komentari/sdp-i-mozemo-za-premijerskog-kandidata-odabrali-su-covjeka-bez-karizme-je-li-to-kockanje-racionalno/",
+"source": "telegram.hr",
+"date": "2026-12-21T23:15+00:00",
+"lang": "Croatian"
+},
+{
+"title": "Tomašević : Turudić se ponaša kao političar",
+"url": "https://www.telegram.hr/politika-kriminal/tomasevic-se-osvrnuo-na-izjavu-svog-prometnog-ideologa-o-autima-kao-luksuzu-zestoko-prozvao-turudica/",
+"source": "telegram.hr",
+"date": "2026-12-21T23:15+00:00",
+"lang": "Croatian"
+},
+{
+"title": "HDZ : Partija i Platforma najavom smjene Turudića žele zaštititi vlastite dužnosnike",
+"url": "https://www.novilist.hr/novosti/hdz-partija-i-platforma-najavom-smjene-turudica-zele-zastititi-vlastite-duznosnike/",
+"source": "novilist.hr",
+"date": "2026-12-21T23:15+00:00",
 "lang": "Croatian"
 }
 ],
 "intl": [
 {
-"title": "A Swiss at the top of the Council of Europe",
-"url": "https://www.swissinfo.ch/eng/swiss-democracy/a-swiss-at-the-top-of-the-council-of-europe/81366532",
-"source": "swissinfo.ch",
-"date": "2026-12-17T10:00+00:00",
+"title": "Hainan expands visa - free access",
+"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
+"source": "ttrweekly.com",
+"date": "2026-12-21T23:30+00:00",
 "lang": "English"
 }
 ]

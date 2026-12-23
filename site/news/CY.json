@@ -1,22 +1,50 @@
 {
 "country": "Cyprus",
 "code": "CY",
-"updated": "2026-12-21T13:44+00:00",
+"updated": "2026-12-23T13:43+00:00",
 "local": [
 {
-"title": "Υποκλοπές : Στο επίκεντρο οι ενστάσεις Ντίλιαν – Λαβράνου",
-"url": "https://kathimerini.com.cy/gr/ellada/ypoklopes-sto-epikentro-oi-enstaseis-ntilian-%E2%80%93-labranoy",
-"source": "kathimerini.com.cy",
-"date": "2026-12-21T06:15+00:00",
+"title": "Τραγωδία στο Περού : Τουλάχιστον 23 νεκροί από νέα κατολίσθηση",
+"url": "https://www.sigmalive.com/news/international/1342923/traghodia-sto-perou-toylakhiston-23-nekri-apo-nea-katolisthisi",
+"source": "sigmalive.com",
+"date": "2026-12-22T18:15+00:00",
 "lang": "Greek"
+},
+{
+"title": "ΗΠΑ : Ο Τραμπ θα αγοράσει την ιστορική έδρα του Ερυθρού Σταυρού για $25 εκατ .",
+"url": "https://www.sigmalive.com/news/international/1342928/hpa-o-tramp-tha-aghorasei-tin-istoriki-edra-toy-erithrou-staurou-ghia-25-ekat",
+"source": "sigmalive.com",
+"date": "2026-12-22T18:15+00:00",
+"lang": "Greek"
+},
+{
+"title": "Asgari ücret masası Ocak ın ilk haftası toplanmalı",
+"url": "https://www.yeniduzen.com/asgari-ucret-masasi-ocakin-ilk-haftasi-toplanmali-203003h.htm",
+"source": "yeniduzen.com",
+"date": "2026-12-21T23:15+00:00",
+"lang": "Turkish"
 }
 ],
 "intl": [
 {
-"title": "World News : Three Black Sea ships hit",
-"url": "https://www.gdnonline.com:443/Details/1416278",
-"source": "gdnonline.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "Turkish president meets former TRNC premier in Ankara",
+"url": "https://aa.com.tr/en/turkiye/turkish-president-meets-former-trnc-premier-in-ankara/4167619",
+"source": "aa.com.tr",
+"date": "2026-12-22T18:15+00:00",
+"lang": "English"
+},
+{
+"title": "Exclusive : Georgia Lone Holdout To US - Swiss Deal On OSCE Leadership",
+"url": "https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html",
+"source": "rferl.org",
+"date": "2026-12-22T04:00+00:00",
+"lang": "English"
+},
+{
+"title": "Hainan expands visa - free access",
+"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
+"source": "ttrweekly.com",
+"date": "2026-12-21T23:30+00:00",
 "lang": "English"
 }
 ]

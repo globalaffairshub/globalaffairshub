@@ -1,17 +1,13 @@
 {
-"updated": "2026-12-23T03:29+00:00",
+"updated": "2026-12-23T05:19+00:00",
 "countries": {
-"AU": {
-"name": "Australia",
-"count": 20
-},
-"GR": {
-"name": "Greece",
+"AT": {
+"name": "Austria",
 "count": 16
 },
-"ZM": {
-"name": "Zambia",
-"count": 1
+"AZ": {
+"name": "Azerbaijan",
+"count": 16
 },
 "MA": {
 "name": "Morocco",
@@ -32,10 +28,6 @@
 "SI": {
 "name": "Slovenia",
 "count": 7
-},
-"AZ": {
-"name": "Azerbaijan",
-"count": 13
 },
 "CR": {
 "name": "Costa Rica",
@@ -233,10 +225,6 @@
 "name": "Vietnam",
 "count": 14
 },
-"AT": {
-"name": "Austria",
-"count": 11
-},
 "MT": {
 "name": "Malta",
 "count": 2
@@ -264,6 +252,10 @@
 "ZW": {
 "name": "Zimbabwe",
 "count": 2
+},
+"ZM": {
+"name": "Zambia",
+"count": 1
 },
 "LB": {
 "name": "Lebanon",
@@ -360,6 +352,10 @@
 "MX": {
 "name": "Mexico",
 "count": 23
+},
+"GR": {
+"name": "Greece",
+"count": 16
 },
 "HT": {
 "name": "Haiti",
@@ -472,6 +468,10 @@
 "DE": {
 "name": "Germany",
 "count": 24
+},
+"AU": {
+"name": "Australia",
+"count": 20
 },
 "PT": {
 "name": "Portugal",

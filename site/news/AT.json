@@ -1,85 +1,120 @@
 {
 "country": "Austria",
 "code": "AT",
-"updated": "2026-12-21T05:28+00:00",
+"updated": "2026-12-23T05:19+00:00",
 "local": [
 {
-"title": "Sterbende Schweine verarbeitet – Mega - Fleischskandal ! Jetzt folgen erste Festnahmen",
-"url": "https://www.heute.at/s/mega-fleischskandal-jetzt-folgen-erste-festnahmen-120299549",
-"source": "heute.at",
-"date": "2026-12-20T17:45+00:00",
-"lang": "German"
-},
-{
-"title": "Finanzspritze für Gemüse – Nach Ardo - Aus : Millionen für heimischen Spinat",
-"url": "https://www.heute.at/s/nach-ardo-aus-millionen-fuer-heimischen-spinat-120299526",
-"source": "heute.at",
-"date": "2026-12-20T17:45+00:00",
-"lang": "German"
-},
-{
-"title": "Schütze festgenommen – Ein Toter nach Schüssen ! Bluttat bei Hisbollah - Demo",
-"url": "https://www.heute.at/s/ein-toter-nach-schuessen-bluttat-bei-hisbollah-demo-120299509",
-"source": "heute.at",
-"date": "2026-12-20T17:45+00:00",
-"lang": "German"
-},
-{
-"title": "Nach VfGH - Urteil – Einzige Möglichkeit – DSN hält an Bundestrojaner fest",
-"url": "https://www.heute.at/s/einzige-moeglichkeit-dsn-haelt-an-bundestrojaner-fest-120299273",
-"source": "heute.at",
-"date": "2026-12-20T17:45+00:00",
-"lang": "German"
-},
-{
-"title": "Schumann gibt Ausblick – Neue Pension , Gratis - Impfen , mehr Geld – das kommt 2027",
-"url": "https://www.heute.at/s/neue-pension-gratis-impfen-mehr-geld-das-kommt-2027-120299522",
-"source": "heute.at",
-"date": "2026-12-20T17:45+00:00",
-"lang": "German"
-},
-{
-"title": "„ Bahnschranke in Bruneck bleibt weiterhin ein Verkehrshindernis",
-"url": "https://www.unsertirol24.com/2026/12/20/bahnschranke-in-bruneck-bleibt-weiterhin-ein-verkehrshindernis/",
-"source": "unsertirol24.com",
-"date": "2026-12-20T12:15+00:00",
-"lang": "German"
-},
-{
-"title": "Wien übernimmt Bundesratsvorsitz : Präsident Sandro Beer rückt das Thema Arbeit in den Fokus",
-"url": "https://www.meinbezirk.at/c-politik/praesident-sandro-beer-rueckt-das-thema-arbeit-in-den-fokus_a9070586",
+"title": "Innsbrucks Hochschulen : Mehr als die Hälfte der Studierenden kommt aus dem Ausland",
+"url": "https://www.meinbezirk.at/innsbruck/c-lokales/mehr-als-die-haelfte-der-studierenden-kommt-aus-dem-ausland_a9088023",
 "source": "meinbezirk.at",
-"date": "2026-12-19T08:30+00:00",
+"date": "2026-12-22T18:15+00:00",
 "lang": "German"
 },
 {
-"title": "Team Kärnten tritt in Klagenfurt nicht an",
-"url": "https://kaernten.orf.at/stories/3384319/",
-"source": "kaernten.orf.at",
-"date": "2026-12-19T08:30+00:00",
+"title": "Bundesweite Grundlage : Neuer Kindergartenplan soll ab 2027 österreichweit gelten",
+"url": "https://www.meinbezirk.at/c-politik/neuer-kindergartenplan-soll-ab-2027-oesterreichweit-gelten_a9087765",
+"source": "meinbezirk.at",
+"date": "2026-12-22T18:15+00:00",
+"lang": "German"
+},
+{
+"title": "Freiheit oder Tod ( Kriegsdrama ): Dienstag , 22 . 12 ., 18 : 35 , Silverline",
+"url": "https://www.tele.at/tv-programm/sendungen/175509/freiheit-oder-tod",
+"source": "tele.at",
+"date": "2026-12-22T18:15+00:00",
+"lang": "German"
+},
+{
+"title": "Eisenkot erstmals bei Trump : Iran und Gaza im Fokus | Tiroler Tageszeitung – Aktuelle Nachrichten auf tt . com",
+"url": "https://www.tt.com/artikel/30949645/eisenkot-erstmals-bei-trump-iran-und-gaza-im-fokus",
+"source": "tt.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "German"
+},
+{
+"title": "Wer hat den Vorsorgekassen dieses Gesetz eingebrockt ?",
+"url": "https://www.diepresse.com/41569983/wer-hat-den-vorsorgekassen-dieses-gesetz-eingebrockt",
+"source": "diepresse.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "German"
+},
+{
+"title": "Kompatscher will durchdienen , offen bei anderen SVP - Plänen | Tiroler Tageszeitung – Aktuelle Nachrichten auf tt . com",
+"url": "https://www.tt.com/artikel/30949643/kompatscher-will-durchdienen-offen-bei-anderen-svp-plaenen",
+"source": "tt.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "German"
+},
+{
+"title": "Scharfe Kritik der Grünen – Patienten warten bis zu 10 Wochen auf Geld von Kasse",
+"url": "https://www.heute.at/s/wahlaerzte-ministerin-schumann-im-blindflug-unterwegs-120299969",
+"source": "heute.at",
+"date": "2026-12-22T06:30+00:00",
+"lang": "German"
+},
+{
+"title": "Suppenbus - Schlangen länger – Caritas - Chef : Sozialhilfe - Reform ist ein Sündenfall",
+"url": "https://www.heute.at/s/caritas-chef-sozialhilfe-reform-ist-ein-suendenfall-120300002",
+"source": "heute.at",
+"date": "2026-12-22T06:30+00:00",
+"lang": "German"
+},
+{
+"title": "USA greifen iranische Ziele im Irak an | Tiroler Tageszeitung – Aktuelle Nachrichten auf tt . com",
+"url": "https://www.tt.com/artikel/30949636/usa-greifen-iranische-ziele-im-irak-an",
+"source": "tt.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "German"
+},
+{
+"title": "Erwin Pröll von Umsicht Stockers beeindruckt | Tiroler Tageszeitung – Aktuelle Nachrichten auf tt . com",
+"url": "https://www.tt.com/artikel/30949644/erwin-proell-von-umsicht-stockers-beeindruckt",
+"source": "tt.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "German"
+},
+{
+"title": "Staat füllt Fonds – 30 Millionen Euro gegen Armut – dafür gibt jetzt Geld",
+"url": "https://www.heute.at/s/30-millionen-euro-gegen-armut-dafuer-gibts-jetzt-geld-120300104",
+"source": "heute.at",
+"date": "2026-12-22T06:30+00:00",
+"lang": "German"
+},
+{
+"title": "Kindergärten bekommen neuen bundesweiten Lehrplan | Tiroler Tageszeitung – Aktuelle Nachrichten auf tt . com",
+"url": "https://www.tt.com/artikel/30949642/kindergaerten-bekommen-neuen-bundesweiten-lehrplan",
+"source": "tt.com",
+"date": "2026-12-22T06:30+00:00",
 "lang": "German"
 }
 ],
 "intl": [
 {
-"title": "Evening Shade Resistance Rising Friday , December 18 , 2026",
-"url": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026/",
-"source": "dailykos.com",
-"date": "2026-12-19T01:00+00:00",
+"title": "Brevanta Communications wins Davos mandate , appointed PR Partner for Encubay India Rising Summit 2027",
+"url": "https://news.webindia123.com/news/Articles/Business/20261222/4536054.html",
+"source": "news.webindia123.com",
+"date": "2026-12-22T06:30+00:00",
 "lang": "English"
 },
 {
-"title": "EQS - Adhoc : Steyr Motors AG : Information on the ongoing public tender offer by SMOT Acquisition GmbH",
-"url": "https://www.ots.at/presseaussendung/EQS_20261218_EQS0012/eqs-adhoc-steyr-motors-ag-information-on-the-ongoing-public-tender-offer-by-smot-acquisition-gmbh",
-"source": "ots.at",
-"date": "2026-12-19T01:00+00:00",
+"title": "Exclusive : Georgia Lone Holdout To US - Swiss Deal On OSCE Leadership",
+"url": "https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html",
+"source": "rferl.org",
+"date": "2026-12-22T04:00+00:00",
 "lang": "English"
 },
 {
-"title": "A Swiss at the top of the Council of Europe",
-"url": "https://www.swissinfo.ch/eng/swiss-democracy/a-swiss-at-the-top-of-the-council-of-europe/81366532",
-"source": "swissinfo.ch",
-"date": "2026-12-17T10:00+00:00",
+"title": "Hainan expands visa - free access",
+"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
+"source": "ttrweekly.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "English"
+},
+{
+"title": "Bitget Secures MiCA License in Austria to Expand Across Europe",
+"url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion",
+"source": "cointelegraph.com",
+"date": "2026-12-21T13:15+00:00",
 "lang": "English"
 }
 ]

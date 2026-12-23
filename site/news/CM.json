@@ -1,22 +1,43 @@
 {
 "country": "Cameroon",
 "code": "CM",
-"updated": "2026-12-21T09:37+00:00",
+"updated": "2026-12-23T09:30+00:00",
 "local": [
 {
-"title": "HYSACAM Taps Military Expertise to Improve Waste Collection Capacity",
-"url": "https://www.businessincameroon.com/public-management/1612-17410-hysacam-taps-military-expertise-to-improve-waste-collection-capacity",
-"source": "businessincameroon.com",
-"date": "2026-12-16T21:15+00:00",
+"title": "Chroniques : L élu quon attend",
+"url": "http://www.cameroon-tribune.cm/article.html/83759/fr.html/chroniques-lelu-quon-attend",
+"source": "cameroon-tribune.cm",
+"date": "2026-12-22T06:30+00:00",
+"lang": "French"
+},
+{
+"title": "Protest at Cameroon Embassy in Brussels Turns Violent , Two Police Officers Injured and Ten Arrested",
+"url": "https://www.cameroononline.org/protest-at-cameroons-embassy-in-brussels-turns-violent-two-police-officers-injured-and-ten-arrested/",
+"source": "cameroononline.org",
+"date": "2026-12-22T06:30+00:00",
 "lang": "English"
+},
+{
+"title": "Un accompagnement nécessaire",
+"url": "http://www.cameroon-tribune.cm/article.html/30221/fr.html/un-accompagnement-necessaire",
+"source": "cameroon-tribune.cm",
+"date": "2026-12-21T23:30+00:00",
+"lang": "French"
 }
 ],
 "intl": [
 {
-"title": "HYSACAM Taps Military Expertise to Improve Waste Collection Capacity",
-"url": "https://www.businessincameroon.com/public-management/1612-17410-hysacam-taps-military-expertise-to-improve-waste-collection-capacity",
-"source": "businessincameroon.com",
-"date": "2026-12-16T21:15+00:00",
+"title": "Protest at Cameroon Embassy in Brussels Turns Violent , Two Police Officers Injured and Ten Arrested",
+"url": "https://www.cameroononline.org/protest-at-cameroons-embassy-in-brussels-turns-violent-two-police-officers-injured-and-ten-arrested/",
+"source": "cameroononline.org",
+"date": "2026-12-22T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "TO RESTORE ECOWAS , NIAMEY BECKONS FOR TINUBU – THISDAYLIVE",
+"url": "https://www.thisdaylive.com/2026/12/22/to-restore-ecowas-niamey-beckons-for-tinubu/",
+"source": "thisdaylive.com",
+"date": "2026-12-22T01:15+00:00",
 "lang": "English"
 }
 ]

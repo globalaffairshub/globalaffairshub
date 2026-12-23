@@ -1,17 +1,29 @@
 {
-"updated": "2026-12-23T07:49+00:00",
+"updated": "2026-12-23T09:30+00:00",
 "countries": {
-"ZW": {
-"name": "Zimbabwe",
-"count": 8
+"BA": {
+"name": "Bosnia and Herzegovina",
+"count": 0
 },
-"BE": {
-"name": "Belgium",
-"count": 9
+"BR": {
+"name": "Brazil",
+"count": 17
 },
-"BO": {
-"name": "Bolivia",
-"count": 13
+"BG": {
+"name": "Bulgaria",
+"count": 14
+},
+"CV": {
+"name": "Cabo Verde",
+"count": 2
+},
+"KH": {
+"name": "Cambodia",
+"count": 7
+},
+"CM": {
+"name": "Cameroon",
+"count": 5
 },
 "MA": {
 "name": "Morocco",
@@ -20,10 +32,6 @@
 "ET": {
 "name": "Ethiopia",
 "count": 3
-},
-"BG": {
-"name": "Bulgaria",
-"count": 10
 },
 "MD": {
 "name": "Moldova",
@@ -77,6 +85,10 @@
 "name": "Romania",
 "count": 15
 },
+"BE": {
+"name": "Belgium",
+"count": 9
+},
 "CL": {
 "name": "Chile",
 "count": 4
@@ -84,10 +96,6 @@
 "UG": {
 "name": "Uganda",
 "count": 7
-},
-"KH": {
-"name": "Cambodia",
-"count": 3
 },
 "HU": {
 "name": "Hungary",
@@ -217,6 +225,10 @@
 "name": "Afghanistan",
 "count": 14
 },
+"BO": {
+"name": "Bolivia",
+"count": 13
+},
 "JP": {
 "name": "Japan",
 "count": 24
@@ -253,6 +265,10 @@
 "name": "United States",
 "count": 24
 },
+"ZW": {
+"name": "Zimbabwe",
+"count": 8
+},
 "ZM": {
 "name": "Zambia",
 "count": 1
@@ -288,10 +304,6 @@
 "RS": {
 "name": "Serbia",
 "count": 20
-},
-"BA": {
-"name": "Bosnia and Herzegovina",
-"count": 0
 },
 "IL": {
 "name": "Israel",
@@ -341,10 +353,6 @@
 "name": "Tajikistan",
 "count": 1
 },
-"CV": {
-"name": "Cabo Verde",
-"count": 2
-},
 "GH": {
 "name": "Ghana",
 "count": 24
@@ -360,10 +368,6 @@
 "HT": {
 "name": "Haiti",
 "count": 4
-},
-"CM": {
-"name": "Cameroon",
-"count": 2
 },
 "CO": {
 "name": "Colombia",
@@ -448,10 +452,6 @@
 "UZ": {
 "name": "Uzbekistan",
 "count": 4
-},
-"BR": {
-"name": "Brazil",
-"count": 17
 },
 "CA": {
 "name": "Canada",

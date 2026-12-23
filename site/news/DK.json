@@ -1,43 +1,92 @@
 {
 "country": "Denmark",
 "code": "DK",
-"updated": "2026-12-21T15:28+00:00",
+"updated": "2026-12-23T15:29+00:00",
 "local": [
 {
-"title": "Den nye Region Østdanmark kommer til at have to akutnumre",
-"url": "https://www.kristeligt-dagblad.dk/danmark/den-nye-region-oestdanmark-kommer-til-have-akutnumre",
-"source": "kristeligt-dagblad.dk",
-"date": "2026-12-21T06:15+00:00",
+"title": "23 døde efter mudderskred i Peru",
+"url": "https://www.bt.dk/udland/23-doede-efter-mudderskred-i-peru",
+"source": "bt.dk",
+"date": "2026-12-22T18:15+00:00",
 "lang": "Danish"
 },
 {
-"title": "Voldsomme demonstrationer i Israel : Netanyahu er desperat",
-"url": "https://www.dr.dk/nyheder/udland/voldsomme-demonstrationer-i-israel-netanyahu-er-desperat",
+"title": "Ukraine angriber bro",
+"url": "https://ekstrabladet.dk/nyheder/ukraine-angriber-bro-med-forbindelse-til-krimhalvoeen/11391878",
+"source": "ekstrabladet.dk",
+"date": "2026-12-22T06:30+00:00",
+"lang": "Danish"
+},
+{
+"title": "Regeringens plan for datacentre bliver forsinket",
+"url": "https://www.bt.dk/politik/regeringens-plan-for-datacentre-bliver-forsinket",
+"source": "bt.dk",
+"date": "2026-12-22T06:30+00:00",
+"lang": "Danish"
+},
+{
+"title": "Joachim B . Olsen opfordrer Zenia Stampe : Bliv væk fra Kongens fest",
+"url": "https://www.bt.dk/politik/joachim-b-olsen-opfordrer-zenia-stampe-bliv-vaek-fra-kongens-fest",
+"source": "bt.dk",
+"date": "2026-12-22T06:30+00:00",
+"lang": "Danish"
+},
+{
+"title": "Efter afsløring : Udskyder godkendelse af Bojes regnskab",
+"url": "https://ekstrabladet.dk/nyheder/samfund/efter-afsloering-udskyder-godkendelse-af-bojes-regnskab/11391875",
+"source": "ekstrabladet.dk",
+"date": "2026-12-22T06:30+00:00",
+"lang": "Danish"
+},
+{
+"title": "11 afstemninger og stadig ingen ny FN - chef . Hvad splitter stormagterne ?",
+"url": "https://www.dr.dk/nyheder/udland/11-afstemninger-og-stadig-ingen-ny-fn-chef-hvad-splitter-stormagterne",
 "source": "dr.dk",
-"date": "2026-12-20T17:45+00:00",
+"date": "2026-12-22T04:00+00:00",
 "lang": "Danish"
 },
 {
-"title": "Bent Stuckert er død : Blev 83 år",
-"url": "https://www.seoghoer.dk/nyheder/bent-stuckert-er-doed-blev-83-aar",
-"source": "seoghoer.dk",
-"date": "2026-12-20T12:15+00:00",
+"title": "Nordkoreas leder vil styrke landets arsenal af atomvåben",
+"url": "https://www.kristeligt-dagblad.dk/udland/nordkoreas-leder-vil-styrke-landets-arsenal-af-atomvaaben",
+"source": "kristeligt-dagblad.dk",
+"date": "2026-12-22T04:00+00:00",
+"lang": "Danish"
+},
+{
+"title": "Australiere advares om risiko for ny bølge af cyberangreb",
+"url": "https://www.bt.dk/udland/australiere-advares-om-risiko-for-ny-boelge-af-cyberangreb",
+"source": "bt.dk",
+"date": "2026-12-22T01:15+00:00",
+"lang": "Danish"
+},
+{
+"title": "Irans Revolutionsgarde : Vi har angrebet amerikansk mål i Kuwait",
+"url": "https://www.bt.dk/udland/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+"source": "bt.dk",
+"date": "2026-12-22T01:15+00:00",
 "lang": "Danish"
 }
 ],
 "intl": [
 {
-"title": "India and EU deepen research ties with Horizon Europe deal",
-"url": "https://thepienews.com/india-and-eu-deepen-research-ties-with-horizon-europe-deal/",
-"source": "thepienews.com",
-"date": "2026-12-21T13:15+00:00",
+"title": "Greenland PM says plan made in case he was seized by US – Ghanamma . com",
+"url": "https://www.ghanamma.com/2026/12/22/greenlands-pm-says-plan-made-in-case-he-was-seized-by-us-20/",
+"source": "ghanamma.com",
+"date": "2026-12-22T04:00+00:00",
 "lang": "English"
 },
 {
-"title": "Non - U . S . exports soar as Canada works to diversify its global trade tries",
-"url": "https://www.niagarafallsreview.ca/business/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_002124d2-596e-5da4-86b3-cd93591f980e.html",
-"source": "niagarafallsreview.ca",
-"date": "2026-12-20T12:15+00:00",
+"title": "Hainan expands visa - free access",
+"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
+"source": "ttrweekly.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "English"
+},
+{
+"title": "Ukraine Takes Down Putin Bridge to Crimea With Missiles",
+"url": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
+"source": "foreignpolicy.com",
+"date": "2026-12-21T23:15+00:00",
 "lang": "English"
 }
 ]

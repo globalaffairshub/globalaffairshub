@@ -1,7 +1,7 @@
 {
 "country": "Estonia",
 "code": "EE",
-"updated": "2026-12-21T15:28+00:00",
+"updated": "2026-12-23T15:29+00:00",
 "local": [
 {
 "title": "OTSEBLOGI | Zelenskõi : olen valmis ametist lahkuma , kui Venemaa lõpetab sõja",
@@ -13,10 +13,31 @@
 ],
 "intl": [
 {
-"title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
-"url": "https://wsau.com/2026/12/19/russian-state-backed-blockbuster-glorifies-tsar-praised-by-putin-for-war-of-conquest/",
-"source": "wsau.com",
-"date": "2026-12-19T08:30+00:00",
+"title": "Estonia considers lowering conscription preparation age to 16",
+"url": "https://news.az/news/estonia-considers-lowering-conscription-preparation-age-to-16",
+"source": "news.az",
+"date": "2026-12-22T18:15+00:00",
+"lang": "English"
+},
+{
+"title": "Hainan expands visa - free access",
+"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
+"source": "ttrweekly.com",
+"date": "2026-12-21T23:30+00:00",
+"lang": "English"
+},
+{
+"title": "Romania faces full spectrum of Russian hybrid warfare as drone attacks intensify",
+"url": "https://abc17news.com/news/national-world/cnn-world/2026/12/21/romania-faces-full-spectrum-of-russian-hybrid-warfare-as-drone-attacks-intensify/",
+"source": "abc17news.com",
+"date": "2026-12-21T23:15+00:00",
+"lang": "English"
+},
+{
+"title": "Ukraine Takes Down Putin Bridge to Crimea With Missiles",
+"url": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
+"source": "foreignpolicy.com",
+"date": "2026-12-21T23:15+00:00",
 "lang": "English"
 }
 ]

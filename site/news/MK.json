@@ -1,13 +1,34 @@
 {
 "country": "North Macedonia",
 "code": "MK",
-"updated": "2026-12-22T07:49+00:00",
+"updated": "2026-12-24T11:28+00:00",
 "local": [
 {
-"title": "Повеќе од 660 уапсени на протестите во Франција , полицијата употреби солзавец",
-"url": "https://libertas.mk/pove-e-od-660-uapseni-na-protestite-vo-francija-policijata-upotrebi-solzavec/",
-"source": "libertas.mk",
-"date": "2026-12-20T12:15+00:00",
+"title": "До 100 деца дневно на преглед во Куманово , дел хоспитализирани поради респираторни инфекции",
+"url": "https://mkd.mk/makedonija/do-100-deca-dnevno-na-pregled-vo-kumanovo-del-hospitalizirani-poradi-respiratorni-infekcii/",
+"source": "mkd.mk",
+"date": "2026-12-23T14:30+00:00",
+"lang": "Macedonian"
+},
+{
+"title": "Божиќна честитка за католичките верници од скопскиот бискуп Киро Стојанов",
+"url": "https://mkd.mk/makedonija/bozhikjna-chestitka-za-katolichkite-vernici-od-skopskiot-biskup-kiro-stojanov/",
+"source": "mkd.mk",
+"date": "2026-12-23T14:30+00:00",
+"lang": "Macedonian"
+},
+{
+"title": "Левица бара одговорност од ЕСМ и надлежните министерства , тврди дека се случил екоцид во Тиквешијата",
+"url": "https://mkd.mk/makedonija/levica-bara-odgovornost-od-esm-i-nadlezhnite-ministerstva-tvrdi-deka-se-sluchil-ekocid-vo-tikveshijata/",
+"source": "mkd.mk",
+"date": "2026-12-23T14:30+00:00",
+"lang": "Macedonian"
+},
+{
+"title": "ХРИСТОВИОТ МИР НЕКА СЕ ВСЕЛИ ВО НАШИТЕ ДОМОВИ",
+"url": "https://vecer.mk/life/khristoviot-mir-neka-se-vseli-vo-nashite-domovi",
+"source": "vecer.mk",
+"date": "2026-12-23T14:30+00:00",
 "lang": "Macedonian"
 }
 ],

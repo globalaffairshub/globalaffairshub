@@ -1,90 +1,62 @@
 {
 "country": "Morocco",
 "code": "MA",
-"updated": "2026-12-22T05:19+00:00",
+"updated": "2026-12-24T07:49+00:00",
 "local": [
 {
-"title": "طهران تبحث عن موطئ قدم بإفريقيا",
-"url": "https://www.hespress.com/%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D9%85%D9%88%D8%B7%D8%A6-%D9%82%D8%AF%D9%85-%D8%A8%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-1859716.html",
+"title": "غلاء البصل يثقل كاهل المغاربة .. 5 دراهم في الجملة و 12 درهما في التقسيط ، و الرخا كاين غير فالبرلمان",
+"url": "https://www.akhbarona.com/economy/438114.html",
+"source": "akhbarona.com",
+"date": "2026-12-23T21:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "تحت وقع الضغط والفضيحة .. غالي يرضخ ويوافق على أداء فاتورة علاجه بإسبانيا",
+"url": "https://www.akhbarona.com/world/438113.html",
+"source": "akhbarona.com",
+"date": "2026-12-23T21:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "الطماطم والبصل فوق 12 درهما .. موجة الغلاء تتواصل رغم حديث المنصوري عن انخفاض الأسعار",
+"url": "https://www.akhbarona.com/economy/438118.html",
+"source": "akhbarona.com",
+"date": "2026-12-23T21:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "Tripoli Rejects Saddam Haftar as Eastern Army Commander – Medafrica Times",
+"url": "https://medafricatimes.com/47601-tripoli-rejects-saddam-haftar-as-eastern-army-commander.html",
+"source": "medafricatimes.com",
+"date": "2026-12-23T14:30+00:00",
+"lang": "English"
+},
+{
+"title": "Même après 60 ans aux Pays - Bas , les Marocains restent des « éternels étrangers », dénonce une universitaire",
+"url": "https://www.bladi.net/pays-bas-marocains-restent-eternels-etrangers-denonce-universitaire,125750.html",
+"source": "bladi.net",
+"date": "2026-12-22T18:15+00:00",
+"lang": "French"
+},
+{
+"title": "مخرجات لقاء الصحة والقطاع الخاص .. مراجعة التعريفة وتحسين الاستقبال",
+"url": "https://www.hespress.com/%D9%85%D8%AE%D8%B1%D8%AC%D8%A7%D8%AA-%D9%84%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%88%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D9%85%D8%B1%D8%A7%D8%AC-1859955.html",
 "source": "hespress.com",
-"date": "2026-12-22T04:00+00:00",
+"date": "2026-12-22T18:15+00:00",
 "lang": "Arabic"
 },
 {
-"title": "ماذا سيحمل وليد الركراكي في جعبته لمشروع رين الفرنسي ؟",
-"url": "https://www.almountakhab.com/node/16234353",
-"source": "almountakhab.com",
-"date": "2026-12-22T01:15+00:00",
-"lang": "Arabic"
-},
-{
-"title": "Irak : un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe , H24info",
-"url": "https://h24info.ma/economie/international-economie/irak-kataeb-hezbollah-iraniens/",
-"source": "h24info.ma",
-"date": "2026-12-22T01:15+00:00",
+"title": "Hyundai prépare une usine en Algérie et détient un tiers du fabricant des chars convoités par le Maroc",
+"url": "https://www.bladi.net/hyundai-prepare-usine-algerie-detient-tiers-fabricant-chars-convoites,125745.html",
+"source": "bladi.net",
+"date": "2026-12-22T18:15+00:00",
 "lang": "French"
 },
 {
-"title": "Élections 2027 : Laftit présente des projets de loi pour moderniser les scrutins , H24info",
-"url": "https://h24info.ma/maroc/elections-2027-laftit-loi-scrutins/",
-"source": "h24info.ma",
-"date": "2026-12-22T01:15+00:00",
-"lang": "French"
-},
-{
-"title": "رمضان .. المنصوري تعد بخفض اللحوم إلى 85 درهما .. ولجوء لاستيراد الحليب المجفف – أحداث . أنفو",
-"url": "http://www.ahdath.info/%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D9%8A-%D8%AA%D8%B9%D8%AF-%D8%A8%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D9%84%D8%AD%D9%88%D9%85-%D8%A5%D9%84%D9%89-85-%D8%AF%D8%B1/",
+"title": "لفتيت والبيجيدي .. سجال ساخن في البرلمان حول محاضر الانتخابات .. – أحداث . أنفو",
+"url": "https://www.ahdath.info/%D9%84%D9%81%D8%AA%D9%8A%D8%AA-%D9%88%D8%A7%D9%84%D8%A8%D9%8A%D8%AC%D9%8A%D8%AF%D9%8A-%D8%B3%D8%AC%D8%A7%D9%84-%D8%B3%D8%A7%D8%AE%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86/",
 "source": "ahdath.info",
-"date": "2026-12-21T23:15+00:00",
-"lang": "Arabic"
-},
-{
-"title": "Ile Maurice : Compensation salariale de près de 21 USD pour tous les salariés du pays dès début 2027 ( Officiel ) – Le Magazine du Manager",
-"url": "https://lemagazinedumanager.com/29057-ile-maurice-compensation-salariale-de-pres-de-21-usd-pour-tous-les-salaries-du-pays-des-debut-2027-officiel.html",
-"source": "lemagazinedumanager.com",
-"date": "2026-12-21T23:15+00:00",
-"lang": "French"
-},
-{
-"title": "Sénégal / Dette interne : Promesse présidentielle autour du calendrier de règlement de la dette de lEtat au titre de lannée 2026 – Le Magazine du Manager",
-"url": "https://lemagazinedumanager.com/29060-senegal-dette-interne-promesse-presidentielle-autour-du-calendrier-de-reglement-de-la-dette-de-letat-au-titre-de-lannee-2026.html",
-"source": "lemagazinedumanager.com",
-"date": "2026-12-21T23:15+00:00",
-"lang": "French"
-},
-{
-"title": "من سحر المسلسلات إلى قسوة الواقع .. حين تتحول جنسية الزوج إلى مصدر للتباهي لدى بعض المغربيات",
-"url": "https://www.akhbarona.com/social/437930.html",
-"source": "akhbarona.com",
-"date": "2026-12-20T17:45+00:00",
-"lang": "Arabic"
-},
-{
-"title": "بعد الانتخابات الإسبانية .. جمعية حقوقية تكشف تسارع وتيرة ترحيل المهاجرين من سبتة المحتلة",
-"url": "https://www.akhbarona.com/social/437927.html",
-"source": "akhbarona.com",
-"date": "2026-12-20T17:45+00:00",
-"lang": "Arabic"
-},
-{
-"title": "قضية أستاذ السعادة",
-"url": "https://www.hespress.com/%D9%82%D8%B6%D9%8A%D8%A9-%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D8%AF%D8%A9-1858611.html",
-"source": "hespress.com",
-"date": "2026-12-20T12:15+00:00",
-"lang": "Arabic"
-},
-{
-"title": "الأردن ينفذ أكبر عملية إعدام منذ 2017",
-"url": "https://www.hespress.com/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D9%86%D9%81%D8%B0-%D8%A3%D9%83%D8%A8%D8%B1-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D9%85%D9%86%D8%B0-2017-1858770.html",
-"source": "hespress.com",
-"date": "2026-12-20T12:15+00:00",
-"lang": "Arabic"
-},
-{
-"title": "حماية الذاكرة الوطنية",
-"url": "https://www.hespress.com/%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-1858620.html",
-"source": "hespress.com",
-"date": "2026-12-20T12:15+00:00",
+"date": "2026-12-22T18:15+00:00",
 "lang": "Arabic"
 }
 ],

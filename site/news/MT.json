@@ -1,22 +1,64 @@
 {
 "country": "Malta",
 "code": "MT",
-"updated": "2026-12-22T03:29+00:00",
+"updated": "2026-12-24T05:33+00:00",
 "local": [
 {
-"title": "Today front pages - December 19 , 2026",
-"url": "https://timesofmalta.com/article/today-front-pages-december-19-2026.1138816",
+"title": "Marsalforn road completion due next week , but bridge works still unawarded",
+"url": "https://timesofmalta.com/article/marsalforn-road-completion-due-next-week-bridge-works-still-unawarded.1138922",
 "source": "timesofmalta.com",
-"date": "2026-12-19T08:30+00:00",
+"date": "2026-12-22T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "From rare , ugly doll to a collection of over 300 Neapolitan figurines",
+"url": "https://timesofmalta.com/article/rare-ugly-dolls-collection-300-neapolitan-figurines.1138918",
+"source": "timesofmalta.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "Letters to the editor - December 22 , 2026",
+"url": "https://timesofmalta.com/article/letters-editor-december-22-2026.1138903",
+"source": "timesofmalta.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "Editorial : Damaged firewall ahead of Metsola vote",
+"url": "https://timesofmalta.com/article/editorial-damaged-firewall-ahead-metsola-vote.1138901",
+"source": "timesofmalta.com",
+"date": "2026-12-22T06:30+00:00",
 "lang": "English"
 }
 ],
 "intl": [
 {
-"title": "Hainan expands visa - free access",
-"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
-"source": "ttrweekly.com",
-"date": "2026-12-21T23:30+00:00",
+"title": "Marsalforn road completion due next week , but bridge works still unawarded",
+"url": "https://timesofmalta.com/article/marsalforn-road-completion-due-next-week-bridge-works-still-unawarded.1138922",
+"source": "timesofmalta.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "From rare , ugly doll to a collection of over 300 Neapolitan figurines",
+"url": "https://timesofmalta.com/article/rare-ugly-dolls-collection-300-neapolitan-figurines.1138918",
+"source": "timesofmalta.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "Letters to the editor - December 22 , 2026",
+"url": "https://timesofmalta.com/article/letters-editor-december-22-2026.1138903",
+"source": "timesofmalta.com",
+"date": "2026-12-22T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "Editorial : Damaged firewall ahead of Metsola vote",
+"url": "https://timesofmalta.com/article/editorial-damaged-firewall-ahead-metsola-vote.1138901",
+"source": "timesofmalta.com",
+"date": "2026-12-22T06:30+00:00",
 "lang": "English"
 }
 ]

@@ -1,148 +1,64 @@
 {
 "country": "Switzerland",
 "code": "CH",
-"updated": "2026-12-22T19:32+00:00",
+"updated": "2026-12-24T23:22+00:00",
 "local": [
 {
-"title": "Marco Chiesa erhält von Guy Parmelin einen Brückenbaukaste",
-"url": "https://www.20min.ch/story/marco-chiesa-erhaelt-von-guy-parmelin-einen-brueckenbaukaste-103690241",
+"title": "BlaBlaCar Richtung Genf : Fahrer soll unter Kokain gestanden haben",
+"url": "https://www.20min.ch/story/blablacar-nach-genf-ein-fahrer-unter-kokaineinfluss-das-darf-nicht-passieren-103691509",
 "source": "20min.ch",
-"date": "2026-12-22T18:15+00:00",
+"date": "2026-12-24T16:45+00:00",
 "lang": "German"
 },
 {
-"title": "Mexiko : Autor wegen Vampirroman als Mordanstifter verhaftet",
-"url": "https://www.tagesanzeiger.ch/mexiko-autor-wegen-vampirroman-als-mordanstifter-verhaftet-200807027523",
+"title": "Wie Donald Trumps Unternehmen immer mehr in Schieflage geraten",
+"url": "https://www.watson.ch/wirtschaft/international/274217569-wie-donald-trumps-unternehmen-immer-mehr-in-schieflage-geraten",
+"source": "watson.ch",
+"date": "2026-12-24T16:00+00:00",
+"lang": "German"
+},
+{
+"title": "LEliseo anticipa il voto di una settimana , ira Le Pen e Mélenchon",
+"url": "https://www.tio.ch/dal-mondo/politica/1970310/pen-settimana-voto-melenchon-eliseo",
+"source": "tio.ch",
+"date": "2026-12-24T01:15+00:00",
+"lang": "Italian"
+},
+{
+"title": "Serbien : Geheimdienste vermuten russische Sabotage",
+"url": "https://www.tagesanzeiger.ch/geheimdienste-vermuten-russische-sabotage-bei-explosionen-992163940863",
 "source": "tagesanzeiger.ch",
-"date": "2026-12-22T18:15+00:00",
+"date": "2026-12-24T01:15+00:00",
 "lang": "German"
 },
 {
-"title": "Neue Erkenntnisse über Hinrichtungen wegen Hexerei",
-"url": "https://www.gmx.ch/magazine/wissen/geschichte/erkenntnisse-hinrichtungen-hexerei-43074486",
-"source": "gmx.ch",
-"date": "2026-12-22T06:30+00:00",
-"lang": "German"
-},
-{
-"title": "Un cielo con più satelliti che stelle ?",
-"url": "https://www.rsi.ch/info/dialogo/Un-cielo-con-pi%C3%B9-satelliti-che-stelle--4333300.html",
-"source": "rsi.ch",
-"date": "2026-12-22T06:30+00:00",
-"lang": "Italian"
-},
-{
-"title": "Commerzbank - Aktie : Vorstandschefin Orlopp und drei Kollegen bieten Rückzug an",
-"url": "https://www.finanzen.ch/nachrichten/aktien/commerzbank-aktie-vorstandschefin-orlopp-und-drei-kollegen-bieten-rueckzug-an-1036849841",
+"title": "MÄRKTE united states / Wall Street vor Hängepartie - PCE - Daten ohne Reaktion",
+"url": "https://www.finanzen.ch/nachrichten/aktien/maerkte-usa-wall-street-vor-hangepartie-pce-daten-ohne-reaktion-1036851639",
 "source": "finanzen.ch",
-"date": "2026-12-22T06:30+00:00",
-"lang": "German"
-},
-{
-"title": "Tankrabatt und 12 Uhr - Regel enden : So sparen Sie beim Tanken",
-"url": "https://www.gmx.ch/magazine/auto/tankrabatt-12-uhr-regel-enden-sparen-tanken-43077692",
-"source": "gmx.ch",
-"date": "2026-12-22T06:30+00:00",
-"lang": "German"
-},
-{
-"title": "Corée du Nord : Kim Jong Un veut encore renforcer son arsenal nucléaire",
-"url": "https://www.lematin.ch/story/coree-du-nord-kim-jong-un-veut-encore-renforcer-son-arsenal-nucleaire-103689919",
-"source": "lematin.ch",
-"date": "2026-12-22T06:30+00:00",
-"lang": "French"
-},
-{
-"title": "Lugano rende omaggio a Marco Chiesa",
-"url": "https://www.rsi.ch/info/ticino-grigioni-e-insubria/Lugano-rende-omaggio-a-Marco-Chiesa--4335592.html",
-"source": "rsi.ch",
-"date": "2026-12-22T06:30+00:00",
-"lang": "Italian"
-},
-{
-"title": "Le cadeau à 22 milliards dElon Musk aux enfants américains",
-"url": "https://www.lematin.ch/story/etats-unis-le-cadeau-de-musk-aux-enfants-americains-jusqu-a-22-milliards-103689918",
-"source": "lematin.ch",
-"date": "2026-12-22T06:30+00:00",
-"lang": "French"
-},
-{
-"title": "Trump trifft erstmals Eisenkot - darum dürfte es gehen",
-"url": "https://www.gmx.ch/magazine/politik/us-politik/trump-trifft-erstmals-eisenkot-duerfte-43077434",
-"source": "gmx.ch",
-"date": "2026-12-22T06:30+00:00",
-"lang": "German"
-},
-{
-"title": "Corée du Nord : Kim promet de renforcer les forces nucléaires",
-"url": "https://www.rtn.ch/rtn/Actualite/Monde/20261222-Coree-du-Nord-Kim-promet-de-renforcer-les-forces-nucleaires.html",
-"source": "rtn.ch",
-"date": "2026-12-22T04:00+00:00",
-"lang": "French"
-},
-{
-"title": "US - Kongress verbietet Wetten auf Todesfälle und Kriege",
-"url": "https://www.gmx.ch/magazine/politik/us-politik/us-kongress-verbietet-wetten-todesfaelle-kriege-43077110",
-"source": "gmx.ch",
-"date": "2026-12-22T01:15+00:00",
+"date": "2026-12-23T14:30+00:00",
 "lang": "German"
 }
 ],
 "intl": [
 {
-"title": "Brevanta Communications wins Davos mandate , appointed PR Partner for Encubay India Rising Summit 2027",
-"url": "https://news.webindia123.com/news/Articles/Business/20261222/4536054.html",
-"source": "news.webindia123.com",
-"date": "2026-12-22T06:30+00:00",
+"title": "Most people thought Clint Eastwood was a Republican . The truth was complicated",
+"url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/most-people-thought-clint-eastwood-191700690.html",
+"source": "yahoo.com",
+"date": "2026-12-24T16:00+00:00",
 "lang": "English"
 },
 {
-"title": "This tiny country is pushing for global nicotine control",
-"url": "https://www.politico.eu/article/palau-global-nicotine-control/",
-"source": "politico.eu",
-"date": "2026-12-22T04:00+00:00",
+"title": "Huudu Yahaya Laid To Rest In Tamale – Ghanamma . com",
+"url": "https://www.ghanamma.com/2026/12/24/huudu-yahaya-laid-to-rest-in-tamale-52/",
+"source": "ghanamma.com",
+"date": "2026-12-24T01:15+00:00",
 "lang": "English"
 },
 {
-"title": "Exclusive : Georgia Lone Holdout To US - Swiss Deal On OSCE Leadership",
-"url": "https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html",
-"source": "rferl.org",
-"date": "2026-12-22T04:00+00:00",
-"lang": "English"
-},
-{
-"title": "Brazil : Lula To Name Adviser Audo Faleiro Foreign Minister For Next Term",
-"url": "https://www.eurasiareview.com/21122026-brazil-lula-to-name-adviser-audo-faleiro-foreign-minister-for-next-term/",
-"source": "eurasiareview.com",
-"date": "2026-12-22T04:00+00:00",
-"lang": "English"
-},
-{
-"title": "Carney $1M airplane food tab lands him on taxpayer naughty list",
-"url": "https://edmontonsun.com/news/canada/canadian-politics/mark-carney-airplane-food-tab-naughty-list/",
-"source": "edmontonsun.com",
-"date": "2026-12-21T23:30+00:00",
-"lang": "English"
-},
-{
-"title": "Syntholene Energy Corp . Announces Achievement of Milestones Unlocking Deferred Consideration Shares",
-"url": "https://www.timminspress.com/press-releases/newsfile/syntholene-energy-corp-announces-achievement-of-milestones-unlocking-deferred-consideration-shares/",
-"source": "timminspress.com",
-"date": "2026-12-21T23:30+00:00",
-"lang": "English"
-},
-{
-"title": "Why news editors picked Carney as Newsmaker of the Year for 2026",
-"url": "https://lethbridgeherald.com/news/national-news/2026/12/21/why-news-editors-picked-carney-as-newsmaker-of-the-year-for-2026/",
-"source": "lethbridgeherald.com",
-"date": "2026-12-21T23:30+00:00",
-"lang": "English"
-},
-{
-"title": "Hainan expands visa - free access",
-"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
-"source": "ttrweekly.com",
-"date": "2026-12-21T23:30+00:00",
+"title": "India railway network expands by over 36 , 000 km in decade : Minister Ashwini Vaishnaw",
+"url": "http://www.europesun.com/news/279520482/india-railway-network-expands-by-over-36000-km-in-decade-minister-ashwini-vaishnaw",
+"source": "europesun.com",
+"date": "2026-12-23T14:30+00:00",
 "lang": "English"
 }
 ]

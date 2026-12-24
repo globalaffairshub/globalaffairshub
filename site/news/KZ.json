@@ -1,27 +1,48 @@
 {
 "country": "Kazakhstan",
 "code": "KZ",
-"updated": "2026-12-22T01:47+00:00",
+"updated": "2026-12-24T01:47+00:00",
 "local": [
 {
-"title": "Горизонты слова",
-"url": "https://kazpravda.kz/n/gorizonty-slova/",
+"title": "Kazakhstan FM Tileuberdi Visits Cultural Center in Beijing During China Trip",
+"url": "https://astanatimes.com/2026/12/kazakhstans-fm-tileuberdi-visits-cultural-center-in-beijing-during-china-trip/",
+"source": "astanatimes.com",
+"date": "2026-12-22T18:15+00:00",
+"lang": "English"
+},
+{
+"title": "Систему реабилитации детей с нарушениями слуха планируют расширить : Правительство ответило на депзапрос",
+"url": "https://kazpravda.kz/n/sistemu-reabilitatsii-detey-s-narusheniyami-sluha-planiruyut-rasshirit-pravitelstvo-otvetilo-na-depzapros/",
 "source": "kazpravda.kz",
-"date": "2026-12-21T23:15+00:00",
+"date": "2026-12-22T06:30+00:00",
 "lang": "Russian"
 },
 {
-"title": "Сохранить общую историческую память",
-"url": "https://kazpravda.kz/n/sohranit-obshchuyu-istoricheskuyu-pamyat/",
+"title": "Как БРК становится цифровым институтом развития",
+"url": "https://kazpravda.kz/n/kak-brk-stanovitsya-tsifrovym-institutom-razvitiya/",
 "source": "kazpravda.kz",
-"date": "2026-12-21T23:15+00:00",
+"date": "2026-12-22T06:30+00:00",
 "lang": "Russian"
 },
 {
-"title": "Евразийский перекресток мировой политики",
-"url": "https://kazpravda.kz/n/evraziyskiy-perekrestok-mirovoy-politiki/",
+"title": "Объем грузоперевозок КТЖ в 2026 году достиг 330 млн тонн",
+"url": "https://kazpravda.kz/n/obem-gruzoperevozok-ktzh-v-2026-godu-dostig-330-mln-tonn/",
 "source": "kazpravda.kz",
-"date": "2026-12-21T23:15+00:00",
+"date": "2026-12-22T06:30+00:00",
+"lang": "Russian"
+},
+{
+"title": "Гробницу сына фараона Рамсеса II обнаружили в Египте",
+"url": "https://kazpravda.kz/n/grobnitsu-syna-faraona-ramsesa-ii-obnaruzhili-v-egipte/",
+"source": "kazpravda.kz",
+"date": "2026-12-22T06:30+00:00",
+"lang": "Russian"
+},
+{
+"title": "Итоги 2026 года : развитие отечественной фармацевтики и укрепление лекарственной безопасности",
+"url": "https://kazpravda.kz/n/itogi-2026-goda-razvitie-otechestvennoy-farmatsevtiki-i-ukreplenie-lekarstvennoy-bezopasnosti/",
+"source": "kazpravda.kz",
+"date": "2026-12-22T06:30+00:00",
 "lang": "Russian"
 }
 ],

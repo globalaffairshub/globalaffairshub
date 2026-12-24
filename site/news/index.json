@@ -1,29 +1,13 @@
 {
-"updated": "2026-12-24T03:30+00:00",
+"updated": "2026-12-24T05:21+00:00",
 "countries": {
-"KE": {
-"name": "Kenya",
-"count": 8
+"LT": {
+"name": "Lithuania",
+"count": 14
 },
-"XK": {
-"name": "Kosovo",
-"count": 2
-},
-"KG": {
-"name": "Kyrgyzstan",
-"count": 3
-},
-"LV": {
-"name": "Latvia",
-"count": 4
-},
-"LB": {
-"name": "Lebanon",
-"count": 16
-},
-"LY": {
-"name": "Libya",
-"count": 4
+"LU": {
+"name": "Luxembourg",
+"count": 5
 },
 "MA": {
 "name": "Morocco",
@@ -109,6 +93,10 @@
 "name": "Hungary",
 "count": 8
 },
+"KE": {
+"name": "Kenya",
+"count": 8
+},
 "RW": {
 "name": "Rwanda",
 "count": 4
@@ -141,6 +129,10 @@
 "name": "Estonia",
 "count": 5
 },
+"KG": {
+"name": "Kyrgyzstan",
+"count": 3
+},
 "TZ": {
 "name": "Tanzania",
 "count": 5
@@ -156,10 +148,6 @@
 "TR": {
 "name": "Türkiye",
 "count": 19
-},
-"LU": {
-"name": "Luxembourg",
-"count": 5
 },
 "YE": {
 "name": "Yemen",
@@ -184,6 +172,10 @@
 "GT": {
 "name": "Guatemala",
 "count": 12
+},
+"LV": {
+"name": "Latvia",
+"count": 4
 },
 "CY": {
 "name": "Cyprus",
@@ -213,6 +205,10 @@
 "name": "Pakistan",
 "count": 14
 },
+"LY": {
+"name": "Libya",
+"count": 4
+},
 "AF": {
 "name": "Afghanistan",
 "count": 14
@@ -241,6 +237,10 @@
 "name": "France",
 "count": 24
 },
+"XK": {
+"name": "Kosovo",
+"count": 2
+},
 "IT": {
 "name": "Italy",
 "count": 21
@@ -260,6 +260,10 @@
 "ZM": {
 "name": "Zambia",
 "count": 1
+},
+"LB": {
+"name": "Lebanon",
+"count": 16
 },
 "MK": {
 "name": "North Macedonia",
@@ -312,10 +316,6 @@
 "DO": {
 "name": "Dominican Republic",
 "count": 10
-},
-"LT": {
-"name": "Lithuania",
-"count": 14
 },
 "CI": {
 "name": "Côte d'Ivoire",

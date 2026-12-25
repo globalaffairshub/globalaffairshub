@@ -1,21 +1,33 @@
 {
-"updated": "2026-12-25T09:28+00:00",
+"updated": "2026-12-25T11:22+00:00",
 "countries": {
-"AZ": {
-"name": "Azerbaijan",
-"count": 15
+"ZW": {
+"name": "Zimbabwe",
+"count": 9
 },
-"BD": {
-"name": "Bangladesh",
-"count": 24
+"BA": {
+"name": "Bosnia and Herzegovina",
+"count": 1
 },
-"BE": {
-"name": "Belgium",
-"count": 10
+"BR": {
+"name": "Brazil",
+"count": 17
 },
-"BO": {
-"name": "Bolivia",
-"count": 12
+"BG": {
+"name": "Bulgaria",
+"count": 14
+},
+"CV": {
+"name": "Cabo Verde",
+"count": 2
+},
+"KH": {
+"name": "Cambodia",
+"count": 9
+},
+"CM": {
+"name": "Cameroon",
+"count": 4
 },
 "MA": {
 "name": "Morocco",
@@ -25,10 +37,6 @@
 "name": "Ethiopia",
 "count": 7
 },
-"BG": {
-"name": "Bulgaria",
-"count": 14
-},
 "MD": {
 "name": "Moldova",
 "count": 3
@@ -36,6 +44,10 @@
 "SI": {
 "name": "Slovenia",
 "count": 2
+},
+"AZ": {
+"name": "Azerbaijan",
+"count": 15
 },
 "CR": {
 "name": "Costa Rica",
@@ -77,6 +89,10 @@
 "name": "Romania",
 "count": 15
 },
+"BE": {
+"name": "Belgium",
+"count": 10
+},
 "CL": {
 "name": "Chile",
 "count": 19
@@ -84,10 +100,6 @@
 "UG": {
 "name": "Uganda",
 "count": 8
-},
-"KH": {
-"name": "Cambodia",
-"count": 7
 },
 "HU": {
 "name": "Hungary",
@@ -217,6 +229,10 @@
 "name": "Afghanistan",
 "count": 14
 },
+"BO": {
+"name": "Bolivia",
+"count": 12
+},
 "JP": {
 "name": "Japan",
 "count": 24
@@ -252,10 +268,6 @@
 "US": {
 "name": "United States",
 "count": 24
-},
-"ZW": {
-"name": "Zimbabwe",
-"count": 8
 },
 "ZM": {
 "name": "Zambia",
@@ -293,10 +305,6 @@
 "name": "Serbia",
 "count": 16
 },
-"BA": {
-"name": "Bosnia and Herzegovina",
-"count": 0
-},
 "IL": {
 "name": "Israel",
 "count": 24
@@ -325,6 +333,10 @@
 "name": "Côte d'Ivoire",
 "count": 6
 },
+"BD": {
+"name": "Bangladesh",
+"count": 24
+},
 "CZ": {
 "name": "Czechia",
 "count": 10
@@ -341,10 +353,6 @@
 "name": "Tajikistan",
 "count": 1
 },
-"CV": {
-"name": "Cabo Verde",
-"count": 2
-},
 "GH": {
 "name": "Ghana",
 "count": 24
@@ -360,10 +368,6 @@
 "HT": {
 "name": "Haiti",
 "count": 4
-},
-"CM": {
-"name": "Cameroon",
-"count": 5
 },
 "CO": {
 "name": "Colombia",
@@ -448,10 +452,6 @@
 "UZ": {
 "name": "Uzbekistan",
 "count": 1
-},
-"BR": {
-"name": "Brazil",
-"count": 17
 },
 "CA": {
 "name": "Canada",

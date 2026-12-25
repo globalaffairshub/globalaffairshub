@@ -1,7 +1,7 @@
 {
 "country": "Haiti",
 "code": "HT",
-"updated": "2026-12-23T21:17+00:00",
+"updated": "2026-12-25T21:17+00:00",
 "local": [
 {
 "title": "Haiti - FLASH : More than 2 , 000 Dominican soldiers are taking part in maneuvers on the border with Haiti",
@@ -27,10 +27,17 @@
 ],
 "intl": [
 {
-"title": "US Travel Warnings Across Latin America Now",
-"url": "https://www.riotimesonline.com/us-travel-warnings-latin-america-christmas-2026/",
-"source": "riotimesonline.com",
-"date": "2026-12-22T06:30+00:00",
+"title": "As manatees reappear across the Caribbean , conservationists push for regional cooperation",
+"url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+"source": "news.mongabay.com",
+"date": "2026-12-25T12:00+00:00",
+"lang": "English"
+},
+{
+"title": "UN warns that 340 , 000 people in Haiti need urgent assistance",
+"url": "http://www.venezuelastar.com/news/279522338/un-warns-that-340000-people-in-haiti-need-urgent-assistance",
+"source": "venezuelastar.com",
+"date": "2026-12-24T16:00+00:00",
 "lang": "English"
 }
 ]

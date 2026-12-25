@@ -1,64 +1,120 @@
 {
 "country": "Hungary",
 "code": "HU",
-"updated": "2026-12-23T21:17+00:00",
+"updated": "2026-12-25T21:17+00:00",
 "local": [
 {
-"title": "Júliustól 365 napig lesznek érvényesek az éves autópálya - matricák",
-"url": "https://marcaliportal.hu/kozerdeku/84672-juliustol-365-napig-lesznek-ervenyesek-az-eves-autopalya-matricak",
-"source": "marcaliportal.hu",
-"date": "2026-12-23T14:30+00:00",
+"title": "Vasárnap elnökválasztást tartanak Szerbiában",
+"url": "https://kitekinto.hu/2026/12/25/europai-ugyek/vasarnap-elnokvalasztast-tartanak-szerbiaban/213617/",
+"source": "kitekinto.hu",
+"date": "2026-12-25T12:00+00:00",
 "lang": "Hungarian"
 },
 {
-"title": "Évértékelő interjút adott a miniszterelnök Kéri Lászlónak",
-"url": "https://magyarhirlap.hu/belfold/20261223-evertekelo-interjut-adott-a-miniszterelnok-keri-laszlonak",
-"source": "magyarhirlap.hu",
-"date": "2026-12-23T14:30+00:00",
-"lang": "Hungarian"
-},
-{
-"title": "Nyilvánosságra hozták a 2027 - es pedagógus - bértáblát",
-"url": "https://marcaliportal.hu/kozerdeku/84673-nyilvanossagra-hoztak-a-2027-es-pedagogus-bertablat",
-"source": "marcaliportal.hu",
-"date": "2026-12-23T14:30+00:00",
-"lang": "Hungarian"
-},
-{
-"title": "Bréking : csőtörés a Pajtás utcában",
-"url": "https://dunaujvaros.com/hirek/202612/breking_csotores_a_pajtas_utcaban",
-"source": "dunaujvaros.com",
-"date": "2026-12-22T18:15+00:00",
-"lang": "Hungarian"
-},
-{
-"title": "Index - Belföld - Tiszteletdíjának felét kaphatja meg Hankó Balázs és Seszták Miklós",
-"url": "https://index.hu/belfold/2026/12/22/torvenyjavaslat-tisza-modositas-tiszteletdij-hianyzas-szavazas-hanko-balazs-sesztak-miklos/",
+"title": "Index - Belföld - Pert vesztett a Külügyminisztérium , 900 millió forintnyi szerződés adatait kell közzétennie",
+"url": "https://index.hu/belfold/2026/12/25/kulugyminiszterium-naih-per-utazas-uzemanyag-kozpenz-szerzodesek/",
 "source": "index.hu",
-"date": "2026-12-22T06:30+00:00",
+"date": "2026-12-25T12:00+00:00",
 "lang": "Hungarian"
 },
 {
-"title": "Virág : Nem lehet tudni , ki vezeti most a Fidesz politikai közösségét",
-"url": "https://www.klubradio.hu/adasok/virag-nem-lehet-tudni-kivezeti-most-a-fidesz-politikai-kozosseget-166630",
-"source": "klubradio.hu",
-"date": "2026-12-22T04:00+00:00",
+"title": "Bejárati ajtócsere : előbb a hibát keresd , aztán válassz ( x )",
+"url": "https://kitekinto.hu/2026/12/25/egyeb/bejarati-ajtocsere-elobb-a-hibat-keresd-aztan-valassz-x/213629/",
+"source": "kitekinto.hu",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "Szigorítja a kormány a vendégmunkások alkalmazásának feltételeit",
+"url": "https://kitekinto.hu/2026/12/25/gazdasag/szigoritja-a-kormany-a-vendegmunkasok-alkalmazasanak-felteteleit/213615/",
+"source": "kitekinto.hu",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "EU KIDS Act : a HUP - nak is ellenőriznie kellene minden felhasználója életkorát ?",
+"url": "https://hup.hu/cikkek/20261225/eu-kids-act-hup-eletkor-ellenorzes",
+"source": "hup.hu",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "Index - Belföld - Nekimentek Ruszin - Szendi Romulusznak , az Orbán - kormány gyakorlatát emlegetik",
+"url": "https://index.hu/belfold/2026/12/25/ruszin-szendi-romulusz-honvedseg-katonak-jogallas-erdekkepviselet-egyeztetes/",
+"source": "index.hu",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "Felemás hírt kapott Kapitány István",
+"url": "https://privatbankar.hu/cikkek/makro/felemas-hirt-kapott-kapitany-istvan.html",
+"source": "privatbankar.hu",
+"date": "2026-12-25T10:15+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "Kína és Amerika is a Mercedes torkán tarthatja a kést , 0 , 33 százalékpont dönthet a stuttgartiak sorsáról",
+"url": "https://privatbankar.hu/cikkek/makro/kina-es-amerika-is-a-mercedes-torkan-tarthatja-a-kest-033-szazalekpont-donthet-a-stuttgartiak-sorsarol.html",
+"source": "privatbankar.hu",
+"date": "2026-12-25T10:15+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "Nagy elhatározásra jutottak Erdoganék",
+"url": "https://privatbankar.hu/cikkek/nemzetkozi/nagy-elhatarozasra-jutottak-erdoganek.html",
+"source": "privatbankar.hu",
+"date": "2026-12-25T10:15+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "Biztató fejlemény a Krími hídon",
+"url": "https://privatbankar.hu/cikkek/nemzetkozi/biztato-fejlemeny-a-krimi-hidon.html",
+"source": "privatbankar.hu",
+"date": "2026-12-25T10:15+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "Ilyen még nem volt a szigetországban",
+"url": "https://privatbankar.hu/cikkek/makro/ilyen-meg-nem-volt-a-szigetorszagban.html",
+"source": "privatbankar.hu",
+"date": "2026-12-25T10:15+00:00",
+"lang": "Hungarian"
+},
+{
+"title": "Nézetkülönbségekre is rávilágítottak Ejzenkot Trumppal folytatott tárgyalásai",
+"url": "https://profitline.hu/nezetkulonbsegekre-is-ravilagitottak-ejzenkot-trumppal-folytatott-targyalasai-494351",
+"source": "profitline.hu",
+"date": "2026-12-24T16:45+00:00",
 "lang": "Hungarian"
 }
 ],
 "intl": [
 {
-"title": "Hainan expands visa - free access",
-"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
-"source": "ttrweekly.com",
-"date": "2026-12-21T23:30+00:00",
+"title": "2026 brings major global political upheavals as leadership changes sweep across several countries",
+"url": "https://dunyanews.tv/en/World/990068-2026-brings-major-global-political-upheavals-as-leadership-changes-swe",
+"source": "dunyanews.tv",
+"date": "2026-12-25T12:00+00:00",
 "lang": "English"
 },
 {
-"title": "UK judge gives life sentence to man in Pelicot - type rape case , hails ex - wife as a hero of our time",
-"url": "https://abc17news.com/news/national-world/cnn-world/2026/12/21/uk-judge-gives-life-sentence-to-man-in-pelicot-type-rape-case-hails-ex-wife-as-a-hero-of-our-time/",
-"source": "abc17news.com",
-"date": "2026-12-21T23:15+00:00",
+"title": "Israel Greatest Threat Is Enemy From Within - Israel Political News",
+"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.highlight/israels-greatest-threat-is-enemy-from-within/000001a2-a96b-da91-afeb-e9ff99550000",
+"source": "haaretz.com",
+"date": "2026-12-25T10:15+00:00",
+"lang": "English"
+},
+{
+"title": "In praise of the brave - The Budapest Times",
+"url": "https://www.budapesttimes.hu/hungary/in-praise-of-the-brave/",
+"source": "budapesttimes.hu",
+"date": "2026-12-24T01:15+00:00",
+"lang": "English"
+},
+{
+"title": "Destiny back in our own hands - The Budapest Times",
+"url": "https://www.budapesttimes.hu/hungary/destiny-back-in-our-own-hands/",
+"source": "budapesttimes.hu",
+"date": "2026-12-24T01:15+00:00",
 "lang": "English"
 }
 ]

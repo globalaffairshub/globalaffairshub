@@ -1,25 +1,29 @@
 {
-"updated": "2026-12-24T23:22+00:00",
+"updated": "2026-12-25T03:29+00:00",
 "countries": {
-"LK": {
-"name": "Sri Lanka",
-"count": 14
-},
-"SD": {
-"name": "Sudan",
-"count": 6
-},
-"SE": {
-"name": "Sweden",
-"count": 10
-},
-"CH": {
-"name": "Switzerland",
+"UG": {
+"name": "Uganda",
 "count": 8
 },
-"SY": {
-"name": "Syria",
-"count": 19
+"AF": {
+"name": "Afghanistan",
+"count": 14
+},
+"DZ": {
+"name": "Algeria",
+"count": 4
+},
+"UA": {
+"name": "Ukraine",
+"count": 24
+},
+"AE": {
+"name": "United Arab Emirates",
+"count": 24
+},
+"GB": {
+"name": "United Kingdom",
+"count": 24
 },
 "MA": {
 "name": "Morocco",
@@ -65,9 +69,13 @@
 "name": "Ecuador",
 "count": 7
 },
+"CH": {
+"name": "Switzerland",
+"count": 8
+},
 "TH": {
 "name": "Thailand",
-"count": 19
+"count": 12
 },
 "AM": {
 "name": "Armenia",
@@ -89,10 +97,6 @@
 "name": "Chile",
 "count": 19
 },
-"UG": {
-"name": "Uganda",
-"count": 7
-},
 "KH": {
 "name": "Cambodia",
 "count": 7
@@ -109,6 +113,10 @@
 "name": "Rwanda",
 "count": 1
 },
+"SY": {
+"name": "Syria",
+"count": 19
+},
 "ID": {
 "name": "Indonesia",
 "count": 22
@@ -120,10 +128,6 @@
 "IE": {
 "name": "Ireland",
 "count": 16
-},
-"DZ": {
-"name": "Algeria",
-"count": 3
 },
 "SO": {
 "name": "Somalia",
@@ -151,7 +155,7 @@
 },
 "TR": {
 "name": "Türkiye",
-"count": 19
+"count": 15
 },
 "LU": {
 "name": "Luxembourg",
@@ -167,15 +171,11 @@
 },
 "TN": {
 "name": "Tunisia",
-"count": 4
+"count": 11
 },
 "VE": {
 "name": "Venezuela",
 "count": 13
-},
-"UA": {
-"name": "Ukraine",
-"count": 24
 },
 "GT": {
 "name": "Guatemala",
@@ -189,17 +189,21 @@
 "name": "Cyprus",
 "count": 6
 },
+"SE": {
+"name": "Sweden",
+"count": 10
+},
 "ME": {
 "name": "Montenegro",
 "count": 8
 },
+"LK": {
+"name": "Sri Lanka",
+"count": 14
+},
 "EG": {
 "name": "Egypt",
 "count": 24
-},
-"AE": {
-"name": "United Arab Emirates",
-"count": 15
 },
 "PK": {
 "name": "Pakistan",
@@ -208,10 +212,6 @@
 "LY": {
 "name": "Libya",
 "count": 4
-},
-"AF": {
-"name": "Afghanistan",
-"count": 14
 },
 "BO": {
 "name": "Bolivia",
@@ -333,6 +333,10 @@
 "name": "Czechia",
 "count": 10
 },
+"SD": {
+"name": "Sudan",
+"count": 6
+},
 "UY": {
 "name": "Uruguay",
 "count": 10
@@ -384,10 +388,6 @@
 "ES": {
 "name": "Spain",
 "count": 19
-},
-"GB": {
-"name": "United Kingdom",
-"count": 24
 },
 "AL": {
 "name": "Albania",

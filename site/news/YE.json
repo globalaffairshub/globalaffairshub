@@ -1,92 +1,113 @@
 {
 "country": "Yemen",
 "code": "YE",
-"updated": "2026-12-23T01:46+00:00",
+"updated": "2026-12-25T07:50+00:00",
 "local": [
 {
-"title": "خبراء : إصابات متلازمة الشرق الأوسط التنفسية بالصين ليست معتادة لكنها غير مقلقة",
-"url": "https://alwahdawi.net/news-42026",
+"title": "ماكرون يطالب إيران بوقف الأعمال العدائية ضد فرنسا",
+"url": "https://alwahdawi.net/news-42102",
 "source": "alwahdawi.net",
-"date": "2026-12-21T23:15+00:00",
+"date": "2026-12-24T16:45+00:00",
 "lang": "Arabic"
 },
 {
-"title": "Houthi Militia Exploits Migrants and Marginalized Groups to Offset Manpower Shortages",
-"url": "https://www.khabaragency.net/news257529.html",
+"title": "ارتفاع حصيلة الهجوم الانتحاري خلال جنازة في باكستان إلى 27 قتيلاً",
+"url": "https://alwahdawi.net/news-42100",
+"source": "alwahdawi.net",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "من باب المندب إلى النزوح .. الحرب تشرّد صيادي اليمن",
+"url": "https://alwahdawi.net/news-42104",
+"source": "alwahdawi.net",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "اليمن يدين استهداف ناقلة غاز قطرية ويحذر من تهديد إمدادات الطاقة العالمية",
+"url": "https://alwahdawi.net/news-42098",
+"source": "alwahdawi.net",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "حصيلة ديسمبر في تعز .. تفوق جوي كاسح يكبد المليشيا مئات القتلى ويكشف جرائمها",
+"url": "https://www.khabaragency.net/news257597.html",
 "source": "khabaragency.net",
-"date": "2026-12-21T23:15+00:00",
-"lang": "English"
+"date": "2026-12-23T21:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "بغداد تشكل لجنتين للتحقيق في استهداف ناقلات النفط العراقي",
+"url": "https://www.khabaragency.net/news257600.html",
+"source": "khabaragency.net",
+"date": "2026-12-23T21:15+00:00",
+"lang": "Arabic"
 }
 ],
 "intl": [
 {
-"title": "UK condemns Houthi attacks in Yemen Taiz governorate",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-condemns-houthi-attacks-taiz-governorate",
-"source": "middleeasteye.net",
-"date": "2026-12-22T18:15+00:00",
+"title": "1 million people in Yemen Taiz trapped by fighting",
+"url": "https://www.pakistantoday.com.pk/2026/12/24/1-million-people-in-yemens-taiz-trapped-by-fighting-cut-off-from-supplies-un",
+"source": "pakistantoday.com.pk",
+"date": "2026-12-24T16:45+00:00",
 "lang": "English"
 },
 {
-"title": "Russia calls for immediate halt to hostilities in Yemen",
-"url": "https://aa.com.tr/en/middle-east/russia-calls-for-immediate-halt-to-hostilities-in-yemen/4167407",
-"source": "aa.com.tr",
-"date": "2026-12-22T18:15+00:00",
+"title": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced , and other Mideast news",
+"url": "https://toronto.citynews.ca/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/",
+"source": "toronto.citynews.ca",
+"date": "2026-12-24T16:45+00:00",
 "lang": "English"
 },
 {
-"title": "Two hospitals damaged in Yemen as fighting disrupts medical care",
-"url": "https://news.az/news/two-hospitals-damaged-in-yemen-as-fighting-disrupts-medical-care",
-"source": "news.az",
-"date": "2026-12-22T18:15+00:00",
+"title": "Houthi - Saudi confrontation drags on as 2026 ends , retaliatory attacks dampen peace prospects",
+"url": "https://www.prokerala.com/news/articles/a1853259.html",
+"source": "prokerala.com",
+"date": "2026-12-24T16:45+00:00",
 "lang": "English"
 },
 {
-"title": "Propaganda on Hyperdrive : Why Speaker Jaamac Feud with Kenya Cannot Hide a Military Collapse or an Unchecked Foreign Patron",
-"url": "https://wardheernews.com/propaganda-on-hyperdrive-why-speaker-jaamacs-feud-with-kenya-cannot-hide-a-military-collapse-or-an-unchecked-foreign-patron/",
-"source": "wardheernews.com",
-"date": "2026-12-22T06:30+00:00",
+"title": "Yemen Houthis seize key peak overlooking besieged city",
+"url": "https://www.naharnet.com:443/stories/en/324653-yemen-s-houthis-seize-key-peak-overlooking-besieged-city",
+"source": "naharnet.com",
+"date": "2026-12-24T16:00+00:00",
 "lang": "English"
 },
 {
-"title": "War and Civil Liberties",
-"url": "http://www.cambodiantimes.com/news/279517864/war-and-civil-liberties",
-"source": "cambodiantimes.com",
-"date": "2026-12-22T06:30+00:00",
+"title": "Yearender : Houthi - Saudi confrontation drags on as retaliatory attacks dampen peace prospects",
+"url": "http://www.russiaherald.com/news/279523016/yearender-houthi-saudi-confrontation-drags-on-as-retaliatory-attacks-dampen-peace-prospects",
+"source": "russiaherald.com",
+"date": "2026-12-24T16:00+00:00",
 "lang": "English"
 },
 {
-"title": "US approves possible sale to Saudi of ballistic missile warning , satellite communications system",
-"url": "https://whbl.com/2026/12/21/us-approves-possible-sale-to-saudi-of-ballistic-missile-warning-satellite-communications-system/",
-"source": "whbl.com",
-"date": "2026-12-22T04:00+00:00",
+"title": "AP News Summary at 10 : 31 a . m . EST",
+"url": "http://www.hngnews.com/nation_world/ap-news-summary-at-10-31-a-m-est/article_cf1f9882-7ec5-524c-a49c-f9fd86354c77.html",
+"source": "hngnews.com",
+"date": "2026-12-24T16:00+00:00",
 "lang": "English"
 },
 {
-"title": "Houthi Militia Exploits Migrants and Marginalized Groups to Offset Manpower Shortages",
-"url": "https://www.khabaragency.net/news257529.html",
-"source": "khabaragency.net",
-"date": "2026-12-21T23:15+00:00",
+"title": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced",
+"url": "https://www.manilatimes.net/2026/12/24/world/americas-emea/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced/2497382",
+"source": "manilatimes.net",
+"date": "2026-12-24T16:00+00:00",
 "lang": "English"
 },
 {
-"title": "YEAR - ENDER - 2026 brings renewed war and deeper humanitarian pain to Yemen",
-"url": "https://aa.com.tr/en/middle-east/year-ender-2026-brings-renewed-war-and-deeper-humanitarian-pain-to-yemen/4165886",
-"source": "aa.com.tr",
-"date": "2026-12-21T13:15+00:00",
+"title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+"url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+"source": "oilprice.com",
+"date": "2026-12-24T16:00+00:00",
 "lang": "English"
 },
 {
-"title": "EU at final stage on India - Pakistan competing applications for GI status for Basmati rice",
-"url": "http://www.heraldglobe.com/news/279516617/eu-at-final-stage-on-india-pakistan-competing-applications-for-gi-status-for-basmati-rice",
-"source": "heraldglobe.com",
-"date": "2026-12-21T13:15+00:00",
-"lang": "English"
-},
-{
-"title": "21 Indian seafarers safe after Iraq drone attack ; 19 safe after Red Sea tanker hit : Sonowal",
-"url": "http://www.arabherald.com/news/279515808/21-indian-seafarers-safe-after-iraq-drone-attack-19-safe-after-red-sea-tanker-hit-sonowal",
-"source": "arabherald.com",
-"date": "2026-12-21T06:15+00:00",
+"title": "an appalling record of human rights abuses ....",
+"url": "https://yourdemocracy.net/drupal/node/62317",
+"source": "yourdemocracy.net",
+"date": "2026-12-23T21:15+00:00",
 "lang": "English"
 }
 ]

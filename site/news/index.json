@@ -1,33 +1,33 @@
 {
-"updated": "2026-12-25T05:37+00:00",
+"updated": "2026-12-25T07:50+00:00",
 "countries": {
-"AL": {
-"name": "Albania",
-"count": 15
-},
-"US": {
-"name": "United States",
-"count": 24
-},
-"UY": {
-"name": "Uruguay",
-"count": 10
-},
-"UZ": {
-"name": "Uzbekistan",
-"count": 1
-},
-"VE": {
-"name": "Venezuela",
+"VN": {
+"name": "Vietnam",
 "count": 17
 },
-"AR": {
-"name": "Argentina",
-"count": 13
+"EU": {
+"name": "European Union",
+"count": 12
 },
-"AM": {
-"name": "Armenia",
-"count": 16
+"YE": {
+"name": "Yemen",
+"count": 15
+},
+"AU": {
+"name": "Australia",
+"count": 24
+},
+"GR": {
+"name": "Greece",
+"count": 15
+},
+"ZM": {
+"name": "Zambia",
+"count": 1
+},
+"AT": {
+"name": "Austria",
+"count": 13
 },
 "MA": {
 "name": "Morocco",
@@ -80,6 +80,10 @@
 "TH": {
 "name": "Thailand",
 "count": 12
+},
+"AM": {
+"name": "Armenia",
+"count": 16
 },
 "IS": {
 "name": "Iceland",
@@ -169,10 +173,6 @@
 "name": "Luxembourg",
 "count": 5
 },
-"YE": {
-"name": "Yemen",
-"count": 12
-},
 "MM": {
 "name": "Myanmar",
 "count": 3
@@ -181,9 +181,9 @@
 "name": "Tunisia",
 "count": 11
 },
-"UA": {
-"name": "Ukraine",
-"count": 24
+"VE": {
+"name": "Venezuela",
+"count": 17
 },
 "UA": {
 "name": "Ukraine",
@@ -241,14 +241,6 @@
 "name": "Japan",
 "count": 24
 },
-"VN": {
-"name": "Vietnam",
-"count": 14
-},
-"AT": {
-"name": "Austria",
-"count": 16
-},
 "MT": {
 "name": "Malta",
 "count": 8
@@ -269,13 +261,13 @@
 "name": "Croatia",
 "count": 13
 },
+"US": {
+"name": "United States",
+"count": 24
+},
 "ZW": {
 "name": "Zimbabwe",
 "count": 8
-},
-"ZM": {
-"name": "Zambia",
-"count": 1
 },
 "LB": {
 "name": "Lebanon",
@@ -292,10 +284,6 @@
 "IQ": {
 "name": "Iraq",
 "count": 5
-},
-"EU": {
-"name": "European Union",
-"count": 12
 },
 "PH": {
 "name": "Philippines",
@@ -353,6 +341,10 @@
 "name": "Sudan",
 "count": 6
 },
+"UY": {
+"name": "Uruguay",
+"count": 10
+},
 "TJ": {
 "name": "Tajikistan",
 "count": 1
@@ -368,10 +360,6 @@
 "MX": {
 "name": "Mexico",
 "count": 24
-},
-"GR": {
-"name": "Greece",
-"count": 16
 },
 "HT": {
 "name": "Haiti",
@@ -404,6 +392,10 @@
 "GB": {
 "name": "United Kingdom",
 "count": 24
+},
+"AL": {
+"name": "Albania",
+"count": 15
 },
 "FJ": {
 "name": "Fiji",
@@ -453,6 +445,14 @@
 "name": "Niger",
 "count": 12
 },
+"AR": {
+"name": "Argentina",
+"count": 13
+},
+"UZ": {
+"name": "Uzbekistan",
+"count": 1
+},
 "BR": {
 "name": "Brazil",
 "count": 17
@@ -472,10 +472,6 @@
 "DE": {
 "name": "Germany",
 "count": 24
-},
-"AU": {
-"name": "Australia",
-"count": 20
 },
 "PT": {
 "name": "Portugal",

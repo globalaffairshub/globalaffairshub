@@ -1,33 +1,25 @@
 {
-"updated": "2026-12-25T11:22+00:00",
+"updated": "2026-12-25T13:37+00:00",
 "countries": {
-"ZW": {
-"name": "Zimbabwe",
-"count": 9
+"CA": {
+"name": "Canada",
+"count": 24
 },
-"BA": {
-"name": "Bosnia and Herzegovina",
-"count": 1
+"CL": {
+"name": "Chile",
+"count": 13
 },
-"BR": {
-"name": "Brazil",
-"count": 17
+"CN": {
+"name": "China",
+"count": 24
 },
-"BG": {
-"name": "Bulgaria",
-"count": 14
+"CO": {
+"name": "Colombia",
+"count": 18
 },
-"CV": {
-"name": "Cabo Verde",
-"count": 2
-},
-"KH": {
-"name": "Cambodia",
-"count": 9
-},
-"CM": {
-"name": "Cameroon",
-"count": 4
+"CI": {
+"name": "Côte d'Ivoire",
+"count": 6
 },
 "MA": {
 "name": "Morocco",
@@ -36,6 +28,10 @@
 "ET": {
 "name": "Ethiopia",
 "count": 7
+},
+"BG": {
+"name": "Bulgaria",
+"count": 14
 },
 "MD": {
 "name": "Moldova",
@@ -93,13 +89,13 @@
 "name": "Belgium",
 "count": 10
 },
-"CL": {
-"name": "Chile",
-"count": 19
-},
 "UG": {
 "name": "Uganda",
 "count": 8
+},
+"KH": {
+"name": "Cambodia",
+"count": 9
 },
 "HU": {
 "name": "Hungary",
@@ -269,6 +265,10 @@
 "name": "United States",
 "count": 24
 },
+"ZW": {
+"name": "Zimbabwe",
+"count": 9
+},
 "ZM": {
 "name": "Zambia",
 "count": 1
@@ -305,6 +305,10 @@
 "name": "Serbia",
 "count": 16
 },
+"BA": {
+"name": "Bosnia and Herzegovina",
+"count": 1
+},
 "IL": {
 "name": "Israel",
 "count": 24
@@ -329,10 +333,6 @@
 "name": "Lithuania",
 "count": 7
 },
-"CI": {
-"name": "Côte d'Ivoire",
-"count": 6
-},
 "BD": {
 "name": "Bangladesh",
 "count": 24
@@ -353,6 +353,10 @@
 "name": "Tajikistan",
 "count": 1
 },
+"CV": {
+"name": "Cabo Verde",
+"count": 2
+},
 "GH": {
 "name": "Ghana",
 "count": 24
@@ -369,9 +373,9 @@
 "name": "Haiti",
 "count": 4
 },
-"CO": {
-"name": "Colombia",
-"count": 9
+"CM": {
+"name": "Cameroon",
+"count": 4
 },
 "KR": {
 "name": "South Korea",
@@ -407,10 +411,6 @@
 },
 "NG": {
 "name": "Nigeria",
-"count": 24
-},
-"CN": {
-"name": "China",
 "count": 24
 },
 "SK": {
@@ -453,9 +453,9 @@
 "name": "Uzbekistan",
 "count": 1
 },
-"CA": {
-"name": "Canada",
-"count": 24
+"BR": {
+"name": "Brazil",
+"count": 17
 },
 "NP": {
 "name": "Nepal",

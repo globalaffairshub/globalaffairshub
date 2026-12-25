@@ -1,71 +1,134 @@
 {
 "country": "Colombia",
 "code": "CO",
-"updated": "2026-12-23T11:23+00:00",
+"updated": "2026-12-25T13:37+00:00",
 "local": [
 {
-"title": "Senado y Cámara conciliarán la reforma tributaria : ¿ qué implica este proceso ?",
-"url": "https://www.elespectador.com/economia/senado-y-camara-conciliaran-la-reforma-tributaria-que-implica-este-proceso/",
-"source": "elespectador.com",
-"date": "2026-12-20T17:45+00:00",
+"title": "Cartas a la humanidad",
+"url": "https://blogs.eltiempo.com/cartas-a-la-humanidad/2010/02/10/palabras-del-sabio-borges-en-deutsches-requiem/",
+"source": "blogs.eltiempo.com",
+"date": "2026-12-25T10:15+00:00",
 "lang": "Spanish"
 },
 {
-"title": "Rego tacha la remigración de concepto obsceno , racista y fascista y acusa a Feijóo de blanquearlo",
-"url": "https://www.notimerica.com/sociedad/noticia-rego-tacha-remigracion-concepto-obsceno-racista-fascista-acusa-feijoo-blanquearlo-20261220125318.html",
-"source": "notimerica.com",
-"date": "2026-12-20T12:15+00:00",
+"title": "Revelan chats y audios entre Gustavo Petro , Verónica Alcocer y Eva Ferrer : ¿ De qué se trata ? – Publimetro Colombia",
+"url": "https://www.publimetro.co/noticias/2026/12/24/me-da-mucho-asco-revelan-chats-privados-entre-gustavo-petro-veronica-alcocer-y-eva-ferrer/",
+"source": "publimetro.co",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Me falta paciencia : María Margarita Giraldo reflexionó sobre sus polémicas respuestas a los de izquierda en X – Publimetro Colombia",
+"url": "https://www.publimetro.co/entretenimiento/2026/12/24/maria-margarita-giraldo-reflexiono-sobre-sus-respuestas-a-los-de-izquierda-y-revelo-que-hara-de-ahora-en-adelante/",
+"source": "publimetro.co",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Precio de la gasolina en Colombia 2027 : cuánto subiría con la reforma tributaria de Abelardo de la Espriella – Publimetro Colombia",
+"url": "https://www.publimetro.co/bogota/2026/12/24/aplaudanpor-que-no-aplauden-la-gasolina-subira-en-2027-por-reforma-tributaria-de-abelardo-esto-tendra-que-pagar-por-galon/",
+"source": "publimetro.co",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Abelardo De la Espriella publica resultados de exámenes médicos y asegura que está en óptimas condiciones de salud",
+"url": "https://www.elheraldo.co/colombia/2026/12/24/abelardo-de-la-espriella-publica-resultados-de-examenes-medicos-y-asegura-que-esta-en-optimas-condiciones-de-salud/",
+"source": "elheraldo.co",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Verónica Alcocer visitó varias cárceles durante el Gobierno Petro : esto aseguró Eva Ferrer sobre sus recorridos – Publimetro Colombia",
+"url": "https://www.publimetro.co/entretenimiento/2026/12/24/que-habria-detras-de-las-visitas-de-veronica-alcocer-a-las-carceles-eva-ferrer-entrego-detalles-a-la-fiscalia/",
+"source": "publimetro.co",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Dorado Mañana : resultado de hoy jueves 24 de diciembre de 2026",
+"url": "https://www.colombia.com:443/loterias/dorado-manana-resultado-de-hoy-jueves-24-de-diciembre-de-2026-618032",
+"source": "colombia.com",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Estamos dispuestos a compartir desarrollos prácticos : mindefensa ucraniano sobre una posible cooperación antidrones con Colombia",
+"url": "https://www.elheraldo.co/colombia/2026/12/24/estamos-dispuestos-a-compartir-desarrollos-practicos-ucrania-propone-a-colombia-cooperacion-antidrones/",
+"source": "elheraldo.co",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Retiran de su cargo en el Ejército al coronel Domínguez por polémicos contratos de drones militares",
+"url": "https://www.elcolombiano.com/inicio/por-que-retiraron-al-coronel-dominguez-por-contratos-de-drones-militares-NC45218335",
+"source": "elcolombiano.com",
+"date": "2026-12-24T01:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Colegios cerrados por terremoto en Manizales y en Caldas y mejoría en Icfes , entre noticias educativas 2026",
+"url": "https://www.lapatria.com/educacion/colegios-cerrados-por-terremoto-en-manizales-y-en-caldas-y-mejoria-en-icfes-entre",
+"source": "lapatria.com",
+"date": "2026-12-24T01:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "El Niño tendría intensidad fuerte a muy fuerte en 2027 : estos son los riesgos que prevé la UNGRD",
+"url": "https://www.lapatria.com/colombia/el-nino-tendria-intensidad-fuerte-muy-fuerte-en-2027-estos-son-los-riesgos-que-preve-la",
+"source": "lapatria.com",
+"date": "2026-12-24T01:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Representantes del Gobierno visitaron Bios en Manizales : conocieron sus capacidades científicas y tecnológicas",
+"url": "https://www.lapatria.com/manizales/representantes-del-gobierno-visitaron-bios-en-manizales-conocieron-sus-capacidades",
+"source": "lapatria.com",
+"date": "2026-12-24T01:15+00:00",
 "lang": "Spanish"
 }
 ],
 "intl": [
 {
-"title": "Propaganda on Hyperdrive : Why Speaker Jaamac Feud with Kenya Cannot Hide a Military Collapse or an Unchecked Foreign Patron",
-"url": "https://wardheernews.com/propaganda-on-hyperdrive-why-speaker-jaamacs-feud-with-kenya-cannot-hide-a-military-collapse-or-an-unchecked-foreign-patron/",
-"source": "wardheernews.com",
-"date": "2026-12-22T06:30+00:00",
+"title": "As manatees reappear across the Caribbean , conservationists push for regional cooperation",
+"url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+"source": "news.mongabay.com",
+"date": "2026-12-25T12:00+00:00",
 "lang": "English"
 },
 {
-"title": "US Travel Warnings Across Latin America Now",
-"url": "https://www.riotimesonline.com/us-travel-warnings-latin-america-christmas-2026/",
-"source": "riotimesonline.com",
-"date": "2026-12-22T06:30+00:00",
+"title": "Self - Proclaimed Groyper James Fishback Takes Swipe at Usha Vance , Forgets About His OWN Family Tree",
+"url": "https://twitchy.com/samj/2026/12/24/fishbacks-little-secret-wont-be-popular-with-his-groyper-crowd-n2435704",
+"source": "twitchy.com",
+"date": "2026-12-24T16:45+00:00",
 "lang": "English"
 },
 {
-"title": "LatAm Expat & Nomad Daily Guide for Tuesday , December 22 , 2026",
-"url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-tuesday-december-22-2026/",
-"source": "riotimesonline.com",
-"date": "2026-12-22T06:30+00:00",
+"title": "DHS fires ICE officer who fatally shot man in Maine",
+"url": "https://www.gulfcoastnewsnow.com/article/homeland-security-fired-ice-officer-fatally-shot-man-maine/74784290",
+"source": "gulfcoastnewsnow.com",
+"date": "2026-12-23T21:15+00:00",
 "lang": "English"
 },
 {
-"title": "From Theft To Money Laundering : How Organized Crime Exploits Latin America Fuel Industry - Analysis",
-"url": "https://www.eurasiareview.com/22122026-from-theft-to-money-laundering-how-organized-crime-exploits-latin-americas-fuel-industry-analysis/",
-"source": "eurasiareview.com",
-"date": "2026-12-22T04:00+00:00",
+"title": "The Department of Homeland Security has fired an ICE officer who fatally shot a man in Maine",
+"url": "https://www.ktvo.com/news/nation-world/the-department-of-homeland-security-has-fired-an-ice-officer-who-fatally-shot-a-man/article_65e7aea9-1749-5f7a-81c7-4fb1e320a46b.html",
+"source": "ktvo.com",
+"date": "2026-12-23T21:15+00:00",
 "lang": "English"
 },
 {
-"title": "California immigrant business owner warns of economic fallout from Burbank new socialist leadership in bizarre bread basket protest",
-"url": "https://www.dailymail.com/yourmoney/article-16384945/california-burbank-socialist-breadline-protest.html",
-"source": "dailymail.com",
-"date": "2026-12-22T04:00+00:00",
+"title": "ICE fires agent involved in deadly shooting of driver in Maine",
+"url": "https://www.foxla.com/news/ice-agent-fired-ideadly-shooting-maine",
+"source": "foxla.com",
+"date": "2026-12-23T21:15+00:00",
 "lang": "English"
 },
 {
-"title": "CTPAT Participants Must Assess Supply Chain Security Risks",
-"url": "https://natlawreview.com/article/tariff-ied-week-international-trade-december-21-2026",
-"source": "natlawreview.com",
-"date": "2026-12-21T23:30+00:00",
-"lang": "English"
-},
-{
-"title": "Struggling Americans turn to buy now , pay later loans for groceries",
-"url": "https://www.ksmu.org/2026-12-21/struggling-americans-turn-to-buy-now-pay-later-loans-for-groceries",
-"source": "ksmu.org",
-"date": "2026-12-21T13:15+00:00",
+"title": "NYT report : ICE fires agent accused of shooting , killing man in Biddeford",
+"url": "https://kpic.com/news/nation-world/nyt-report-ice-fires-agent-accused-of-shooting-killing-man-in-biddeford-maine-new-york-times-immigration-customs-enforcement",
+"source": "kpic.com",
+"date": "2026-12-23T14:30+00:00",
 "lang": "English"
 }
 ]

@@ -1,57 +1,120 @@
 {
 "country": "Ecuador",
 "code": "EC",
-"updated": "2026-12-23T15:29+00:00",
+"updated": "2026-12-25T17:21+00:00",
 "local": [
 {
-"title": "Portoviejo : calles cubiertas de lodo tras inundaciones recientes",
-"url": "https://www.eldiario.ec/portoviejo/el-lodo-todavia-cubre-varias-calles-de-portoviejo-luego-de-inundaciones-21122026/",
-"source": "eldiario.ec",
-"date": "2026-12-21T23:30+00:00",
+"title": "El Telégrafo - Rescatan con vida a 26 mineros atrapados por inundaciones provocadas por El Niño en Bolivia",
+"url": "https://www.eltelegrafo.com.ec/noticias/internacionales/211/rescatan-con-vida-a-26-mineros-atrapados-por-inundaciones-provocadas-por-el-nino-en-bolivia",
+"source": "eltelegrafo.com.ec",
+"date": "2026-12-24T16:45+00:00",
 "lang": "Spanish"
 },
 {
-"title": "Rodrigo Paz respalda detenciones y busca consensos",
-"url": "https://www.eldiario.ec/mundo/rodrigo-paz-presidente-de-bolivia-respalda-las-detenciones-judiciales-y-busca-consensos-en-bolivia-21122026/",
-"source": "eldiario.ec",
-"date": "2026-12-21T23:30+00:00",
+"title": "El Telégrafo - Cúmplase la ley de Dios …",
+"url": "https://www.eltelegrafo.com.ec/noticias/articulistas/233/cumplase-la-ley-de-dios",
+"source": "eltelegrafo.com.ec",
+"date": "2026-12-24T16:45+00:00",
 "lang": "Spanish"
 },
 {
-"title": "Así serán las clases este 22 de diciembre en Ecuador",
-"url": "https://www.eldiario.ec/ecuador/clases-del-22-de-diciembre-en-ecuador-ministra-gilda-alcivar-confirma-donde-no-seran-presenciales-21122026/",
+"title": "Concesión del aeropuerto debe integrar a Manabí",
+"url": "https://www.eldiario.ec/opinion/concesion-del-aeropuerto-debe-integrar-a-manabi/",
 "source": "eldiario.ec",
-"date": "2026-12-21T23:30+00:00",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Rafael Correa pide anular el caso Sobornos y advierte que el Gobierno podría desacatar el dictamen de la ONU",
+"url": "https://www.ecuadorinmediato.com/noticias/rafael-correa-pide-anular-el-caso-sobornos-y-advierte-que-el-gobierno-podria",
+"source": "ecuadorinmediato.com",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Reimberg : Mano Dura contra Conductores Ebrio en la Vía",
+"url": "https://www.eldiario.ec/ecuador/reimberg-anuncia-mano-dura-contra-conductores-que-manejen-ebrios-24122026/",
+"source": "eldiario.ec",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Defensa de Jorge Glas exige una prueba de vida y el SNAI afirma que está estable",
+"url": "https://www.ecuadorinmediato.com/noticias/defensa-de-jorge-glas-exige-una-prueba-de-vida-y-el-snai-afirma-que-esta-estable",
+"source": "ecuadorinmediato.com",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Daniel Noboa Cancela Viaje a EE . UU . por Emergencia El Niño",
+"url": "https://www.eldiario.ec/ecuador/daniel-noboa-cancela-viaje-a-estados-unidos-por-emergencia-de-el-nino-24122026/",
+"source": "eldiario.ec",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Daniel Noboa no asistirá al encuentro convocado por Donald Trump en Estados Unidos por El Niño",
+"url": "https://www.ecuadorinmediato.com/noticias/daniel-noboa-no-asistira-al-encuentro-convocado-por-donald-trump-en-estados",
+"source": "ecuadorinmediato.com",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Manabí : Progreso de tareas tras intensas lluvias recientes",
+"url": "https://www.eldiario.ec/manabi/manabi-asi-avanzan-las-tareas-tras-las-fuertes-lluvias-24122026/",
+"source": "eldiario.ec",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Gobierno islámico de Maldivas ordena a la Policía detener las fiestas de Navidad en los complejos turísticos",
+"url": "https://www.eluniverso.com/internacional/resto-del-mundo/gobierno-islamico-de-maldivas-ordena-a-la-policia-detener-las-fiestas-de-navidad-en-los-complejos-turisticos-nota/",
+"source": "eluniverso.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Los Choneros encabezan las capturas de objetivos de alto valor en 2026 : familiares y aliados de alias Fito están entre los detenidos | Seguridad | Política",
+"url": "https://www.eluniverso.com/politica/seguridad/los-choneros-encabezan-las-capturas-de-objetivos-de-alto-valor-en-2026-familiares-y-aliados-de-alias-fito-estan-entre-los-detenidos-nota/",
+"source": "eluniverso.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Los viajes internacionales de Daniel Noboa apuntalan la agenda comercial y de seguridad de Ecuador",
+"url": "https://www.eluniverso.com/politica/ejecutivo/los-viajes-internacionales-de-daniel-noboa-apuntalan-la-agenda-comercial-y-de-seguridad-de-ecuador-nota/",
+"source": "eluniverso.com",
+"date": "2026-12-24T16:00+00:00",
 "lang": "Spanish"
 }
 ],
 "intl": [
 {
-"title": "Record - strength El Niño forecast to peak next month - Jowhar News Leader",
-"url": "https://jowhar.com/record-strength-el-nino-forecast-to-peak-next-month/",
-"source": "jowhar.com",
-"date": "2026-12-22T18:15+00:00",
+"title": "Dozens killed as landslide buries vehicles in Peru",
+"url": "http://www.milwaukeesun.com/news/279521203/dozens-killed-as-landslide-buries-vehicles-in-peru",
+"source": "milwaukeesun.com",
+"date": "2026-12-24T16:45+00:00",
 "lang": "English"
 },
 {
-"title": "US Travel Warnings Across Latin America Now",
-"url": "https://www.riotimesonline.com/us-travel-warnings-latin-america-christmas-2026/",
-"source": "riotimesonline.com",
-"date": "2026-12-22T06:30+00:00",
+"title": "What Africa can learn from Latin America in building economic resilience { Business Africa }}",
+"url": "https://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/",
+"source": "africanews.com",
+"date": "2026-12-24T16:00+00:00",
 "lang": "English"
 },
 {
-"title": "From Theft To Money Laundering : How Organized Crime Exploits Latin America Fuel Industry - Analysis",
-"url": "https://www.eurasiareview.com/22122026-from-theft-to-money-laundering-how-organized-crime-exploits-latin-americas-fuel-industry-analysis/",
-"source": "eurasiareview.com",
-"date": "2026-12-22T04:00+00:00",
+"title": "Heavy rains trigger deadly landslide on Peru highway",
+"url": "http://www.azerbaijannews.net/news/279521203/heavy-rains-trigger-deadly-landslide-on-peru-highway",
+"source": "azerbaijannews.net",
+"date": "2026-12-24T16:00+00:00",
 "lang": "English"
 },
 {
-"title": "Brazil : Lula To Name Adviser Audo Faleiro Foreign Minister For Next Term",
-"url": "https://www.eurasiareview.com/21122026-brazil-lula-to-name-adviser-audo-faleiro-foreign-minister-for-next-term/",
-"source": "eurasiareview.com",
-"date": "2026-12-22T04:00+00:00",
+"title": "Year in Review Anoka County",
+"url": "https://www.hometownsource.com/abc_newspapers/news/local/year-in-review-anoka-county/article_ee1a5e35-4f76-43e5-82aa-c8d24c12abe0.html",
+"source": "hometownsource.com",
+"date": "2026-12-23T21:15+00:00",
 "lang": "English"
 }
 ]

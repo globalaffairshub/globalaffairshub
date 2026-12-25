@@ -1,33 +1,29 @@
 {
-"updated": "2026-12-25T13:37+00:00",
+"updated": "2026-12-25T17:21+00:00",
 "countries": {
-"CA": {
-"name": "Canada",
-"count": 24
+"DO": {
+"name": "Dominican Republic",
+"count": 7
 },
-"CL": {
-"name": "Chile",
-"count": 13
+"EC": {
+"name": "Ecuador",
+"count": 16
 },
-"CN": {
-"name": "China",
-"count": 24
+"EG": {
+"name": "Egypt",
+"count": 21
 },
-"CO": {
-"name": "Colombia",
-"count": 18
-},
-"CI": {
-"name": "Côte d'Ivoire",
-"count": 6
-},
-"MA": {
-"name": "Morocco",
-"count": 12
+"EE": {
+"name": "Estonia",
+"count": 5
 },
 "ET": {
 "name": "Ethiopia",
 "count": 7
+},
+"MA": {
+"name": "Morocco",
+"count": 12
 },
 "BG": {
 "name": "Bulgaria",
@@ -47,7 +43,7 @@
 },
 "CR": {
 "name": "Costa Rica",
-"count": 8
+"count": 3
 },
 "QA": {
 "name": "Qatar",
@@ -60,10 +56,6 @@
 "SS": {
 "name": "South Sudan",
 "count": 3
-},
-"EC": {
-"name": "Ecuador",
-"count": 7
 },
 "CH": {
 "name": "Switzerland",
@@ -88,6 +80,10 @@
 "BE": {
 "name": "Belgium",
 "count": 10
+},
+"CL": {
+"name": "Chile",
+"count": 13
 },
 "UG": {
 "name": "Uganda",
@@ -132,10 +128,6 @@
 "SO": {
 "name": "Somalia",
 "count": 13
-},
-"EE": {
-"name": "Estonia",
-"count": 5
 },
 "KG": {
 "name": "Kyrgyzstan",
@@ -191,7 +183,7 @@
 },
 "CY": {
 "name": "Cyprus",
-"count": 6
+"count": 13
 },
 "SE": {
 "name": "Sweden",
@@ -204,10 +196,6 @@
 "LK": {
 "name": "Sri Lanka",
 "count": 14
-},
-"EG": {
-"name": "Egypt",
-"count": 24
 },
 "AE": {
 "name": "United Arab Emirates",
@@ -259,7 +247,7 @@
 },
 "HR": {
 "name": "Croatia",
-"count": 13
+"count": 8
 },
 "US": {
 "name": "United States",
@@ -299,7 +287,7 @@
 },
 "DK": {
 "name": "Denmark",
-"count": 12
+"count": 10
 },
 "RS": {
 "name": "Serbia",
@@ -325,13 +313,13 @@
 "name": "Panama",
 "count": 9
 },
-"DO": {
-"name": "Dominican Republic",
-"count": 10
-},
 "LT": {
 "name": "Lithuania",
 "count": 7
+},
+"CI": {
+"name": "Côte d'Ivoire",
+"count": 6
 },
 "BD": {
 "name": "Bangladesh",
@@ -339,7 +327,7 @@
 },
 "CZ": {
 "name": "Czechia",
-"count": 10
+"count": 8
 },
 "SD": {
 "name": "Sudan",
@@ -377,6 +365,10 @@
 "name": "Cameroon",
 "count": 4
 },
+"CO": {
+"name": "Colombia",
+"count": 18
+},
 "KR": {
 "name": "South Korea",
 "count": 24
@@ -411,6 +403,10 @@
 },
 "NG": {
 "name": "Nigeria",
+"count": 24
+},
+"CN": {
+"name": "China",
 "count": 24
 },
 "SK": {
@@ -456,6 +452,10 @@
 "BR": {
 "name": "Brazil",
 "count": 17
+},
+"CA": {
+"name": "Canada",
+"count": 24
 },
 "NP": {
 "name": "Nepal",

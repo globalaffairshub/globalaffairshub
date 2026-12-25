@@ -1,50 +1,99 @@
 {
 "country": "Cyprus",
 "code": "CY",
-"updated": "2026-12-23T13:43+00:00",
+"updated": "2026-12-25T15:26+00:00",
 "local": [
 {
-"title": "Τραγωδία στο Περού : Τουλάχιστον 23 νεκροί από νέα κατολίσθηση",
-"url": "https://www.sigmalive.com/news/international/1342923/traghodia-sto-perou-toylakhiston-23-nekri-apo-nea-katolisthisi",
-"source": "sigmalive.com",
-"date": "2026-12-22T18:15+00:00",
+"title": "Άλλαξε ο Νετανιάχου , όχι ο Ερντογάν",
+"url": "https://www.philenews.com/kipros/paraskinio/article/1812887/allaxe-o-netaniachou-ochi-o-erntogan/",
+"source": "philenews.com",
+"date": "2026-12-25T10:15+00:00",
 "lang": "Greek"
 },
 {
-"title": "ΗΠΑ : Ο Τραμπ θα αγοράσει την ιστορική έδρα του Ερυθρού Σταυρού για $25 εκατ .",
-"url": "https://www.sigmalive.com/news/international/1342928/hpa-o-tramp-tha-aghorasei-tin-istoriki-edra-toy-erithrou-staurou-ghia-25-ekat",
-"source": "sigmalive.com",
-"date": "2026-12-22T18:15+00:00",
+"title": "Κινήθηκε πολύ πριν το θεαθήναι",
+"url": "https://www.philenews.com/kipros/paraskinio/article/1812884/kinithike-poli-prin-to-theathine/",
+"source": "philenews.com",
+"date": "2026-12-25T10:15+00:00",
 "lang": "Greek"
 },
 {
-"title": "Asgari ücret masası Ocak ın ilk haftası toplanmalı",
-"url": "https://www.yeniduzen.com/asgari-ucret-masasi-ocakin-ilk-haftasi-toplanmali-203003h.htm",
+"title": "Ağroturda hava saldırısı alarmı verilmişti : Tanımlanamayan cisim üs bölgesinden uzaklaştı - Gündem Kıbrıs Gazetesi",
+"url": "https://www.gundemkibris.com/agroturda-hava-saldirisi-alarmi-verilmisti-tanimlanamayan-cisim-us-bolgesinden-uzaklasti",
+"source": "gundemkibris.com",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Turkish"
+},
+{
+"title": "Κούβα : Αγωνία και αβεβαιότητα για επικείμενη στρατιωτική επέμβαση των ΗΠΑ",
+"url": "https://www.sigmalive.com/news/international/1343201/kouva-aghonioun-ghia-epikimeni-stratiotiki-epemvasi-ton-hpa",
+"source": "sigmalive.com",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Greek"
+},
+{
+"title": "Niyazi Kızılyürek : Gelecek Korkusu , Geçmişe Dönüş Yanılsaması ve Diyalog Üstüne",
+"url": "https://www.yeniduzen.com/niyazi-kizilyurek-gelecek-korkusu-gecmise-donus-yanilsamasi-ve-diyalog-ustune-203105h.htm",
 "source": "yeniduzen.com",
-"date": "2026-12-21T23:15+00:00",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Turkish"
+},
+{
+"title": "Mete Hatay : Gelecek Eskiden Daha Güzeldi !",
+"url": "https://www.yeniduzen.com/mete-hatay-gelecek-eskiden-daha-guzeldi-203104h.htm",
+"source": "yeniduzen.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Turkish"
+},
+{
+"title": "Umut Bozkurt : Yapay Zekâ Çağında Retrotopya : Otomatikleştirilen Katliamlar ve Gazzenin Soykırım Ekonomisi",
+"url": "https://www.yeniduzen.com/umut-bozkurt-yapay-zeka-caginda-retrotopya-otomatiklestirilen-katliamlar-ve-gazzenin-203108h.htm",
+"source": "yeniduzen.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Turkish"
+},
+{
+"title": "Güzelyurt Polis Müdürü Hüseyin Kafadan Özçınara ziyaret - Kıbrıs Gazetesi - Kıbrıs Haber , KKTC Son Dakika ve Gündem Haberleri",
+"url": "https://kibrisgazetesi.com/guzelyurt-polis-muduru-huseyin-kafadan-ozcinara-ziyaret/",
+"source": "kibrisgazetesi.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Turkish"
+},
+{
+"title": "Burak Karataş , Hasan Bülent Kahraman ile Söyleşti : Edebiyat Nereye ? Ütopyadan Retrotopyaya mı ?",
+"url": "https://www.yeniduzen.com/burak-karatas-hasan-bulent-kahraman-ile-soylesti-edebiyat-nereye-utopyadan-retrotopy-203103h.htm",
+"source": "yeniduzen.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Turkish"
+},
+{
+"title": "MetaTerranın Görkemli Yapay Zekâ Lansmanı Dünya Çapında İsimleri Girnede Buluşturdu - Kıbrıs Gazetesi - Kıbrıs Haber , KKTC Son Dakika ve Gündem Haberleri",
+"url": "https://kibrisgazetesi.com/metaterranin-gorkemli-yapay-zeka-lansmani-dunya-capinda-isimleri-girnede-bulusturdu/",
+"source": "kibrisgazetesi.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Turkish"
+},
+{
+"title": "Sucuoğlu : BRTK , Kıbrıs Türk halkının sesini dünyaya duyurma misyonuyla önemli bir görev üstlendi - Kıbrıs Gazetesi - Kıbrıs Haber , KKTC Son Dakika ve Gündem Haberleri",
+"url": "https://kibrisgazetesi.com/sucuoglu-brtk-kibris-turk-halkinin-sesini-dunyaya-duyurma-misyonuyla-onemli-bir-gorev-ustlendi/",
+"source": "kibrisgazetesi.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Turkish"
+},
+{
+"title": "Ağrotur Üssü nde hava saldırısı alarmı ! Sirenler çaldı - Kıbrıs Gazetesi - Kıbrıs Haber , KKTC Son Dakika ve Gündem Haberleri",
+"url": "https://kibrisgazetesi.com/agrotur-ussu-cevresinde-hava-saldirisi-uyarisi/",
+"source": "kibrisgazetesi.com",
+"date": "2026-12-24T16:00+00:00",
 "lang": "Turkish"
 }
 ],
 "intl": [
 {
-"title": "Turkish president meets former TRNC premier in Ankara",
-"url": "https://aa.com.tr/en/turkiye/turkish-president-meets-former-trnc-premier-in-ankara/4167619",
-"source": "aa.com.tr",
-"date": "2026-12-22T18:15+00:00",
-"lang": "English"
-},
-{
-"title": "Exclusive : Georgia Lone Holdout To US - Swiss Deal On OSCE Leadership",
-"url": "https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html",
-"source": "rferl.org",
-"date": "2026-12-22T04:00+00:00",
-"lang": "English"
-},
-{
-"title": "Hainan expands visa - free access",
-"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
-"source": "ttrweekly.com",
-"date": "2026-12-21T23:30+00:00",
+"title": "Trkiye to transfer Russian - made S - 400s to Indonesia",
+"url": "http://www.southeastasiapost.com/news/279524230/trkiye-to-transfer-russian-made-s-400s-to-indonesia-reuters",
+"source": "southeastasiapost.com",
+"date": "2026-12-25T10:15+00:00",
 "lang": "English"
 }
 ]

@@ -1,7 +1,7 @@
 {
 "country": "Poland",
 "code": "PL",
-"updated": "2026-12-24T15:28+00:00",
+"updated": "2026-12-26T15:13+00:00",
 "local": [
 {
 "title": "Volvo sprzedaje dwie fabryki Chińczykom . Jedna znajduje się w Europie",
@@ -90,17 +90,52 @@
 ],
 "intl": [
 {
-"title": "Best Yuletide gift : Tupperware moment",
-"url": "https://tribune.net.ph/2026/12/23/best-yuletide-gift-tupperware-moment",
-"source": "tribune.net.ph",
-"date": "2026-12-23T21:15+00:00",
+"title": "One day in burning Britain : inside the wildfire crisis that took hold this summer",
+"url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+"source": "theguardian.com",
+"date": "2026-12-26T06:30+00:00",
 "lang": "English"
 },
 {
-"title": "NYT Centrist Dreams , The Blue Grand Opening and Why Not Sovereign Wealth Funds ?",
-"url": "https://www.dailykos.com/stories/2026/12/22/800145403/community/nyt-centrist-dreams-the-blue-grand-opening-and-why-not-sovereign-wealth-funds-2/",
-"source": "dailykos.com",
-"date": "2026-12-22T18:15+00:00",
+"title": "Finland summons Russian ambassador after serious and exceptional violation of country airspace – Ghanamma . com",
+"url": "https://www.ghanamma.com/2026/12/26/finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-countrys-airspace-7/",
+"source": "ghanamma.com",
+"date": "2026-12-26T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "Finland says Russian cruise missile launched from aircraft likely object shot down over its airspace",
+"url": "https://www.dailymail.com/news/article-16393937/Finland-says-Russian-cruise-missile-launched-aircraft-likely-object-shot-airspace.html",
+"source": "dailymail.com",
+"date": "2026-12-25T12:00+00:00",
+"lang": "English"
+},
+{
+"title": "Finnish president says downed object was likely a Russian cruise missile",
+"url": "https://www.clickorlando.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
+"source": "clickorlando.com",
+"date": "2026-12-25T12:00+00:00",
+"lang": "English"
+},
+{
+"title": "Brief truce provides welcome respite for Ukrainians , despite some breaches",
+"url": "https://krdo.com/news/national-world/cnn-world/2026/12/25/ukrainians-doubtful-of-lasting-ceasefire-but-it-provides-a-glimmer-of-hope/",
+"source": "krdo.com",
+"date": "2026-12-25T12:00+00:00",
+"lang": "English"
+},
+{
+"title": "Christmas ceasefire largely holding despite minor violations",
+"url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926",
+"source": "dw.com",
+"date": "2026-12-25T10:15+00:00",
+"lang": "English"
+},
+{
+"title": "Europe seeks own strategic course as transatlantic ties fray",
+"url": "http://www.parisguardian.com/news/279522964/europe-seeks-own-strategic-course-as-transatlantic-ties-fray",
+"source": "parisguardian.com",
+"date": "2026-12-24T16:45+00:00",
 "lang": "English"
 }
 ]

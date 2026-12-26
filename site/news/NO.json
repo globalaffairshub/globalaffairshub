@@ -1,22 +1,106 @@
 {
 "country": "Norway",
 "code": "NO",
-"updated": "2026-12-24T11:28+00:00",
+"updated": "2026-12-26T11:12+00:00",
 "local": [
 {
-"title": "Film , Netflix | Lei av å lete etter film ? Denne guiden velger for deg",
-"url": "https://www.raumnes.no/film/netflix/filmoteket/lei-av-a-lete-etter-film-denne-guiden-velger-for-deg/f/80-95-350215",
-"source": "raumnes.no",
-"date": "2026-12-20T12:15+00:00",
+"title": "Lokale nyheter , Forvaltning | Dallands neste store slag : – Vi har lang tradisjon i å gå foran",
+"url": "https://www.pd.no/dallands-neste-store-slag-vi-har-lang-tradisjon-i-a-ga-foran/s/80-40-41253",
+"source": "pd.no",
+"date": "2026-12-26T06:30+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Politikere må vise større tillit til folk",
+"url": "https://www.dagsavisen.no/kommentar/stol-pa-oss/10700273",
+"source": "dagsavisen.no",
+"date": "2026-12-26T06:30+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Stubb : Finland skjøt ned russisk missil",
+"url": "https://www.dagsavisen.no/nyheter/stubb-finland-skjot-ned-russisk-missil/10700263",
+"source": "dagsavisen.no",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Not the royal happiest holidays | Norway News in English www . newsinenglish . no",
+"url": "https://www.newsinenglish.no/2026/12/24/not-the-royals-happiest-holidays/",
+"source": "newsinenglish.no",
+"date": "2026-12-24T16:00+00:00",
+"lang": "English"
+},
+{
+"title": "FNs menneskerettssjef rystet over Trump - administrasjonen",
+"url": "https://www.nettavisen.no/nyheter/fns-menneskerettssjef-rystet-over-trump-administrasjonen/s/80-95-365440",
+"source": "nettavisen.no",
+"date": "2026-12-24T16:00+00:00",
 "lang": "Norwegian"
 }
 ],
 "intl": [
 {
-"title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-"url": "http://www.reflector.com/news/national/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_82781c85-ceee-5260-b7c3-09fb0e595a93.html",
-"source": "reflector.com",
-"date": "2026-12-22T18:15+00:00",
+"title": "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
+"url": "https://www.the-independent.com/arts-entertainment/tv/news/celebrity-deaths-2026-clint-eastwood-dolly-parton-b3108336.html",
+"source": "the-independent.com",
+"date": "2026-12-25T12:00+00:00",
+"lang": "English"
+},
+{
+"title": "Dutch court bans sales of Meta smart glasses in the Netherlands over privacy concerns",
+"url": "https://jamaica-gleaner.com/article/world-news/20261225/dutch-court-bans-sales-meta-smart-glasses-netherlands-over-privacy",
+"source": "jamaica-gleaner.com",
+"date": "2026-12-24T16:45+00:00",
+"lang": "English"
+},
+{
+"title": "Dutch court bans sales of Meta glasses in the Netherlands , citing privacy concerns",
+"url": "https://www.kcci.com/article/dutch-court-bans-sales-meta-glasses-netherlands-citing-privacy-concerns/74789483",
+"source": "kcci.com",
+"date": "2026-12-24T16:45+00:00",
+"lang": "English"
+},
+{
+"title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+"url": "http://www.sitkasentinel.com/stories/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns,195425",
+"source": "sitkasentinel.com",
+"date": "2026-12-24T16:45+00:00",
+"lang": "English"
+},
+{
+"title": "Dutch Court Bans Meta Smart Glasses Sales Over Privacy Concerns : Here What You Should Know",
+"url": "https://www.arabtimesonline.com/news/dutch-court-bans-meta-smart-glasses-sales-over-privacy-concerns-heres-what-you-should-know/",
+"source": "arabtimesonline.com",
+"date": "2026-12-24T16:45+00:00",
+"lang": "English"
+},
+{
+"title": "Not the royal happiest holidays | Norway News in English www . newsinenglish . no",
+"url": "https://www.newsinenglish.no/2026/12/24/not-the-royals-happiest-holidays/",
+"source": "newsinenglish.no",
+"date": "2026-12-24T16:00+00:00",
+"lang": "English"
+},
+{
+"title": "Meta glasses sales banned in Netherlands over privacy , appeal planned",
+"url": "https://el-balad.com/17078880",
+"source": "el-balad.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "English"
+},
+{
+"title": "Private equity is cashing in on autism therapy . Children are paying the price",
+"url": "https://www.reporterherald.com/2026/12/24/private-equity-autism-therapy/",
+"source": "reporterherald.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "English"
+},
+{
+"title": "Arab News | Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+"url": "https://www.arabnews.com/media/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns-3017671",
+"source": "arabnews.com",
+"date": "2026-12-24T16:00+00:00",
 "lang": "English"
 }
 ]

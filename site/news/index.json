@@ -1,25 +1,21 @@
 {
-"updated": "2026-12-25T21:17+00:00",
+"updated": "2026-12-26T01:42+00:00",
 "countries": {
-"GH": {
-"name": "Ghana",
+"IE": {
+"name": "Ireland",
+"count": 21
+},
+"IL": {
+"name": "Israel",
 "count": 24
 },
-"GT": {
-"name": "Guatemala",
-"count": 12
+"IT": {
+"name": "Italy",
+"count": 21
 },
-"GY": {
-"name": "Guyana",
-"count": 2
-},
-"HT": {
-"name": "Haiti",
-"count": 5
-},
-"HU": {
-"name": "Hungary",
-"count": 16
+"JP": {
+"name": "Japan",
+"count": 24
 },
 "MA": {
 "name": "Morocco",
@@ -79,7 +75,7 @@
 },
 "IS": {
 "name": "Iceland",
-"count": 5
+"count": 2
 },
 "RO": {
 "name": "Romania",
@@ -101,6 +97,10 @@
 "name": "Cambodia",
 "count": 9
 },
+"HU": {
+"name": "Hungary",
+"count": 16
+},
 "KE": {
 "name": "Kenya",
 "count": 8
@@ -115,15 +115,11 @@
 },
 "ID": {
 "name": "Indonesia",
-"count": 22
+"count": 20
 },
 "PE": {
 "name": "Peru",
 "count": 12
-},
-"IE": {
-"name": "Ireland",
-"count": 16
 },
 "DZ": {
 "name": "Algeria",
@@ -181,6 +177,10 @@
 "name": "Ukraine",
 "count": 24
 },
+"GT": {
+"name": "Guatemala",
+"count": 12
+},
 "LV": {
 "name": "Latvia",
 "count": 4
@@ -225,10 +225,6 @@
 "name": "Bolivia",
 "count": 12
 },
-"JP": {
-"name": "Japan",
-"count": 24
-},
 "VN": {
 "name": "Vietnam",
 "count": 17
@@ -248,10 +244,6 @@
 "XK": {
 "name": "Kosovo",
 "count": 2
-},
-"IT": {
-"name": "Italy",
-"count": 21
 },
 "HR": {
 "name": "Croatia",
@@ -283,7 +275,7 @@
 },
 "IQ": {
 "name": "Iraq",
-"count": 5
+"count": 2
 },
 "EU": {
 "name": "European Union",
@@ -304,10 +296,6 @@
 "BA": {
 "name": "Bosnia and Herzegovina",
 "count": 1
-},
-"IL": {
-"name": "Israel",
-"count": 24
 },
 "NO": {
 "name": "Norway",
@@ -357,6 +345,10 @@
 "name": "Cabo Verde",
 "count": 2
 },
+"GH": {
+"name": "Ghana",
+"count": 24
+},
 "MX": {
 "name": "Mexico",
 "count": 24
@@ -364,6 +356,10 @@
 "GR": {
 "name": "Greece",
 "count": 15
+},
+"HT": {
+"name": "Haiti",
+"count": 5
 },
 "CM": {
 "name": "Cameroon",
@@ -464,6 +460,10 @@
 "NP": {
 "name": "Nepal",
 "count": 12
+},
+"GY": {
+"name": "Guyana",
+"count": 2
 },
 "DE": {
 "name": "Germany",

@@ -1,64 +1,92 @@
 {
 "country": "Switzerland",
 "code": "CH",
-"updated": "2026-12-24T23:22+00:00",
+"updated": "2026-12-26T21:12+00:00",
 "local": [
 {
-"title": "BlaBlaCar Richtung Genf : Fahrer soll unter Kokain gestanden haben",
-"url": "https://www.20min.ch/story/blablacar-nach-genf-ein-fahrer-unter-kokaineinfluss-das-darf-nicht-passieren-103691509",
-"source": "20min.ch",
-"date": "2026-12-24T16:45+00:00",
+"title": "Sydney vit son Noël le plus frais depuis près de 20 ans",
+"url": "https://www.rts.ch/info/monde/2026/article/sydney-vit-son-noel-le-plus-frais-depuis-pres-de-20-ans-29458958.html",
+"source": "rts.ch",
+"date": "2026-12-25T10:15+00:00",
+"lang": "French"
+},
+{
+"title": "Volker Kutscher : Die Geschichte sollte uns eine Mahnung sein",
+"url": "https://www.gmx.ch/magazine/politik/inland/volker-kutscher-bundesland-bratwurstbude-43074764",
+"source": "gmx.ch",
+"date": "2026-12-25T10:15+00:00",
 "lang": "German"
 },
 {
-"title": "Wie Donald Trumps Unternehmen immer mehr in Schieflage geraten",
-"url": "https://www.watson.ch/wirtschaft/international/274217569-wie-donald-trumps-unternehmen-immer-mehr-in-schieflage-geraten",
-"source": "watson.ch",
-"date": "2026-12-24T16:00+00:00",
+"title": "Warum Bargeld nicht abgeschafft werden wird",
+"url": "https://www.gmx.ch/magazine/politik/oekonomisch-tragbar-bargeld-abgeschafft-43061864",
+"source": "gmx.ch",
+"date": "2026-12-25T10:15+00:00",
 "lang": "German"
 },
 {
-"title": "LEliseo anticipa il voto di una settimana , ira Le Pen e Mélenchon",
-"url": "https://www.tio.ch/dal-mondo/politica/1970310/pen-settimana-voto-melenchon-eliseo",
-"source": "tio.ch",
-"date": "2026-12-24T01:15+00:00",
-"lang": "Italian"
+"title": "Pont de Crimée : la circulation routière est rétablie",
+"url": "https://www.rts.ch/info/monde/2026/article/pont-de-crimee-la-circulation-routiere-est-retablie-29458959.html",
+"source": "rts.ch",
+"date": "2026-12-25T10:15+00:00",
+"lang": "French"
 },
 {
-"title": "Serbien : Geheimdienste vermuten russische Sabotage",
-"url": "https://www.tagesanzeiger.ch/geheimdienste-vermuten-russische-sabotage-bei-explosionen-992163940863",
-"source": "tagesanzeiger.ch",
-"date": "2026-12-24T01:15+00:00",
+"title": "Liebeserklärung und Pärchenfoto : So feiert Ricarda Lang Weihnachten",
+"url": "https://www.gmx.ch/magazine/unterhaltung/stars/liebeserklaerung-paerchenfoto-feiert-ricarda-lang-weihnachten-43086406",
+"source": "gmx.ch",
+"date": "2026-12-25T10:15+00:00",
 "lang": "German"
 },
 {
-"title": "MÄRKTE united states / Wall Street vor Hängepartie - PCE - Daten ohne Reaktion",
-"url": "https://www.finanzen.ch/nachrichten/aktien/maerkte-usa-wall-street-vor-hangepartie-pce-daten-ohne-reaktion-1036851639",
-"source": "finanzen.ch",
-"date": "2026-12-23T14:30+00:00",
+"title": "Trump nennt Zeitrahmen für Militäreinsatz - Entscheidung gegen Kuba",
+"url": "https://www.gmx.ch/magazine/politik/us-politik/trump-nennt-zeitrahmen-militaereinsatz-entscheidung-kuba-43086334",
+"source": "gmx.ch",
+"date": "2026-12-25T10:15+00:00",
+"lang": "German"
+},
+{
+"title": "Weiterverkauf von Tickets : Hubig drängt auf Fortschritte",
+"url": "https://www.gmx.ch/magazine/unterhaltung/musik/weiterverkauf-tickets-hubig-draengt-fortschritte-43086198",
+"source": "gmx.ch",
+"date": "2026-12-25T10:15+00:00",
+"lang": "German"
+},
+{
+"title": "Schlammlawine in Peru : Zahl der Toten steigt auf 64",
+"url": "https://www.gmx.ch/magazine/panorama/naturkatastrophen/schlammlawine-peru-zahl-toten-64-43085742",
+"source": "gmx.ch",
+"date": "2026-12-25T10:15+00:00",
+"lang": "German"
+},
+{
+"title": "Kosovo : Muslime feiern gemeinsam mit Katholiken und Orthodoxen Weihnachten",
+"url": "https://www.srf.ch/news/international/weihnachten-in-kosovo-wo-muslime-ueppig-weihnachten-feiern",
+"source": "srf.ch",
+"date": "2026-12-25T10:15+00:00",
+"lang": "German"
+},
+{
+"title": "Trump erhöht Druck auf Kuba und schliesst Militärschlag nicht aus",
+"url": "https://www.srf.ch/news/international/drohkulisse-gegen-kuba-trump-erhoeht-druck-auf-kuba-und-laesst-militaerschlag-offen",
+"source": "srf.ch",
+"date": "2026-12-25T10:15+00:00",
 "lang": "German"
 }
 ],
 "intl": [
 {
-"title": "Most people thought Clint Eastwood was a Republican . The truth was complicated",
-"url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/most-people-thought-clint-eastwood-191700690.html",
-"source": "yahoo.com",
-"date": "2026-12-24T16:00+00:00",
+"title": "How Donald Trump Shaped Mark Carney Popularity in 2026",
+"url": "https://www.newsweek.com/donald-trump-shaped-mark-carneys-popularity-2026-12860915",
+"source": "newsweek.com",
+"date": "2026-12-25T12:00+00:00",
 "lang": "English"
 },
 {
-"title": "Huudu Yahaya Laid To Rest In Tamale – Ghanamma . com",
-"url": "https://www.ghanamma.com/2026/12/24/huudu-yahaya-laid-to-rest-in-tamale-52/",
-"source": "ghanamma.com",
-"date": "2026-12-24T01:15+00:00",
-"lang": "English"
-},
-{
-"title": "India railway network expands by over 36 , 000 km in decade : Minister Ashwini Vaishnaw",
-"url": "http://www.europesun.com/news/279520482/india-railway-network-expands-by-over-36000-km-in-decade-minister-ashwini-vaishnaw",
-"source": "europesun.com",
-"date": "2026-12-23T14:30+00:00",
+"title": "Christmas ceasefire largely holding despite minor violations",
+"url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926",
+"source": "dw.com",
+"date": "2026-12-25T10:15+00:00",
 "lang": "English"
 }
 ]

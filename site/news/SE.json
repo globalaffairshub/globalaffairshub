@@ -1,78 +1,57 @@
 {
 "country": "Sweden",
 "code": "SE",
-"updated": "2026-12-24T23:22+00:00",
+"updated": "2026-12-26T21:12+00:00",
 "local": [
 {
-"title": "Attackerar C – men kan förhandla om klimatpolitiken",
-"url": "https://www.svd.se/a/pMpkz6/attackerar-c-men-kan-forhandla-om-klimatpolitiken",
-"source": "svd.se",
-"date": "2026-12-24T16:45+00:00",
-"lang": "Swedish"
-},
-{
-"title": "Profilen lämnar efter 26 år : Har varit fruktansvärt kul – Borås Tidning",
-"url": "https://www.bt.se/mark/profilen-lamnar-efter-26-ar-har-varit-fruktansvart-kul/",
+"title": "Staten måste ta ansvar för kontantkedjan – Borås Tidning",
+"url": "https://www.bt.se/debatt/staten-maste-ta-ansvar-for-kontantkedjan/",
 "source": "bt.se",
-"date": "2026-12-24T16:00+00:00",
+"date": "2026-12-26T06:30+00:00",
 "lang": "Swedish"
 },
 {
-"title": "Smakminnen från en julsmörgås från Alternativ Jul - 68",
-"url": "https://www.fokus.se/livsstil/smakminnen-fran-en-julsmorgas-fran-alternativ-jul-68/",
-"source": "fokus.se",
-"date": "2026-12-24T16:00+00:00",
+"title": "Äntligen ifrågasätts politikers idéer – inte ungdomssynder – Borås Tidning",
+"url": "https://www.bt.se/ledare/antligen-ifragasatts-politikers-ideer-inte-ungdomssynder/",
+"source": "bt.se",
+"date": "2026-12-26T06:30+00:00",
 "lang": "Swedish"
 },
 {
-"title": "SpaceX bekräftar : Begränsade Starlink i Ukraina – Senaste nytt om kriget i Ukraina",
-"url": "https://www.svt.se/nyheter/utrikes/direktrapport-forsamrat-sakerhetslage?inlagg=b9e803618220ad953da04a28e3620b09",
-"source": "svt.se",
-"date": "2026-12-24T01:15+00:00",
+"title": "Flamman | JK Rowling och de vises sten",
+"url": "https://www.flamman.se/jk-rowling-och-de-vises-sten/",
+"source": "flamman.se",
+"date": "2026-12-25T12:00+00:00",
 "lang": "Swedish"
 },
 {
-"title": "Följde med misshandlade dottern till skolan – nekas vab",
-"url": "https://www.tv4.se/artikel/4aTe3dt8Kxtf4imXwCFa6D/foeljde-med-misshandlade-dottern-till-skolan-nekas-vab-pengar",
-"source": "tv4.se",
-"date": "2026-12-23T21:15+00:00",
+"title": "INSÄNDARE : Regeringsmakten glömmer väljarna bakom staplarna",
+"url": "https://www.norran.se/insandare/artikel/regeringsmakten-glommer-valjarna-bakom-staplarna/rkyg3dzj",
+"source": "norran.se",
+"date": "2026-12-25T12:00+00:00",
 "lang": "Swedish"
 },
 {
-"title": "Ministern efter hemtjänstskandalen : Helt avskyvärt",
-"url": "https://www.tv4.se/artikel/5H0URCI2YvX1IgbfhDCTHN/starka-reaktioner-efter-tv4-s-avsloejande-helt-avskyvaert",
-"source": "tv4.se",
-"date": "2026-12-23T21:15+00:00",
+"title": "Att skylla bakåt bygger ingen räddningsstation – HD",
+"url": "https://www.hd.se/min-mening/att-skylla-bakat-bygger-ingen-raddningsstation/",
+"source": "hd.se",
+"date": "2026-12-25T10:15+00:00",
 "lang": "Swedish"
 }
 ],
 "intl": [
 {
-"title": "Santa Tracker LIVE : NORAD updates on Father Christmas journey | united kingdom | News",
-"url": "https://www.express.co.uk/news/uk/2276547/norad-santa-tracker-live-follow-father-christmas",
-"source": "express.co.uk",
-"date": "2026-12-24T16:45+00:00",
+"title": "Three dead as Sudan army says RSF attacked from Ethiopia – Ghanamma . com",
+"url": "https://www.ghanamma.com/2026/12/26/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia-15/",
+"source": "ghanamma.com",
+"date": "2026-12-26T06:30+00:00",
 "lang": "English"
 },
 {
-"title": "UN names Catherine Pollard first woman leader in 81 years",
-"url": "https://www.inquisitr.com/catherine-pollard-un-first-woman-leader/",
-"source": "inquisitr.com",
-"date": "2026-12-24T01:15+00:00",
-"lang": "English"
-},
-{
-"title": "UN approves caretaker secretary - general after failing to pick a leader for the first time since 1961",
-"url": "https://www.whec.com/ap-top-news/un-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961/",
-"source": "whec.com",
-"date": "2026-12-24T01:15+00:00",
-"lang": "English"
-},
-{
-"title": "Canfor announces agreement to sell forest tenure to Carrier Lumber",
-"url": "https://www.recorder.ca/press-releases/globe-newswire/canfor-announces-agreement-to-sell-forest-tenure-to-carrier-lumber/",
-"source": "recorder.ca",
-"date": "2026-12-23T14:30+00:00",
+"title": "Finland says Russian cruise missile launched from aircraft likely object shot down over its airspace",
+"url": "https://www.dailymail.com/news/article-16393937/Finland-says-Russian-cruise-missile-launched-aircraft-likely-object-shot-airspace.html",
+"source": "dailymail.com",
+"date": "2026-12-25T12:00+00:00",
 "lang": "English"
 }
 ]

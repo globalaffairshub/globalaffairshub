@@ -1,7 +1,7 @@
 {
 "country": "Latvia",
 "code": "LV",
-"updated": "2026-12-24T03:30+00:00",
+"updated": "2026-12-26T05:11+00:00",
 "local": [
 {
 "title": "Kulbergs : Nākamajos četros gados valsts budžetā jāatrod risinājums 3 , 4 miljardu eiro iztrūkumam",
@@ -27,10 +27,17 @@
 ],
 "intl": [
 {
-"title": "Hainan expands visa - free access",
-"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
-"source": "ttrweekly.com",
-"date": "2026-12-21T23:30+00:00",
+"title": "Finland says Russian cruise missile launched from aircraft likely object shot down over its airspace",
+"url": "https://www.dailymail.com/news/article-16393937/Finland-says-Russian-cruise-missile-launched-aircraft-likely-object-shot-airspace.html",
+"source": "dailymail.com",
+"date": "2026-12-25T12:00+00:00",
+"lang": "English"
+},
+{
+"title": "Finnish president says downed object was likely a Russian cruise missile",
+"url": "https://www.clickorlando.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
+"source": "clickorlando.com",
+"date": "2026-12-25T12:00+00:00",
 "lang": "English"
 }
 ]

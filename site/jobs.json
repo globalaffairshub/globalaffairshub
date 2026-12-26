@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-25T05:15+00:00",
-"count": 453,
+"updated": "2026-12-26T05:03+00:00",
+"count": 478,
 "sources": [
 {
 "name": "revolut",
@@ -12,14 +12,14 @@
 {
 "name": "euan",
 "ok": true,
-"count": 18,
+"count": 50,
 "error": ""
 },
 {
 "name": "epso",
 "ok": false,
 "count": 0,
-"error": "HTTPError: 404 Client Error: Not Found for url: https://selection.eu-careers.europa.eu/en/job-opportunities/open-vacancies/temp",
+"error": "HTTPError: 429 for https://eu-careers.europa.eu/en/job-opportunities/open-vacancies/temp",
 "kept_from_previous": 0
 },
 {
@@ -51,7 +51,7 @@
 {
 "name": "who",
 "ok": true,
-"count": 65,
+"count": 59,
 "error": ""
 },
 {
@@ -82,7 +82,7 @@
 {
 "name": "eeas",
 "ok": true,
-"count": 62,
+"count": 162,
 "error": ""
 },
 {
@@ -94,7 +94,7 @@
 {
 "name": "ebrd",
 "ok": true,
-"count": 20,
+"count": 19,
 "error": ""
 },
 {
@@ -117,129 +117,6 @@
 }
 ],
 "jobs": [
-{
-"title": "27909 - People and Operations Manager (Maternity Cover) (MPT)",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27909-27909-People-and-Operations-Manager-Maternity-Cover-MPT/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-25T23:55+02:00",
-"city": "Maputo",
-"country": "",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "International Consultant to support Cholera Response",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605576&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-25T23:59+01:00",
-"city": "Cairo",
-"country": "Egypt",
-"first_seen": "2026-12-18T05:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "International Consultant – Respiratory Virus Surveillance Data Management template",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605466&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-25T23:59+01:00",
-"city": "Copenhagen",
-"country": "Denmark",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "SSA - AMU/AMC Project Support Officer",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605456&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-25T23:59+01:00",
-"city": "Suva",
-"country": "Fiji",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "SSA - Primary Health Care Coordinator",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605457&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-25T23:59+01:00",
-"city": "Port Vila",
-"country": "Vanuatu",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "Technical Officer",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605389&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-25T23:59+01:00",
-"city": "Bonn",
-"country": "Germany",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "Executive Assistant",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605325&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-25T23:59+01:00",
-"city": "Colombo",
-"country": "Sri Lanka",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
 {
 "title": "Fuel Tanker & Water Bowser Helper, Grade - S2, Islamabad",
 "org": "UK Embassies",
@@ -2167,6 +2044,21 @@
 "source_group": "euan"
 },
 {
+"title": "Executive Assistant to Deputy High Commissioner, Grade – EO, Islamabad",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28084-Executive-Assistant-to-Deputy-High-Commissioner-Grade-EO-Islamabad/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-08T23:55+00:00",
+"city": "Islamabad",
+"country": "Pakistan",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "fcdo_embassies"
+},
+{
 "title": "Field Security Specialist",
 "org": "WHO",
 "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605465&lang=en",
@@ -2611,6 +2503,81 @@
 "source_group": "eeas"
 },
 {
+"title": "Financial Assistant - F4E/TA/AST4/2026/0300",
+"org": "F4E JU - Fusion For Energy - The European Joint Undertaking For ITER And The Development Of Fusion Energy",
+"url": "https://agencies-network.europa.eu/financial-assistant-f4etaast420260300_en",
+"source": "euan",
+"org_name": "F4E JU - Fusion For Energy - The European Joint Undertaking For ITER And The Development Of Fusion Energy",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-12T11:59+01:00",
+"city": "",
+"country": "",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Administrative Officer (FG IV) - EUAA/2026/CA/008",
+"org": "EUAA",
+"url": "https://agencies-network.europa.eu/administrative-officer-fg-iv-euaa2026ca008_en",
+"source": "euan",
+"org_name": "EU Agency for Asylum",
+"sector": "EU agencies and bodies",
+"contract": "Contract agent",
+"grade": "",
+"deadline": "2027-01-12T12:00+01:00",
+"city": "Valletta",
+"country": "Malta",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Coordination Officer",
+"org": "EDA",
+"url": "https://agencies-network.europa.eu/coordination-officer_en",
+"source": "euan",
+"org_name": "European Defence Agency",
+"sector": "EU agencies and bodies",
+"contract": "Seconded national expert",
+"grade": "",
+"deadline": "2027-01-12T23:59+01:00",
+"city": "Brussels",
+"country": "Belgium",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Project Officer Contracted Services",
+"org": "EDA",
+"url": "https://agencies-network.europa.eu/project-officer-contracted-services_en",
+"source": "euan",
+"org_name": "European Defence Agency",
+"sector": "EU agencies and bodies",
+"contract": "Seconded national expert",
+"grade": "",
+"deadline": "2027-01-12T23:59+01:00",
+"city": "Brussels",
+"country": "Belgium",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "205a - Project Officer Collaborative Procurement of Equipment and Supplies",
+"org": "EDA",
+"url": "https://agencies-network.europa.eu/205a-project-officer-collaborative-procurement-equipment-and-supplies_en",
+"source": "euan",
+"org_name": "European Defence Agency",
+"sector": "EU agencies and bodies",
+"contract": "Seconded national expert",
+"grade": "",
+"deadline": "2027-01-12T23:59+01:00",
+"city": "Brussels",
+"country": "Belgium",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
 "title": "Roster of Operations Assistants – All 21 Provinces of Angola",
 "org": "WHO",
 "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605630&lang=en",
@@ -2647,6 +2614,21 @@
 "source_group": "who"
 },
 {
+"title": "Project Manager for Digital Learning / Training Management Solutions (AD7), RCT-2026-00074",
+"org": "FRONTEX",
+"url": "https://agencies-network.europa.eu/project-manager-digital-learning-training-management-solutions-ad7-rct-2026-00074_en",
+"source": "euan",
+"org_name": "European Border and Coast Guard Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-13T12:00+01:00",
+"city": "Warsaw",
+"country": "Poland",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
 "title": "Programme Officer",
 "org": "WHO",
 "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2603903&lang=en",
@@ -2665,6 +2647,21 @@
 "source_group": "who"
 },
 {
+"title": "Head of Data and AI Unit - AMLA/TA/2026/35",
+"org": "AMLA",
+"url": "https://agencies-network.europa.eu/head-data-and-ai-unit-amlata202635_en",
+"source": "euan",
+"org_name": "Anti-Money Laundering Authority",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-14T23:59+01:00",
+"city": "Frankfurt",
+"country": "Germany",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
 "title": "Trainee at the Political, Press and Information section of the EU Delegation to Cabo Verde",
 "org": "EU Delegations",
 "url": "https://www.eeas.europa.eu/delegations/cabo-verde/trainee-political-press-and-information-section-eu-delegation-cabo-verde_en",
@@ -2678,6 +2675,36 @@
 "country": "Cabo Verde",
 "first_seen": "2026-12-12T10:34+00:00",
 "source_group": "eeas"
+},
+{
+"title": "DevSecOps and AI delivery officer (inter-agency mobility AST4-6)",
+"org": "EUDA",
+"url": "https://agencies-network.europa.eu/devsecops-and-ai-delivery-officer-inter-agency-mobility-ast4-6_en",
+"source": "euan",
+"org_name": "EU Drugs Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-15T23:59+01:00",
+"city": "Lisbon",
+"country": "Portugal",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "DevSecOps and AI delivery officer (AST4)",
+"org": "EUDA",
+"url": "https://agencies-network.europa.eu/devsecops-and-ai-delivery-officer-ast4_en",
+"source": "euan",
+"org_name": "EU Drugs Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-15T23:59+01:00",
+"city": "Lisbon",
+"country": "Portugal",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
 },
 {
 "title": "Coordinator, Capacity and Leadership Strengthening",
@@ -2905,6 +2932,36 @@
 "source_group": "who"
 },
 {
+"title": "Digital solutions officers",
+"org": "ETF",
+"url": "https://agencies-network.europa.eu/digital-solutions-officers_en",
+"source": "euan",
+"org_name": "European Training Foundation",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-20T16:00+01:00",
+"city": "Turin",
+"country": "Italy",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "CDT - 2027 - 2028 Traineeship Call",
+"org": "CdT",
+"url": "https://agencies-network.europa.eu/cdt-2027-2028-traineeship-call_en",
+"source": "euan",
+"org_name": "Translation Centre for the Bodies of the EU",
+"sector": "EU agencies and bodies",
+"contract": "Traineeship",
+"grade": "",
+"deadline": "2027-01-20T23:59+01:00",
+"city": "Luxembourg",
+"country": "Luxembourg",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
 "title": "Stage subventionné pour jeunes diplômés au sein de la Délégation de l’UE en République du Congo",
 "org": "EU Delegations",
 "url": "https://www.eeas.europa.eu/delegations/congo-brazzaville/stage-subventionne-pour-jeunes-diplomes-au-sein-de-la-delegation-de-lue-en-republique-du-congo_en",
@@ -2933,6 +2990,66 @@
 "country": "Lao PDR",
 "first_seen": "2026-12-21T05:20+00:00",
 "source_group": "eeas"
+},
+{
+"title": "Security Officer (AD5), Ref. eu-LISA/26/TA/AD5/6.1",
+"org": "eu-LISA",
+"url": "https://erecruitment.eulisa.europa.eu/en/our-jobs/security-officer-240",
+"source": "euan",
+"org_name": "EU Agency for Large-Scale IT Systems",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-22T11:59+01:00",
+"city": "Tallinn",
+"country": "Estonia",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Scientific coordination analyst",
+"org": "EUDA",
+"url": "https://agencies-network.europa.eu/scientific-coordination-analyst_en",
+"source": "euan",
+"org_name": "EU Drugs Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-22T23:59+01:00",
+"city": "Lisbon",
+"country": "Portugal",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Supervision Officer",
+"org": "ESMA",
+"url": "https://agencies-network.europa.eu/supervision-officer_en",
+"source": "euan",
+"org_name": "European Securities and Markets Authority",
+"sector": "EU agencies and bodies",
+"contract": "Contract agent",
+"grade": "",
+"deadline": "2027-01-22T23:59+01:00",
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Communications Assistant - GEA CA-24-2026",
+"org": "EBA",
+"url": "https://agencies-network.europa.eu/communications-assistant-gea-ca-24-2026_en",
+"source": "euan",
+"org_name": "European Banking Authority",
+"sector": "EU agencies and bodies",
+"contract": "Contract agent",
+"grade": "",
+"deadline": "2027-01-22T23:59+01:00",
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
 },
 {
 "title": "EEAS Call for Expression of Interest for the recruitment of one Temporary Agent under Article 2(b) of the Conditions of Employment of Other Servants (CEOS) as HRM Assistant - Personnel Policy and Processes (AST3) - Local Agents Division (RM.BHR.5)",
@@ -2965,6 +3082,111 @@
 "source_group": "eeas"
 },
 {
+"title": "Regulatory Assistant",
+"org": "ECHA",
+"url": "https://agencies-network.europa.eu/regulatory-assistant_en",
+"source": "euan",
+"org_name": "European Chemicals Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-26T11:00+01:00",
+"city": "Helsinki",
+"country": "Finland",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Finance Specialist",
+"org": "ECDC",
+"url": "https://erecruitment.ecdc.europa.eu/en/our-vacancies/finance-specialist-212",
+"source": "euan",
+"org_name": "European Centre for Disease Prevention and Control",
+"sector": "EU agencies and bodies",
+"contract": "Contract agent",
+"grade": "",
+"deadline": "2027-01-26T12:00+01:00",
+"city": "Stockholm",
+"country": "Sweden",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Officer – SharePoint Solutions and Platform Lead (AD7)",
+"org": "FRONTEX",
+"url": "https://agencies-network.europa.eu/officer-sharepoint-solutions-and-platform-lead-ad7_en",
+"source": "euan",
+"org_name": "European Border and Coast Guard Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-26T12:00+01:00",
+"city": "Warsaw",
+"country": "Poland",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "API & Integration Expert - EASA/FG IV/2026/1161",
+"org": "EASA",
+"url": "https://agencies-network.europa.eu/api-integration-expert-easafg-iv20261161_en",
+"source": "euan",
+"org_name": "EU Aviation Safety Agency",
+"sector": "EU agencies and bodies",
+"contract": "Contract agent",
+"grade": "",
+"deadline": "2027-01-26T23:59+01:00",
+"city": "Cologne",
+"country": "Germany",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Data Governance Officer - EASA/FG IV/2026/1160",
+"org": "EASA",
+"url": "https://agencies-network.europa.eu/data-governance-officer-easafg-iv20261160_en",
+"source": "euan",
+"org_name": "EU Aviation Safety Agency",
+"sector": "EU agencies and bodies",
+"contract": "Contract agent",
+"grade": "",
+"deadline": "2027-01-26T23:59+01:00",
+"city": "Cologne",
+"country": "Germany",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "IT Officer - Artificial Intelligence - EASA/AD/2026/1144",
+"org": "EASA",
+"url": "https://agencies-network.europa.eu/it-officer-artificial-intelligence-easaad20261144_en",
+"source": "euan",
+"org_name": "EU Aviation Safety Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-28T23:59+01:00",
+"city": "Cologne",
+"country": "Germany",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Production Organisation Expert - EASA/AD/2026/1153",
+"org": "EASA",
+"url": "https://agencies-network.europa.eu/production-organisation-expert-easaad20261153_en",
+"source": "euan",
+"org_name": "EU Aviation Safety Agency",
+"sector": "EU agencies and bodies",
+"contract": "Temporary agent",
+"grade": "",
+"deadline": "2027-01-28T23:59+01:00",
+"city": "Cologne",
+"country": "Germany",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
 "title": "Security Assistant - Contract Agent FGIII - EEAS Headquarters - RM.TSO.3 - Job no 532052",
 "org": "EEAS",
 "url": "https://www.eeas.europa.eu/eeas/security-assistant-contract-agent-fgiii-eeas-headquarters-rmtso3-job-no-532052_en",
@@ -2978,6 +3200,66 @@
 "country": "Belgium",
 "first_seen": "2026-12-19T04:57+00:00",
 "source_group": "eeas"
+},
+{
+"title": "EFSA Seconded National Experts Call 2025-2027",
+"org": "EFSA",
+"url": "https://agencies-network.europa.eu/efsa-seconded-national-experts-call-2025-2027_en",
+"source": "euan",
+"org_name": "European Food Safety Authority",
+"sector": "EU agencies and bodies",
+"contract": "Seconded national expert",
+"grade": "",
+"deadline": "2027-01-30T23:59+01:00",
+"city": "Parma",
+"country": "Italy",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Traineeship - Cybersecurity profile",
+"org": "ESMA",
+"url": "https://agencies-network.europa.eu/traineeship-cybersecurity-profile_en",
+"source": "euan",
+"org_name": "European Securities and Markets Authority",
+"sector": "EU agencies and bodies",
+"contract": "Traineeship",
+"grade": "",
+"deadline": "2027-01-31T23:59+01:00",
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "049i - Project Officer Materials and Structures",
+"org": "EDA",
+"url": "https://agencies-network.europa.eu/049i-project-officer-materials-and-structures_en",
+"source": "euan",
+"org_name": "European Defence Agency",
+"sector": "EU agencies and bodies",
+"contract": "Seconded national expert",
+"grade": "",
+"deadline": "2027-02-11T23:59+01:00",
+"city": "Brussels",
+"country": "Belgium",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "023g - Project Officer Cyber Defence Workforce Development",
+"org": "EDA",
+"url": "https://agencies-network.europa.eu/023g-project-officer-cyber-defence-workforce-development_en",
+"source": "euan",
+"org_name": "European Defence Agency",
+"sector": "EU agencies and bodies",
+"contract": "Seconded national expert",
+"grade": "",
+"deadline": "2027-02-11T23:59+01:00",
+"city": "Brussels",
+"country": "Belgium",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
 },
 {
 "title": "Temporary Staff pool, NATO HQ (job 261428)",
@@ -2996,6 +3278,96 @@
 "extra": {
 "deadline_zone": "Europe/Brussels"
 }
+},
+{
+"title": "SECONDED NATIONAL EXPERTS (SNEs), ENISA-SNE-2025-01",
+"org": "ENISA",
+"url": "https://agencies-network.europa.eu/seconded-national-experts-snes-enisa-sne-2025-01_en",
+"source": "euan",
+"org_name": "EU Agency for Cybersecurity",
+"sector": "EU agencies and bodies",
+"contract": "Seconded national expert",
+"grade": "",
+"deadline": "2027-12-31T22:59+01:00",
+"city": "Athens",
+"country": "Greece",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Seconded National Experts 2026-2028",
+"org": "AMLA",
+"url": "https://agencies-network.europa.eu/seconded-national-experts-2026-2028_en",
+"source": "euan",
+"org_name": "Anti-Money Laundering Authority",
+"sector": "EU agencies and bodies",
+"contract": "Seconded national expert",
+"grade": "",
+"deadline": "2028-12-31T23:59+01:00",
+"city": "Frankfurt",
+"country": "Germany",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Seconded National Experts - all profiles (EUSPA/2024/SNE/001)",
+"org": "EUSPA",
+"url": "https://agencies-network.europa.eu/seconded-national-experts-all-profiles-euspa2024sne001_en",
+"source": "euan",
+"org_name": "EU Agency for the Space Programme",
+"sector": "EU agencies and bodies",
+"contract": "Seconded national expert",
+"grade": "",
+"deadline": "2029-12-31T12:00+01:00",
+"city": "Prague",
+"country": "Czechia",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Seconded National Experts - Security Accreditation Board (EUSPA/2024/SNE/002)",
+"org": "EUSPA",
+"url": "https://agencies-network.europa.eu/seconded-national-experts-security-accreditation-board-euspa2024sne002_en",
+"source": "euan",
+"org_name": "EU Agency for the Space Programme",
+"sector": "EU agencies and bodies",
+"contract": "Seconded national expert",
+"grade": "",
+"deadline": "2029-12-31T12:00+01:00",
+"city": "Prague",
+"country": "Czechia",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Seconded National Expert",
+"org": "EBA",
+"url": "https://www.eba.europa.eu/call-expression-interest-seconded-national-experts",
+"source": "euan",
+"org_name": "European Banking Authority",
+"sector": "EU agencies and bodies",
+"contract": "Seconded national expert",
+"grade": "",
+"deadline": "2031-12-31T23:59+01:00",
+"city": "Paris",
+"country": "France",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
+},
+{
+"title": "Seconded National Experts (Various Profiles - 202609SNE)",
+"org": "EIOPA",
+"url": "https://agencies-network.europa.eu/seconded-national-experts-various-profiles-202609sne_en",
+"source": "euan",
+"org_name": "European Insurance and Occupational Pensions Authority",
+"sector": "EU agencies and bodies",
+"contract": "Seconded national expert",
+"grade": "",
+"deadline": null,
+"city": "Frankfurt",
+"country": "Germany",
+"first_seen": "2026-12-26T05:03+00:00",
+"source_group": "euan"
 },
 {
 "title": "Regulatory Counsel (Growth)",
@@ -7689,6 +8061,36 @@
 "source_group": "who"
 },
 {
+"title": "Principal, Capability Quality Lead",
+"org": "EBRD",
+"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Capability-Quality-Lead/1461476333/",
+"source": "ebrd",
+"org_name": "European Bank for Reconstruction and Development",
+"sector": "Development banks",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Sofia",
+"country": "United Kingdom",
+"first_seen": "2026-12-23T05:11+00:00",
+"source_group": "ebrd"
+},
+{
+"title": "Principal, Capability Quality Lead",
+"org": "EBRD",
+"url": "https://jobs.ebrd.com/job/London-Principal%2C-Capability-Quality-Lead/1461467533/",
+"source": "ebrd",
+"org_name": "European Bank for Reconstruction and Development",
+"sector": "Development banks",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-23T05:11+00:00",
+"source_group": "ebrd"
+},
+{
 "title": "Assoc, Platform Eng, DevOps",
 "org": "EBRD",
 "url": "https://jobs.ebrd.com/job/Sofia-Assoc%2C-Platform-Eng%2C-DevOps/1277114301/",
@@ -7734,21 +8136,6 @@
 "source_group": "ebrd"
 },
 {
-"title": "Analyst, SLM & ITSM Data Insights",
-"org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-SLM-&-ITSM-Data-Insights/1441051633/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Sofia",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T06:03+00:00",
-"source_group": "ebrd"
-},
-{
 "title": "Analyst, Software Asset Management",
 "org": "EBRD",
 "url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Software-Asset-Management/1450823233/",
@@ -7764,9 +8151,9 @@
 "source_group": "ebrd"
 },
 {
-"title": "Associate, Quality Engineer - Corporate Functions",
+"title": "Analyst, SLM & ITSM Data Insights",
 "org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Associate%2C-Quality-Engineer-Corporate-Functions/1404423333/",
+"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-SLM-&-ITSM-Data-Insights/1441051633/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
 "sector": "Development banks",
@@ -7869,9 +8256,9 @@
 "source_group": "ebrd"
 },
 {
-"title": "Analyst, Service Now Engineer",
+"title": "Associate, SLM & ITSM Data Insights Manager",
 "org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Service-Now-Engineer/1222742001/",
+"url": "https://jobs.ebrd.com/job/Sofia-Associate%2C-SLM-&-ITSM-Data-Insights-Manager/1433453433/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
 "sector": "Development banks",
@@ -7884,9 +8271,9 @@
 "source_group": "ebrd"
 },
 {
-"title": "Associate, SLM & ITSM Data Insights Manager",
+"title": "Analyst, Service Now Engineer",
 "org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Associate%2C-SLM-&-ITSM-Data-Insights-Manager/1433453433/",
+"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Service-Now-Engineer/1222742001/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
 "sector": "Development banks",
@@ -7956,36 +8343,6 @@
 "city": "Sofia",
 "country": "United Kingdom",
 "first_seen": "2026-12-15T06:03+00:00",
-"source_group": "ebrd"
-},
-{
-"title": "Principal, Capability Quality Lead",
-"org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Capability-Quality-Lead/1461476333/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Sofia",
-"country": "United Kingdom",
-"first_seen": "2026-12-23T05:11+00:00",
-"source_group": "ebrd"
-},
-{
-"title": "Principal, Capability Quality Lead",
-"org": "EBRD",
-"url": "https://jobs.ebrd.com/job/London-Principal%2C-Capability-Quality-Lead/1461467533/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "London",
-"country": "United Kingdom",
-"first_seen": "2026-12-23T05:11+00:00",
 "source_group": "ebrd"
 }
 ],
@@ -8061,11 +8418,12 @@
 "BE",
 "Cabo Verde",
 "Congo",
+"Czechia",
 "D.C.",
 "DR of the Congo",
 "Egypt",
 "Estonia",
-"Fiji",
+"Finland",
 "Hungary",
 "Iceland",
 "Israel",
@@ -8076,6 +8434,7 @@
 "Libya",
 "Lithuania",
 "Malaysia",
+"Malta",
 "Mexico",
 "Myanmar",
 "Nepal",
@@ -8099,7 +8458,6 @@
 "Ukraine-ECAMENA",
 "Uruguay",
 "Uzbekistan",
-"Vanuatu",
 "West and Central Africa Region",
 "Yemen"
 ]

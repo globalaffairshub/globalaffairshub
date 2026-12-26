@@ -1,62 +1,90 @@
 {
 "country": "Morocco",
 "code": "MA",
-"updated": "2026-12-24T07:49+00:00",
+"updated": "2026-12-26T07:38+00:00",
 "local": [
 {
-"title": "غلاء البصل يثقل كاهل المغاربة .. 5 دراهم في الجملة و 12 درهما في التقسيط ، و الرخا كاين غير فالبرلمان",
-"url": "https://www.akhbarona.com/economy/438114.html",
-"source": "akhbarona.com",
-"date": "2026-12-23T21:15+00:00",
-"lang": "Arabic"
-},
-{
-"title": "تحت وقع الضغط والفضيحة .. غالي يرضخ ويوافق على أداء فاتورة علاجه بإسبانيا",
-"url": "https://www.akhbarona.com/world/438113.html",
-"source": "akhbarona.com",
-"date": "2026-12-23T21:15+00:00",
-"lang": "Arabic"
-},
-{
-"title": "الطماطم والبصل فوق 12 درهما .. موجة الغلاء تتواصل رغم حديث المنصوري عن انخفاض الأسعار",
-"url": "https://www.akhbarona.com/economy/438118.html",
-"source": "akhbarona.com",
-"date": "2026-12-23T21:15+00:00",
-"lang": "Arabic"
-},
-{
-"title": "Tripoli Rejects Saddam Haftar as Eastern Army Commander – Medafrica Times",
-"url": "https://medafricatimes.com/47601-tripoli-rejects-saddam-haftar-as-eastern-army-commander.html",
-"source": "medafricatimes.com",
-"date": "2026-12-23T14:30+00:00",
-"lang": "English"
-},
-{
-"title": "Même après 60 ans aux Pays - Bas , les Marocains restent des « éternels étrangers », dénonce une universitaire",
-"url": "https://www.bladi.net/pays-bas-marocains-restent-eternels-etrangers-denonce-universitaire,125750.html",
-"source": "bladi.net",
-"date": "2026-12-22T18:15+00:00",
-"lang": "French"
-},
-{
-"title": "مخرجات لقاء الصحة والقطاع الخاص .. مراجعة التعريفة وتحسين الاستقبال",
-"url": "https://www.hespress.com/%D9%85%D8%AE%D8%B1%D8%AC%D8%A7%D8%AA-%D9%84%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%88%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D9%85%D8%B1%D8%A7%D8%AC-1859955.html",
+"title": "الصنايبي : تازة قبل غزة .. والمصلحة الوطنية المغربية فوق كل اعتبار",
+"url": "https://www.hespress.com/%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D9%8A%D8%A8%D9%8A-%D8%AA%D8%A7%D8%B2%D8%A9-%D9%82%D8%A8%D9%84-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-1861203.html",
 "source": "hespress.com",
-"date": "2026-12-22T18:15+00:00",
+"date": "2026-12-25T12:00+00:00",
 "lang": "Arabic"
 },
 {
-"title": "Hyundai prépare une usine en Algérie et détient un tiers du fabricant des chars convoités par le Maroc",
-"url": "https://www.bladi.net/hyundai-prepare-usine-algerie-detient-tiers-fabricant-chars-convoites,125745.html",
-"source": "bladi.net",
-"date": "2026-12-22T18:15+00:00",
+"title": "اختراق إلكتروني يهدد بيانات 300 ألف شخص باليابان",
+"url": "https://www.hespress.com/%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-300-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D8%A8-1861274.html",
+"source": "hespress.com",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Arabic"
+},
+{
+"title": "ملك يشتغل ونظام يكتفي بالتشويش والصراخ .. ما الذي تخشاه الجزائر من التقارب المغربي الكوري ؟",
+"url": "https://www.akhbarona.com/economy/438200.html",
+"source": "akhbarona.com",
+"date": "2026-12-25T10:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "وزير الصحة يستنفر المسؤولين .. تقليص آجال المواعيد وتوفير الأدوية في صدارة الأولويات",
+"url": "https://www.akhbarona.com/society/438202.html",
+"source": "akhbarona.com",
+"date": "2026-12-25T10:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "Innovation financière : Le Morocco Fintech Center lance ses rencontres régionales",
+"url": "https://www.lavieeco.com/argent/innovation-financiere-le-morocco-fintech-center-lance-ses-rencontres-regionales/",
+"source": "lavieeco.com",
+"date": "2026-12-24T16:45+00:00",
 "lang": "French"
 },
 {
-"title": "لفتيت والبيجيدي .. سجال ساخن في البرلمان حول محاضر الانتخابات .. – أحداث . أنفو",
-"url": "https://www.ahdath.info/%D9%84%D9%81%D8%AA%D9%8A%D8%AA-%D9%88%D8%A7%D9%84%D8%A8%D9%8A%D8%AC%D9%8A%D8%AF%D9%8A-%D8%B3%D8%AC%D8%A7%D9%84-%D8%B3%D8%A7%D8%AE%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86/",
-"source": "ahdath.info",
-"date": "2026-12-22T18:15+00:00",
+"title": "Dakhla - Oued Eddahab : Plus de 2 , 61 MMDH dinvestissements programmés par la SRM",
+"url": "https://www.lavieeco.com/au-royaume/dakhla-oued-eddahab-plus-de-261-mmdh-dinvestissements-programmes-par-la-srm/",
+"source": "lavieeco.com",
+"date": "2026-12-24T16:45+00:00",
+"lang": "French"
+},
+{
+"title": "سفير مصر بالرباط يحتفي بـ عيوش بعد تتويجه بالقاهرة .. تكريم بنكهة دبلوماسية ورسائل لتعزيز الشراكة السينمائية",
+"url": "https://www.akhbarona.com/culture/438141.html",
+"source": "akhbarona.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Arabic"
+},
+{
+"title": "بعد 16 شهراً فقط من إطلاقها .. لعبة تعتمد على الذكاء الاصطناعي تغلق أبوابها وتعرض إعادة الأموال للاعبين",
+"url": "https://www.akhbarona.com/technology/438155.html",
+"source": "akhbarona.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Arabic"
+},
+{
+"title": "نهاية معاش النصف للأرامل وبداية كرامة جديدة للمتقاعدين .. فهل تكفي 1700 درهم للعيش ؟",
+"url": "https://www.akhbarona.com/society/438140.html",
+"source": "akhbarona.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Arabic"
+},
+{
+"title": "الحكومة توقف التصدير قبل رمضان .. فهل ستنتصر قفة المواطن على الشناقة ؟",
+"url": "https://www.akhbarona.com/economy/438143.html",
+"source": "akhbarona.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Arabic"
+},
+{
+"title": "إسبانيا تعلن توقيف ممولي حركة حماس",
+"url": "https://www.hespress.com/%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D9%88%D9%82%D9%8A%D9%81-%D9%85%D9%85%D9%88%D9%84%D9%8A-%D8%AD%D8%B1%D9%83%D8%A9-%D8%AD%D9%85%D8%A7%D8%B3-1860968.html",
+"source": "hespress.com",
+"date": "2026-12-24T16:00+00:00",
+"lang": "Arabic"
+},
+{
+"title": "رويدا مروة .. أوروبا تتسلل إلى الساحل عبر موريتانيا وتبون يفقد أعصابه لخروج نواكشوط عن بيت الطاعة والمغرب يكسب الرهان",
+"url": "https://www.akhbarona.com/world/438146.html",
+"source": "akhbarona.com",
+"date": "2026-12-24T16:00+00:00",
 "lang": "Arabic"
 }
 ],

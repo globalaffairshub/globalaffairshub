@@ -1,92 +1,120 @@
 {
 "country": "Thailand",
 "code": "TH",
-"updated": "2026-12-25T01:46+00:00",
+"updated": "2026-12-26T23:11+00:00",
 "local": [
 {
-"title": "Thai central bank keeps policy rate unchanged",
-"url": "http://www.thailandnews.net/news/279520640/thai-central-bank-keeps-policy-rate-unchanged",
-"source": "thailandnews.net",
-"date": "2026-12-23T14:30+00:00",
+"title": "Bangkok Post - China , Thailand and Cambodia to discuss path to peace",
+"url": "https://www.bangkokpost.com/thailand/general/3378826/china-thailand-and-cambodia-to-discuss-path-to-peace",
+"source": "bangkokpost.com",
+"date": "2026-12-26T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "ปี 1994 เมื่อญี่ปุ่นเปลี่ยนกติกาเพื่อเปลี่ยนพรรคการเมือง",
+"url": "https://prachatai.com/journal/2026/12/119899",
+"source": "prachatai.com",
+"date": "2026-12-26T06:30+00:00",
+"lang": "Thai"
+},
+{
+"title": "ทางหลวง พร้อมรับเดินทางปีใหม่ เตรียมแผนระบายรถ มอเตอร์เวย์ M6 แนะกระจายรถใช้ ถ . มิตรภาพ",
+"url": "https://www.dailynews.co.th/news/6465710/",
+"source": "dailynews.co.th",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Thai"
+},
+{
+"title": "นายกฯ หนู มูหนักบินฮ่องกงส่งท้ายปี ทำป้ายขอพร วัดแชกงหมิว",
+"url": "https://www.dailynews.co.th/news/6465605/",
+"source": "dailynews.co.th",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Thai"
+},
+{
+"title": "ศาลอุทธรณ์วินิจฉัยคดีฟ้อง 8 กกต . ยื้อถอดถอน สว . ชี้คำฟ้องเข้าข่ายปฏิบัติหน้าที่มิชอบตาม ม . 157",
+"url": "https://www.dailynews.co.th/news/6465555/",
+"source": "dailynews.co.th",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Thai"
+},
+{
+"title": "ทวี โต้รัฐบาลปมหลักมาศาลด้วยมือสะอาด ชี้ ไม่ใช่ข้อจำกัดปิดกั้นการตรวจสอบอำนาจรัฐ",
+"url": "https://www.dailynews.co.th/news/6465703/",
+"source": "dailynews.co.th",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Thai"
+},
+{
+"title": "ลุ้นศาลให้ประกัน ! กัน จอมพลัง พร้อมรับเงื่อนไขทุกอย่าง คดีฟอกเงิน - ฉ้อโกงประชาชน - พ . ร . บ . คอมพ์",
+"url": "https://www.dailynews.co.th/news/6465645/",
+"source": "dailynews.co.th",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Thai"
+},
+{
+"title": "Bangkok Post - PM vows politics leads military in deep south at ISOC meeting",
+"url": "https://www.bangkokpost.com/thailand/general/3378556/pm-vows-politics-leads-military-in-deep-south-at-isoc-meeting",
+"source": "bangkokpost.com",
+"date": "2026-12-25T10:15+00:00",
 "lang": "English"
 }
 ],
 "intl": [
 {
-"title": "Stalled rule at secretive export control office highlights U . S . AI chips dysfunction",
-"url": "https://www.krcu.org/2026-12-22/stalled-rule-at-secretive-export-control-office-highlights-u-s-ai-chips-dysfunction",
-"source": "krcu.org",
-"date": "2026-12-22T18:15+00:00",
-"lang": "English"
-},
-{
-"title": "Aboitiz Economic Estates named Best Industrial Developer in Asia",
-"url": "https://www.philstar.com/business/2026/12/23/2578513/aboitiz-economic-estates-named-best-industrial-developer-asia",
-"source": "philstar.com",
-"date": "2026-12-22T18:15+00:00",
-"lang": "English"
-},
-{
-"title": "Cambodia Urges Thailand to Resume Joint Border Survey and Demarcation",
-"url": "https://www.akp.gov.kh/post/detail/390234",
-"source": "akp.gov.kh",
-"date": "2026-12-22T06:30+00:00",
-"lang": "English"
-},
-{
-"title": "China iconic noodles fuel a million jobs",
-"url": "http://www.mexicostar.com/news/279517824/china-iconic-noodles-fuel-a-million-jobs",
-"source": "mexicostar.com",
-"date": "2026-12-22T06:30+00:00",
-"lang": "English"
-},
-{
-"title": "China - built railway offers hope to Malaysia less - developed east coast",
-"url": "https://www.freemalaysiatoday.com/category/nation/2026/12/22/china-built-railway-offers-hope-to-malaysia-s-poor-east-coast",
-"source": "freemalaysiatoday.com",
-"date": "2026-12-22T04:00+00:00",
-"lang": "English"
-},
-{
-"title": "Will South - east Asia currencies find relief in 2027 after bruising year under greenback heat ?",
-"url": "https://www.businesstimes.com.sg/international/asean/will-south-east-asias-currencies-find-relief-2027-after-bruising-year-under-greenbacks-heat",
-"source": "businesstimes.com.sg",
-"date": "2026-12-22T01:15+00:00",
-"lang": "English"
-},
-{
-"title": "Double - digit growth : why Vietnam needs it now",
-"url": "https://vietnamnet.vn/en/double-digit-growth-why-vietnam-needs-it-now-2584552.html",
+"title": "Vietnam PM to meet Chinese premier on first official trip to China",
+"url": "https://vietnamnet.vn/en/vietnam-s-pm-to-meet-chinese-premier-on-first-official-trip-to-china-2588911.html",
 "source": "vietnamnet.vn",
-"date": "2026-12-22T01:15+00:00",
+"date": "2026-12-26T22:30+00:00",
 "lang": "English"
 },
 {
-"title": "Illegal US cannabis trade surges in united kingdom",
-"url": "http://www.greekherald.com/news/279513494/illegal-us-cannabis-trade-surges-in-uk",
-"source": "greekherald.com",
-"date": "2026-12-21T23:30+00:00",
+"title": "Bangkok Post - China , Thailand and Cambodia to discuss path to peace",
+"url": "https://www.bangkokpost.com/thailand/general/3378826/china-thailand-and-cambodia-to-discuss-path-to-peace",
+"source": "bangkokpost.com",
+"date": "2026-12-26T06:30+00:00",
 "lang": "English"
 },
 {
-"title": "Hainan expands visa - free access",
-"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
-"source": "ttrweekly.com",
-"date": "2026-12-21T23:30+00:00",
+"title": "From monsoon shocks to shrinking farm share : How 2026 tested Indian agriculture and what must change in 2027",
+"url": "https://www.thehindubusinessline.com/economy/agri-business/from-monsoon-shocks-to-shrinking-farm-share-how-2026-tested-indian-agriculture-and-what-must-change-in-2027/article71857211.ece",
+"source": "thehindubusinessline.com",
+"date": "2026-12-26T06:30+00:00",
 "lang": "English"
 },
 {
-"title": "Former Thai PM , army chief Chavalit Yongchaiyudh dies",
-"url": "https://www.newindianexpress.com/world/2026/Dec/21/former-thai-pm-army-chief-chavalit-yongchaiyudh-dies",
-"source": "newindianexpress.com",
-"date": "2026-12-21T13:15+00:00",
+"title": "Travel Archives - Trak . in - Indian Business of Tech , Mobile & Startups",
+"url": "https://trak.in/stories/category/travel/",
+"source": "trak.in",
+"date": "2026-12-26T06:30+00:00",
 "lang": "English"
 },
 {
-"title": "AI trade in focus as Senate passes bill to tighten chip export controls",
-"url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-"source": "cnbc.com",
-"date": "2026-12-21T13:15+00:00",
+"title": "Thailand exports soar 29 . 7 pct in November , fastest in 65 months - Xinhua",
+"url": "https://english.news.cn/asiapacific/20261225/627dd0b65c7d480291cc4d33c5c9e150/c.html",
+"source": "english.news.cn",
+"date": "2026-12-25T12:00+00:00",
+"lang": "English"
+},
+{
+"title": "Yearender : A year of energy pressure : Asia - Pacific turns to renewables , EVs for resilience",
+"url": "http://www.beijingbulletin.com/news/279523847/yearender-a-year-of-energy-pressure-asia-pacific-turns-to-renewables-evs-for-resilience",
+"source": "beijingbulletin.com",
+"date": "2026-12-25T10:15+00:00",
+"lang": "English"
+},
+{
+"title": "Bangkok Post - PM vows politics leads military in deep south at ISOC meeting",
+"url": "https://www.bangkokpost.com/thailand/general/3378556/pm-vows-politics-leads-military-in-deep-south-at-isoc-meeting",
+"source": "bangkokpost.com",
+"date": "2026-12-25T10:15+00:00",
+"lang": "English"
+},
+{
+"title": "Older , mostly white and losing faith : Who Canada is now",
+"url": "https://nationalpost.com/longreads/canadas-demographics-problem-immigration/",
+"source": "nationalpost.com",
+"date": "2026-12-25T10:15+00:00",
 "lang": "English"
 }
 ]

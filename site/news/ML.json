@@ -1,13 +1,27 @@
 {
 "country": "Mali",
 "code": "ML",
-"updated": "2026-12-24T05:33+00:00",
+"updated": "2026-12-26T05:23+00:00",
 "local": [
 {
-"title": "OMVS : la Guinée prend la présidence de lorganisation",
-"url": "https://malijet.com/a_la_une_du_mali/313377-omvs-la-guinee-prend-la-presidence-de-lorganisation.html",
+"title": "Mali : les militaires auront droit à une indemnité de départ à la retraite",
+"url": "https://malijet.com/actualite_de_la_nation_malienne/313429-mali-les-militaires-auront-droit-a-une-indemnite-de-depart.html",
 "source": "malijet.com",
-"date": "2026-12-21T23:30+00:00",
+"date": "2026-12-25T10:15+00:00",
+"lang": "French"
+},
+{
+"title": "Centrale solaire de Safo : dix mois de plus pour finir les travaux",
+"url": "https://malijet.com/actualite_economique_du_mali/313428-centrale-solaire-de-safo-dix-mois-de-plus-pour-finir-les-t.html",
+"source": "malijet.com",
+"date": "2026-12-25T10:15+00:00",
+"lang": "French"
+},
+{
+"title": "Formation professionnelle : le Mali rejoint un cadre mondial de normes",
+"url": "https://malijet.com/education_et_formation_au_mali/313431-formation-professionnelle-le-mali-rejoint-un-cadre-mondial.html",
+"source": "malijet.com",
+"date": "2026-12-25T10:15+00:00",
 "lang": "French"
 }
 ],

@@ -1,57 +1,57 @@
 {
 "country": "Lithuania",
 "code": "LT",
-"updated": "2026-12-24T05:33+00:00",
+"updated": "2026-12-26T05:23+00:00",
 "local": [
 {
-"title": "Rusijos Dūmoje – liūdnas vaizdelis : štai ką sugalvojo per paskutinę sesiją",
-"url": "https://www.15min.lt/naujiena/aktualu/pasaulis/rusijos-dumoje-liudnas-vaizdelis-stai-ka-sugalvojo-per-paskutine-sesija-57-2835726",
+"title": "Popiežius per Kalėdas ragino ginti žmogaus orumą ir perspėjo dėl dirbtinio intelekto",
+"url": "https://www.respublika.lt/lt/naujienos/pasaulis/kitos_pasaulio_naujienos/popiezius-per-kaledas-ragino-ginti-zmogaus-oruma-ir-perspejo-del-dirbtinio-intelekto/",
+"source": "respublika.lt",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Lithuanian"
+},
+{
+"title": "Šeimos pakete kitąmet – 132 mln . eurų , didėja vaiko išmokos",
+"url": "https://www.respublika.lt/lt/naujienos/lietuva/kitos-lietuvos-zinios/seimos-pakete-kitamet---132-mln-euru-dideja-vaiko-ismokos/",
+"source": "respublika.lt",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Lithuanian"
+},
+{
+"title": "Šiemet įtarimai dėl galimai korupcinių nusikaltimų pareikšti 15 pasieniečių , pradėti keturi tyrimai",
+"url": "https://www.respublika.lt/lt/naujienos/lietuva/kitos-lietuvos-zinios/siemet-itarimai-del-galimai-korupciniu-nusikaltimu-pareiksti-15-pasienieciu-pradeti-keturi-tyrimai/",
+"source": "respublika.lt",
+"date": "2026-12-25T12:00+00:00",
+"lang": "Lithuanian"
+},
+{
+"title": "Ипотека в Балтии снова дорожает : почему в 2027 году придется платить больше и что делать заемщикам",
+"url": "https://www.delfi.lt/ru/news/lithuania/ipoteka-v-baltii-snova-dorozhaet-pochemu-v-2027-godu-pridetsya-platit-bolshe-i-chto-delat-zaemshchikam-120353019",
+"source": "delfi.lt",
+"date": "2026-12-25T10:15+00:00",
+"lang": "Russian"
+},
+{
+"title": "Gynybos ministerija : JAV svarsto Turkijoje statyti karo laivus",
+"url": "https://www.15min.lt/naujiena/aktualu/pasaulis/gynybos-ministerija-jav-svarsto-turkijoje-statyti-karo-laivus-57-2836208",
 "source": "15min.lt",
-"date": "2026-12-23T14:30+00:00",
-"lang": "Lithuanian"
-},
-{
-"title": "Tyrimas : nors žiniasklaidoje dominuoja saugumo temos , gyventojus domina sveikata ir kainos",
-"url": "https://www.lrt.lt/naujienos/lietuvoje/2/3153117/tyrimas-nors-ziniasklaidoje-dominuoja-saugumo-temos-gyventojus-domina-sveikata-ir-kainos",
-"source": "lrt.lt",
-"date": "2026-12-23T14:30+00:00",
-"lang": "Lithuanian"
-},
-{
-"title": "Į Radviliškio rajoną atvykstantiems medikams – didesnė finansinė paskata",
-"url": "https://www.skrastas.lt/krasto-zinios/i-radviliskio-rajona-atvykstantiems-medikams-didesne-finansine-paskata",
-"source": "skrastas.lt",
-"date": "2026-12-22T18:15+00:00",
+"date": "2026-12-24T16:00+00:00",
 "lang": "Lithuanian"
 }
 ],
 "intl": [
 {
-"title": "Kamisha Menn trial in Lithuania sparks international controversy over alleged racism",
-"url": "https://www.lrt.lt/en/news-in-english/19/3151459/kamisha-menns-trial-in-lithuania-sparks-international-controversy-over-alleged-racism",
-"source": "lrt.lt",
-"date": "2026-12-21T23:30+00:00",
+"title": "Finland says Russian cruise missile launched from aircraft likely object shot down over its airspace",
+"url": "https://www.dailymail.com/news/article-16393937/Finland-says-Russian-cruise-missile-launched-aircraft-likely-object-shot-airspace.html",
+"source": "dailymail.com",
+"date": "2026-12-25T12:00+00:00",
 "lang": "English"
 },
 {
-"title": "Hainan expands visa - free access",
-"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
-"source": "ttrweekly.com",
-"date": "2026-12-21T23:30+00:00",
-"lang": "English"
-},
-{
-"title": "Romania faces full spectrum of Russian hybrid warfare as drone attacks intensify",
-"url": "https://abc17news.com/news/national-world/cnn-world/2026/12/21/romania-faces-full-spectrum-of-russian-hybrid-warfare-as-drone-attacks-intensify/",
-"source": "abc17news.com",
-"date": "2026-12-21T23:15+00:00",
-"lang": "English"
-},
-{
-"title": "Drum - Tidbit - Post Courier",
-"url": "https://www.postcourier.com.pg/drum21-12-26/",
-"source": "postcourier.com.pg",
-"date": "2026-12-20T17:45+00:00",
+"title": "Finnish president says downed object was likely a Russian cruise missile",
+"url": "https://www.clickorlando.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
+"source": "clickorlando.com",
+"date": "2026-12-25T12:00+00:00",
 "lang": "English"
 }
 ]

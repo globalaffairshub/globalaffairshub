@@ -1,90 +1,48 @@
 {
 "country": "Peru",
 "code": "PE",
-"updated": "2026-12-24T13:42+00:00",
+"updated": "2026-12-26T13:28+00:00",
 "local": [
 {
-"title": "Nos estamos acercando a puntos de inflexión en varios ecosistemas críticos",
-"url": "https://stakeholders.com.pe/medio-ambiente/nos-estamos-acercando-a-puntos-de-inflexion-en-varios-ecosistemas-criticos/",
+"title": "Trinidad y Tobago rebaja el nivel de sus relaciones con Cuba y retira personal diplomático",
+"url": "https://rpp.pe/mundo/latinoamerica/trinidad-y-tobago-rebaja-el-nivel-de-sus-relaciones-con-cuba-y-retira-personal-diplomatico-noticia-1724426",
+"source": "rpp.pe",
+"date": "2026-12-26T06:30+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Huaico en San Gabán deja 72 fallecidos y 31 desaparecidos , según reporte de actualización del COER Puno – Pachamama Radio",
+"url": "https://pachamamaradio.org/huaico-en-san-gaban-deja-72-fallecidos-y-31-desaparecidos-segun-reporte-de-actualizacion-del-coer-puno/",
+"source": "pachamamaradio.org",
+"date": "2026-12-26T06:30+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Zelenski propone extender por dos semanas la tregua navideña , mientras que Rusia y Ucrania se acusan de incumplirla",
+"url": "https://larepublica.pe/mundo/2026/12/24/zelenski-propone-extender-por-dos-semanas-la-tregua-navidena-mientras-que-rusia-y-ucrania-se-acusan-de-incumplirla-2391720",
+"source": "larepublica.pe",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Ante emergencia eléctrica plantean utilizar energía de viento y de la luz solar",
+"url": "https://ojo.pe/politica/ante-emergencia-electrica-plantean-utilizar-energia-de-viento-y-de-la-luz-solar-web-ojo-print-noticia/",
+"source": "ojo.pe",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "¿ Trabajas para el Estado ? Conoce las fechas de pago de enero 2027 para el sector público en el Banco de la Nación",
+"url": "https://larepublica.pe/sociedad/2026/12/24/trabajas-para-el-estado-conoce-las-fechas-de-pago-de-enero-2027-para-el-sector-publico-en-el-banco-de-la-nacion-2202864",
+"source": "larepublica.pe",
+"date": "2026-12-24T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Emergencia eléctrica en Perú : el FEN expone las brechas de infraestructura y planificación energética",
+"url": "https://stakeholders.com.pe/medio-ambiente/fenomeno-de-el-nino/emergencia-electrica-en-peru-el-fen-expone-las-brechas-de-infraestructura-y-planificacion-energetica/",
 "source": "stakeholders.com.pe",
-"date": "2026-12-23T21:15+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Chile denuncia a ejecutivos de Anglo American por contaminación del río Mapocho",
-"url": "https://stakeholders.com.pe/noticias-sh/chile-denuncia-a-ejecutivos-de-anglo-american-por-contaminacion-del-rio-mapocho/",
-"source": "stakeholders.com.pe",
-"date": "2026-12-23T21:15+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Compras de Navidad y Año Nuevo : el 63 % de peruanos planea adquirir productos sostenibles",
-"url": "https://stakeholders.com.pe/noticias-sh/compras-de-navidad-y-ano-nuevo-el-63-de-peruanos-planea-adquirir-productos-sostenibles/",
-"source": "stakeholders.com.pe",
-"date": "2026-12-23T21:15+00:00",
-"lang": "Spanish"
-},
-{
-"title": "FEN : Solgas eleva en 75 % su capacidad de almacenamiento de GLP en Trujillo y amplía a seis días la autonomía de abastecimiento para el norte",
-"url": "https://stakeholders.com.pe/compromiso-empresarial/fen-solgas-eleva-en-75-su-capacidad-de-almacenamiento-de-glp-en-trujillo-y-amplia-a-seis-dias-la-autonomia-de-abastecimiento-para-el-norte/",
-"source": "stakeholders.com.pe",
-"date": "2026-12-23T21:15+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Gobernador electo de Piura , Reynaldo Hilbck : La obstrucción en el reservorio Poechos es un problema serio | EDICION",
-"url": "https://diariocorreo.pe/edicion/piura/gobernador-electo-de-piura-reynaldo-hilbck-la-obstruccion-en-el-reservorio-poechos-es-un-problema-serio-noticia/",
-"source": "diariocorreo.pe",
-"date": "2026-12-23T14:30+00:00",
-"lang": "Spanish"
-},
-{
-"title": "La Unión Europea reducirá aranceles a productos venezolanos en 2027 para impulsar las exportaciones",
-"url": "https://larepublica.pe/mundo/2026/12/22/la-union-europea-reducira-aranceles-a-productos-venezolanos-en-2027-para-impulsar-las-exportaciones-247940",
-"source": "larepublica.pe",
-"date": "2026-12-22T18:15+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Lanzará operación militar en Cuba",
-"url": "https://elmen.pe/lanzara-operacion-militar-en-cuba/",
-"source": "elmen.pe",
-"date": "2026-12-22T18:15+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Captan a Ernesto Zunini en una discoteca durante semana de representación y responde que es parte de su vida privada",
-"url": "https://larepublica.pe/politica/2026/12/22/zunini-tras-ser-captado-en-discoteca-en-semana-de-representacion-es-parte-de-mi-vida-privada-hnews-1539054",
-"source": "larepublica.pe",
-"date": "2026-12-22T18:15+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Ejecutivo promulgó más normas que el Congreso",
-"url": "https://elmen.pe/ejecutivo-promulgo-mas-normas-que-el-congreso/",
-"source": "elmen.pe",
-"date": "2026-12-22T18:15+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Buenas noticias | Jueza federal ordena reactivar la lotería de visas antes de que acabe el 2026 : ¿ Qué pasará ahora ?",
-"url": "https://larepublica.pe/latinos-en-usa/2026/12/22/buenas-noticias-jueza-federal-ordena-reactivar-la-loteria-de-visas-antes-de-que-acabe-el-2026-que-pasara-ahora-1546974",
-"source": "larepublica.pe",
-"date": "2026-12-22T18:15+00:00",
-"lang": "Spanish"
-},
-{
-"title": "MEF estima que fenómeno El Niño restará 1 , 5 puntos al PBI de Perú en 2027",
-"url": "https://larepublica.pe/economia/2026/12/22/mef-estima-que-fenomeno-el-nino-restara-15-puntos-al-pbi-de-peru-en-2027-hnews-527340",
-"source": "larepublica.pe",
-"date": "2026-12-22T18:15+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Operación militar israelí en Balata deja decenas de detenidos y más de 35 . 000 palestinos confinados",
-"url": "https://larepublica.pe/mundo/2026/12/22/operacion-militar-israeli-en-balata-deja-decenas-de-detenidos-y-mas-de-35000-palestinos-confinados-502546",
-"source": "larepublica.pe",
-"date": "2026-12-22T18:15+00:00",
+"date": "2026-12-24T16:45+00:00",
 "lang": "Spanish"
 }
 ],

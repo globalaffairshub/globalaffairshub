@@ -1,64 +1,99 @@
 {
 "country": "Czechia",
 "code": "CZ",
-"updated": "2026-12-25T15:26+00:00",
+"updated": "2026-12-27T19:21+00:00",
 "local": [
 {
-"title": "V jablonecké přehradě našli mrtvého muže , policisté zjišťují jeho totožnost",
-"url": "https://www.metro.cz/kraje/liberecky-kraj/mrtvy-muz-telo-jablonecke-more-prehrada-smrt-policie.A261225_103218_metro-liberec-zpravy_air",
+"title": "Kancelář architekta Brno nespasí . Rozhodují politici , říká architekt Kurtis",
+"url": "https://denikreferendum.cz/clanek/239756-kancelar-architekta-brno-nespasi-rozhoduji-politici-rika-architekt-kurtis",
+"source": "denikreferendum.cz",
+"date": "2026-12-27T19:00+00:00",
+"lang": "Czech"
+},
+{
+"title": "Rok 2027 bude bez řádných voleb . Kdy půjdou Češi znovu k urnám ? | reflex . cz",
+"url": "https://www.reflex.cz/clanek/zpravy/140092/cesko-ceka-rok-bez-radnych-voleb-volebni-pauza-prijde-po-12-letech-dalsi-nastane-v-roce-2031.html",
+"source": "reflex.cz",
+"date": "2026-12-27T18:30+00:00",
+"lang": "Czech"
+},
+{
+"title": "Zahraničí | TNbiz . cz",
+"url": "https://tnbiz.cz/zahranici/664521",
+"source": "tnbiz.cz",
+"date": "2026-12-27T18:15+00:00",
+"lang": "Czech"
+},
+{
+"title": "Na muže na Slovensku zaútočila medvědice . Zastřelil ji , podle úřadů oprávněně | Svět",
+"url": "https://www.lidovky.cz/svet/slovensko-muz-zastrelil-medvedici-utok-mimoradna-situace.A261227_174642_ln_zahranici_lkar",
+"source": "lidovky.cz",
+"date": "2026-12-27T17:45+00:00",
+"lang": "Czech"
+},
+{
+"title": "Slovensko na transakční dani vybralo méně , než čekalo | Ekonomika",
+"url": "https://www.lidovky.cz/byznys/slovensko-na-transakcni-dani-vybralo-mene-nez-cekalo-platit-ale-bude-dal.A261227_175653_ln_ekonomika_lkar",
+"source": "lidovky.cz",
+"date": "2026-12-27T17:45+00:00",
+"lang": "Czech"
+},
+{
+"title": "Více než polovina ukrajinských F - 16 je uzemněna",
+"url": "https://www.idnes.cz/zpravy/zahranicni/vice-nez-polovina-ukrajinskych-f-16-je-uzemnena-dorazi-spasa-z-arizonske-pouste.A261227_144415_zahranicni_remy",
+"source": "idnes.cz",
+"date": "2026-12-27T16:00+00:00",
+"lang": "Czech"
+},
+{
+"title": "Hana Váňová z Nišovic je nejlepší jihočeskou starostkou za roky 2022 až 2026",
+"url": "https://www.metro.cz/kraje/jihocesky-kraj/starostka-nisovice-hana-vanova-svaz-obci-stavebni-zakon-volyne.A261227_130221_metro-budejovice-zpravy_air",
 "source": "metro.cz",
-"date": "2026-12-25T12:00+00:00",
+"date": "2026-12-27T16:00+00:00",
 "lang": "Czech"
 },
 {
-"title": "Nový rok bez ohňostroje . Města ustupují od pořádání světelných show",
-"url": "https://www.metro.cz/kraje/stredocesky-kraj/novy-rok-bez-ohnostroje-ekologie-svetelne-show-mesta-zakaz.A261225_101221_metro-praha-zpravy_air",
-"source": "metro.cz",
-"date": "2026-12-25T12:00+00:00",
+"title": "Poprvé za 12 let si Češi oddechnou od voleb , v příštím roce se žádné nekonají",
+"url": "https://www.idnes.cz/zpravy/domaci/zadne-volby-2027-celostatni-parlament-komunalni-senatni-prezident.A261227_105341_domaci_dyn",
+"source": "idnes.cz",
+"date": "2026-12-27T16:00+00:00",
 "lang": "Czech"
 },
 {
-"title": "Zahrádkáři odmítají plány Jihlavy na proměnu Zanádraží",
-"url": "https://www.metro.cz/kraje/kraj-vysocina/petice-otevreny-dopis-zahradkari-pozemky-zanadrazi-jihlava-vysocina-odpor.A261225_101223_metro-jihlava-zpravy_air",
-"source": "metro.cz",
-"date": "2026-12-25T12:00+00:00",
+"title": "Při protivládních nepokojích v Tel Avivu policie zatkla 100 lidí",
+"url": "https://www.ceskenoviny.cz/zpravy/pri-protivladnich-nepokojich-v-tel-avivu-policie-zatkla-100-lidi/2919869",
+"source": "ceskenoviny.cz",
+"date": "2026-12-27T15:45+00:00",
 "lang": "Czech"
 },
 {
-"title": "Gwara cieszyńska w słuchawkach . Powstały audiobooki z twórczością Anieli Kupiec i Józefa Ondrusza – zwrot . cz",
-"url": "https://zwrot.cz/2026/12/aniela-kupiec-jozef-ondrusz-audiobooki-zaolzie/",
-"source": "zwrot.cz",
-"date": "2026-12-24T16:45+00:00",
-"lang": "Polish"
-},
-{
-"title": "Kancelář ministra spravedlnosti z AfD v Sasku - Anhaltsku vede muž odsouzený za ublížení na zdraví a ujetí od nehody",
-"url": "https://www.novinky.cz/clanek/zahranicni-kancelar-ministra-spravedlnosti-z-afd-v-sasku-anhaltsku-vede-muz-odsouzeny-za-ublizeni-na-zdravi-a-ujeti-od-nehody-40615411",
-"source": "novinky.cz",
-"date": "2026-12-24T16:00+00:00",
+"title": "Britské loterii Allwynu klesají prodeje . Komárek pod tlakem",
+"url": "https://www.e15.cz/byznys/nejvetsi-ceske-skupiny/komarkove-loterii-v-britanii-klesaji-prodeje-celi-tlaku-kvuli-slibu-zvysit-prispevky-na-dobre-ucely-1438404",
+"source": "e15.cz",
+"date": "2026-12-27T15:30+00:00",
 "lang": "Czech"
 },
 {
-"title": "Kramný neuspěl potřetí , v Penny se prodávalo maso se salmonelou",
-"url": "https://www.frekvence1.cz/clanky/zpravy-ctk/zpravy-dne-soud-zamitl-kramneho-zadost-penny-stahuje-kureci-maso.shtml",
-"source": "frekvence1.cz",
-"date": "2026-12-23T21:15+00:00",
+"title": "Akciové trhy 2027 : rotace kapitálu a nervozita",
+"url": "https://www.e15.cz/byznys/burzy-a-trhy/sklicujici-nervozita-strida-bezbrehy-optimismus-na-burzach-se-chysta-velke-stehovani-kapitalu-1437968",
+"source": "e15.cz",
+"date": "2026-12-27T15:30+00:00",
 "lang": "Czech"
 },
 {
-"title": "Srbskou vládu sestaví Šoškić . Má pověření úřadující hlavy státu",
-"url": "https://www.denik.cz/evropa/srbskou-vladu-sestavi-soskic-ma-povereni-uradujici-hlavy-statu/",
-"source": "denik.cz",
-"date": "2026-12-23T21:15+00:00",
+"title": "Více než polovina ukrajinských F - 16 je uzemněna | Svět",
+"url": "https://www.lidovky.cz/svet/vice-nez-polovina-ukrajinskych-f-16-je-uzemnena-dorazi-spasa-z-arizonske-pouste.A261227_150103_ln_zahranici_lkar",
+"source": "lidovky.cz",
+"date": "2026-12-27T15:30+00:00",
 "lang": "Czech"
 }
 ],
 "intl": [
 {
-"title": "GIR exchange under pressure : Addressing gaps in the network",
-"url": "https://www.internationalaccountingbulletin.com/analysis/globe-information-return-under-pillar-two/",
-"source": "internationalaccountingbulletin.com",
-"date": "2026-12-22T18:15+00:00",
+"title": "Ontario News This Week : Young doc returns home , grocery benefit payout",
+"url": "https://www.bramptonguardian.com/news/ontario-news-this-week-barrie-doctor-returns/article_385584c5-03ab-50df-bae2-ad938de9ebc6.html",
+"source": "bramptonguardian.com",
+"date": "2026-12-27T18:30+00:00",
 "lang": "English"
 }
 ]

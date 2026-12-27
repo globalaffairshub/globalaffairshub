@@ -1,24 +1,20 @@
 {
-"updated": "2026-12-26T23:11+00:00",
+"updated": "2026-12-27T01:42+00:00",
 "countries": {
-"SY": {
-"name": "Syria",
-"count": 13
+"TR": {
+"name": "Türkiye",
+"count": 14
 },
-"TJ": {
-"name": "Tajikistan",
-"count": 1
+"AF": {
+"name": "Afghanistan",
+"count": 15
 },
-"TZ": {
-"name": "Tanzania",
-"count": 4
+"DZ": {
+"name": "Algeria",
+"count": 2
 },
-"TH": {
-"name": "Thailand",
-"count": 16
-},
-"TN": {
-"name": "Tunisia",
+"UG": {
+"name": "Uganda",
 "count": 2
 },
 "MA": {
@@ -69,6 +65,10 @@
 "name": "Switzerland",
 "count": 12
 },
+"TH": {
+"name": "Thailand",
+"count": 16
+},
 "AM": {
 "name": "Armenia",
 "count": 16
@@ -89,10 +89,6 @@
 "name": "Chile",
 "count": 13
 },
-"UG": {
-"name": "Uganda",
-"count": 8
-},
 "KH": {
 "name": "Cambodia",
 "count": 9
@@ -109,6 +105,10 @@
 "name": "Rwanda",
 "count": 2
 },
+"SY": {
+"name": "Syria",
+"count": 13
+},
 "ID": {
 "name": "Indonesia",
 "count": 20
@@ -120,10 +120,6 @@
 "IE": {
 "name": "Ireland",
 "count": 21
-},
-"DZ": {
-"name": "Algeria",
-"count": 4
 },
 "SO": {
 "name": "Somalia",
@@ -137,6 +133,10 @@
 "name": "Kyrgyzstan",
 "count": 2
 },
+"TZ": {
+"name": "Tanzania",
+"count": 4
+},
 "IN": {
 "name": "India",
 "count": 24
@@ -144,10 +144,6 @@
 "PL": {
 "name": "Poland",
 "count": 19
-},
-"TR": {
-"name": "Türkiye",
-"count": 15
 },
 "LU": {
 "name": "Luxembourg",
@@ -160,6 +156,10 @@
 "MM": {
 "name": "Myanmar",
 "count": 1
+},
+"TN": {
+"name": "Tunisia",
+"count": 2
 },
 "VE": {
 "name": "Venezuela",
@@ -208,10 +208,6 @@
 "LY": {
 "name": "Libya",
 "count": 8
-},
-"AF": {
-"name": "Afghanistan",
-"count": 14
 },
 "BO": {
 "name": "Bolivia",
@@ -340,6 +336,10 @@
 "UY": {
 "name": "Uruguay",
 "count": 10
+},
+"TJ": {
+"name": "Tajikistan",
+"count": 1
 },
 "CV": {
 "name": "Cabo Verde",

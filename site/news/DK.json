@@ -1,69 +1,90 @@
 {
 "country": "Denmark",
 "code": "DK",
-"updated": "2026-12-25T15:26+00:00",
+"updated": "2026-12-27T21:13+00:00",
 "local": [
 {
-"title": "23 døde efter mudderskred i Peru",
-"url": "https://www.bt.dk/udland/23-doede-efter-mudderskred-i-peru",
-"source": "bt.dk",
-"date": "2026-12-22T18:15+00:00",
-"lang": "Danish"
-},
-{
-"title": "Ukraine angriber bro",
-"url": "https://ekstrabladet.dk/nyheder/ukraine-angriber-bro-med-forbindelse-til-krimhalvoeen/11391878",
-"source": "ekstrabladet.dk",
-"date": "2026-12-22T06:30+00:00",
-"lang": "Danish"
-},
-{
-"title": "Regeringens plan for datacentre bliver forsinket",
-"url": "https://www.bt.dk/politik/regeringens-plan-for-datacentre-bliver-forsinket",
-"source": "bt.dk",
-"date": "2026-12-22T06:30+00:00",
-"lang": "Danish"
-},
-{
-"title": "Joachim B . Olsen opfordrer Zenia Stampe : Bliv væk fra Kongens fest",
-"url": "https://www.bt.dk/politik/joachim-b-olsen-opfordrer-zenia-stampe-bliv-vaek-fra-kongens-fest",
-"source": "bt.dk",
-"date": "2026-12-22T06:30+00:00",
-"lang": "Danish"
-},
-{
-"title": "Efter afsløring : Udskyder godkendelse af Bojes regnskab",
-"url": "https://ekstrabladet.dk/nyheder/samfund/efter-afsloering-udskyder-godkendelse-af-bojes-regnskab/11391875",
-"source": "ekstrabladet.dk",
-"date": "2026-12-22T06:30+00:00",
-"lang": "Danish"
-},
-{
-"title": "11 afstemninger og stadig ingen ny FN - chef . Hvad splitter stormagterne ?",
-"url": "https://www.dr.dk/nyheder/udland/11-afstemninger-og-stadig-ingen-ny-fn-chef-hvad-splitter-stormagterne",
+"title": "Kulturminister Zenia Stampe kritiseres for at skrive usandt på Facebook",
+"url": "https://www.dr.dk/nyheder/politik/kulturminister-zenia-stampe-kritiseres-skrive-usandt-paa-facebook",
 "source": "dr.dk",
-"date": "2026-12-22T04:00+00:00",
+"date": "2026-12-27T20:30+00:00",
 "lang": "Danish"
 },
 {
-"title": "Nordkoreas leder vil styrke landets arsenal af atomvåben",
-"url": "https://www.kristeligt-dagblad.dk/udland/nordkoreas-leder-vil-styrke-landets-arsenal-af-atomvaaben",
+"title": "Stor forløsning : United rykkede over stregen",
+"url": "https://bold.dk/fodbold/stillinger/premier-league/nyheder/stor-forlosning-united-rykkede-over-stregen",
+"source": "bold.dk",
+"date": "2026-12-27T19:00+00:00",
+"lang": "Danish"
+},
+{
+"title": "Ladebokse til elbiler kan blive dyrere efter nytår",
+"url": "https://www.bt.dk/erhverv/ladebokse-til-elbiler-kan-blive-dyrere-efter-nytaar",
+"source": "bt.dk",
+"date": "2026-12-27T19:00+00:00",
+"lang": "Danish"
+},
+{
+"title": "Venstre står fast efter ulykke : Vil lade 17 - årige køre alene om natten",
+"url": "https://www.tv2east.dk/naestved/venstre-star-fast-efter-ulykke-vil-lade-17-arige-kore-alene-om-natten-abf38",
+"source": "tv2east.dk",
+"date": "2026-12-27T18:30+00:00",
+"lang": "Danish"
+},
+{
+"title": "Organisation byder sig til som mægler mellem united states og Cuba",
+"url": "https://www.kristeligt-dagblad.dk/udland/organisation-byder-sig-til-som-maegler-mellem-usa-og-cuba",
 "source": "kristeligt-dagblad.dk",
-"date": "2026-12-22T04:00+00:00",
+"date": "2026-12-27T18:15+00:00",
 "lang": "Danish"
 },
 {
-"title": "Australiere advares om risiko for ny bølge af cyberangreb",
-"url": "https://www.bt.dk/udland/australiere-advares-om-risiko-for-ny-boelge-af-cyberangreb",
-"source": "bt.dk",
-"date": "2026-12-22T01:15+00:00",
+"title": "Gået bort : Berømt for gidselbefrielse – Ekstra Bladet",
+"url": "https://ekstrabladet.dk/krimi/gaaet-bort-beroemt-for-gidselbefrielse/11395374",
+"source": "ekstrabladet.dk",
+"date": "2026-12-27T18:15+00:00",
 "lang": "Danish"
 },
 {
-"title": "Irans Revolutionsgarde : Vi har angrebet amerikansk mål i Kuwait",
-"url": "https://www.bt.dk/udland/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+"title": "Engel - Schmidt langer ud efter gamle partifæller : Svigt",
+"url": "https://www.bt.dk/politik/engel-schmidt-langer-ud-efter-gamle-partifaeller-svigt",
 "source": "bt.dk",
-"date": "2026-12-22T01:15+00:00",
+"date": "2026-12-27T16:00+00:00",
+"lang": "Danish"
+},
+{
+"title": "Frontlinje Grønland er tv om verden af i dag , og den er ikke altid et kønt syn",
+"url": "https://www.kristeligt-dagblad.dk/debat/frontlinje-groenland-er-tv-om-verden-af-i-dag-og-den-er-ikke-altid-et-koent-syn",
+"source": "kristeligt-dagblad.dk",
+"date": "2026-12-27T16:00+00:00",
+"lang": "Danish"
+},
+{
+"title": "Hizbollah om drab på leder : Får alvorlige konsekvenser for Mellemøsten",
+"url": "https://www.kristeligt-dagblad.dk/udland/hizbollah-om-drab-paa-leder-faar-alvorlige-konsekvenser-mellemoesten",
+"source": "kristeligt-dagblad.dk",
+"date": "2026-12-27T16:00+00:00",
+"lang": "Danish"
+},
+{
+"title": "Nu undersøges elektronik fra missil for svar om rute og mål",
+"url": "https://jyllands-posten.dk/international/ECE19956508/nu-undersoeges-elektronik-fra-missil-for-svar-om-rute-og-maal/",
+"source": "jyllands-posten.dk",
+"date": "2026-12-27T16:00+00:00",
+"lang": "Danish"
+},
+{
+"title": "Militær tænketank : Usandsynligt , at russisk missil ved en fejl fløj ind i Finland",
+"url": "https://www.dr.dk/nyheder/udland/militaer-taenketank-usandsynligt-russisk-missil-ved-en-fejl-floej-ind-i-finland",
+"source": "dr.dk",
+"date": "2026-12-27T15:45+00:00",
+"lang": "Danish"
+},
+{
+"title": "Kronprins Christian overraskede alle i 2026 : - Fuldstændig ukejtet – Ekstra Bladet",
+"url": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/kronprins-christian-overraskede-alle-i-2026-fuldstaendig-ukejtet/11395492",
+"source": "ekstrabladet.dk",
+"date": "2026-12-27T15:45+00:00",
 "lang": "Danish"
 }
 ],

@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-26T05:03+00:00",
-"count": 478,
+"updated": "2026-12-27T05:07+00:00",
+"count": 473,
 "sources": [
 {
 "name": "revolut",
@@ -12,14 +12,14 @@
 {
 "name": "euan",
 "ok": true,
-"count": 50,
+"count": 51,
 "error": ""
 },
 {
 "name": "epso",
 "ok": false,
 "count": 0,
-"error": "HTTPError: 429 for https://eu-careers.europa.eu/en/job-opportunities/open-vacancies/temp",
+"error": "HTTPError: 404 Client Error: Not Found for url: https://selection.eu-careers.europa.eu/en/job-opportunities/open-vacancies/temp",
 "kept_from_previous": 0
 },
 {
@@ -51,7 +51,7 @@
 {
 "name": "who",
 "ok": true,
-"count": 59,
+"count": 57,
 "error": ""
 },
 {
@@ -82,7 +82,7 @@
 {
 "name": "eeas",
 "ok": true,
-"count": 162,
+"count": 192,
 "error": ""
 },
 {
@@ -100,7 +100,7 @@
 {
 "name": "pac_brussels",
 "ok": true,
-"count": 5,
+"count": 4,
 "error": ""
 },
 {
@@ -112,62 +112,11 @@
 {
 "name": "pac_international",
 "ok": true,
-"count": 31,
+"count": 29,
 "error": ""
 }
 ],
 "jobs": [
-{
-"title": "Fuel Tanker & Water Bowser Helper, Grade - S2, Islamabad",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27999-Fuel-Tanker-Water-Bowser-Helper-Grade-S2-Islamabad/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-26T23:55+00:00",
-"city": "Islamabad",
-"country": "Pakistan",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "National Consultant to strengthen the knowledge, skills and capabilities of general health professionals in Jordan",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605572&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-26T23:59+01:00",
-"city": "Amman",
-"country": "Jordan",
-"first_seen": "2026-12-18T05:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "International Consultant-Immunization Strengthening",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605234&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-26T23:59+01:00",
-"city": "Cairo",
-"country": "Egypt",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
 {
 "title": "Consular Officer, ETD Centre - British Embassy Mexico City",
 "org": "UK Embassies",
@@ -335,6 +284,21 @@
 "country": "Egypt",
 "first_seen": "2026-12-17T05:03+00:00",
 "source_group": "fcdo_embassies"
+},
+{
+"title": "Re-advertised-National Consultant: Technical Review, Editing and Proofreading of Social Protection Reports for Publication, 3 weeks, Ulaanbaatar, Mongolia",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/re-advertised-national-consultant-technical-review-editing-and-proofreading-of-social-protection-reports-for-publication-3-weeks-ulaanbaatar-mongolia-mongolia",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2026-12-29T23:55+08:00",
+"city": "Ulaanbaatar",
+"country": "Mongolia",
+"first_seen": "2026-12-27T05:07+00:00",
+"source_group": "unicef"
 },
 {
 "title": "VPD Surveillance Technical Consultant",
@@ -793,21 +757,6 @@
 "city": "Budapest",
 "country": "Hungary",
 "first_seen": "2026-12-25T05:15+00:00",
-"source_group": "unicef"
-},
-{
-"title": "Partnerships (Reporting) Specialist (P-3), TA (364 days), #140004, Kinshasa, DR of the Congo-WCAR",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/partnerships-reporting-specialist-p-3-ta-364-days-140004-kinshasa-dr-of-the-congo-wcar-democratic-republic-of-congo-bas-congo-congo-the-democratic-republic-of-the",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "P-3",
-"deadline": "2027-01-03T23:55+01:00",
-"city": "Kinshasa",
-"country": "DR of the Congo",
-"first_seen": "2026-12-24T05:13+00:00",
 "source_group": "unicef"
 },
 {
@@ -2056,6 +2005,21 @@
 "city": "Islamabad",
 "country": "Pakistan",
 "first_seen": "2026-12-26T05:03+00:00",
+"source_group": "fcdo_embassies"
+},
+{
+"title": "27959 - Climate Change Portfolio Manager",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27959-27959-Climate-Change-Portfolio-Manager/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-08T23:55+03:00",
+"city": "Nairobi",
+"country": "Kenya",
+"first_seen": "2026-12-27T05:07+00:00",
 "source_group": "fcdo_embassies"
 },
 {
@@ -4775,24 +4739,6 @@
 "first_seen": "2026-12-13T09:04+00:00",
 "extra": {
 "posted": "10/21/2026"
-},
-"source_group": "pac_brussels"
-},
-{
-"title": "Director, Policy and Regulatory Affairs (EU)",
-"org": "EdgeConneX",
-"url": "https://pac.org/job/director-policy-and-regulatory-affairs-eu",
-"source": "pac_brussels",
-"org_name": "EdgeConneX",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Brussels, BE",
-"country": "United States",
-"first_seen": "2026-12-12T10:34+00:00",
-"extra": {
-"posted": "10/12/2026"
 },
 "source_group": "pac_brussels"
 },
@@ -7917,42 +7863,6 @@
 "source_group": "pac_international"
 },
 {
-"title": "Senior Manager, Global Oncology Communications, Bladder Cancer and GU Public Affairs",
-"org": "Johnson & Johnson",
-"url": "https://pac.org/job/senior-manager-global-oncology-communications-bladder-cancer-and-gu-public-affairs",
-"source": "pac_international",
-"org_name": "Johnson & Johnson",
-"sector": "Companies and trade associations",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Raritan",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "10/12/2026"
-},
-"source_group": "pac_international"
-},
-{
-"title": "Senior Director, Global Tuberculosis",
-"org": "Clinton Health Access Initiative, Inc. (CHAI)",
-"url": "https://pac.org/job/senior-director-global-tuberculosis",
-"source": "pac_international",
-"org_name": "Clinton Health Access Initiative, Inc. (CHAI)",
-"sector": "NGOs and advocacy",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Remote",
-"country": "",
-"first_seen": "2026-12-12T14:01+00:00",
-"extra": {
-"posted": "10/12/2026"
-},
-"source_group": "pac_international"
-},
-{
 "title": "Manager, US Institutional Relations",
 "org": "Council on International Educational Exchange (CIEE)",
 "url": "https://pac.org/job/manager-us-institutional-relations",
@@ -8061,9 +7971,9 @@
 "source_group": "who"
 },
 {
-"title": "Principal, Capability Quality Lead",
+"title": "Principal, Delivery Manager ITSM & ServiceNow",
 "org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Capability-Quality-Lead/1461476333/",
+"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Delivery-Manager-ITSM-&-ServiceNow/1443430333/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
 "sector": "Development banks",
@@ -8072,7 +7982,7 @@
 "deadline": null,
 "city": "Sofia",
 "country": "United Kingdom",
-"first_seen": "2026-12-23T05:11+00:00",
+"first_seen": "2026-12-15T06:03+00:00",
 "source_group": "ebrd"
 },
 {
@@ -8086,6 +7996,21 @@
 "grade": "",
 "deadline": null,
 "city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-23T05:11+00:00",
+"source_group": "ebrd"
+},
+{
+"title": "Principal, Capability Quality Lead",
+"org": "EBRD",
+"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Capability-Quality-Lead/1461476333/",
+"source": "ebrd",
+"org_name": "European Bank for Reconstruction and Development",
+"sector": "Development banks",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Sofia",
 "country": "United Kingdom",
 "first_seen": "2026-12-23T05:11+00:00",
 "source_group": "ebrd"
@@ -8136,9 +8061,9 @@
 "source_group": "ebrd"
 },
 {
-"title": "Analyst, Software Asset Management",
+"title": "Analyst, SLM & ITSM Data Insights",
 "org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Software-Asset-Management/1450823233/",
+"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-SLM-&-ITSM-Data-Insights/1441051633/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
 "sector": "Development banks",
@@ -8151,9 +8076,9 @@
 "source_group": "ebrd"
 },
 {
-"title": "Analyst, SLM & ITSM Data Insights",
+"title": "Analyst, Software Asset Management",
 "org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-SLM-&-ITSM-Data-Insights/1441051633/",
+"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Software-Asset-Management/1450823233/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
 "sector": "Development banks",
@@ -8256,9 +8181,9 @@
 "source_group": "ebrd"
 },
 {
-"title": "Associate, SLM & ITSM Data Insights Manager",
+"title": "Analyst, Service Now Engineer",
 "org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Associate%2C-SLM-&-ITSM-Data-Insights-Manager/1433453433/",
+"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Service-Now-Engineer/1222742001/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
 "sector": "Development banks",
@@ -8271,9 +8196,9 @@
 "source_group": "ebrd"
 },
 {
-"title": "Analyst, Service Now Engineer",
+"title": "Associate, SLM & ITSM Data Insights Manager",
 "org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Service-Now-Engineer/1222742001/",
+"url": "https://jobs.ebrd.com/job/Sofia-Associate%2C-SLM-&-ITSM-Data-Insights-Manager/1433453433/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
 "sector": "Development banks",
@@ -8319,21 +8244,6 @@
 "title": "Principal, Solution Architect - Application and Integration",
 "org": "EBRD",
 "url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Solution-Architect-Application-and-Integration/1423760133/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Sofia",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T06:03+00:00",
-"source_group": "ebrd"
-},
-{
-"title": "Principal, Delivery Manager ITSM & ServiceNow",
-"org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Delivery-Manager-ITSM-&-ServiceNow/1443430333/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
 "sector": "Development banks",
@@ -8420,14 +8330,12 @@
 "Congo",
 "Czechia",
 "D.C.",
-"DR of the Congo",
 "Egypt",
 "Estonia",
 "Finland",
 "Hungary",
 "Iceland",
 "Israel",
-"Jordan",
 "Lao PDR",
 "Lebanon",
 "Lesotho",
@@ -8436,6 +8344,7 @@
 "Malaysia",
 "Malta",
 "Mexico",
+"Mongolia",
 "Myanmar",
 "Nepal",
 "Nicaragua",

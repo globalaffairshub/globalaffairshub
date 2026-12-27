@@ -1,13 +1,25 @@
 {
-"updated": "2026-12-27T05:15+00:00",
+"updated": "2026-12-27T05:27+00:00",
 "countries": {
 "AM": {
 "name": "Armenia",
-"count": 16
+"count": 17
 },
 "US": {
 "name": "United States",
 "count": 24
+},
+"UY": {
+"name": "Uruguay",
+"count": 4
+},
+"UZ": {
+"name": "Uzbekistan",
+"count": 2
+},
+"VE": {
+"name": "Venezuela",
+"count": 20
 },
 "MA": {
 "name": "Morocco",
@@ -161,9 +173,9 @@
 "name": "Tunisia",
 "count": 2
 },
-"VE": {
-"name": "Venezuela",
-"count": 17
+"UA": {
+"name": "Ukraine",
+"count": 24
 },
 "UA": {
 "name": "Ukraine",
@@ -333,10 +345,6 @@
 "name": "Sudan",
 "count": 6
 },
-"UY": {
-"name": "Uruguay",
-"count": 10
-},
 "TJ": {
 "name": "Tajikistan",
 "count": 1
@@ -444,10 +452,6 @@
 "AR": {
 "name": "Argentina",
 "count": 17
-},
-"UZ": {
-"name": "Uzbekistan",
-"count": 1
 },
 "BR": {
 "name": "Brazil",

@@ -1,22 +1,106 @@
 {
 "country": "Iceland",
 "code": "IS",
-"updated": "2026-12-25T23:15+00:00",
+"updated": "2026-12-28T03:34+00:00",
 "local": [
 {
-"title": "Hver rur yfir r ?",
-"url": "https://www.visir.is/g/20262982239d/hver-raedur-yfir-ther-",
+"title": "Ríf­lega tuttugu látnir eftir troðning á tón­leikum",
+"url": "https://www.visir.is/g/20262982693d/riflega-tuttugu-latnir-eftir-trodning-a-tonleikum",
 "source": "visir.is",
-"date": "2026-12-25T12:00+00:00",
+"date": "2026-12-28T00:30+00:00",
+"lang": "Icelandic"
+},
+{
+"title": "Vara gegn rás á Kúbu",
+"url": "https://www.visir.is/g/20262982725d/vara-gegn-aras-a-kubu",
+"source": "visir.is",
+"date": "2026-12-27T23:15+00:00",
+"lang": "Icelandic"
+},
+{
+"title": "Hundruð manns á Læknavaktinni og klukku­stunda bið",
+"url": "https://www.visir.is/g/20262982709d/hundrud-manns-a-laeknavaktinni-og-klukkustunda-bid",
+"source": "visir.is",
+"date": "2026-12-27T20:30+00:00",
+"lang": "Icelandic"
+},
+{
+"title": "Spámaður með svarta spá fyrir næstu tvö ár",
+"url": "https://www.dv.is/pressan/2026/12/17/spamadur-med-svarta-spa-fyrir-naestu-tvo-ar",
+"source": "dv.is",
+"date": "2026-12-27T20:30+00:00",
+"lang": "Icelandic"
+},
+{
+"title": "Fyrstu jólin í Fljótunum | HALLDÓR GUNNAR SEGIR FRÁ",
+"url": "https://www.feykir.is/is/frettir/fyrstu-jolin-i-fljotunum-halldor-gunnar-segir-fra",
+"source": "feykir.is",
+"date": "2026-12-27T18:45+00:00",
+"lang": "Icelandic"
+},
+{
+"title": "Iceland Mortgage Reform Working Group to Report in March 2027",
+"url": "https://www.icelandreview.com/news/iceland-mortgage-system-review-march-2027/",
+"source": "icelandreview.com",
+"date": "2026-12-27T18:15+00:00",
+"lang": "English"
+},
+{
+"title": "Sturtaði giftingarhringnum óvart niður í flugvél",
+"url": "https://www.dv.is/pressan/2026/12/24/sturtadi-giftingarhringnum-ovart-nidur-i-flugvel",
+"source": "dv.is",
+"date": "2026-12-27T17:45+00:00",
+"lang": "Icelandic"
+},
+{
+"title": "The Never - Ending Saga of Government Spending on Contractors and Consultants",
+"url": "https://www.visir.is/g/20262982675d/the-never-ending-saga-of-government-spending-on-contractors-and-consultants",
+"source": "visir.is",
+"date": "2026-12-27T17:45+00:00",
+"lang": "English"
+},
+{
+"title": "123 særðir eftir fjöl­menn mót­mæli",
+"url": "https://www.visir.is/g/20262982572d/123-saerdir-eftir-fjolmenn-motmaeli",
+"source": "visir.is",
+"date": "2026-12-27T12:15+00:00",
+"lang": "Icelandic"
+},
+{
+"title": "Danski herinn leitar til sjmanna og sauðfjárbænda",
+"url": "https://www.visir.is/g/20262982582d/danski-herinn-leitar-til-sjo-manna-og-saudfjar-baenda",
+"source": "visir.is",
+"date": "2026-12-27T12:15+00:00",
+"lang": "Icelandic"
+},
+{
+"title": "„ Þa eru ekki allir sem fá keypis aug­lsingu úr ru­stól Alingis",
+"url": "https://www.visir.is/g/20262980735d/-thad-eru-ekki-allir-sem-fa-o-keypis-aug-lysingu-ur-raedu-stol-al-thingis-",
+"source": "visir.is",
+"date": "2026-12-27T12:15+00:00",
+"lang": "Icelandic"
+},
+{
+"title": "„ Auvitað er maður svo­ltið súr að fá ekki þann stuðning",
+"url": "https://www.visir.is/g/20262981821d/-aud-vitad-er-madur-svo-litid-sur-ad-fa-ekki-thann-studning-",
+"source": "visir.is",
+"date": "2026-12-27T10:15+00:00",
 "lang": "Icelandic"
 }
 ],
 "intl": [
 {
-"title": "Santa Tracker LIVE : NORAD updates on Father Christmas journey | united kingdom | News",
-"url": "https://www.express.co.uk/news/uk/2276547/norad-santa-tracker-live-follow-father-christmas",
-"source": "express.co.uk",
-"date": "2026-12-24T16:45+00:00",
+"title": "Iceland Mortgage Reform Working Group to Report in March 2027",
+"url": "https://www.icelandreview.com/news/iceland-mortgage-system-review-march-2027/",
+"source": "icelandreview.com",
+"date": "2026-12-27T18:15+00:00",
+"lang": "English"
+},
+{
+"title": "The Never - Ending Saga of Government Spending on Contractors and Consultants",
+"url": "https://www.visir.is/g/20262982675d/the-never-ending-saga-of-government-spending-on-contractors-and-consultants",
+"source": "visir.is",
+"date": "2026-12-27T17:45+00:00",
 "lang": "English"
 }
 ]

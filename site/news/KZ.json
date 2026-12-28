@@ -1,36 +1,85 @@
 {
 "country": "Kazakhstan",
 "code": "KZ",
-"updated": "2026-12-26T03:23+00:00",
+"updated": "2026-12-28T05:48+00:00",
 "local": [
 {
-"title": "Қазақстанда бюджет қаражатының 2 , 1 трлн теңгесі бойынша кемшілік табылды",
-"url": "https://zhasalash.kz/news/qazaqstanda-byudzhet-qarazhatynyng-2-1-trln-tenggesi-boyynsha-kemshilik-tabyldy/",
-"source": "zhasalash.kz",
-"date": "2026-12-25T12:00+00:00",
-"lang": "Kazakh"
+"title": "Казахстан поднялся на 10 позиций в мировом рейтинге готовности к внедрению ИИ",
+"url": "https://astanatv.kz/ru/news/186775/",
+"source": "astanatv.kz",
+"date": "2026-12-27T15:30+00:00",
+"lang": "Russian"
 },
 {
-"title": "Қырғызстанда президенттің бұрынғы көмекшісі , журналист және балуан ұсталды",
-"url": "https://zhasalash.kz/news/qyrgyzstanda-prezidentting-buryngy-komekshisi-zhurnalist-zhane-baluan-ustaldy/",
-"source": "zhasalash.kz",
-"date": "2026-12-25T12:00+00:00",
-"lang": "Kazakh"
+"title": "В Сербии проходят внеочередные президентские выборы",
+"url": "https://astanatv.kz/ru/news/186777/",
+"source": "astanatv.kz",
+"date": "2026-12-27T15:30+00:00",
+"lang": "Russian"
+},
+{
+"title": "В Казахстане хотят собирать биометрию детей во всех школах и детсадах",
+"url": "https://ng.kz/news/v-kazahstane-hotyat-sobirat-biometriyu-detey-vo-vseh-shkolah-i-detsadah",
+"source": "ng.kz",
+"date": "2026-12-27T14:30+00:00",
+"lang": "Russian"
+},
+{
+"title": "Казахстан - 2026 : год больших перемен , громких расследований и новых рекордов",
+"url": "https://time.kz/articles/aktualno/2026/12/27/kazahstan-2026-god-bolshih-peremen-gromkih-rassledovaniy-i-novyh-rekordov",
+"source": "time.kz",
+"date": "2026-12-27T10:00+00:00",
+"lang": "Russian"
+},
+{
+"title": "Выморочное наследство в Казахстане : кому перейдут квартиры и как их вернуть",
+"url": "https://365info.kz/2026/12/vymorochnoe-nasledstvo-kazahstan",
+"source": "365info.kz",
+"date": "2026-12-27T10:00+00:00",
+"lang": "Russian"
+},
+{
+"title": "Амиржан КОСАНОВ : Главные итоги 2026 года",
+"url": "https://ng.kz/news/amirzhan-kosanov-glavnye-itogi-2026-goda",
+"source": "ng.kz",
+"date": "2026-12-27T10:00+00:00",
+"lang": "Russian"
+},
+{
+"title": "Соцподдержка в Казахстане : что изменится с 1 января 2027 года",
+"url": "https://365info.kz/2026/12/sotsialnaya-podderzhka-2027",
+"source": "365info.kz",
+"date": "2026-12-27T05:30+00:00",
+"lang": "Russian"
 }
 ],
 "intl": [
 {
-"title": "Hainan expands visa - free access",
-"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
-"source": "ttrweekly.com",
-"date": "2026-12-21T23:30+00:00",
+"title": "China 2031 Railway Deadline Anchors Sweeping Push Into Central Asian Energy And Mining",
+"url": "https://www.foreignpolicyjournal.com/2026/12/27/chinas-2031-railway-deadline-anchors-sweeping-push-into-central-asian-energy-and-mining/",
+"source": "foreignpolicyjournal.com",
+"date": "2026-12-27T20:30+00:00",
 "lang": "English"
 },
 {
-"title": "Turkmenistan , China review prospects for further bilateral cooperation",
-"url": "https://www.trend.az/casia/turkmenistan/4260152.html",
-"source": "trend.az",
-"date": "2026-12-21T13:15+00:00",
+"title": "Kazakhstan Opens KZT 6 . 5 Trillion Infrastructure Plan to Foreign Firms",
+"url": "https://www.thebreakingtimes.com/kazakhstan-opens-kzt-6-5-trillion-infrastructure-plan-to-foreign-firms/",
+"source": "thebreakingtimes.com",
+"date": "2026-12-27T13:15+00:00",
+"lang": "English"
+},
+{
+"title": "Kazakhstan 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
+"url": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co",
+"source": "euronews.com",
+"date": "2026-12-27T06:45+00:00",
+"lang": "English"
+},
+{
+"title": "China and Central Asia reshape Eurasia - Pakistan Observer",
+"url": "https://pakobserver.net/china-and-central-asia-reshape-eurasia/",
+"source": "pakobserver.net",
+"date": "2026-12-27T03:00+00:00",
 "lang": "English"
 }
 ]

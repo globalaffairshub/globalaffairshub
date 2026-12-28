@@ -1,106 +1,176 @@
 {
 "country": "Qatar",
 "code": "QA",
-"updated": "2026-12-26T15:13+00:00",
+"updated": "2026-12-28T21:18+00:00",
 "local": [
 {
-"title": "King of Netherlands visits Qatar Foundation",
-"url": "https://www.qatar-tribune.com/article/269308/latest-news/king-of-netherlands-visits-qatar-foundation",
+"title": "ميناء الدوحة القديم يستقطب 9 ملايين زائر",
+"url": "https://www.raya.com/2026/12/28/%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85-%D9%8A%D8%B3%D8%AA%D9%82%D8%B7%D8%A8-9-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%B2%D8%A7%D8%A6%D8%B1",
+"source": "raya.com",
+"date": "2026-12-28T17:15+00:00",
+"lang": "Arabic"
+},
+{
+"title": "MoCI launches phase one of Company 360 on Single Window platform",
+"url": "https://www.qatar-tribune.com/article/271779/latest-news/moci-launches-phase-one-of-company-360-on-single-window-platform",
 "source": "qatar-tribune.com",
-"date": "2026-12-12T01:30+00:00",
+"date": "2026-12-28T13:30+00:00",
 "lang": "English"
 },
 {
-"title": "Qatar and Netherlands strengthen strategic partnership during Dutch royal state visit",
-"url": "https://www.qatar-tribune.com/article/269310/latest-news/qatar-and-netherlands-strengthen-strategic-partnership-during-dutch-royal-state-visit",
-"source": "qatar-tribune.com",
-"date": "2026-12-12T01:30+00:00",
+"title": "‫ سوريا وسردية الصفقة الأمريكية الروسية !",
+"url": "https://alarab.qa/opinion/28/12/2026/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%B3%D8%B1%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D9%81%D9%82%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9",
+"source": "alarab.qa",
+"date": "2026-12-28T08:00+00:00",
+"lang": "Arabic"
+},
+{
+"title": "Hasina arrives at Indian border | The Peninsula Qatar",
+"url": "https://thepeninsulaqatar.com/article/28/12/2026/hasina-arrives-at-indian-border",
+"source": "thepeninsulaqatar.com",
+"date": "2026-12-28T07:00+00:00",
+"lang": "English"
+},
+{
+"title": "AgriteQ 2027 to promote agricultural innovation , food security",
+"url": "https://thepeninsulaqatar.com/article/28/12/2026/agriteq-2027-to-promote-agricultural-innovation-food-security",
+"source": "thepeninsulaqatar.com",
+"date": "2026-12-28T07:00+00:00",
+"lang": "English"
+},
+{
+"title": "4 قطاعات واعدة تقود نمو « قطر للمال »",
+"url": "https://www.raya.com/2026/12/28/4-%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA-%D9%88%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AA%D9%82%D9%88%D8%AF-%D9%86%D9%85%D9%88-%D9%82%D8%B7%D8%B1-%D9%84%D9%84%D9%85%D8%A7%D9%84",
+"source": "raya.com",
+"date": "2026-12-27T22:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "الإبل .. من إرث الأجداد إلى صناعة المستقبل",
+"url": "https://www.raya.com/2026/12/28/%D8%A7%D9%84%D8%A5%D8%A8%D9%84-%D9%85%D9%86-%D8%A5%D8%B1%D8%AB-%D8%A7%D9%84%D8%A3%D8%AC%D8%AF%D8%A7%D8%AF-%D8%A5%D9%84%D9%89-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84",
+"source": "raya.com",
+"date": "2026-12-27T22:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "الرياضيون يطرقون أبواب الأندية المغلقة",
+"url": "https://www.raya.com/2026/12/28/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D9%88%D9%86-%D9%8A%D8%B7%D8%B1%D9%82%D9%88%D9%86-%D8%A3%D8%A8%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D9%84%D9%82%D8%A9",
+"source": "raya.com",
+"date": "2026-12-27T22:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "1000متقدم للابتعاث الحكومي الداخلي",
+"url": "https://www.raya.com/2026/12/28/1000%D9%85%D8%AA%D9%82%D8%AF%D9%85-%D9%84%D9%84%D8%A7%D8%A8%D8%AA%D8%B9%D8%A7%D8%AB-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A",
+"source": "raya.com",
+"date": "2026-12-27T22:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "‫ توقعات بقفزة في أسعار الذهب خلال 2027",
+"url": "https://alarab.qa/article/28/12/2026/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D9%82%D9%81%D8%B2%D8%A9-%D9%81%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%AE%D9%84%D8%A7%D9%84-2027",
+"source": "alarab.qa",
+"date": "2026-12-27T22:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "2026 .. عام الإنجازات النوعية للقطاع الصحي",
+"url": "https://www.raya.com/2026/12/28/2026-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%88%D8%B9%D9%8A%D8%A9-%D9%84%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A",
+"source": "raya.com",
+"date": "2026-12-27T22:45+00:00",
+"lang": "Arabic"
+},
+{
+"title": "Katara launches training program on political , diplomatic discourse",
+"url": "https://thepeninsulaqatar.com/article/27/12/2026/katara-launches-training-program-on-political-diplomatic-discourse",
+"source": "thepeninsulaqatar.com",
+"date": "2026-12-27T21:15+00:00",
 "lang": "English"
 }
 ],
 "intl": [
 {
-"title": "Iran Presses UAE Over Ex - Commander Air Raid Claims",
-"url": "https://www.eurasiareview.com/22122026-iran-presses-uae-over-ex-commanders-air-raid-claims/",
-"source": "eurasiareview.com",
-"date": "2026-12-22T04:00+00:00",
+"title": "Florida restricts state investments in Belgium , Ireland and Netherlands",
+"url": "https://www.wlrn.org/government-politics/2026-12-28/florida-restricts-state-investments-in-belgium-ireland-and-netherlands",
+"source": "wlrn.org",
+"date": "2026-12-28T20:30+00:00",
 "lang": "English"
 },
 {
-"title": "Can the US afford to abandon its strategic alliance with Israel ?",
-"url": "https://www.jpost.com/opinion/article-918930",
+"title": "Pakistan links meaningful talks with Taliban regime to verifiable action against terrorists",
+"url": "https://dunyanews.tv/en/Pakistan/990658-pakistan-links-meaningful-talks-with-taliban-regime-to-verifiable-acti",
+"source": "dunyanews.tv",
+"date": "2026-12-28T20:30+00:00",
+"lang": "English"
+},
+{
+"title": "PH hosted Asean Summit amid economic uncertainty",
+"url": "https://www.manilatimes.net/2026/12/29/news/national/ph-hosted-asean-summit-amid-economic-uncertainty/2498244",
+"source": "manilatimes.net",
+"date": "2026-12-28T20:00+00:00",
+"lang": "English"
+},
+{
+"title": "How the UN lost ground in the Middle East during Guterres decade in office",
+"url": "https://www.thenationalnews.com/news/2026/12/28/antonio-guterres-un-legacy-middle-east/",
+"source": "thenationalnews.com",
+"date": "2026-12-28T19:15+00:00",
+"lang": "English"
+},
+{
+"title": "Justin Therrian Honored by Air Force with Bronze Star Medal",
+"url": "https://www.stignacenews.com/articles/justin-therrian-honored-by-air-force-with-bronze-star-medal/",
+"source": "stignacenews.com",
+"date": "2026-12-28T19:15+00:00",
+"lang": "English"
+},
+{
+"title": "Marandi Says Targeting Ships and US Bases Weakens Washington Regional Allies",
+"url": "https://www.islamicinvitationturkey.com/marandi-says-targeting-ships-and-us-bases-weakens-washington/",
+"source": "islamicinvitationturkey.com",
+"date": "2026-12-28T19:15+00:00",
+"lang": "English"
+},
+{
+"title": "The farthest country that loves us : A visit to Argentina",
+"url": "https://www.jpost.com:443/travel/article-919565",
 "source": "jpost.com",
-"date": "2026-12-22T01:15+00:00",
+"date": "2026-12-28T19:00+00:00",
 "lang": "English"
 },
 {
-"title": "Qatar Airways opens bookings for first Western Sydney flight | Gloucester Advocate",
-"url": "https://www.gloucesteradvocate.com.au/story/9412848/qatar-airways-opens-bookings-for-first-western-sydney-flight/",
-"source": "gloucesteradvocate.com.au",
-"date": "2026-12-21T23:30+00:00",
+"title": "Iran , Hezbollah condemn US strikes on Cuba as Gulf states stay silent : What to know",
+"url": "https://www.al-monitor.com/originals/2026/12/iran-hezbollah-condemn-us-strikes-cuba-gulf-states-stay-silent-what-know",
+"source": "al-monitor.com",
+"date": "2026-12-28T19:00+00:00",
 "lang": "English"
 },
 {
-"title": "Carney $1M airplane food tab lands him on taxpayer naughty list",
-"url": "https://edmontonsun.com/news/canada/canadian-politics/mark-carney-airplane-food-tab-naughty-list/",
-"source": "edmontonsun.com",
-"date": "2026-12-21T23:30+00:00",
+"title": "JD Vance and Scott Bessent Sent Iran a Letter Asking for Direct Talks to Bring an End to the War",
+"url": "https://townhall.com/news/dmitri-bolt/2026/12/28/scott-bessent-jd-vance-send-letter-to-iran-asking-for-direct-talks-n2688747",
+"source": "townhall.com",
+"date": "2026-12-28T18:45+00:00",
 "lang": "English"
 },
 {
-"title": "Hainan expands visa - free access",
-"url": "https://www.ttrweekly.com/site/2026/12/hainan-expands-visa-free-access/",
-"source": "ttrweekly.com",
-"date": "2026-12-21T23:30+00:00",
+"title": "Sudan declares Ethiopia aggressor state as thousands flee border fighting",
+"url": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece",
+"source": "thehindu.com",
+"date": "2026-12-28T17:30+00:00",
 "lang": "English"
 },
 {
-"title": "Fox News rejects the fringe",
-"url": "https://www.jns.org/opinion/jeffrey-lax/fox-news-rejects-the-fringe",
-"source": "jns.org",
-"date": "2026-12-21T23:15+00:00",
+"title": "Pakistan committed to Afghan dialogue but will not compromise on national security : FO",
+"url": "https://tribune.com.pk/story/2647843/pakistan-committed-to-dialogue-but-will-not-compromise-on-security-fo-says-in-response-to-afghan-fm",
+"source": "tribune.com.pk",
+"date": "2026-12-28T17:00+00:00",
 "lang": "English"
 },
 {
-"title": "Recap 2026 : Gulf war nearly triples LNG bunker prices before late - year retreat | Hellenic Shipping News Worldwide",
-"url": "https://www.hellenicshippingnews.com/recap-2026-gulf-war-nearly-triples-lng-bunker-prices-before-late-year-retreat/",
-"source": "hellenicshippingnews.com",
-"date": "2026-12-21T23:15+00:00",
-"lang": "English"
-},
-{
-"title": "Qatar Airways opens bookings for first Western Sydney flight | The Standard",
-"url": "https://www.standard.net.au/story/9412848/qatar-airways-opens-bookings-for-first-western-sydney-flight/",
-"source": "standard.net.au",
-"date": "2026-12-21T23:15+00:00",
-"lang": "English"
-},
-{
-"title": "Hezbollah supporters stream into Beirut for anti - government protest",
-"url": "https://www.kvnf.org/npr-news/2026-12-20/hezbollah-supporters-stream-into-beirut-for-anti-government-protest",
-"source": "kvnf.org",
-"date": "2026-12-20T17:45+00:00",
-"lang": "English"
-},
-{
-"title": "QATARI FUNDS : Netanyahu Reportedly Kept Gaza Payments Flowing Despite Warnings Hamas Was Diverting Money",
-"url": "https://www.theyeshivaworld.com/news/israel-news/2639204/qatari-funds-netanyahu-reportedly-kept-gaza-payments-flowing-despite-warnings-hamas-was-diverting-money.html",
-"source": "theyeshivaworld.com",
-"date": "2026-12-20T17:45+00:00",
-"lang": "English"
-},
-{
-"title": "Non - U . S . exports soar as Canada works to diversify its global trade tries",
-"url": "https://www.niagarafallsreview.ca/business/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_002124d2-596e-5da4-86b3-cd93591f980e.html",
-"source": "niagarafallsreview.ca",
-"date": "2026-12-20T12:15+00:00",
-"lang": "English"
-},
-{
-"title": "Arab News | Pakistani PM to visit Oman on Monday",
-"url": "https://www.arabnews.com/middle-east/pakistani-pm-to-visit-oman-on-monday-3017169",
-"source": "arabnews.com",
-"date": "2026-12-20T12:15+00:00",
+"title": "Sudan blames RSF raids on Ethiopia ; withdraws envoy",
+"url": "https://www.taipeitimes.com/News/world/archives/2026/12/29/2003870278",
+"source": "taipeitimes.com",
+"date": "2026-12-28T17:00+00:00",
 "lang": "English"
 }
 ]

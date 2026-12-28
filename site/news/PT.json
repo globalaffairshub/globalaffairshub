@@ -1,99 +1,176 @@
 {
 "country": "Portugal",
 "code": "PT",
-"updated": "2026-12-26T15:13+00:00",
+"updated": "2026-12-28T19:30+00:00",
 "local": [
 {
-"title": "O cabaz de Natal não inclui uma casa ?",
-"url": "https://sapo.pt/artigo/o-cabaz-de-natal-nao-inclui-uma-casa-6b2c694fa27590ca0eaf5a23",
+"title": "Chefe da diplomacia da UE questiona legalidade de uso da força militar dos EUA contra Cuba",
+"url": "https://www.diarioaveiro.pt/2026/12/28/chefe-da-diplomacia-da-ue-questiona-legalidade-de-uso-da-forca-militar-dos-eua-contra-cuba/",
+"source": "diarioaveiro.pt",
+"date": "2026-12-28T19:00+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Greve na easyJet : se o voo for cancelado , quando pode pedir à companhia que pague o aluguer de um carro ?",
+"url": "https://sapo.pt/artigo/greve-na-easyjet-se-o-voo-for-cancelado-quando-pode-pedir-a-companhia-que-pague-o-aluguer-de-um-carro-6b32aa5d4ecad1b7e5c70c90",
 "source": "sapo.pt",
-"date": "2026-12-24T01:15+00:00",
+"date": "2026-12-28T19:00+00:00",
 "lang": "Portuguese"
 },
 {
-"title": "Corrupo … memória curta !",
-"url": "https://sapo.pt/artigo/corrupcao-memoria-curta-6b2c66404ecad1b7e545f6ed",
+"title": "Estados Unidos bombardeia Cuba para pressionar cúpula a pacto negociado",
+"url": "https://sapo.pt/artigo/estados-unidos-bombardeia-cuba-para-pressionar-cupula-a-pacto-negociado-6b32aa694ecad1b7e5c70ddc",
 "source": "sapo.pt",
-"date": "2026-12-24T01:15+00:00",
+"date": "2026-12-28T19:00+00:00",
 "lang": "Portuguese"
 },
 {
-"title": "Plataformas eletrónicas da Justiça estarão em manuteno até dia 2",
-"url": "https://www.rtp.pt/noticias/pais/plataformas-eletronicas-da-justica-estarao-em-manutencao-ate-dia-2_n1787543",
-"source": "rtp.pt",
-"date": "2026-12-23T21:15+00:00",
+"title": "Operadores de telecomunicaes recusam responsabilidade nas fraudes por spoofing",
+"url": "https://tek.sapo.pt/noticias/telecomunicacoes/artigos/operadores-de-telecomunicacoes-recusam-responsabilidade-nas-fraudes-por-spoofing/",
+"source": "tek.sapo.pt",
+"date": "2026-12-28T18:45+00:00",
 "lang": "Portuguese"
 },
 {
-"title": "Autocarro purificado e mimos natalícios garantem paz ?",
-"url": "https://observador.pt/programas/e-o-vencedor-e/autocarro-purificado-e-mimos-natalicios-garantem-paz/",
-"source": "observador.pt",
-"date": "2026-12-23T21:15+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "Chega / Açores pede auditoria à Capital da Cultura 2026 – Observador",
-"url": "https://observador.pt/2026/12/23/chega-acores-quer-auditoria-profunda-a-capital-portuguesa-da-cultura-2026/",
-"source": "observador.pt",
-"date": "2026-12-23T21:15+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "Governo compra antigo colégio na Batalha para acolher centro de formao e comando operacional da GNR",
-"url": "https://www.dn.pt/sociedade/governo-compra-antigo-colgio-na-batalha-para-acolher-centro-de-formao-e-comando-operacional-da-gnr",
-"source": "dn.pt",
-"date": "2026-12-23T21:15+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "Normas do OE no TC . O que está em causa e razões de Seguro – Observador",
-"url": "https://observador.pt/especiais/embargo-seguro-promulga-oe-e-recorre-ao-tc/",
-"source": "observador.pt",
-"date": "2026-12-23T21:15+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "Pantónio : Quando acabo as minhas pinturas costumo deslig ... – Observador",
-"url": "https://observador.pt/programas/convidado-extra/pantonio-quando-acabo-as-minhas-pinturas-costumo-desligar-me-delas/",
-"source": "observador.pt",
-"date": "2026-12-23T21:15+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "Nova presidente do Parlamento espanhol promete não ser prolongamento do governo",
-"url": "https://www.rtp.pt/noticias/mundo/nova-presidente-do-parlamento-espanhol-promete-nao-ser-prolongamento-do-governo_n1787460",
-"source": "rtp.pt",
-"date": "2026-12-23T14:30+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "Portugal named world third - best - performing economy",
-"url": "https://www.theportugalnews.com/news/2026-12-22/portugal-named-worlds-third-best-performing-economy/1134506",
-"source": "theportugalnews.com",
-"date": "2026-12-22T18:15+00:00",
-"lang": "English"
-},
-{
-"title": "Ventura alerta para vulnerabilidade da banca após incidente na CGD e anuncia plano para a Justiça em janeiro",
-"url": "https://sapo.pt/artigo/ventura-alerta-para-vulnerabilidade-da-banca-apos-incidente-na-cgd-e-anuncia-plano-para-a-justica-em-janeiro-6b2ab6a14ecad1b7e523c3c7",
+"title": "PCP diz que é vergonhoso e subserviente o posicionamento do Governo face ao ataque a Cuba",
+"url": "https://sapo.pt/artigo/pcp-diz-que-e-vergonhoso-e-subserviente-o-posicionamento-do-governo-face-ao-ataque-a-cuba-6b32a49f4ecad1b7e5c695d4",
 "source": "sapo.pt",
-"date": "2026-12-22T18:15+00:00",
+"date": "2026-12-28T18:45+00:00",
 "lang": "Portuguese"
 },
 {
-"title": "Seguro repetiu Soares e assistiu à campanha de Isaltino – Observador",
-"url": "https://observador.pt/especiais/seguro-repetiu-soares-e-assistiu-sem-querer-a-ato-de-campanha-do-fazemos/",
+"title": "Chefe da diplomacia da UE questiona legalidade do recurso à força militar dos EUA contra Cuba",
+"url": "https://sapo.pt/artigo/chefe-da-diplomacia-da-ue-questiona-legalidade-do-recurso-a-forca-militar-dos-eua-contra-cuba-6b32a6958a37cc8e25937a81",
+"source": "sapo.pt",
+"date": "2026-12-28T18:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "FUNDÃO : Ministro da Agricultura e Mar reuniu - se com Município e visita empresa agroalimentar",
+"url": "https://sapo.pt/artigo/fundao-ministro-da-agricultura-e-mar-reuniu-se-com-municipio-e-visita-empresa-agroalimentar-6b32a6bca27590ca0e1e582b",
+"source": "sapo.pt",
+"date": "2026-12-28T18:45+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "PCP questiona Governo sobre idosa em risco de despejo – Observador",
+"url": "https://observador.pt/2026/12/28/pcp-questiona-governo-sobre-idosa-em-risco-de-despejo-em-lisboa/",
 "source": "observador.pt",
-"date": "2026-12-22T18:15+00:00",
+"date": "2026-12-28T18:30+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Proteo de Dados alerta para riscos dos óculos inteligentes da Meta",
+"url": "https://sapo.pt/artigo/protecao-de-dados-alerta-para-riscos-dos-oculos-inteligentes-da-meta-6b32a28d4ecad1b7e5c65f11",
+"source": "sapo.pt",
+"date": "2026-12-28T18:30+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Governo dá cinco dias ao IHRU para analisar caso de sénior em risco de despejo",
+"url": "https://www.diariocoimbra.pt/2026/12/28/governo-da-cinco-dias-ao-ihru-para-analisar-caso-de-senior-em-risco-de-despejo/",
+"source": "diariocoimbra.pt",
+"date": "2026-12-28T18:00+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Cuba : Ano Novo , dono novo ?",
+"url": "https://sapo.pt/artigo/cuba-ano-novo-dono-novo-6b329c8a425707e5ab07e4d1",
+"source": "sapo.pt",
+"date": "2026-12-28T18:00+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Algumas ULS já ativaram nível amarelo dos planos de contingência",
+"url": "https://sapo.pt/artigo/algumas-uls-ja-ativaram-nivel-amarelo-dos-planos-de-contingencia-6b329b60425707e5ab07d32c",
+"source": "sapo.pt",
+"date": "2026-12-28T18:00+00:00",
 "lang": "Portuguese"
 }
 ],
 "intl": [
 {
-"title": "One day in burning Britain : inside the wildfire crisis that took hold this summer",
-"url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
-"source": "theguardian.com",
-"date": "2026-12-26T06:30+00:00",
+"title": "The farthest country that loves us : A visit to Argentina",
+"url": "https://www.jpost.com:443/travel/article-919565",
+"source": "jpost.com",
+"date": "2026-12-28T19:00+00:00",
+"lang": "English"
+},
+{
+"title": "Guinea - Bissau Military Takes Total Control , Suspends Election Process",
+"url": "http://silverbirdtv.com/guinea-bissau-military-takes-total-control-suspends-election-process/",
+"source": "silverbirdtv.com",
+"date": "2026-12-28T19:00+00:00",
+"lang": "English"
+},
+{
+"title": "Liberia Enters Final Week of UN Security Council Presidency , Holds Urgent Briefing on Sudan - Ethiopia Border Tensions",
+"url": "https://gnnliberia.com/liberia-enters-final-week-of-un-security-council-presidency-holds-urgent-briefing-on-sudan-ethiopia-border-tensions/",
+"source": "gnnliberia.com",
+"date": "2026-12-28T17:00+00:00",
+"lang": "English"
+},
+{
+"title": "When Christmas was banned in America",
+"url": "https://www.aol.co.uk/articles/us-banned-christmas-130024000.html",
+"source": "aol.co.uk",
+"date": "2026-12-28T16:45+00:00",
+"lang": "English"
+},
+{
+"title": "Unions worldwide condemn US attack on Cuba",
+"url": "https://bianet.org/haber/unions-worldwide-condemn-us-attack-on-cuba-326722",
+"source": "bianet.org",
+"date": "2026-12-28T15:00+00:00",
+"lang": "English"
+},
+{
+"title": "Angola : In Angola , One Candidate Needs a Push , the Other Is Hitching a Ride",
+"url": "https://allafrica.com/stories/202612280240.html",
+"source": "allafrica.com",
+"date": "2026-12-28T14:45+00:00",
+"lang": "English"
+},
+{
+"title": "Russian LNG Tankers Race to Beat EU Ban as Yamal Fleet Faces Insurance Disruption",
+"url": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/",
+"source": "gcaptain.com",
+"date": "2026-12-28T14:00+00:00",
+"lang": "English"
+},
+{
+"title": "2026 was the year of protest ; 2027 can be the year of solutions",
+"url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions",
+"source": "aljazeera.com",
+"date": "2026-12-28T12:00+00:00",
+"lang": "English"
+},
+{
+"title": "Google adds new Gemini AI safeguards to prevent models from breaking internet encryption",
+"url": "https://www.livemint.com/ai/google-adds-new-gemini-ai-safeguards-to-prevent-models-from-breaking-internet-encryption-11798428085488.html",
+"source": "livemint.com",
+"date": "2026-12-28T05:45+00:00",
+"lang": "English"
+},
+{
+"title": "Dodger the goat gets a free family pass to historic sites in Wales because his herd clears brambles where machines cant reach",
+"url": "https://www.ecoticias.com/en/dodger-bagot-goat-cadw-family-membership-wales-castles-grazing/54971/",
+"source": "ecoticias.com",
+"date": "2026-12-27T23:00+00:00",
+"lang": "English"
+},
+{
+"title": "Portugal activates cybersecurity crisis unit amid surge in cyberattacks",
+"url": "https://www.theportugalnews.com/news/2026-12-27/portugal-activates-cybersecurity-crisis-unit-amid-surge-in-cyberattacks/1136673",
+"source": "theportugalnews.com",
+"date": "2026-12-27T22:45+00:00",
+"lang": "English"
+},
+{
+"title": "A village like no other : Viceroy at Ombria Algarve",
+"url": "https://www.theportugalnews.com/news/2026-12-27/a-village-like-no-other-viceroy-at-ombria-algarve/1136381",
+"source": "theportugalnews.com",
+"date": "2026-12-27T22:45+00:00",
 "lang": "English"
 }
 ]

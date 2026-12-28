@@ -1,24 +1,12 @@
 {
-"updated": "2026-12-28T17:28+00:00",
+"updated": "2026-12-28T19:30+00:00",
 "countries": {
-"NO": {
-"name": "Norway",
+"PL": {
+"name": "Poland",
 "count": 24
 },
-"PK": {
-"name": "Pakistan",
-"count": 24
-},
-"PA": {
-"name": "Panama",
-"count": 21
-},
-"PE": {
-"name": "Peru",
-"count": 12
-},
-"PH": {
-"name": "Philippines",
+"PT": {
+"name": "Portugal",
 "count": 24
 },
 "MA": {
@@ -121,6 +109,10 @@
 "name": "Indonesia",
 "count": 24
 },
+"PE": {
+"name": "Peru",
+"count": 12
+},
 "IE": {
 "name": "Ireland",
 "count": 24
@@ -148,10 +140,6 @@
 "IN": {
 "name": "India",
 "count": 24
-},
-"PL": {
-"name": "Poland",
-"count": 19
 },
 "TR": {
 "name": "Türkiye",
@@ -212,6 +200,10 @@
 "AE": {
 "name": "United Arab Emirates",
 "count": 18
+},
+"PK": {
+"name": "Pakistan",
+"count": 24
 },
 "LY": {
 "name": "Libya",
@@ -289,6 +281,10 @@
 "name": "European Union",
 "count": 12
 },
+"PH": {
+"name": "Philippines",
+"count": 24
+},
 "DK": {
 "name": "Denmark",
 "count": 13
@@ -305,9 +301,17 @@
 "name": "Israel",
 "count": 24
 },
+"NO": {
+"name": "Norway",
+"count": 24
+},
 "SA": {
 "name": "Saudi Arabia",
 "count": 9
+},
+"PA": {
+"name": "Panama",
+"count": 21
 },
 "DO": {
 "name": "Dominican Republic",
@@ -472,10 +476,6 @@
 "AU": {
 "name": "Australia",
 "count": 21
-},
-"PT": {
-"name": "Portugal",
-"count": 13
 },
 "NL": {
 "name": "Netherlands",

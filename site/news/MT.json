@@ -1,22 +1,176 @@
 {
 "country": "Malta",
 "code": "MT",
-"updated": "2026-12-26T07:38+00:00",
+"updated": "2026-12-28T09:41+00:00",
 "local": [
 {
-"title": "Macron says he asked Iranian president to stop hostile action against France",
-"url": "https://timesofmalta.com/article/macron-says-asked-iranian-president-stop-hostile-actions-france.1139056",
+"title": "US launches precision strike on Cuba",
+"url": "https://timesofmalta.com/article/trump-confirms-us-precision-strike-cuba.1139131",
 "source": "timesofmalta.com",
-"date": "2026-12-24T16:00+00:00",
+"date": "2026-12-28T08:45+00:00",
+"lang": "English"
+},
+{
+"title": "Editorial : We are citizens , not supplicants",
+"url": "https://timesofmalta.com/article/editorial-citizens-supplicants.1139087",
+"source": "timesofmalta.com",
+"date": "2026-12-28T07:00+00:00",
+"lang": "English"
+},
+{
+"title": "Original art , extraordinary generosity : an invitation to make a difference",
+"url": "https://timesofmalta.com/article/original-art-extraordinary-generosity-invitation-make-difference.1139112",
+"source": "timesofmalta.com",
+"date": "2026-12-28T07:00+00:00",
+"lang": "English"
+},
+{
+"title": "All I want for the New Year is childhood",
+"url": "https://timesofmalta.com/article/want-new-year-childhood.1139047",
+"source": "timesofmalta.com",
+"date": "2026-12-28T07:00+00:00",
+"lang": "English"
+},
+{
+"title": "Of warmongers and peacebuilders",
+"url": "https://timesofmalta.com/article/warmongers-peacebuilders.1139043",
+"source": "timesofmalta.com",
+"date": "2026-12-28T07:00+00:00",
+"lang": "English"
+},
+{
+"title": "US lawmakers warn against launching Cuba military action",
+"url": "https://timesofmalta.com/article/us-lawmakers-warn-launching-cuba-military-action.1139126",
+"source": "timesofmalta.com",
+"date": "2026-12-27T20:00+00:00",
+"lang": "English"
+},
+{
+"title": "Hezbollah supporters suspend airport blockade after Israel kills commander",
+"url": "https://timesofmalta.com/article/israel-strikes-east-lebanon-evacuation-warning.1139099",
+"source": "timesofmalta.com",
+"date": "2026-12-27T10:15+00:00",
+"lang": "English"
+},
+{
+"title": "Vitorin Galea ( 1926 - 1996 ): a century born , a legacy unfaded",
+"url": "https://timesofmalta.com/article/vitorin-galea-19261996-century-born-legacy-unfaded.1138975",
+"source": "timesofmalta.com",
+"date": "2026-12-27T10:00+00:00",
+"lang": "English"
+},
+{
+"title": "Making 2027 a turning point for tourism",
+"url": "https://timesofmalta.com/article/making-2027-turning-point-tourism.1139025",
+"source": "timesofmalta.com",
+"date": "2026-12-27T06:15+00:00",
+"lang": "English"
+},
+{
+"title": "No news is not always good news",
+"url": "https://timesofmalta.com/article/no-news-good-news.1139022",
+"source": "timesofmalta.com",
+"date": "2026-12-27T06:15+00:00",
+"lang": "English"
+},
+{
+"title": "How your money finances Labour ONE TV",
+"url": "https://timesofmalta.com/article/money-finances-labour-one-tv.1139029",
+"source": "timesofmalta.com",
+"date": "2026-12-27T06:15+00:00",
+"lang": "English"
+},
+{
+"title": "Neil Agius and almost 300 swimmers raise €26 , 025 for L - Istrina",
+"url": "https://timesofmalta.com/article/neil-agius-300-swimmers-raise-26025-listrina.1139091",
+"source": "timesofmalta.com",
+"date": "2026-12-27T06:15+00:00",
 "lang": "English"
 }
 ],
 "intl": [
 {
-"title": "Macron says he asked Iranian president to stop hostile action against France",
-"url": "https://timesofmalta.com/article/macron-says-asked-iranian-president-stop-hostile-actions-france.1139056",
+"title": "US launches precision strike on Cuba",
+"url": "https://timesofmalta.com/article/trump-confirms-us-precision-strike-cuba.1139131",
 "source": "timesofmalta.com",
-"date": "2026-12-24T16:00+00:00",
+"date": "2026-12-28T08:45+00:00",
+"lang": "English"
+},
+{
+"title": "Editorial : We are citizens , not supplicants",
+"url": "https://timesofmalta.com/article/editorial-citizens-supplicants.1139087",
+"source": "timesofmalta.com",
+"date": "2026-12-28T07:00+00:00",
+"lang": "English"
+},
+{
+"title": "Original art , extraordinary generosity : an invitation to make a difference",
+"url": "https://timesofmalta.com/article/original-art-extraordinary-generosity-invitation-make-difference.1139112",
+"source": "timesofmalta.com",
+"date": "2026-12-28T07:00+00:00",
+"lang": "English"
+},
+{
+"title": "All I want for the New Year is childhood",
+"url": "https://timesofmalta.com/article/want-new-year-childhood.1139047",
+"source": "timesofmalta.com",
+"date": "2026-12-28T07:00+00:00",
+"lang": "English"
+},
+{
+"title": "US lawmakers warn against launching Cuba military action",
+"url": "https://timesofmalta.com/article/us-lawmakers-warn-launching-cuba-military-action.1139126",
+"source": "timesofmalta.com",
+"date": "2026-12-27T20:00+00:00",
+"lang": "English"
+},
+{
+"title": "Into Africa – Part One : Chobe",
+"url": "https://arbuturian.com/travel/into-africa-part-one-chobe/",
+"source": "arbuturian.com",
+"date": "2026-12-27T14:30+00:00",
+"lang": "English"
+},
+{
+"title": "Hezbollah supporters suspend airport blockade after Israel kills commander",
+"url": "https://timesofmalta.com/article/israel-strikes-east-lebanon-evacuation-warning.1139099",
+"source": "timesofmalta.com",
+"date": "2026-12-27T10:15+00:00",
+"lang": "English"
+},
+{
+"title": "Vitorin Galea ( 1926 - 1996 ): a century born , a legacy unfaded",
+"url": "https://timesofmalta.com/article/vitorin-galea-19261996-century-born-legacy-unfaded.1138975",
+"source": "timesofmalta.com",
+"date": "2026-12-27T10:00+00:00",
+"lang": "English"
+},
+{
+"title": "Why Europe next migration crisis may come from its eastern border",
+"url": "https://www.euronews.com/2026/12/27/why-europes-next-migration-crisis-may-come-from-its-eastern-border",
+"source": "euronews.com",
+"date": "2026-12-27T07:15+00:00",
+"lang": "English"
+},
+{
+"title": "Making 2027 a turning point for tourism",
+"url": "https://timesofmalta.com/article/making-2027-turning-point-tourism.1139025",
+"source": "timesofmalta.com",
+"date": "2026-12-27T06:15+00:00",
+"lang": "English"
+},
+{
+"title": "No news is not always good news",
+"url": "https://timesofmalta.com/article/no-news-good-news.1139022",
+"source": "timesofmalta.com",
+"date": "2026-12-27T06:15+00:00",
+"lang": "English"
+},
+{
+"title": "How your money finances Labour ONE TV",
+"url": "https://timesofmalta.com/article/money-finances-labour-one-tv.1139029",
+"source": "timesofmalta.com",
+"date": "2026-12-27T06:15+00:00",
 "lang": "English"
 }
 ]

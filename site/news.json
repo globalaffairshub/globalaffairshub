@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T13:47+00:00",
+"updated": "2026-12-28T15:28+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,16 @@
 }
 ],
 "items": [
+{
+"title": "Statement von der Leyen on Cuba",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-28T15:10+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
@@ -101,16 +111,6 @@
 "date": "2026-12-23T09:23+00:00",
 "topics": [
 "Digital & tech"
-]
-},
-{
-"title": "Factsheet: EU support to European farmers",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2915",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-23T09:22+00:00",
-"topics": [
-"Agriculture & food"
 ]
 },
 {

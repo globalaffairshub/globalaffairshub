@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T09:40+00:00",
+"updated": "2026-12-28T11:28+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,16 @@
 }
 ],
 "items": [
+{
+"title": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-27T23:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
@@ -101,16 +111,6 @@
 "date": "2026-12-23T09:22+00:00",
 "topics": [
 "Agriculture & food"
-]
-},
-{
-"title": "Read-out from delegation trip to Israel*",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-23T06:56+00:00",
-"topics": [
-"Institutions & policy"
 ]
 },
 {

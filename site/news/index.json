@@ -1,29 +1,21 @@
 {
-"updated": "2026-12-28T09:41+00:00",
+"updated": "2026-12-28T11:28+00:00",
 "countries": {
-"LT": {
-"name": "Lithuania",
-"count": 21
-},
-"LU": {
-"name": "Luxembourg",
-"count": 18
-},
-"MY": {
-"name": "Malaysia",
-"count": 21
-},
-"ML": {
-"name": "Mali",
-"count": 4
-},
-"MT": {
-"name": "Malta",
+"MD": {
+"name": "Moldova",
 "count": 24
 },
-"MX": {
-"name": "Mexico",
+"ME": {
+"name": "Montenegro",
+"count": 10
+},
+"MA": {
+"name": "Morocco",
 "count": 24
+},
+"MZ": {
+"name": "Mozambique",
+"count": 9
 },
 "ES": {
 "name": "Spain",
@@ -49,6 +41,10 @@
 "name": "Zimbabwe",
 "count": 11
 },
+"MT": {
+"name": "Malta",
+"count": 24
+},
 "TN": {
 "name": "Tunisia",
 "count": 2
@@ -60,6 +56,10 @@
 "EC": {
 "name": "Ecuador",
 "count": 16
+},
+"LU": {
+"name": "Luxembourg",
+"count": 18
 },
 "GH": {
 "name": "Ghana",
@@ -149,10 +149,6 @@
 "name": "Albania",
 "count": 15
 },
-"MD": {
-"name": "Moldova",
-"count": 7
-},
 "MM": {
 "name": "Myanmar",
 "count": 1
@@ -197,13 +193,13 @@
 "name": "Cyprus",
 "count": 19
 },
-"MZ": {
-"name": "Mozambique",
-"count": 2
-},
 "GE": {
 "name": "Georgia",
 "count": 17
+},
+"MX": {
+"name": "Mexico",
+"count": 24
 },
 "UZ": {
 "name": "Uzbekistan",
@@ -253,6 +249,10 @@
 "name": "United Arab Emirates",
 "count": 18
 },
+"LT": {
+"name": "Lithuania",
+"count": 21
+},
 "IE": {
 "name": "Ireland",
 "count": 24
@@ -265,9 +265,9 @@
 "name": "Ukraine",
 "count": 24
 },
-"ME": {
-"name": "Montenegro",
-"count": 8
+"MY": {
+"name": "Malaysia",
+"count": 21
 },
 "JP": {
 "name": "Japan",
@@ -276,10 +276,6 @@
 "FR": {
 "name": "France",
 "count": 24
-},
-"MA": {
-"name": "Morocco",
-"count": 16
 },
 "PE": {
 "name": "Peru",
@@ -412,6 +408,10 @@
 "EU": {
 "name": "European Union",
 "count": 12
+},
+"ML": {
+"name": "Mali",
+"count": 4
 },
 "HU": {
 "name": "Hungary",

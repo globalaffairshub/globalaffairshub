@@ -1,106 +1,176 @@
 {
 "country": "Norway",
 "code": "NO",
-"updated": "2026-12-26T11:12+00:00",
+"updated": "2026-12-28T17:28+00:00",
 "local": [
 {
-"title": "Lokale nyheter , Forvaltning | Dallands neste store slag : – Vi har lang tradisjon i å gå foran",
-"url": "https://www.pd.no/dallands-neste-store-slag-vi-har-lang-tradisjon-i-a-ga-foran/s/80-40-41253",
-"source": "pd.no",
-"date": "2026-12-26T06:30+00:00",
-"lang": "Norwegian"
-},
-{
-"title": "Politikere må vise større tillit til folk",
-"url": "https://www.dagsavisen.no/kommentar/stol-pa-oss/10700273",
+"title": "Angrepet på Cuba : Slik reagerer verden",
+"url": "https://www.dagsavisen.no/nyheter/angrepet-pa-cuba-slik-reagerer-verden/10702701",
 "source": "dagsavisen.no",
-"date": "2026-12-26T06:30+00:00",
+"date": "2026-12-28T16:45+00:00",
 "lang": "Norwegian"
 },
 {
-"title": "Stubb : Finland skjøt ned russisk missil",
-"url": "https://www.dagsavisen.no/nyheter/stubb-finland-skjot-ned-russisk-missil/10700263",
-"source": "dagsavisen.no",
-"date": "2026-12-25T12:00+00:00",
+"title": "Trump med trussel mot Cuba : – Dummeste de kan gjøre",
+"url": "https://www.vg.no/nyheter/i/dJmWxj/usa-har-angrepet-et-verft-i-havanna",
+"source": "vg.no",
+"date": "2026-12-28T16:45+00:00",
 "lang": "Norwegian"
 },
 {
-"title": "Not the royal happiest holidays | Norway News in English www . newsinenglish . no",
-"url": "https://www.newsinenglish.no/2026/12/24/not-the-royals-happiest-holidays/",
-"source": "newsinenglish.no",
-"date": "2026-12-24T16:00+00:00",
-"lang": "English"
+"title": "Næringsliv , Bil | Øker momsen fra nyttår : – Det blir kaos",
+"url": "https://www.ta.no/oker-momsen-fra-nyttar-det-blir-kaos/s/80-50-120601",
+"source": "ta.no",
+"date": "2026-12-28T16:15+00:00",
+"lang": "Norwegian"
 },
 {
-"title": "FNs menneskerettssjef rystet over Trump - administrasjonen",
-"url": "https://www.nettavisen.no/nyheter/fns-menneskerettssjef-rystet-over-trump-administrasjonen/s/80-95-365440",
+"title": "Personlig økonomi , Nyhet | Slik tror økonomene folks økonomi blir i 2027",
+"url": "https://www.varingen.no/slik-tror-okonomene-folks-okonomi-blir-i-2027/s/80-92-35950",
+"source": "varingen.no",
+"date": "2026-12-28T16:00+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Lederartikkel i Trønder - Avisa , Politikk | Regjeringen driver et høyt spill i Østerdalen",
+"url": "https://www.t-a.no/regjeringen-driver-et-hoyt-spill-i-osterdalen/o/80-116-76945",
+"source": "t-a.no",
+"date": "2026-12-28T16:00+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Meninger , Sameloven | Ulvig egger til strid mot reindrift og samer generelt",
+"url": "https://www.namdalsavisa.no/ulvig-egger-til-strid-mot-reindrift-og-samer-generelt/o/80-121-47504",
+"source": "namdalsavisa.no",
+"date": "2026-12-28T15:45+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Julegaver , Byttedag | Bytte av julegaver : Dette har du krav på",
+"url": "https://www.austagderblad.no/bytte-av-julegaver-dette-har-du-krav-pa/s/80-6-23725",
+"source": "austagderblad.no",
+"date": "2026-12-28T15:30+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Maldivene bannlyste jul og nyttår : Nå har saken tatt en ny vending",
+"url": "https://www.nettavisen.no/nyheter/maldivene-bannlyste-jul-og-nyttar-na-har-saken-tatt-en-ny-vending/s/80-95-370744",
 "source": "nettavisen.no",
-"date": "2026-12-24T16:00+00:00",
+"date": "2026-12-28T14:45+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Espen Barth Eide : – Ikke i tråd med folkeretten",
+"url": "https://www.nettavisen.no/nyheter/espen-barth-eide-ikke-i-trad-med-folkeretten/s/80-95-371824",
+"source": "nettavisen.no",
+"date": "2026-12-28T14:45+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Angrepet på Cuba : Sverige oppfordrer til deeskalering",
+"url": "https://www.nettavisen.no/nyheter/angrepet-pa-cuba-sverige-oppfordrer-til-deeskalering/s/80-95-371752",
+"source": "nettavisen.no",
+"date": "2026-12-28T14:45+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "Slår alarm om Putin og Xi : – Gir dem legitimitet",
+"url": "https://www.nettavisen.no/nyheter/slar-alarm-om-putin-og-xi-gir-dem-legitimitet/s/80-95-370846",
+"source": "nettavisen.no",
+"date": "2026-12-28T14:45+00:00",
+"lang": "Norwegian"
+},
+{
+"title": "UD : Ber nordmenn melde seg",
+"url": "https://www.nettavisen.no/nyheter/ud-ber-nordmenn-melde-seg/s/80-95-371941",
+"source": "nettavisen.no",
+"date": "2026-12-28T14:45+00:00",
 "lang": "Norwegian"
 }
 ],
 "intl": [
 {
-"title": "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
-"url": "https://www.the-independent.com/arts-entertainment/tv/news/celebrity-deaths-2026-clint-eastwood-dolly-parton-b3108336.html",
-"source": "the-independent.com",
-"date": "2026-12-25T12:00+00:00",
+"title": "India Global Trade Agreements : A Historic Opportunity to Transform Indian Manufacturing",
+"url": "http://www.europesun.com/news/279529718/india-global-trade-agreements-a-historic-opportunity-to-transform-indian-manufacturing",
+"source": "europesun.com",
+"date": "2026-12-28T17:00+00:00",
 "lang": "English"
 },
 {
-"title": "Dutch court bans sales of Meta smart glasses in the Netherlands over privacy concerns",
-"url": "https://jamaica-gleaner.com/article/world-news/20261225/dutch-court-bans-sales-meta-smart-glasses-netherlands-over-privacy",
-"source": "jamaica-gleaner.com",
-"date": "2026-12-24T16:45+00:00",
+"title": "Arran tunnel proposal : An alternative to Scotland £500m ferry fiasco",
+"url": "https://www.heraldscotland.com/opinion/26850034.arran-tunnel-proposal-alternative-scotlands-500m-ferry-fiasco/",
+"source": "heraldscotland.com",
+"date": "2026-12-28T16:15+00:00",
 "lang": "English"
 },
 {
-"title": "Dutch court bans sales of Meta glasses in the Netherlands , citing privacy concerns",
-"url": "https://www.kcci.com/article/dutch-court-bans-sales-meta-glasses-netherlands-citing-privacy-concerns/74789483",
-"source": "kcci.com",
-"date": "2026-12-24T16:45+00:00",
+"title": "Inside Yad Vashem project reconstructing Holocaust deportations across Europe",
+"url": "https://www.jpost.com:443/history/article-919592",
+"source": "jpost.com",
+"date": "2026-12-28T15:00+00:00",
 "lang": "English"
 },
 {
-"title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-"url": "http://www.sitkasentinel.com/stories/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns,195425",
-"source": "sitkasentinel.com",
-"date": "2026-12-24T16:45+00:00",
+"title": "India Trade Diplomacy : 18 deals reshape global supply chains",
+"url": "https://organiser.org/2026/12/28/434790/world/18-trade-deals-usd-862-8bn-exports-how-indias-trade-diplomacy-is-reshaping-global-manufacturing-supply-chains/",
+"source": "organiser.org",
+"date": "2026-12-28T15:00+00:00",
 "lang": "English"
 },
 {
-"title": "Dutch Court Bans Meta Smart Glasses Sales Over Privacy Concerns : Here What You Should Know",
-"url": "https://www.arabtimesonline.com/news/dutch-court-bans-meta-smart-glasses-sales-over-privacy-concerns-heres-what-you-should-know/",
-"source": "arabtimesonline.com",
-"date": "2026-12-24T16:45+00:00",
+"title": "Internet Spots Giant Door in Antarctica Near Showa Station , Jokes Range From Seed Vault To Boeing Door",
+"url": "https://www.ibtimes.co.uk/reddit-debates-giant-door-near-showa-station-1841349",
+"source": "ibtimes.co.uk",
+"date": "2026-12-28T14:30+00:00",
 "lang": "English"
 },
 {
-"title": "Not the royal happiest holidays | Norway News in English www . newsinenglish . no",
-"url": "https://www.newsinenglish.no/2026/12/24/not-the-royals-happiest-holidays/",
-"source": "newsinenglish.no",
-"date": "2026-12-24T16:00+00:00",
+"title": "Russian LNG Tankers Race to Beat EU Ban as Yamal Fleet Faces Insurance Disruption",
+"url": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/",
+"source": "gcaptain.com",
+"date": "2026-12-28T14:00+00:00",
 "lang": "English"
 },
 {
-"title": "Meta glasses sales banned in Netherlands over privacy , appeal planned",
-"url": "https://el-balad.com/17078880",
-"source": "el-balad.com",
-"date": "2026-12-24T16:00+00:00",
+"title": "Canada new warships face the design dilemma Ottawa sought to avoid",
+"url": "https://www.cbc.ca/news/politics/navy-destroyers-construction-design-defence-funding-9.7470914",
+"source": "cbc.ca",
+"date": "2026-12-28T13:30+00:00",
 "lang": "English"
 },
 {
-"title": "Private equity is cashing in on autism therapy . Children are paying the price",
-"url": "https://www.reporterherald.com/2026/12/24/private-equity-autism-therapy/",
-"source": "reporterherald.com",
-"date": "2026-12-24T16:00+00:00",
+"title": "FSB Border Guard violated Norwegian airspace for four minutes east of important radar complex",
+"url": "https://www.thebarentsobserver.com/security/fsb-border-guard-violated-norwegian-airspace-for-four-minutes-east-of-important-radar-complex/464508",
+"source": "thebarentsobserver.com",
+"date": "2026-12-28T12:15+00:00",
 "lang": "English"
 },
 {
-"title": "Arab News | Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-"url": "https://www.arabnews.com/media/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns-3017671",
-"source": "arabnews.com",
-"date": "2026-12-24T16:00+00:00",
+"title": "OSCE Permanent Council agrees on proposed chairmanships for 2027 – 2030",
+"url": "https://www.newdelhitimes.com/osce-permanent-council-agrees-on-proposed-chairmanships-for-2027-2030/",
+"source": "newdelhitimes.com",
+"date": "2026-12-28T12:00+00:00",
+"lang": "English"
+},
+{
+"title": "Ukraine - Russia war latest : Kyiv strikes Russian missile plant with own ballistic missiles , says Zelensky",
+"url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html",
+"source": "independent.co.uk",
+"date": "2026-12-28T11:15+00:00",
+"lang": "English"
+},
+{
+"title": "Ryanair to cut all Oslo Gardermoen flights in 2027",
+"url": "https://www.thelocal.no/20261228/ryanair-to-cut-all-oslo-gardermoen-flights-in-2027",
+"source": "thelocal.no",
+"date": "2026-12-28T10:15+00:00",
+"lang": "English"
+},
+{
+"title": "Asko Vestfold - Telemark Reduces Emissions With New Initiative",
+"url": "https://www.esmmagazine.com/supply-chain/asko-vestfold-telemark-switches-to-electric-and-biogas-powered-deliveries-329145",
+"source": "esmmagazine.com",
+"date": "2026-12-28T10:15+00:00",
 "lang": "English"
 }
 ]

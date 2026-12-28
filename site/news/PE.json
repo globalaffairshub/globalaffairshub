@@ -1,48 +1,90 @@
 {
 "country": "Peru",
 "code": "PE",
-"updated": "2026-12-26T13:28+00:00",
+"updated": "2026-12-28T17:28+00:00",
 "local": [
 {
-"title": "Trinidad y Tobago rebaja el nivel de sus relaciones con Cuba y retira personal diplomático",
-"url": "https://rpp.pe/mundo/latinoamerica/trinidad-y-tobago-rebaja-el-nivel-de-sus-relaciones-con-cuba-y-retira-personal-diplomatico-noticia-1724426",
-"source": "rpp.pe",
-"date": "2026-12-26T06:30+00:00",
+"title": "Cuba está lista para repeler una agresión tras ataque de EEUU que causó un herido | MUNDO",
+"url": "https://gestion.pe/mundo/internacional/cuba-esta-lista-para-repeler-una-agresion-tras-ataque-de-eeuu-que-causo-un-herido-noticia/",
+"source": "gestion.pe",
+"date": "2026-12-28T17:15+00:00",
 "lang": "Spanish"
 },
 {
-"title": "Huaico en San Gabán deja 72 fallecidos y 31 desaparecidos , según reporte de actualización del COER Puno – Pachamama Radio",
-"url": "https://pachamamaradio.org/huaico-en-san-gaban-deja-72-fallecidos-y-31-desaparecidos-segun-reporte-de-actualizacion-del-coer-puno/",
-"source": "pachamamaradio.org",
-"date": "2026-12-26T06:30+00:00",
+"title": "Cancillería abre canales de atención en Cuba tras intervención de Estados Unidos",
+"url": "https://gestion.pe/peru/politica/cancilleria-abre-canales-de-atencion-en-cuba-tras-intervencion-de-estados-unidos-noticia/",
+"source": "gestion.pe",
+"date": "2026-12-28T17:15+00:00",
 "lang": "Spanish"
 },
 {
-"title": "Zelenski propone extender por dos semanas la tregua navideña , mientras que Rusia y Ucrania se acusan de incumplirla",
-"url": "https://larepublica.pe/mundo/2026/12/24/zelenski-propone-extender-por-dos-semanas-la-tregua-navidena-mientras-que-rusia-y-ucrania-se-acusan-de-incumplirla-2391720",
-"source": "larepublica.pe",
-"date": "2026-12-24T16:45+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Ante emergencia eléctrica plantean utilizar energía de viento y de la luz solar",
-"url": "https://ojo.pe/politica/ante-emergencia-electrica-plantean-utilizar-energia-de-viento-y-de-la-luz-solar-web-ojo-print-noticia/",
-"source": "ojo.pe",
-"date": "2026-12-24T16:45+00:00",
-"lang": "Spanish"
-},
-{
-"title": "¿ Trabajas para el Estado ? Conoce las fechas de pago de enero 2027 para el sector público en el Banco de la Nación",
-"url": "https://larepublica.pe/sociedad/2026/12/24/trabajas-para-el-estado-conoce-las-fechas-de-pago-de-enero-2027-para-el-sector-publico-en-el-banco-de-la-nacion-2202864",
-"source": "larepublica.pe",
-"date": "2026-12-24T16:45+00:00",
-"lang": "Spanish"
-},
-{
-"title": "Emergencia eléctrica en Perú : el FEN expone las brechas de infraestructura y planificación energética",
-"url": "https://stakeholders.com.pe/medio-ambiente/fenomeno-de-el-nino/emergencia-electrica-en-peru-el-fen-expone-las-brechas-de-infraestructura-y-planificacion-energetica/",
+"title": "Ética de la IA en el aula : ¿ formamos profesionales que la dirijan o que dependan de ella ?",
+"url": "https://stakeholders.com.pe/opinion/etica-de-la-ia-en-el-aula-formamos-profesionales-que-la-dirijan-o-que-dependan-de-ella/",
 "source": "stakeholders.com.pe",
-"date": "2026-12-24T16:45+00:00",
+"date": "2026-12-28T17:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Llamadas , bienes y secretos : lo que cambia en la investigación de extorsión y sicariato",
+"url": "https://gestion.pe/peru/llamadas-bienes-y-secretos-lo-que-cambia-en-la-investigacion-de-extorsion-y-sicariato-tras-decreto-legislativo-del-gobierno-noticia/",
+"source": "gestion.pe",
+"date": "2026-12-28T17:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "El Niño : Produce optimista pese al fenómeno y apunta a que primera temporada de pesca de anchoveta inicie en mayo | ECONOMIA",
+"url": "https://gestion.pe/economia/el-nino-produce-optimista-pese-al-fenomeno-y-apunta-a-que-primera-temporada-de-pesca-de-anchoveta-inicie-en-mayo-noticia/",
+"source": "gestion.pe",
+"date": "2026-12-28T17:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Estados Unidos atacó a Cuba y destruye instalación militar en La Habana : Donald Trump advierte con ataque más poderoso",
+"url": "https://libero.pe/estados-unidos/2026/12/28/estados-unidos-ataco-cuba-destruye-instalacion-militar-en-habana-donald-trump-advierte-ataque-poderoso-2618364",
+"source": "libero.pe",
+"date": "2026-12-28T16:45+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Papa León XIV sigue de cerca la situación en Cuba luego del ataque militar de Estados Unidos",
+"url": "https://diariocorreo.pe/mundo/papa-leon-xiv-sigue-de-cerca-la-situacion-en-cuba-luego-del-ataque-militar-de-estados-unidos-noticia/",
+"source": "diariocorreo.pe",
+"date": "2026-12-28T16:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Ascope refuerza sus hospitales y centros de salud para afrontar el dengue y el fenómeno El Niño La Libertad Perú | EDICION",
+"url": "https://diariocorreo.pe/edicion/la-libertad/ascope-refuerza-sus-hospitales-y-centros-de-salud-para-afrontar-el-dengue-y-el-fenomeno-el-nino-la-libertad-peru-noticia/",
+"source": "diariocorreo.pe",
+"date": "2026-12-28T16:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Andrés Gómez de la Torre dice que ataque de EE . UU . a Cuba no supone un cambio de gobierno en la isla ni un paso a la transición",
+"url": "https://rpp.pe/mundo/actualidad/andres-gomez-de-la-torre-dice-que-ataque-de-ee-uu-a-cuba-no-supone-un-cambio-de-gobierno-en-la-isla-ni-un-paso-a-la-transicion-noticia-1724667",
+"source": "rpp.pe",
+"date": "2026-12-28T16:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Bruno Rodríguez : Raúl Castro y Díaz - Canel están en Cuba y morirían si es necesario",
+"url": "https://rpp.pe/mundo/actualidad/bruno-rodriguez-raul-castro-y-diaz-canel-estan-en-cuba-y-moririan-si-es-necesario-noticia-1724682",
+"source": "rpp.pe",
+"date": "2026-12-28T16:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Premier Luis Galarreta llega a Chicama para evaluar daños tras activación de quebrada El Oso La Libertad Perú | EDICION",
+"url": "https://diariocorreo.pe/edicion/la-libertad/premier-luis-galarreta-llega-a-chicama-para-evaluar-danos-tras-activacion-de-quebrada-el-oso-la-libertad-peru-noticia/",
+"source": "diariocorreo.pe",
+"date": "2026-12-28T16:15+00:00",
+"lang": "Spanish"
+},
+{
+"title": "Cuba convoca a una protesta frente a la embajada de EE . UU . luego del ataque militar en La Habana",
+"url": "https://diariocorreo.pe/mundo/cuba-convoca-a-una-protesta-frente-a-la-embajada-de-eeuu-luego-del-ataque-militar-en-la-habana-noticia/",
+"source": "diariocorreo.pe",
+"date": "2026-12-28T16:15+00:00",
 "lang": "Spanish"
 }
 ],

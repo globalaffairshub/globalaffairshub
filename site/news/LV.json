@@ -1,43 +1,120 @@
 {
 "country": "Latvia",
 "code": "LV",
-"updated": "2026-12-26T05:11+00:00",
+"updated": "2026-12-28T08:07+00:00",
 "local": [
 {
-"title": "Kulbergs : Nākamajos četros gados valsts budžetā jāatrod risinājums 3 , 4 miljardu eiro iztrūkumam",
-"url": "https://www.tvnet.lv/8605768/kulbergs-nakamajos-cetros-gados-valsts-budzeta-jaatrod-risinajums-3-4-miljardu-eiro-iztrukumam",
-"source": "tvnet.lv",
-"date": "2026-12-21T23:15+00:00",
+"title": "Naizziņotā vizītē pie Putina Maskavā ieradies Fico",
+"url": "https://www.la.lv/fico-ierodas-pie-putina-maskava",
+"source": "la.lv",
+"date": "2026-12-28T07:45+00:00",
 "lang": "Latvian"
 },
 {
-"title": "Izdienas pensiju reforma : kas mainīsies , sākot ar 1 . janvāri ?",
-"url": "https://nra.lv/ekonomika/latvija/537117-izdienas-pensijas-2027-gada.htm",
-"source": "nra.lv",
-"date": "2026-12-21T13:15+00:00",
+"title": "Vienotās skolas paradokss : mācības latviski , dziesmas krieviski",
+"url": "https://ir.lv/rubrika/viedoklis/vienotas-skolas-paradokss-macibas-latviski-dziesmas-krieviski.222815",
+"source": "ir.lv",
+"date": "2026-12-28T05:15+00:00",
 "lang": "Latvian"
 },
 {
-"title": "Lietuvā sēras : mirusi bijušā prezidenta kundze",
-"url": "https://nra.lv/baltija/lietuva/537112-mirusi-kristina-brazauskiene.htm",
+"title": "Домбрава предлагает ограничить возможность двойного гражданства детям ; кого это коснется",
+"url": "https://gorod.lv/novosti/371689-dombrava-predlagaet-ogranichit-vozmozhnost-dvoinogo-grazhdanstva-detyam-kogo-eto-kosnetsya",
+"source": "gorod.lv",
+"date": "2026-12-28T04:15+00:00",
+"lang": "Russian"
+},
+{
+"title": "Pie mums nav lēti dzīvot ! Mediķis norāda , ka ģimenes ar bērniem ir nevienlīdzīgā stāvoklī",
+"url": "https://www.la.lv/pie-mums-nav-leti-dzivot-medikis-norada-ka-gimenes-ar-berniem-ir-nevienlidziga-stavokli",
+"source": "la.lv",
+"date": "2026-12-28T00:30+00:00",
+"lang": "Latvian"
+},
+{
+"title": "79 gadu vecumā mirusi leģendārā daiļslidošanas trenere Tatjana Tarasova",
+"url": "https://www.la.lv/tatjana-tarasova-mirusi",
+"source": "la.lv",
+"date": "2026-12-28T00:30+00:00",
+"lang": "Latvian"
+},
+{
+"title": "44 stundas un 29 minūtes sēdēs – ko līdz šim paveikuši 15 . Saeimas deputāti",
+"url": "https://bnn.lv/politika/44-stundas-un-29-minutes-sedes-ko-lidz-sim-paveikusi-15-saeimas-deputati-vnqcxh9",
+"source": "bnn.lv",
+"date": "2026-12-27T22:45+00:00",
+"lang": "Latvian"
+},
+{
+"title": "Эстонцы были лучше лет 15 - 20 назад , а теперь просят у Риги советов – о конкуренции между рождественскими ярмарками",
+"url": "https://rus.delfi.lv/57860/latvia/120147705/estoncy-byli-luchshe-let-15-20-nazad-a-teper-prosyat-u-rigi-sovetov-o-konkurencii-mezhdu-rozhdestvenskimi-yarmarkami",
+"source": "rus.delfi.lv",
+"date": "2026-12-27T19:00+00:00",
+"lang": "Russian"
+},
+{
+"title": "Самоуправления Латгалии из - за роста минималки и дефицита кадров поднимают зарплаты",
+"url": "https://rus.delfi.lv/57860/latvia/120147888/samoupravleniya-latgalii-iz-za-rosta-minimalki-i-deficita-kadrov-podnimayut-zarplaty",
+"source": "rus.delfi.lv",
+"date": "2026-12-27T19:00+00:00",
+"lang": "Russian"
+},
+{
+"title": "Минблаг предлагает автоматизировать решения госагентства занятости о статусе безработного",
+"url": "https://rus.delfi.lv/57860/latvia/120147889/minblag-predlagaet-avtomatizirovat-resheniya-gosagentstva-zanyatosti-o-statuse-bezrabotnogo",
+"source": "rus.delfi.lv",
+"date": "2026-12-27T19:00+00:00",
+"lang": "Russian"
+},
+{
+"title": "Valoda taču nav jāienīst ! Atslēga , ko vecāki slēpj no saviem bērniem - OGRENET",
+"url": "https://www.ogrenet.lv/viedokli/valoda-tacu-nav-jaienist-atslega-ko-vecaki-slepj-no-saviem-berniem-22935",
+"source": "ogrenet.lv",
+"date": "2026-12-27T17:30+00:00",
+"lang": "Latvian"
+},
+{
+"title": "Mūžīgā piemiņā … 9 ievērojamas Latvijas personības , kuras 2026 . gadā devās mūžībā",
+"url": "https://www.la.lv/muziga-piemina-9-ieverojamas-latvijas-personibas-kuras-2026-gada-devas-muziba",
+"source": "la.lv",
+"date": "2026-12-27T14:45+00:00",
+"lang": "Latvian"
+},
+{
+"title": "Trampa iespējamais iebrukums Kubā izraisa iebildumus Kongresā",
+"url": "https://nra.lv/pasaule/537508-kapec-asv-politiki-bridina-par-militaru-operaciju-kuba.htm",
 "source": "nra.lv",
-"date": "2026-12-21T13:15+00:00",
+"date": "2026-12-27T14:45+00:00",
 "lang": "Latvian"
 }
 ],
 "intl": [
 {
-"title": "Finland says Russian cruise missile launched from aircraft likely object shot down over its airspace",
-"url": "https://www.dailymail.com/news/article-16393937/Finland-says-Russian-cruise-missile-launched-aircraft-likely-object-shot-airspace.html",
-"source": "dailymail.com",
-"date": "2026-12-25T12:00+00:00",
+"title": "Foreign Ministry denies bribery claims in late Latvia student case , demands evidence by December 29 – Ghanamma . com",
+"url": "https://www.ghanamma.com/2026/12/28/foreign-ministry-denies-bribery-claims-in-late-latvia-students-case-demands-evidence-by-december-29-76/",
+"source": "ghanamma.com",
+"date": "2026-12-28T07:45+00:00",
 "lang": "English"
 },
 {
-"title": "Finnish president says downed object was likely a Russian cruise missile",
-"url": "https://www.clickorlando.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
-"source": "clickorlando.com",
-"date": "2026-12-25T12:00+00:00",
+"title": "On the Shores of Golden Rooster Lake : The Success Formula of the China - Singapore Suzhou Industrial Park",
+"url": "https://www.newscentralasia.net/2026/12/28/on-the-shores-of-golden-rooster-lake-the-success-formula-of-the-china-singapore-suzhou-industrial-park/",
+"source": "newscentralasia.net",
+"date": "2026-12-28T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "Security threats , rising living costs test Baltic governemnts",
+"url": "http://www.austinglobe.com/news/279528267/security-threats-rising-living-costs-test-baltic-governemnts",
+"source": "austinglobe.com",
+"date": "2026-12-27T23:00+00:00",
+"lang": "English"
+},
+{
+"title": "Latvia proposes restricting dual citizenship with Russia and Belarus for children",
+"url": "https://www.azernews.az/region/270005.html",
+"source": "azernews.az",
+"date": "2026-12-27T21:15+00:00",
 "lang": "English"
 }
 ]

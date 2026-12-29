@@ -1,13 +1,25 @@
 {
-"updated": "2026-12-29T06:09+00:00",
+"updated": "2026-12-29T09:33+00:00",
 "countries": {
-"LK": {
-"name": "Sri Lanka",
+"DZ": {
+"name": "Algeria",
 "count": 24
 },
-"SD": {
-"name": "Sudan",
-"count": 6
+"TR": {
+"name": "Türkiye",
+"count": 14
+},
+"UG": {
+"name": "Uganda",
+"count": 24
+},
+"AL": {
+"name": "Albania",
+"count": 24
+},
+"AR": {
+"name": "Argentina",
+"count": 17
 },
 "MA": {
 "name": "Morocco",
@@ -55,11 +67,11 @@
 },
 "CH": {
 "name": "Switzerland",
-"count": 12
+"count": 24
 },
 "TH": {
 "name": "Thailand",
-"count": 16
+"count": 24
 },
 "AM": {
 "name": "Armenia",
@@ -81,10 +93,6 @@
 "name": "Chile",
 "count": 13
 },
-"UG": {
-"name": "Uganda",
-"count": 2
-},
 "KH": {
 "name": "Cambodia",
 "count": 13
@@ -103,7 +111,7 @@
 },
 "SY": {
 "name": "Syria",
-"count": 13
+"count": 24
 },
 "ID": {
 "name": "Indonesia",
@@ -116,10 +124,6 @@
 "IE": {
 "name": "Ireland",
 "count": 24
-},
-"DZ": {
-"name": "Algeria",
-"count": 2
 },
 "SO": {
 "name": "Somalia",
@@ -135,7 +139,7 @@
 },
 "TZ": {
 "name": "Tanzania",
-"count": 4
+"count": 13
 },
 "IN": {
 "name": "India",
@@ -144,10 +148,6 @@
 "PL": {
 "name": "Poland",
 "count": 24
-},
-"TR": {
-"name": "Türkiye",
-"count": 14
 },
 "LU": {
 "name": "Luxembourg",
@@ -163,7 +163,7 @@
 },
 "TN": {
 "name": "Tunisia",
-"count": 2
+"count": 24
 },
 "VE": {
 "name": "Venezuela",
@@ -187,11 +187,15 @@
 },
 "SE": {
 "name": "Sweden",
-"count": 7
+"count": 24
 },
 "ME": {
 "name": "Montenegro",
 "count": 10
+},
+"LK": {
+"name": "Sri Lanka",
+"count": 24
 },
 "EG": {
 "name": "Egypt",
@@ -211,7 +215,7 @@
 },
 "AF": {
 "name": "Afghanistan",
-"count": 15
+"count": 24
 },
 "BO": {
 "name": "Bolivia",
@@ -333,13 +337,17 @@
 "name": "Czechia",
 "count": 13
 },
+"SD": {
+"name": "Sudan",
+"count": 22
+},
 "UY": {
 "name": "Uruguay",
 "count": 4
 },
 "TJ": {
 "name": "Tajikistan",
-"count": 1
+"count": 21
 },
 "CV": {
 "name": "Cabo Verde",
@@ -389,10 +397,6 @@
 "name": "United Kingdom",
 "count": 21
 },
-"AL": {
-"name": "Albania",
-"count": 15
-},
 "FJ": {
 "name": "Fiji",
 "count": 8
@@ -440,10 +444,6 @@
 "NE": {
 "name": "Niger",
 "count": 24
-},
-"AR": {
-"name": "Argentina",
-"count": 17
 },
 "UZ": {
 "name": "Uzbekistan",

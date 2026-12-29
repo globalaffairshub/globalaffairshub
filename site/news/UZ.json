@@ -1,21 +1,134 @@
 {
 "country": "Uzbekistan",
 "code": "UZ",
-"updated": "2026-12-27T05:27+00:00",
-"local": [],
+"updated": "2026-12-29T13:44+00:00",
+"local": [
+{
+"title": "Электричество по договорной цене : Узбекистане открывает рынок для 315 крупных потребителей",
+"url": "https://nuz.uz/2026/12/28/elektrichestvo-po-dogovornoj-czene-uzbekistane-otkryvaet-rynok-dlya-315-krupnyh-potrebitelej/",
+"source": "nuz.uz",
+"date": "2026-12-28T19:15+00:00",
+"lang": "Russian"
+},
+{
+"title": "Новости Узбекистана , России , Казахстана , Украины , Белоруссии Вести . UZКуба разорвала дипотношения с охамевшими США | Новости Узбекистана , России , Казахстана , Украины , Белоруссии",
+"url": "https://vesti.uz/kuba-razorvala-dipotnoshenija-s-ohamevshimi-ssha/",
+"source": "vesti.uz",
+"date": "2026-12-28T18:00+00:00",
+"lang": "Russian"
+},
+{
+"title": "Новости Узбекистана , России , Казахстана , Украины , Белоруссии Вести . UZВ России осудили удар по Кубе и указали на двойные стандарты | Новости Узбекистана , России , Казахстана , Украины , Белоруссии",
+"url": "https://vesti.uz/v-rossii-osudili-udar-po-kube-i-ukazali-na-dvojnye-standarty/",
+"source": "vesti.uz",
+"date": "2026-12-28T16:00+00:00",
+"lang": "Russian"
+},
+{
+"title": "Будущий конкурент Индии , Турции и Дубаю - Узбекистан готовится стать одним из крупных ювелирных центров",
+"url": "https://nuz.uz/2026/12/28/budushhij-konkurent-indii-turczii-i-dubayu-uzbekistan-gotovitsya-stat-odnim-iz-krupnyh-yuvelirnyh-czentrov/",
+"source": "nuz.uz",
+"date": "2026-12-28T14:45+00:00",
+"lang": "Russian"
+},
+{
+"title": "Безопасная еда : в Узбекистане пересмотрят правила контроля безопасности продуктов питания",
+"url": "https://nuz.uz/2026/12/28/bezopasnaya-eda-v-uzbekistane-peresmotryat-pravila-kontrolya-bezopasnosti-produktov-pitaniya/",
+"source": "nuz.uz",
+"date": "2026-12-28T10:30+00:00",
+"lang": "Russian"
+},
+{
+"title": "Новости Узбекистана , России , Казахстана , Украины , Белоруссии Вести . UZУшла из жизни неповторимая Альбина Маркевич | Новости Узбекистана , России , Казахстана , Украины , Белоруссии",
+"url": "https://vesti.uz/pushkinskaya-muza-tashkenta/",
+"source": "vesti.uz",
+"date": "2026-12-27T18:30+00:00",
+"lang": "Russian"
+}
+],
 "intl": [
 {
-"title": "China and Central Asia reshape Eurasia - Pakistan Observer",
-"url": "https://pakobserver.net/china-and-central-asia-reshape-eurasia/",
-"source": "pakobserver.net",
-"date": "2026-12-27T03:00+00:00",
+"title": "Gold Production - The Times Of Central Asia",
+"url": "https://timesca.com/tag/gold-production/",
+"source": "timesca.com",
+"date": "2026-12-29T13:00+00:00",
 "lang": "English"
 },
 {
-"title": "Arab News | IsDB 2026 : Big - ticket infrastructure , new partnerships and a Baku milestone",
-"url": "https://www.arabnews.com/business/isdbs-2026-big-ticket-infrastructure-new-partnerships-and-a-baku-milestone-3016833",
-"source": "arabnews.com",
-"date": "2026-12-25T12:00+00:00",
+"title": "Eurasia Review : Azerbaijan at the crossroads of Eurasia emerging transport architecture",
+"url": "https://www.azernews.az/business/270106.html",
+"source": "azernews.az",
+"date": "2026-12-29T13:00+00:00",
+"lang": "English"
+},
+{
+"title": "Uzbekistan Gold Production Target Set at 175 Metric Tons for 2030 - The Times Of Central Asia",
+"url": "https://timesca.com/uzbekistan-gold-production-2030/",
+"source": "timesca.com",
+"date": "2026-12-29T13:00+00:00",
+"lang": "English"
+},
+{
+"title": "Today in Norway : A roundup of the latest news on Tuesday",
+"url": "https://www.thelocal.no/20261229/today-in-norway-a-roundup-of-the-latest-news-on-tuesday-269",
+"source": "thelocal.no",
+"date": "2026-12-29T12:00+00:00",
+"lang": "English"
+},
+{
+"title": "Sharp thinking on display : PM Modi lauds Pranav for World Rapid Chess triumph",
+"url": "https://ianslive.in/sharp-thinking-on-display-pm-modi-lauds-pranav-for-world-rapid-chess-triumph--20261229142529",
+"source": "ianslive.in",
+"date": "2026-12-29T09:30+00:00",
+"lang": "English"
+},
+{
+"title": "Central Asia Investment Ambitions Need Energy Security",
+"url": "https://astanatimes.com/2026/12/central-asias-investment-ambitions-need-energy-security/",
+"source": "astanatimes.com",
+"date": "2026-12-29T09:15+00:00",
+"lang": "English"
+},
+{
+"title": "Central Asia Emerges as Key Destination for Eurasian and Asian Investment",
+"url": "https://astanatimes.com/2026/12/central-asia-emerges-as-key-destination-for-eurasian-and-asian-investment/",
+"source": "astanatimes.com",
+"date": "2026-12-29T09:15+00:00",
+"lang": "English"
+},
+{
+"title": "Dr Asheena Khalakdina takes up WHO post in Zimbabwe",
+"url": "https://www.newzimbabwe.com/dr-asheena-khalakdina-takes-up-who-post-in-zimbabwe/",
+"source": "newzimbabwe.com",
+"date": "2026-12-29T08:30+00:00",
+"lang": "English"
+},
+{
+"title": "StudyIn report : Indian student study - abroad map is being redrawn , with Germany up over 60 % in three years and Europe at a record high",
+"url": "https://orissadiary.com/studyin-report-indian-students-study-abroad-map-is-being-redrawn-with-germany-up-over-60-in-three-years-and-europe-at-a-record-high/",
+"source": "orissadiary.com",
+"date": "2026-12-29T08:00+00:00",
+"lang": "English"
+},
+{
+"title": "CM Vijay congratulates Pranav on World Rapid Chess victory",
+"url": "https://ianslive.in/cm-vijay-congratulates-pranav-on-world-rapid-chess-victory--20261229102835",
+"source": "ianslive.in",
+"date": "2026-12-29T06:15+00:00",
+"lang": "English"
+},
+{
+"title": "Three Trips To Russia For Talks With Putin In Just Over A Month : Symptom Of Deepening Crisis Between Moscow And Astana - Analysis",
+"url": "https://www.eurasiareview.com/29122026-three-trips-to-russia-for-talks-with-putin-in-just-over-a-month-symptom-of-deepening-crisis-between-moscow-and-astana-analysis/",
+"source": "eurasiareview.com",
+"date": "2026-12-29T04:00+00:00",
+"lang": "English"
+},
+{
+"title": "TRIPP Project : Azerbaijan Strategic Role And Emerging Geopolitical And Geoeconomic Configuration Of Eurasia - Analysis",
+"url": "https://www.eurasiareview.com/29122026-tripp-project-azerbaijans-strategic-role-and-emerging-geopolitical-and-geoeconomic-configuration-of-eurasia-analysis/",
+"source": "eurasiareview.com",
+"date": "2026-12-29T03:15+00:00",
 "lang": "English"
 }
 ]

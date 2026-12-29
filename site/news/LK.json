@@ -1,48 +1,41 @@
 {
 "country": "Sri Lanka",
 "code": "LK",
-"updated": "2026-12-29T06:09+00:00",
+"updated": "2026-12-29T06:21+00:00",
 "local": [
+{
+"title": "UN Security Council emergency meeting on US strike",
+"url": "https://srilankamirror.com/2026/12/29/news/un-security-council-emergency-meeting-on-us-strike",
+"source": "srilankamirror.com",
+"date": "2026-12-29T06:00+00:00",
+"lang": "English"
+},
+{
+"title": "President meets JAAF delegation",
+"url": "https://srilankamirror.com/2026/12/29/news/president-meets-jaaf-delegation",
+"source": "srilankamirror.com",
+"date": "2026-12-29T06:00+00:00",
+"lang": "English"
+},
+{
+"title": "SriLankan says cabin crew strike suspended within hours ( Update )",
+"url": "https://srilankamirror.com/2026/12/29/news/srilankan-airlines-cabin-crew-union-announces-industrial-action",
+"source": "srilankamirror.com",
+"date": "2026-12-29T06:00+00:00",
+"lang": "English"
+},
+{
+"title": "CBSL warns of impact on household & corporate debt - servicing capacity",
+"url": "https://srilankamirror.com/2026/12/29/news/cbsl-warns-of-impact-on-household-corporate-debt-servicing-capacity",
+"source": "srilankamirror.com",
+"date": "2026-12-29T06:00+00:00",
+"lang": "English"
+},
 {
 "title": "American Air suspends Cuba flights through the New Year after US strikes - Breaking News",
 "url": "https://www.dailymirror.lk/breaking-news/American-Air-suspends-Cuba-flights-through-the-New-Year-after-US-strikes/108-358187",
 "source": "dailymirror.lk",
 "date": "2026-12-29T04:15+00:00",
-"lang": "English"
-},
-{
-"title": "Cuba warns U . S . it will respond forcefully to further attacks , calling strikes unjustified and unacceptable - International",
-"url": "https://www.dailymirror.lk/breaking-news/Cuba-warns-U-S-it-will-respond-forcefully-to-further-attacks-calling-strikes-unjustified-and-unacceptable/108-358166",
-"source": "dailymirror.lk",
-"date": "2026-12-29T03:15+00:00",
-"lang": "English"
-},
-{
-"title": "Israel bombs eastern Lebanon a day after killing Hezbollah commander",
-"url": "https://www.tamilguardian.com/content/israel-bombs-eastern-lebanon-day-after-killing-hezbollah-commander",
-"source": "tamilguardian.com",
-"date": "2026-12-29T03:15+00:00",
-"lang": "English"
-},
-{
-"title": "SriLankan Airlines flight attendants suspend token strike - Breaking News",
-"url": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-flight-attendants-suspend-token-strike/108-358185",
-"source": "dailymirror.lk",
-"date": "2026-12-29T03:15+00:00",
-"lang": "English"
-},
-{
-"title": "Hasina fails to re - enter Bangladesh as at least 17 killed in violence",
-"url": "https://www.tamilguardian.com/content/hasina-turned-back-bangladesh-border-least-15-killed-clashes",
-"source": "tamilguardian.com",
-"date": "2026-12-29T03:15+00:00",
-"lang": "English"
-},
-{
-"title": "Sri Lanka Dreamin 2026 brings industry and talent together to advance AI skills and digital innovation",
-"url": "https://www.ft.lk/it-telecom-tech/Sri-Lanka-Dreamin-2026-brings-industry-and-talent-together-to-advance-AI-skills-and-digital-innovation/50-802115",
-"source": "ft.lk",
-"date": "2026-12-29T03:15+00:00",
 "lang": "English"
 },
 {
@@ -74,21 +67,42 @@
 "lang": "English"
 },
 {
-"title": "කියුබාවට එල්ල කළ අමෙරිකානු ප්‍රහාරය ජවිපෙ හෙළා දකී",
-"url": "https://hirunews.lk/510117/jvp-condemns-us-attack-on-cuba",
-"source": "hirunews.lk",
-"date": "2026-12-29T03:00+00:00",
-"lang": "Sinhalese"
+"title": "Cuba warns U . S . it will respond forcefully to further attacks , calling strikes unjustified and unacceptable - International",
+"url": "https://www.dailymirror.lk/breaking-news/Cuba-warns-U-S-it-will-respond-forcefully-to-further-attacks-calling-strikes-unjustified-and-unacceptable/108-358166",
+"source": "dailymirror.lk",
+"date": "2026-12-29T03:15+00:00",
+"lang": "English"
 },
 {
-"title": "Protests building across Europe in solidarity with Cuba",
-"url": "http://www.srilankasource.com/news/279530521/protests-building-across-europe-in-solidarity-with-cuba",
-"source": "srilankasource.com",
-"date": "2026-12-28T23:45+00:00",
+"title": "Israel bombs eastern Lebanon a day after killing Hezbollah commander",
+"url": "https://www.tamilguardian.com/content/israel-bombs-eastern-lebanon-day-after-killing-hezbollah-commander",
+"source": "tamilguardian.com",
+"date": "2026-12-29T03:15+00:00",
+"lang": "English"
+},
+{
+"title": "SriLankan Airlines flight attendants suspend token strike - Breaking News",
+"url": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-flight-attendants-suspend-token-strike/108-358185",
+"source": "dailymirror.lk",
+"date": "2026-12-29T03:15+00:00",
 "lang": "English"
 }
 ],
 "intl": [
+{
+"title": "President meets JAAF delegation",
+"url": "https://srilankamirror.com/2026/12/29/news/president-meets-jaaf-delegation",
+"source": "srilankamirror.com",
+"date": "2026-12-29T06:00+00:00",
+"lang": "English"
+},
+{
+"title": "CBSL warns of impact on household & corporate debt - servicing capacity",
+"url": "https://srilankamirror.com/2026/12/29/news/cbsl-warns-of-impact-on-household-corporate-debt-servicing-capacity",
+"source": "srilankamirror.com",
+"date": "2026-12-29T06:00+00:00",
+"lang": "English"
+},
 {
 "title": "21st Tipitaka Chanting : Sri Lanka hails ties with India",
 "url": "https://organiser.org/2026/12/29/435158/world/from-bodh-gaya-to-anuradhapura-sri-lankan-envoy-hails-shared-buddhist-heritage-as-20000-unite-for-tipitaka-chanting/",
@@ -97,16 +111,16 @@
 "lang": "English"
 },
 {
-"title": "Sri Lanka Dreamin 2026 brings industry and talent together to advance AI skills and digital innovation",
-"url": "https://www.ft.lk/it-telecom-tech/Sri-Lanka-Dreamin-2026-brings-industry-and-talent-together-to-advance-AI-skills-and-digital-innovation/50-802115",
-"source": "ft.lk",
+"title": "Bangladesh faces a new reckoning",
+"url": "https://www.hindustantimes.com/editorials/bangladesh-faces-a-new-reckoning-101798480416411.html",
+"source": "hindustantimes.com",
 "date": "2026-12-29T03:15+00:00",
 "lang": "English"
 },
 {
-"title": "Bangladesh faces a new reckoning",
-"url": "https://www.hindustantimes.com/editorials/bangladesh-faces-a-new-reckoning-101798480416411.html",
-"source": "hindustantimes.com",
+"title": "Sri Lanka Dreamin 2026 brings industry and talent together to advance AI skills and digital innovation",
+"url": "https://www.ft.lk/it-telecom-tech/Sri-Lanka-Dreamin-2026-brings-industry-and-talent-together-to-advance-AI-skills-and-digital-innovation/50-802115",
+"source": "ft.lk",
 "date": "2026-12-29T03:15+00:00",
 "lang": "English"
 },
@@ -155,20 +169,6 @@
 {
 "title": "IPE pitches Sri Lanka as test case for IMF new debt module",
 "url": "https://www.ft.lk/front-page/IPE-pitches-Sri-Lanka-as-test-case-for-IMF-s-new-debt-module/44-802073",
-"source": "ft.lk",
-"date": "2026-12-28T22:45+00:00",
-"lang": "English"
-},
-{
-"title": "Dr . Anil Jasinghe brings Sri Lanka public health legacy to WHO regional leadership bid",
-"url": "https://www.ft.lk/news/Dr-Anil-Jasinghe-brings-Sri-Lanka-s-public-health-legacy-to-WHO-regional-leadership-bid/56-802110",
-"source": "ft.lk",
-"date": "2026-12-28T22:45+00:00",
-"lang": "English"
-},
-{
-"title": "Sri Lanka sets back - to - back tourism arrival record",
-"url": "https://www.ft.lk/front-page/Sri-Lanka-sets-back-to-back-tourism-arrival-record/44-802077",
 "source": "ft.lk",
 "date": "2026-12-28T22:45+00:00",
 "lang": "English"

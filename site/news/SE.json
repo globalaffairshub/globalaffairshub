@@ -1,57 +1,176 @@
 {
 "country": "Sweden",
 "code": "SE",
-"updated": "2026-12-26T21:12+00:00",
+"updated": "2026-12-29T06:21+00:00",
 "local": [
 {
-"title": "Staten måste ta ansvar för kontantkedjan – Borås Tidning",
-"url": "https://www.bt.se/debatt/staten-maste-ta-ansvar-for-kontantkedjan/",
-"source": "bt.se",
-"date": "2026-12-26T06:30+00:00",
-"lang": "Swedish"
-},
-{
-"title": "Äntligen ifrågasätts politikers idéer – inte ungdomssynder – Borås Tidning",
-"url": "https://www.bt.se/ledare/antligen-ifragasatts-politikers-ideer-inte-ungdomssynder/",
-"source": "bt.se",
-"date": "2026-12-26T06:30+00:00",
-"lang": "Swedish"
-},
-{
-"title": "Flamman | JK Rowling och de vises sten",
-"url": "https://www.flamman.se/jk-rowling-och-de-vises-sten/",
-"source": "flamman.se",
-"date": "2026-12-25T12:00+00:00",
-"lang": "Swedish"
-},
-{
-"title": "INSÄNDARE : Regeringsmakten glömmer väljarna bakom staplarna",
-"url": "https://www.norran.se/insandare/artikel/regeringsmakten-glommer-valjarna-bakom-staplarna/rkyg3dzj",
-"source": "norran.se",
-"date": "2026-12-25T12:00+00:00",
-"lang": "Swedish"
-},
-{
-"title": "Att skylla bakåt bygger ingen räddningsstation – HD",
-"url": "https://www.hd.se/min-mening/att-skylla-bakat-bygger-ingen-raddningsstation/",
+"title": "Stopp för odlingar till Willabs restaurang – trots politikernas ja",
+"url": "https://www.hd.se/bastad/stopp-for-odlingar-till-willabs-restaurang-trots-politikernas-ja/",
 "source": "hd.se",
-"date": "2026-12-25T10:15+00:00",
+"date": "2026-12-29T06:00+00:00",
+"lang": "Swedish"
+},
+{
+"title": "DEBATT : 24 kockar gör faktiskt inte en bättre soppa",
+"url": "https://www.expressen.se/debatt/debatt-sa-manga-kockar-gor-inte-en-battre-soppa/",
+"source": "expressen.se",
+"date": "2026-12-29T06:00+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Dousa lovar låg invandring : Vi står nära SD – HD",
+"url": "https://www.hd.se/sverige/dousa-lovar-lag-invandring-vi-star-nara-sd/",
+"source": "hd.se",
+"date": "2026-12-29T06:00+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Dousa lovar låg invandring : Vi står nära SD | Politik",
+"url": "https://www.expressen.se/nyheter/politik/dousa-lovar-lag-invandring-vi-star-nara-sd/",
+"source": "expressen.se",
+"date": "2026-12-29T06:00+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Efter attacken : Isolerat Kuba svagare än någonsin",
+"url": "https://www.hd.se/varlden/efter-attacken-isolerat-kuba-svagare-an-nagonsin/",
+"source": "hd.se",
+"date": "2026-12-29T06:00+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Mannen , myten , Landskroniten : En dag med Torkild Strandberg",
+"url": "https://www.hd.se/landskrona/mannen-myten-landskroniten-en-dag-med-torkild-strandberg/",
+"source": "hd.se",
+"date": "2026-12-29T06:00+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Uppgifter : Inga planer på att störta regimen",
+"url": "https://www.expressen.se/nyheter/varlden/kalla-kubas-regim-for-stark-for-skifte/",
+"source": "expressen.se",
+"date": "2026-12-29T06:00+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Detta vet vi om united states : s attack mot Kuba",
+"url": "https://www.hd.se/varlden/detta-vet-vi-om-usa-s-attack-mot-kuba-TEUH-/",
+"source": "hd.se",
+"date": "2026-12-29T06:00+00:00",
+"lang": "Swedish"
+},
+{
+"title": "1 600 krav för ett standardsystem – experten sågar offentliga it - köp",
+"url": "https://www.nyteknik.se/tech/1-600-krav-foer-ett-standardsystem-experten-sagar-offentliga-it-koep/4525512",
+"source": "nyteknik.se",
+"date": "2026-12-29T06:00+00:00",
+"lang": "Swedish"
+},
+{
+"title": "NILS HARNESK : Sverige måste stoppa fängelseboomen som tränger undan välfärd",
+"url": "https://www.pt.se/ledare/ledarkronika/artikel/sverige-maste-stoppa-fangelseboomen-som-tranger-undan-valfard/r495nd5j",
+"source": "pt.se",
+"date": "2026-12-29T05:45+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Ödesfrågorna för AI under 2027",
+"url": "https://www.dn.se/ekonomi/odesfragorna-for-ai-under-2027/",
+"source": "dn.se",
+"date": "2026-12-29T05:45+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Exilkubaner firar bomberna mot Kuba : Vi älskar Trump",
+"url": "https://www.dn.se/varlden/de-firar-usas-bomber-och-drommer-om-ett-fritt-kuba/",
+"source": "dn.se",
+"date": "2026-12-29T05:45+00:00",
 "lang": "Swedish"
 }
 ],
 "intl": [
 {
-"title": "Three dead as Sudan army says RSF attacked from Ethiopia – Ghanamma . com",
-"url": "https://www.ghanamma.com/2026/12/26/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia-15/",
-"source": "ghanamma.com",
-"date": "2026-12-26T06:30+00:00",
+"title": "Cuba warns of war , world leaders condemn US strikes : All you need to know",
+"url": "https://www.business-standard.com/world-news/cuba-warns-of-war-world-leaders-condemn-us-strikes-all-you-need-to-know-126122900140_1.html",
+"source": "business-standard.com",
+"date": "2026-12-29T05:15+00:00",
 "lang": "English"
 },
 {
-"title": "Finland says Russian cruise missile launched from aircraft likely object shot down over its airspace",
-"url": "https://www.dailymail.com/news/article-16393937/Finland-says-Russian-cruise-missile-launched-aircraft-likely-object-shot-airspace.html",
-"source": "dailymail.com",
-"date": "2026-12-25T12:00+00:00",
+"title": "Europe Urges Restraint After US Strikes On Cuba",
+"url": "https://www.eurasiareview.com/29122026-europe-urges-restraint-after-us-strikes-on-cuba/",
+"source": "eurasiareview.com",
+"date": "2026-12-29T04:00+00:00",
+"lang": "English"
+},
+{
+"title": "Open letter of wishes for 2027",
+"url": "http://www.parisguardian.com/news/279530604/open-letter-of-wishes-for-2027",
+"source": "parisguardian.com",
+"date": "2026-12-29T03:00+00:00",
+"lang": "English"
+},
+{
+"title": "A Year in Review for the North Thompson Valley",
+"url": "https://clearwatertimes.com/2026/12/28/a-year-in-review-for-the-north-thompson-valley/",
+"source": "clearwatertimes.com",
+"date": "2026-12-29T01:15+00:00",
+"lang": "English"
+},
+{
+"title": "Putin admits responsibility for missile entering Finland",
+"url": "https://www.manilatimes.net/2026/12/29/world/putin-admits-responsibility-for-missile-entering-finland/2498373",
+"source": "manilatimes.net",
+"date": "2026-12-29T00:00+00:00",
+"lang": "English"
+},
+{
+"title": "FDA - Cleared Blood Test Helped Improve Accuracy Of Alzheimer Diagnosis",
+"url": "https://www.eurasiareview.com/28122026-fda-cleared-blood-test-helped-improve-accuracy-of-alzheimers-diagnosis/",
+"source": "eurasiareview.com",
+"date": "2026-12-28T22:15+00:00",
+"lang": "English"
+},
+{
+"title": "World leaders join condemnation of US strikes on Cuba",
+"url": "https://www.record-bee.com/2026/12/28/world-leaders-join-condemnation-of-us-strikes-on-cuba/",
+"source": "record-bee.com",
+"date": "2026-12-28T21:00+00:00",
+"lang": "English"
+},
+{
+"title": "How the UN lost ground in the Middle East during Guterres decade in office",
+"url": "https://www.thenationalnews.com/news/2026/12/28/antonio-guterres-un-legacy-middle-east/",
+"source": "thenationalnews.com",
+"date": "2026-12-28T19:15+00:00",
+"lang": "English"
+},
+{
+"title": "Sweden urges rapid de - escalation after US strikes on Cuba",
+"url": "https://article.wn.com/view/2026/12/28/Sweden_urges_rapid_deescalation_after_US_strikes_on_Cuba/",
+"source": "article.wn.com",
+"date": "2026-12-28T18:45+00:00",
+"lang": "English"
+},
+{
+"title": "Europe unexpected AI winners : 3 cybersecurity stocks that soared by up to 288 %",
+"url": "https://www.euronews.com/2026/12/28/europes-unexpected-ai-winners-3-cybersecurity-stocks-that-soared-by-up-to-288",
+"source": "euronews.com",
+"date": "2026-12-28T17:30+00:00",
+"lang": "English"
+},
+{
+"title": "The Fab List 2026 : Dr Niyati Chitkara , Edupreneur & Thought Leader",
+"url": "https://www.femina.in/trending/achievers/the-fab-list-2026-dr-niyati-chitkara-edupreneur-thought-leader-292323.html",
+"source": "femina.in",
+"date": "2026-12-28T17:00+00:00",
+"lang": "English"
+},
+{
+"title": "Bridging the Divides , Reflections at the Berlin Wall",
+"url": "http://www.asiabulletin.com/news/279525438/bridging-the-divides-reflections-at-the-berlin-wall",
+"source": "asiabulletin.com",
+"date": "2026-12-28T16:45+00:00",
 "lang": "English"
 }
 ]

@@ -1,14 +1,155 @@
 {
 "country": "Tajikistan",
 "code": "TJ",
-"updated": "2026-12-26T23:11+00:00",
-"local": [],
+"updated": "2026-12-29T06:21+00:00",
+"local": [
+{
+"title": "Праздничные подарки вручили 341 воспитаннику школы - интерната Вахшского района",
+"url": "https://khovar.tj/rus/2026/12/prazdnichnye-podarki-vruchili-341-vospitanniku-shkoly-internata-vahshskogo-rajona/",
+"source": "khovar.tj",
+"date": "2026-12-28T17:30+00:00",
+"lang": "Russian"
+},
+{
+"title": "Воспитанникам Республиканской специальной школы города Душанбе вручены подарки Президента Таджикистана",
+"url": "https://khovar.tj/rus/2026/12/vospitannikam-respublikanskoj-spetsialnoj-shkoly-goroda-dushanbe-vrucheny-podarki-prezidenta-tadzhikistana/",
+"source": "khovar.tj",
+"date": "2026-12-28T17:30+00:00",
+"lang": "Russian"
+},
+{
+"title": "أمسية ثقافية وسياحية للتعريف بطاجيكستان في دولة الكويت",
+"url": "https://khovar.tj/ara/2026/12/61995/",
+"source": "khovar.tj",
+"date": "2026-12-28T14:00+00:00",
+"lang": "Arabic"
+},
+{
+"title": "Сильные морозы осложнили работу трёх ГЭС в Бадахшане - Новости Таджикистана",
+"url": "https://avesta.tj/2026/12/28/silnye-morozy-oslozhnili-rabotu-tryoh-ges-v-badahshane/",
+"source": "avesta.tj",
+"date": "2026-12-28T12:00+00:00",
+"lang": "Russian"
+},
+{
+"title": "Россия и страны Центральной Азии обсудили вопросы безопасности и сотрудничества - Новости Таджикистана",
+"url": "https://avesta.tj/2026/12/28/rossiya-i-strany-tsentralnoj-azii-obsudili-voprosy-bezopasnosti-i-sotrudnichestva/",
+"source": "avesta.tj",
+"date": "2026-12-28T12:00+00:00",
+"lang": "Russian"
+},
+{
+"title": "В Душанбе 30 тонн просроченных продуктов передали на уничтожение - Новости Таджикистана",
+"url": "https://avesta.tj/2026/12/28/v-dushanbe-30-tonn-prosrochennyh-produktov-peredali-na-unichtozhenie/",
+"source": "avesta.tj",
+"date": "2026-12-28T12:00+00:00",
+"lang": "Russian"
+},
+{
+"title": "ТАДЖИКИСТАН – СТРАНА БЕЗОПАСНОСТИ ! Ко Дню работников органов национальной безопасности Республики Таджикистан",
+"url": "https://khovar.tj/rus/2026/12/tadzhikistan-strana-bezopasnosti-ko-dnyu-rabotnikov-organov-natsionalnoj-bezopasnosti-respubliki-tadzhikistan/",
+"source": "khovar.tj",
+"date": "2026-12-28T08:00+00:00",
+"lang": "Russian"
+},
+{
+"title": "Послание Президента Республики Таджикистан определяет стратегические ориентиры устойчивого развития Таджикистана",
+"url": "https://khovar.tj/rus/2026/12/poslanie-prezidenta-respubliki-tadzhikistan-opredelyaet-strategicheskie-orientiry-ustojchivogo-razvitiya-tadzhikistana/",
+"source": "khovar.tj",
+"date": "2026-12-28T08:00+00:00",
+"lang": "Russian"
+},
+{
+"title": "Указ Президента Республики Таджикистан",
+"url": "https://khovar.tj/rus/2026/12/ukaz-prezidenta-respubliki-tadzhikistan-129/",
+"source": "khovar.tj",
+"date": "2026-12-28T08:00+00:00",
+"lang": "Russian"
+}
+],
 "intl": [
 {
-"title": "Tajikistan economy grows 8 . 5 pct in 2026",
-"url": "http://www.centralasiatimes.com/news/279522650/tajikistan-economy-grows-85-pct-in-2026",
-"source": "centralasiatimes.com",
-"date": "2026-12-24T16:45+00:00",
+"title": "MERS Cases in Western China Put Central Asian Health Authorities on Alert",
+"url": "https://timesca.com/mers-cases-in-western-china-put-central-asian-health-authorities-on-alert/",
+"source": "timesca.com",
+"date": "2026-12-28T14:30+00:00",
+"lang": "English"
+},
+{
+"title": "Opinion : Central Asia Needs Clearer Warnings on Baby Products - The Times Of Central Asia",
+"url": "https://timesca.com/opinion-central-asia-needs-clearer-warnings-on-baby-products/",
+"source": "timesca.com",
+"date": "2026-12-28T14:30+00:00",
+"lang": "English"
+},
+{
+"title": "Tajikistan Diaspora to Play Greater Role in Local Development - The Times Of Central Asia",
+"url": "https://timesca.com/tajikistan-diaspora-local-development/",
+"source": "timesca.com",
+"date": "2026-12-28T14:30+00:00",
+"lang": "English"
+},
+{
+"title": "Electricity Rationing - The Times Of Central Asia",
+"url": "https://timesca.com/tag/electricity-rationing/",
+"source": "timesca.com",
+"date": "2026-12-28T14:30+00:00",
+"lang": "English"
+},
+{
+"title": "Tajikistan opens 128 - apartment building for national security staff",
+"url": "https://www.trend.az/casia/tajikistan/4262267.html",
+"source": "trend.az",
+"date": "2026-12-28T11:15+00:00",
+"lang": "English"
+},
+{
+"title": "Tajikistan declares 2027 Year of Artificial Intelligence",
+"url": "https://www.trend.az/casia/tajikistan/4262256.html",
+"source": "trend.az",
+"date": "2026-12-28T11:15+00:00",
+"lang": "English"
+},
+{
+"title": "IANS Year Ender : Brazil friendly , AIFF shake - up , new ISL model , a year of highs and hard truth of Indian football",
+"url": "https://www.prokerala.com/news/articles/a1854468.html",
+"source": "prokerala.com",
+"date": "2026-12-28T10:15+00:00",
+"lang": "English"
+},
+{
+"title": "2026 : A landmark year for China diplomacy -- Beijing Review",
+"url": "http://www.bjreview.com.cn/Opinion/Voice/202612/t20261228_800454830.html",
+"source": "bjreview.com.cn",
+"date": "2026-12-28T08:45+00:00",
+"lang": "English"
+},
+{
+"title": "Connectivity by Design : How Practical Economics Drives the China – Central Asia Partnership",
+"url": "https://www.newscentralasia.net/2026/12/28/connectivity-by-design-how-practical-economics-drives-the-china-central-asia-partnership/",
+"source": "newscentralasia.net",
+"date": "2026-12-28T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "Three Uplifting Stories From Central Asia to Close Out 2026 - News Central Asia ( nCa )",
+"url": "https://www.newscentralasia.net/2026/12/28/three-uplifting-stories-from-central-asia-to-close-out-2026/",
+"source": "newscentralasia.net",
+"date": "2026-12-28T06:30+00:00",
+"lang": "English"
+},
+{
+"title": "2027 : Polls , pacts and power will shape India political calendar",
+"url": "https://www.business-standard.com/politics/2027-polls-pacts-and-power-will-shape-india-s-political-calendar-126122700439_1.html",
+"source": "business-standard.com",
+"date": "2026-12-27T21:45+00:00",
+"lang": "English"
+},
+{
+"title": "China 2031 Railway Deadline Anchors Sweeping Push Into Central Asian Energy And Mining",
+"url": "https://www.foreignpolicyjournal.com/2026/12/27/chinas-2031-railway-deadline-anchors-sweeping-push-into-central-asian-energy-and-mining/",
+"source": "foreignpolicyjournal.com",
+"date": "2026-12-27T20:30+00:00",
 "lang": "English"
 }
 ]

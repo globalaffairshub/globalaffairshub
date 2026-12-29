@@ -1,29 +1,13 @@
 {
-"updated": "2026-12-29T02:57+00:00",
+"updated": "2026-12-29T06:09+00:00",
 "countries": {
-"SI": {
-"name": "Slovenia",
-"count": 21
-},
-"SO": {
-"name": "Somalia",
+"LK": {
+"name": "Sri Lanka",
 "count": 24
 },
-"ZA": {
-"name": "South Africa",
-"count": 24
-},
-"KR": {
-"name": "South Korea",
-"count": 24
-},
-"SS": {
-"name": "South Sudan",
-"count": 19
-},
-"ES": {
-"name": "Spain",
-"count": 24
+"SD": {
+"name": "Sudan",
+"count": 6
 },
 "MA": {
 "name": "Morocco",
@@ -41,6 +25,10 @@
 "name": "Moldova",
 "count": 24
 },
+"SI": {
+"name": "Slovenia",
+"count": 21
+},
 "AZ": {
 "name": "Azerbaijan",
 "count": 22
@@ -56,6 +44,10 @@
 "ML": {
 "name": "Mali",
 "count": 4
+},
+"SS": {
+"name": "South Sudan",
+"count": 19
 },
 "EC": {
 "name": "Ecuador",
@@ -129,6 +121,10 @@
 "name": "Algeria",
 "count": 2
 },
+"SO": {
+"name": "Somalia",
+"count": 24
+},
 "EE": {
 "name": "Estonia",
 "count": 9
@@ -196,10 +192,6 @@
 "ME": {
 "name": "Montenegro",
 "count": 10
-},
-"LK": {
-"name": "Sri Lanka",
-"count": 11
 },
 "EG": {
 "name": "Egypt",
@@ -341,10 +333,6 @@
 "name": "Czechia",
 "count": 13
 },
-"SD": {
-"name": "Sudan",
-"count": 6
-},
 "UY": {
 "name": "Uruguay",
 "count": 4
@@ -381,6 +369,10 @@
 "name": "Colombia",
 "count": 24
 },
+"KR": {
+"name": "South Korea",
+"count": 24
+},
 "MY": {
 "name": "Malaysia",
 "count": 21
@@ -388,6 +380,10 @@
 "MZ": {
 "name": "Mozambique",
 "count": 9
+},
+"ES": {
+"name": "Spain",
+"count": 24
 },
 "GB": {
 "name": "United Kingdom",
@@ -436,6 +432,10 @@
 "GE": {
 "name": "Georgia",
 "count": 17
+},
+"ZA": {
+"name": "South Africa",
+"count": 24
 },
 "NE": {
 "name": "Niger",

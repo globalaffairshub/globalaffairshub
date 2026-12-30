@@ -1,25 +1,17 @@
 {
-"updated": "2026-12-30T07:50+00:00",
+"updated": "2026-12-30T09:30+00:00",
 "countries": {
-"GE": {
-"name": "Georgia",
+"HT": {
+"name": "Haiti",
 "count": 24
 },
-"DE": {
-"name": "Germany",
-"count": 24
+"HU": {
+"name": "Hungary",
+"count": 22
 },
-"GH": {
-"name": "Ghana",
-"count": 24
-},
-"GT": {
-"name": "Guatemala",
-"count": 17
-},
-"GY": {
-"name": "Guyana",
-"count": 11
+"IS": {
+"name": "Iceland",
+"count": 14
 },
 "MA": {
 "name": "Morocco",
@@ -77,10 +69,6 @@
 "name": "Armenia",
 "count": 24
 },
-"IS": {
-"name": "Iceland",
-"count": 14
-},
 "RO": {
 "name": "Romania",
 "count": 24
@@ -100,10 +88,6 @@
 "KH": {
 "name": "Cambodia",
 "count": 23
-},
-"HU": {
-"name": "Hungary",
-"count": 22
 },
 "KE": {
 "name": "Kenya",
@@ -184,6 +168,10 @@
 "UA": {
 "name": "Ukraine",
 "count": 24
+},
+"GT": {
+"name": "Guatemala",
+"count": 17
 },
 "LV": {
 "name": "Latvia",
@@ -361,6 +349,10 @@
 "name": "Cabo Verde",
 "count": 3
 },
+"GH": {
+"name": "Ghana",
+"count": 24
+},
 "MX": {
 "name": "Mexico",
 "count": 24
@@ -368,10 +360,6 @@
 "GR": {
 "name": "Greece",
 "count": 24
-},
-"HT": {
-"name": "Haiti",
-"count": 15
 },
 "CM": {
 "name": "Cameroon",
@@ -441,6 +429,10 @@
 "name": "New Zealand",
 "count": 20
 },
+"GE": {
+"name": "Georgia",
+"count": 24
+},
 "ZA": {
 "name": "South Africa",
 "count": 24
@@ -467,6 +459,14 @@
 },
 "NP": {
 "name": "Nepal",
+"count": 24
+},
+"GY": {
+"name": "Guyana",
+"count": 11
+},
+"DE": {
+"name": "Germany",
 "count": 24
 },
 "AU": {

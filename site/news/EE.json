@@ -1,34 +1,90 @@
 {
 "country": "Estonia",
 "code": "EE",
-"updated": "2026-12-27T23:13+00:00",
+"updated": "2026-12-30T03:34+00:00",
 "local": [
 {
-"title": "Mailis Reps on avalikkuse ees tagasi ja temast valmib film – aga mis on Googlei andmetel tema eredamad hetked ?",
-"url": "https://www.ohtuleht.ee/1173942/mailis-reps-on-avalikkuse-ees-tagasi-ja-temast-valmib-film-aga-mis-on-googlei-andmetel-tema-eredamad-hetked",
-"source": "ohtuleht.ee",
-"date": "2026-12-27T18:15+00:00",
+"title": "Riigikogu õnnitles Mongooliat vaimse juhi troonile asumise puhul",
+"url": "https://www.postimees.ee/8609308/riigikogu-onnitles-mongooliat-vaimse-juhi-troonile-asumise-puhul",
+"source": "postimees.ee",
+"date": "2026-12-30T00:45+00:00",
 "lang": "Estonian"
 },
 {
-"title": "TÕNU MERTSINA ⟩ Mida toob 2027 . aasta Eesti ja maailma majanduses ? Eesti väljavaade on hea",
-"url": "https://arvamus.postimees.ee/8607838/tonu-mertsina-mida-toob-2027-aasta-eesti-ja-maailma-majanduses-eesti-valjavaade-on-hea",
-"source": "arvamus.postimees.ee",
-"date": "2026-12-27T14:45+00:00",
+"title": "Eesti toel jõudsid Ukrainasse esimesed kaks vedurit",
+"url": "https://lounaeestlane.ee/eesti-toel-joudsid-ukrainasse-esimesed-kaks-vedurit/",
+"source": "lounaeestlane.ee",
+"date": "2026-12-29T23:45+00:00",
 "lang": "Estonian"
 },
 {
-"title": "SUUR GALERII | Õhtulehe fotograafide 2026 . aasta parimad portreefotod",
-"url": "https://www.ohtuleht.ee/oltv-raadio/1174375/suur-galerii-ohtulehe-fotograafide-2026-aasta-parimad-portreefotod",
+"title": "BLOGI | Lavrov : Moskva ei tagane seisukohast , et NATO peab naasma 1997 . aasta piiridesse",
+"url": "https://www.ohtuleht.ee/1174711/blogi-lavrov-moskva-ei-tagane-seisukohast-et-nato-peab-naasma-1997-aasta-piiridesse",
 "source": "ohtuleht.ee",
-"date": "2026-12-27T08:00+00:00",
+"date": "2026-12-29T23:30+00:00",
 "lang": "Estonian"
 },
 {
-"title": "OTSEBLOGI | Zelenskõi hoiatab , et Venemaa kavandab enne järgmist relvarahu ulatuslikke rünnakuid",
-"url": "https://www.ohtuleht.ee/1174598/otseblogi-zelenskoi-hoiatab-et-venemaa-kavandab-enne-jargmist-relvarahu-ulatuslikke-runnakuid",
+"title": "SÕJAKOKKUVÕTE | Moskva nõudmisest ei tagane",
+"url": "https://www.ohtuleht.ee/1174775/sojakokkuvote-moskva-noudmisest-ei-tagane",
 "source": "ohtuleht.ee",
-"date": "2026-12-27T07:00+00:00",
+"date": "2026-12-29T23:30+00:00",
+"lang": "Estonian"
+},
+{
+"title": "Iisrael loob miljoni drooniga robotarmee",
+"url": "https://lounaeestlane.ee/iisrael-loob-miljoni-drooniga-robotarmee/",
+"source": "lounaeestlane.ee",
+"date": "2026-12-29T18:45+00:00",
+"lang": "Estonian"
+},
+{
+"title": "Leedu taotleb EL - ilt Rail Baltica jaoks lisaraha , kuna selle kaudu saaks liigutada NATO sõdureid",
+"url": "https://lounaeestlane.ee/leedu-taotleb-el-ilt-rail-baltica-jaoks-lisaraha-kuna-selle-kaudu-saaks-liigutada-nato-sodureid/",
+"source": "lounaeestlane.ee",
+"date": "2026-12-29T18:45+00:00",
+"lang": "Estonian"
+},
+{
+"title": "Новый глава МИД Латвии не сдается : Эстония и Литва все же могли бы стать акционерами airBaltic",
+"url": "https://www.dv.ee/novosti/2026/12/29/novyj-glava-mid-latvii-ne-sdaetsja-jestonija-i-litva-vse-zhe-mogli-by-stat-akcionerami-airbaltic",
+"source": "dv.ee",
+"date": "2026-12-29T15:45+00:00",
+"lang": "Russian"
+},
+{
+"title": "ИНТЕРВЬЮ ⟩ Отправленный в отставку гендиректор « Эстонии »: мои отношения с министром культуры были скверными и напряженными",
+"url": "https://rus.postimees.ee/8609146/intervyu-otpravlennyy-v-otstavku-gendirektor-estonii-moi-otnosheniya-s-ministrom-kultury-byli-skvernymi-i-napryazhennymi",
+"source": "rus.postimees.ee",
+"date": "2026-12-29T15:45+00:00",
+"lang": "Russian"
+},
+{
+"title": "Теперик : вопреки фактам Россия настаивает на неизбежности своей победы , Европа ни в коем случае не должна в это поверить",
+"url": "https://rus.postimees.ee/8608679/teperik-vopreki-faktam-rossiya-nastaivaet-na-neizbezhnosti-svoey-pobedy-evropa-ni-v-koem-sluchae-ne-dolzhna-v-eto-poverit",
+"source": "rus.postimees.ee",
+"date": "2026-12-29T15:45+00:00",
+"lang": "Russian"
+},
+{
+"title": "Tusk : Putin pab NATO riike erinevalt koheldes allianssi lõhestada",
+"url": "https://maailm.postimees.ee/8609170/tusk-putin-puuab-nato-riike-erinevalt-koheldes-allianssi-lohestada",
+"source": "maailm.postimees.ee",
+"date": "2026-12-29T15:30+00:00",
+"lang": "Estonian"
+},
+{
+"title": "KUUBA OPERATSIOONI MÕJU ⟩ Dugin ähvardas Balti riike , aga mõjusfride lepe pole usutav",
+"url": "https://maailm.postimees.ee/8609034/kuuba-operatsiooni-moju-dugin-ahvardas-balti-riike-aga-mojusfaaride-lepe-pole-usutav",
+"source": "maailm.postimees.ee",
+"date": "2026-12-29T15:30+00:00",
+"lang": "Estonian"
+},
+{
+"title": "Esimene riiklik AI - koolitaja sai sule sappa , nd hakkab riik koolitajaid koolitama",
+"url": "https://www.postimees.ee/majandus/8601232/esimene-riiklik-ai-koolitaja-sai-sule-sappa-nuud-hakkab-riik-koolitajaid-koolitama",
+"source": "postimees.ee",
+"date": "2026-12-29T14:45+00:00",
 "lang": "Estonian"
 }
 ],

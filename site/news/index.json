@@ -1,16 +1,16 @@
 {
-"updated": "2026-12-30T15:29+00:00",
+"updated": "2026-12-30T17:26+00:00",
 "countries": {
-"XK": {
-"name": "Kosovo",
+"LB": {
+"name": "Lebanon",
 "count": 24
 },
-"KG": {
-"name": "Kyrgyzstan",
+"LY": {
+"name": "Libya",
 "count": 24
 },
-"LV": {
-"name": "Latvia",
+"LT": {
+"name": "Lithuania",
 "count": 24
 },
 "MA": {
@@ -133,6 +133,10 @@
 "name": "Estonia",
 "count": 17
 },
+"KG": {
+"name": "Kyrgyzstan",
+"count": 24
+},
 "TZ": {
 "name": "Tanzania",
 "count": 13
@@ -177,6 +181,10 @@
 "name": "Guatemala",
 "count": 17
 },
+"LV": {
+"name": "Latvia",
+"count": 24
+},
 "CY": {
 "name": "Cyprus",
 "count": 24
@@ -203,10 +211,6 @@
 },
 "PK": {
 "name": "Pakistan",
-"count": 24
-},
-"LY": {
-"name": "Libya",
 "count": 24
 },
 "AF": {
@@ -237,6 +241,10 @@
 "name": "France",
 "count": 24
 },
+"XK": {
+"name": "Kosovo",
+"count": 24
+},
 "IT": {
 "name": "Italy",
 "count": 24
@@ -256,10 +264,6 @@
 "ZM": {
 "name": "Zambia",
 "count": 12
-},
-"LB": {
-"name": "Lebanon",
-"count": 24
 },
 "MK": {
 "name": "North Macedonia",
@@ -312,10 +316,6 @@
 "DO": {
 "name": "Dominican Republic",
 "count": 24
-},
-"LT": {
-"name": "Lithuania",
-"count": 21
 },
 "CI": {
 "name": "Côte d'Ivoire",

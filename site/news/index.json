@@ -1,16 +1,20 @@
 {
-"updated": "2026-12-30T21:21+00:00",
+"updated": "2026-12-30T23:16+00:00",
 "countries": {
-"MX": {
-"name": "Mexico",
+"MZ": {
+"name": "Mozambique",
+"count": 16
+},
+"MM": {
+"name": "Myanmar",
+"count": 12
+},
+"NP": {
+"name": "Nepal",
 "count": 24
 },
-"MD": {
-"name": "Moldova",
-"count": 24
-},
-"ME": {
-"name": "Montenegro",
+"NL": {
+"name": "Netherlands",
 "count": 24
 },
 "MA": {
@@ -23,6 +27,10 @@
 },
 "BG": {
 "name": "Bulgaria",
+"count": 24
+},
+"MD": {
+"name": "Moldova",
 "count": 24
 },
 "SI": {
@@ -157,10 +165,6 @@
 "name": "Yemen",
 "count": 24
 },
-"MM": {
-"name": "Myanmar",
-"count": 1
-},
 "TN": {
 "name": "Tunisia",
 "count": 24
@@ -187,6 +191,10 @@
 },
 "SE": {
 "name": "Sweden",
+"count": 24
+},
+"ME": {
+"name": "Montenegro",
 "count": 24
 },
 "LK": {
@@ -353,6 +361,10 @@
 "name": "Ghana",
 "count": 24
 },
+"MX": {
+"name": "Mexico",
+"count": 24
+},
 "GR": {
 "name": "Greece",
 "count": 24
@@ -376,10 +388,6 @@
 "MY": {
 "name": "Malaysia",
 "count": 24
-},
-"MZ": {
-"name": "Mozambique",
-"count": 9
 },
 "ES": {
 "name": "Spain",
@@ -457,10 +465,6 @@
 "name": "Canada",
 "count": 24
 },
-"NP": {
-"name": "Nepal",
-"count": 24
-},
 "GY": {
 "name": "Guyana",
 "count": 11
@@ -475,10 +479,6 @@
 },
 "PT": {
 "name": "Portugal",
-"count": 24
-},
-"NL": {
-"name": "Netherlands",
 "count": 24
 }
 }

@@ -1,62 +1,90 @@
 {
 "country": "Finland",
 "code": "FI",
-"updated": "2026-12-27T23:13+00:00",
+"updated": "2026-12-30T05:25+00:00",
 "local": [
 {
-"title": "Tässä ovat Liiga - kiistan phenkilöiden taustat",
-"url": "https://www.lansi-savo.fi/urheilu/10072474",
-"source": "lansi-savo.fi",
-"date": "2026-12-24T16:45+00:00",
+"title": "Listasimme 10 muutosta , jotka näkyvät lompakossasi vuonna 2027",
+"url": "https://yle.fi/a/74-20259878",
+"source": "yle.fi",
+"date": "2026-12-30T04:45+00:00",
 "lang": "Finnish"
 },
 {
-"title": "Venäjän kiistelty konsulaatti Ahvenanmaalla sai uuden isännän – Vadim Savin uudeksi konsuliksi",
-"url": "https://www.lansi-savo.fi/uutissuomalainen/10072534",
-"source": "lansi-savo.fi",
-"date": "2026-12-24T16:45+00:00",
+"title": "Prata , puolustusala ja tiehankkeet – pirkanmaalaiset kansanedustajat kertovat , mihin rahat pitäisi laittaa ensi vaalikaudella",
+"url": "https://www.aamulehti.fi/kotimaa/art-2000012467850.html",
+"source": "aamulehti.fi",
+"date": "2026-12-30T04:00+00:00",
 "lang": "Finnish"
 },
 {
-"title": "Javier Milei : Trump auttaa meitä saamaan Falklandinsaaret takaisin",
-"url": "https://www.lansi-savo.fi/uutissuomalainen/10072628",
-"source": "lansi-savo.fi",
-"date": "2026-12-24T16:45+00:00",
+"title": "Professori asuu purku­laudasta ja romu­raudasta tehdyssä talossa – nyt hän kertoo , miten rakenta­misen pstöt nolla­taan | Kotimaa",
+"url": "https://yle.fi/a/74-20263004",
+"source": "yle.fi",
+"date": "2026-12-30T04:00+00:00",
 "lang": "Finnish"
 },
 {
-"title": "Podcast : Tragediat vaikuttivat Riikka Purran ruokavalioon – Näin hän syö tänä päivänä",
-"url": "https://www.iltalehti.fi/viihdeuutiset/a/414018f4-dad0-440b-a639-e2a7ec7424fa",
-"source": "iltalehti.fi",
-"date": "2026-12-24T16:00+00:00",
+"title": "Forskare : Världen måste minska klyftan mellan rika och fattiga för klimatets och demokratins skull",
+"url": "https://yle.fi/a/7-10109449",
+"source": "yle.fi",
+"date": "2026-12-30T04:00+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Trump : Ulkoministeri Rubio käy keskusteluja Kuuban viranomaisten kanssa",
+"url": "https://yle.fi/a/74-20264419",
+"source": "yle.fi",
+"date": "2026-12-30T03:45+00:00",
 "lang": "Finnish"
 },
 {
-"title": "Yhdysvallat ja Kiina jatkavat kauppasopuaan ensi kesn asti",
-"url": "https://www.karjalainen.fi/uutissuomalainen/10072229",
-"source": "karjalainen.fi",
-"date": "2026-12-24T01:15+00:00",
+"title": "Venäjällä jonotetaan nyt elektroniikkaa : tässä syy",
+"url": "https://www.is.fi/ulkomaat/art-2000012509632.html",
+"source": "is.fi",
+"date": "2026-12-30T02:45+00:00",
 "lang": "Finnish"
 },
 {
-"title": "Täm tiedetn Suomeen lentäneestä droonista tai ohjuksesta",
-"url": "https://www.iltalehti.fi/kotimaa/a/086de615-9cf2-4fe1-9fb7-e0afa5678542",
-"source": "iltalehti.fi",
-"date": "2026-12-23T21:15+00:00",
+"title": "Stubb till SVT : Allierade borde ha informerats tidigare om första Putin - samtalet",
+"url": "https://yle.fi/a/7-10111147",
+"source": "yle.fi",
+"date": "2026-12-29T22:30+00:00",
+"lang": "Swedish"
+},
+{
+"title": "Kyyninen arvio Putinin puhelusta : Luottoni on aika olematonta",
+"url": "https://www.is.fi/politiikka/art-2000012507299.html",
+"source": "is.fi",
+"date": "2026-12-29T21:45+00:00",
 "lang": "Finnish"
 },
 {
-"title": "Puolustusvoimien ex - komentajan arvio : Solosuhteet eivät mahdollistaneet kohteen tunnistamista ilmassa",
-"url": "https://www.ess.fi/uutissuomalainen/10072201",
-"source": "ess.fi",
-"date": "2026-12-23T21:15+00:00",
+"title": "Näissä tilanteissa Putin on pyytänyt anteeksi – harvinaista se on",
+"url": "https://www.is.fi/ulkomaat/art-2000012507510.html",
+"source": "is.fi",
+"date": "2026-12-29T21:45+00:00",
 "lang": "Finnish"
 },
 {
-"title": "Venäjän isku sytytti Punaisen Ristin rakennuksen tuleen Kiovassa",
-"url": "https://www.ess.fi/uutissuomalainen/10072126",
-"source": "ess.fi",
-"date": "2026-12-23T21:15+00:00",
+"title": "Jo 4 kuollut kerrostalon romahduttua Saksassa – asukasta epäilln",
+"url": "https://www.is.fi/ulkomaat/art-2000012509391.html",
+"source": "is.fi",
+"date": "2026-12-29T21:45+00:00",
+"lang": "Finnish"
+},
+{
+"title": "Talosta löytyi 22 numeroitua vauvaa – viran­omaiset tutkivat sijais­synnytys­bisnestä",
+"url": "https://www.is.fi/ulkomaat/art-2000012509509.html",
+"source": "is.fi",
+"date": "2026-12-29T21:45+00:00",
+"lang": "Finnish"
+},
+{
+"title": "Erkki Tuomioja sivaltaa Elina Valtosta – vertaa Kuuba - ulos­tuloa suomettumisen aikaan",
+"url": "https://www.is.fi/politiikka/art-2000012507316.html",
+"source": "is.fi",
+"date": "2026-12-29T21:45+00:00",
 "lang": "Finnish"
 }
 ],

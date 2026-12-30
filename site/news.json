@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T09:30+00:00",
+"updated": "2026-12-30T11:24+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,56 @@
 }
 ],
 "items": [
+{
+"title": "Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-29T23:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-29T23:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Factsheet on the 20th anniversary of Romania's membership in the European Union",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-29T23:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-29T23:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
+{
+"title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
+"source": "European Commission",
+"region": "Europe",
+"date": "2026-12-29T23:00+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "Statement by President von der Leyen on Cuba",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
@@ -61,56 +111,6 @@
 "date": "2026-12-23T17:33+00:00",
 "topics": [
 "Institutions & policy"
-]
-},
-{
-"title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-23T09:53+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Factsheet: Europe chooses science - 2026 in review",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2919",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-23T09:26+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Factsheet: A strong Europe in a volatile world",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2918",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-23T09:25+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Factsheet: EU Solidarity in action in 2026",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2917",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-23T09:24+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Factsheet: A safe, fair and sovereign digital Europe",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2916",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-23T09:23+00:00",
-"topics": [
-"Digital & tech"
 ]
 },
 {

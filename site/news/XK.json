@@ -1,99 +1,176 @@
 {
 "country": "Kosovo",
 "code": "XK",
-"updated": "2026-12-28T08:07+00:00",
+"updated": "2026-12-30T15:29+00:00",
 "local": [
 {
-"title": "Katër komisione parlamentare mblidhen sot në Kuvendin e Kosovës",
-"url": "https://lajmi.net/kater-komisione-parlamentare-mblidhen-sot-ne-kuvendin-e-kosoves/",
+"title": "Bizneseve private u bëhet thirrje të diskutojnë për pagën e 13 - të",
+"url": "https://zeri.info/ekonomia/bizneseve-private-u-behet-thirrje-te-diskutojne-per-pagen-e-13-te/",
+"source": "zeri.info",
+"date": "2026-12-30T15:00+00:00",
+"lang": "Albanian"
+},
+{
+"title": "Hoti kritikon Qeverinë për mosrealizimin e premtimeve : Cilin nga 18 zotimet i keni përmbushur pas gjashtë vitesh në pushtet ?",
+"url": "https://lajmi.net/hoti-kritikon-qeverine-per-mosrealizimin-e-premtimeve-cilin-nga-18-zotimet-i-keni-permbushur-pas-gjashte-vitesh-ne-pushtet/",
 "source": "lajmi.net",
-"date": "2026-12-28T07:45+00:00",
+"date": "2026-12-30T14:45+00:00",
 "lang": "Albanian"
 },
 {
-"title": "E dimë kush qëndron pas protestave , Rama për median gjermane : Krimi i organizuar rekrutoi të mitur",
-"url": "https://telegrafi.com/e-dime-kush-qendron-pas-protestave-rama-per-median-gjermane-krimi-i-organizuar-rekrutoi-te-mitur/",
+"title": "Presidentja viziton Klinikën e Pediatrisë dhe spitalin Sheikh Fatima , shpërndan dhurata për fëmijët e hospitalizuar Zëri",
+"url": "https://zeri.info/aktuale/presidentja-viziton-kliniken-e-pediatrise-dhe-spitalin-sheikh-fatima-shperndan-dhurata-per-femijet-e-hospitalizuar/",
+"source": "zeri.info",
+"date": "2026-12-30T14:30+00:00",
+"lang": "Albanian"
+},
+{
+"title": "Presidentja Shiroka Pula dhe ministri Vitia vizitojnë fëmijët e hospitalizuar në QKUK , u shpërndajnë dhurata për Vitin e Ri",
+"url": "https://lajmi.net/presidentja-shiroka-pula-dhe-ministri-vitia-vizitojne-femijet-e-hospitalizuar-ne-qkuk-u-shperndajne-dhurata-per-vitin-e-ri/",
+"source": "lajmi.net",
+"date": "2026-12-30T14:30+00:00",
+"lang": "Albanian"
+},
+{
+"title": "Nga 1 janari ndryshojnë rregullat për udhëtarët , në avion lejohen maksimumi dy power bankë dhe ndalohen ata mbi 100 Wh",
+"url": "https://telegrafi.com/nga-1-janari-ndryshojne-rregullat-per-udhetaret-ne-avion-lejohen-maksimumi-dy-power-banke-dhe-ndalohen-ata-mbi-100-wh/",
 "source": "telegrafi.com",
-"date": "2026-12-28T07:30+00:00",
+"date": "2026-12-30T14:15+00:00",
 "lang": "Albanian"
 },
 {
-"title": "Israel escalates military action in Lebanon with airstrikes in Bekaa",
-"url": "https://www.kosovarja-ks.com/en/2026/12/israel-escalates-military-action-lebanon-airstrikes-bekaa/",
+"title": "Hoti kritikon Qeverinë : Cilin nga 18 premtimet i keni realizuar pas gjashtë vitesh në pushtet ?",
+"url": "https://telegrafi.com/hoti-kritikon-qeverine-cilin-nga-18-premtimet-i-keni-realizuar-pas-gjashte-vitesh-ne-pushtet/",
+"source": "telegrafi.com",
+"date": "2026-12-30T14:15+00:00",
+"lang": "Albanian"
+},
+{
+"title": "Mustafa kritikon pushtetin për shtesat prej 100 eurosh : Qytetari është vetëm votë",
+"url": "https://lajmi.net/mustafa-kritikon-pushtetin-per-shtesat-prej-100-eurosh-qytetari-eshte-vetem-vote/",
+"source": "lajmi.net",
+"date": "2026-12-30T13:30+00:00",
+"lang": "Albanian"
+},
+{
+"title": "Qeveria miraton ndryshimet në Ligjin për dërgimin e FSK - së jashtë vendit , Maqedonci tregon çfarë përfitojnë ushtarët",
+"url": "https://lajmi.net/qeveria-miraton-ndryshimet-ne-ligjin-per-dergimin-e-fsk-se-jashte-vendit-maqedonci-tregon-cfare-perfitojne-ushtaret/",
+"source": "lajmi.net",
+"date": "2026-12-30T13:30+00:00",
+"lang": "Albanian"
+},
+{
+"title": "Kurti kritikon vonesat e Gjykatës Kushtetuese për Fondin Sovran : Është papërgjegjësi profesionale dhe sulm i demokracisë",
+"url": "https://lajmi.net/kurti-kritikon-vonesat-e-gjykates-kushtetuese-per-fondin-sovran-eshte-papergjegjesi-profesionale-dhe-sulm-i-demokracise/",
+"source": "lajmi.net",
+"date": "2026-12-30T13:30+00:00",
+"lang": "Albanian"
+},
+{
+"title": "Dita e Veteranit | Haxhiu për ish - krerët e UÇK - së në Hagë : Aktgjykimi ndaj tyre është i padrejtë , do të kërkojmë drejtësi në Apel",
+"url": "https://lajmi.net/dita-e-veteranit-haxhiu-per-ish-kreret-e-uck-se-ne-hage-aktgjykimi-ndaj-tyre-eshte-i-padrejte-do-te-kerkojme-drejtesi-ne-apel/",
+"source": "lajmi.net",
+"date": "2026-12-30T13:30+00:00",
+"lang": "Albanian"
+},
+{
+"title": "Kusari - Lila : There will be no additional €100 payments for citizens this year - end",
+"url": "https://www.kosovarja-ks.com/en/2026/12/kusari-lila-additional-eu100-payments-citizens/",
 "source": "kosovarja-ks.com",
-"date": "2026-12-27T19:15+00:00",
+"date": "2026-12-30T13:15+00:00",
 "lang": "English"
 },
 {
-"title": "Greece Expected to Begin 2027 with High COVID - 19 Circulation",
-"url": "https://www.kosovarja-ks.com/en/2026/12/greece-expected-2027-covid-19-circulation/",
+"title": "Kurti never stops praising himself , lists the achievements of his government from 2020 to 2026",
+"url": "https://www.kosovarja-ks.com/en/2026/12/kurti-stops-praising-lists-achievements-government-2020-2026/",
 "source": "kosovarja-ks.com",
-"date": "2026-12-27T19:15+00:00",
+"date": "2026-12-30T13:15+00:00",
 "lang": "English"
-},
-{
-"title": "Ushtria amerikane ka zhvendosur të paktën 22 aeroplanë - cisternë pranë Kubës – një analizë rreth zhvillimeve të fundit atje",
-"url": "https://telegrafi.com/ushtria-amerikane-ka-zhvendosur-te-pakten-22-aeroplane-cisterne-prane-kubes-nje-analize-rreth-zhvillimeve-te-fundit-atje/",
-"source": "telegrafi.com",
-"date": "2026-12-27T17:30+00:00",
-"lang": "Albanian"
-},
-{
-"title": "Ministri izraelit : Netanyahu është i frustruar dhe synon ti vërë flakën Tel Avivit",
-"url": "https://telegrafi.com/ministri-izraelit-netanyahu-eshte-i-frustruar-dhe-synon-t-i-vere-flaken-tel-avivit/",
-"source": "telegrafi.com",
-"date": "2026-12-27T15:30+00:00",
-"lang": "Albanian"
-},
-{
-"title": "Katër vjet pas moslejimit të zgjedhjeve serbe në Kosovë , mungon mobilizimi tradicional i serbëve të Kosovës pas humbjes së Vuçiqit",
-"url": "https://telegrafi.com/kater-vjet-pas-moslejimit-te-zgjedhjeve-serbe-ne-kosove-mungon-mobilizimi-tradicional-i-serbeve-te-kosoves-pas-humbjes-se-vuciqit/",
-"source": "telegrafi.com",
-"date": "2026-12-27T15:30+00:00",
-"lang": "Albanian"
-},
-{
-"title": "Sektori i gastronomisë në Maqedoninë e Veriut ka mungesë prej rreth 3 . 000 punëtorëve",
-"url": "https://telegrafi.com/sektori-i-gastronomise-ne-maqedonine-e-veriut-ka-mungese-prej-rreth-3-000-punetoreve/",
-"source": "telegrafi.com",
-"date": "2026-12-27T14:45+00:00",
-"lang": "Albanian"
-},
-{
-"title": "Kosova e vitit 2026 : Një republikë e mahnitur nga vetvetja",
-"url": "https://lajmi.net/kosova-e-vitit-2026-nje-republike-e-mahnitur-nga-vetvetja/",
-"source": "lajmi.net",
-"date": "2026-12-27T14:30+00:00",
-"lang": "Albanian"
-},
-{
-"title": "Miftaraj : Qeveria ndan ndihma vetëm kur synon të blejë paqen ose votën e qytetarëve",
-"url": "https://lajmi.net/miftaraj-qeveria-ndan-ndihma-vetem-kur-synon-te-bleje-paqen-ose-voten-e-qytetareve/",
-"source": "lajmi.net",
-"date": "2026-12-27T14:30+00:00",
-"lang": "Albanian"
-},
-{
-"title": "Bota në vitin 2026",
-"url": "https://telegrafi.com/bota-ne-vitin-2026/",
-"source": "telegrafi.com",
-"date": "2026-12-27T13:15+00:00",
-"lang": "Albanian"
-},
-{
-"title": "​Maqedonci : Serbia mbetet burim destabiliteti në rajon dhe kërcënim për sigurinë",
-"url": "https://lajmi.net/1maqedonci-serbia-mbetet-burim-destabiliteti-ne-rajon-dhe-kercenim-per-sigurine/",
-"source": "lajmi.net",
-"date": "2026-12-27T10:15+00:00",
-"lang": "Albanian"
 }
 ],
 "intl": [
 {
-"title": "Gërvalla reveals planned changes to the Kosovo Judicial Council as part of justice reform",
-"url": "https://albeu.com/english/gervalla-reveals-planned-changes-to-the-kosovo-judicial-council-as-part-of-justice-reform/1154174/",
+"title": "Government will not give children and pensioners 100 euros at the end of 2026",
+"url": "https://albeu.com/english/government-will-not-give-children-and-pensioners-100-euros-at-the-end-of-2026/1160072/",
 "source": "albeu.com",
-"date": "2026-12-25T12:00+00:00",
+"date": "2026-12-30T14:30+00:00",
+"lang": "English"
+},
+{
+"title": "IKD and GLPS call for postponement of anti - corruption strategy approval",
+"url": "https://albeu.com/english/ikd-and-glps-call-for-postponement-of-anti-corruption-strategy-approval/1159982/",
+"source": "albeu.com",
+"date": "2026-12-30T13:45+00:00",
+"lang": "English"
+},
+{
+"title": "Government will not provide €100 payments to children and pensioners at the end of 2026",
+"url": "http://fax.al/news/49562545/government-will-not-provide-%E2%82%AC100-payments-to-children-and-pensioners-at-the-end-of-2026",
+"source": "fax.al",
+"date": "2026-12-30T13:45+00:00",
+"lang": "English"
+},
+{
+"title": "Government programme for 2026 - 2030 approved as Kurti sets out goal of a development - oriented state",
+"url": "https://albeu.com/english/government-programme-for-2026-2030-approved-as-kurti-sets-out-goal-of-a-development-oriented-state/1160032/",
+"source": "albeu.com",
+"date": "2026-12-30T13:45+00:00",
+"lang": "English"
+},
+{
+"title": "Kurti calls Constitutional Court blocking of Sovereign Fund draft law an attack on democracy",
+"url": "https://albeu.com/english/kurti-calls-constitutional-courts-blocking-of-sovereign-fund-draft-law-an-attack-on-democracy/1159980/",
+"source": "albeu.com",
+"date": "2026-12-30T13:45+00:00",
+"lang": "English"
+},
+{
+"title": "Foundation stone laid for new police station in Kodra e Trimave , a roughly 2 million euro investment",
+"url": "https://albeu.com/english/foundation-stone-laid-for-new-police-station-in-kodra-e-trimave-a-roughly-2-million-euro-investment/1160039/",
+"source": "albeu.com",
+"date": "2026-12-30T13:45+00:00",
+"lang": "English"
+},
+{
+"title": "New police station inaugurated in Zubin Potok after investment of more than 1 . 1 million euros",
+"url": "https://albeu.com/english/new-police-station-inaugurated-in-zubin-potok-after-investment-of-more-than-1-1-million-euros/1159839/",
+"source": "albeu.com",
+"date": "2026-12-30T11:45+00:00",
+"lang": "English"
+},
+{
+"title": "Kosovo dairy industry warns of protests and highway blockades in early 2027",
+"url": "https://albeu.com/english/kosovo-dairy-industry-warns-of-protests-and-highway-blockades-in-early-2027/1159837/",
+"source": "albeu.com",
+"date": "2026-12-30T11:45+00:00",
+"lang": "English"
+},
+{
+"title": "Of 93 . 654 registered voters from Kosovo , only 3 . 301 voted in Serbia presidential election",
+"url": "https://albeu.com/english/of-93-654-registered-voters-from-kosovo-only-3-301-voted-in-serbias-presidential-election/1159833/",
+"source": "albeu.com",
+"date": "2026-12-30T11:45+00:00",
+"lang": "English"
+},
+{
+"title": "Assam artist Sujit Das honoured by President Droupadi Murmu at Rashtrapati Bhavan for preserving traditional manuscript painting",
+"url": "http://www.southeastasiapost.com/news/279532767/assam-artist-sujit-das-honoured-by-president-droupadi-murmu-at-rashtrapati-bhavan-for-preserving-traditional-manuscript-painting",
+"source": "southeastasiapost.com",
+"date": "2026-12-30T09:15+00:00",
+"lang": "English"
+},
+{
+"title": "Kurti convenes ministers today ; 11 items on the agenda",
+"url": "https://www.kosovarja-ks.com/en/2026/12/kurti-convenes-ministers-11-items-agenda/",
+"source": "kosovarja-ks.com",
+"date": "2026-12-30T08:15+00:00",
+"lang": "English"
+},
+{
+"title": "Ireland tradition of peacekeeping shaped my childhood . Now Im watching it end – The Irish Times",
+"url": "https://www.irishtimes.com/abroad/2026/12/30/irelands-tradition-of-peacekeeping-shaped-my-childhood-now-im-watching-it-end/",
+"source": "irishtimes.com",
+"date": "2026-12-30T08:00+00:00",
 "lang": "English"
 }
 ]

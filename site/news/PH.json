@@ -1,7 +1,7 @@
 {
 "country": "Philippines",
 "code": "PH",
-"updated": "2026-12-31T05:24+00:00",
+"updated": "2026-12-31T05:36+00:00",
 "local": [
 {
 "title": "306 dead pawikan recorded in Romblon",
@@ -90,6 +90,20 @@
 ],
 "intl": [
 {
+"title": "Environmental crises gripped Southeast Asia air , water and wildlife in 2026",
+"url": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026/",
+"source": "news.mongabay.com",
+"date": "2026-12-31T05:15+00:00",
+"lang": "English"
+},
+{
+"title": "Duterte trial in The Hague exposes machinery of drug war killings",
+"url": "https://www.wsws.org/en/articles/2026/12/31/ehpb-d31.html",
+"source": "wsws.org",
+"date": "2026-12-31T05:15+00:00",
+"lang": "English"
+},
+{
 "title": "Bangladesh condemns Houthi missile attack on Riyadh that killed two , injured 24",
 "url": "http://www.southeastasiapost.com/news/279534527/bangladesh-condemns-houthi-missile-attack-on-riyadh-that-killed-two-injured-24",
 "source": "southeastasiapost.com",
@@ -157,20 +171,6 @@
 "url": "https://www.philstar.com/business/2026/12/31/2580031/acen-bags-deals-australian-solar-wind-projects",
 "source": "philstar.com",
 "date": "2026-12-30T21:00+00:00",
-"lang": "English"
-},
-{
-"title": "Hot money inflow strongest in November",
-"url": "https://www.philstar.com/business/2026/12/31/2580035/hot-money-inflow-strongest-november",
-"source": "philstar.com",
-"date": "2026-12-30T21:00+00:00",
-"lang": "English"
-},
-{
-"title": "India Sells Weapons in Southeast Asia Without Strategic Conditions : Think Tank",
-"url": "https://idrw.org/india-defence-exports-southeast-asia-brahmos-vietnam/",
-"source": "idrw.org",
-"date": "2026-12-30T19:45+00:00",
 "lang": "English"
 }
 ]

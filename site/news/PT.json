@@ -1,8 +1,22 @@
 {
 "country": "Portugal",
 "code": "PT",
-"updated": "2026-12-31T05:24+00:00",
+"updated": "2026-12-31T05:36+00:00",
 "local": [
+{
+"title": "Telecomunicaes e tecnológicas devem ser responsabilizadas face a ciberataques",
+"url": "https://www.dnoticias.pt/2026/12/31/517931-telecomunicacoes-e-tecnologicas-devem-ser-responsabilizadas-face-a-ciberataques/",
+"source": "dnoticias.pt",
+"date": "2026-12-31T05:15+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Supremo brasileiro rejeita reduo da pena de Bolsonaro por tentativa de golpe de Estado",
+"url": "https://www.dnoticias.pt/2026/12/31/517912-supremo-brasileiro-rejeita-reducao-da-pena-de-bolsonaro-por-tentativa-de-golpe-de-estado/",
+"source": "dnoticias.pt",
+"date": "2026-12-31T05:15+00:00",
+"lang": "Portuguese"
+},
 {
 "title": "As notícias da 1h",
 "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2490/",
@@ -70,20 +84,6 @@
 "title": "Círculo de Donald Trump ganha poder na Venezuela",
 "url": "https://observador.pt/2026/12/30/circulo-de-donald-trump-ganha-poder-na-venezuela/",
 "source": "observador.pt",
-"date": "2026-12-30T23:30+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "Ministra da Saúde denuncia abandono hospitalar durante festas",
-"url": "https://sapo.pt/artigo/ministra-da-saude-denuncia-abandono-hospitalar-durante-festas-6b3589cd4ecad1b7e50630f2",
-"source": "sapo.pt",
-"date": "2026-12-30T23:30+00:00",
-"lang": "Portuguese"
-},
-{
-"title": "Juntos por Braga criticam alegada ausência de programa de apoio à natalidade em Nogueira , Fraião e Lamaes",
-"url": "https://bragatv.pt/juntos-por-braga-criticam-alegada-ausencia-de-programa-de-apoio-a-natalidade-em-nogueira-fraiao-e-lamacaes/",
-"source": "bragatv.pt",
 "date": "2026-12-30T23:30+00:00",
 "lang": "Portuguese"
 }

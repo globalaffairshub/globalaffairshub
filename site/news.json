@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T17:27+00:00",
+"updated": "2026-12-31T19:26+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -74,6 +74,16 @@
 ]
 },
 {
+"title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak:...",
+"url": "https://www.who.int/publications/i/item/B10003",
+"source": "World Health Organization",
+"region": "Global",
+"date": "2026-12-29T00:00+00:00",
+"topics": [
+"Health"
+]
+},
+{
 "title": "Statement by President von der Leyen on Cuba",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
 "source": "European Commission",
@@ -104,16 +114,6 @@
 ]
 },
 {
-"title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak:...",
-"url": "https://www.who.int/publications/i/item/B10003",
-"source": "World Health Organization",
-"region": "Global",
-"date": "2026-12-24T00:00+00:00",
-"topics": [
-"Health"
-]
-},
-{
 "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
 "source": "European Commission",
@@ -134,6 +134,16 @@
 ]
 },
 {
+"title": "Report of the nineteenth meeting of the Strategic and Technical Advisory Group for Neglected Tropical...",
+"url": "https://www.who.int/publications/i/item/9789240126701",
+"source": "World Health Organization",
+"region": "Global",
+"date": "2026-12-21T00:00+00:00",
+"topics": [
+"Digital & tech"
+]
+},
+{
 "title": "Mental health, human rights and legislation: guidance and practice",
 "url": "https://www.who.int/publications/i/item/9789240080737",
 "source": "World Health Organization",
@@ -142,16 +152,6 @@
 "topics": [
 "Health",
 "Human rights & development"
-]
-},
-{
-"title": "WHO Regional Committee for South-East Asia - Report of the Seventy-ninth Session",
-"url": "https://www.who.int/publications/i/item/sea-rc79-23",
-"source": "World Health Organization",
-"region": "Global",
-"date": "2026-12-18T00:00+00:00",
-"topics": [
-"Institutions & policy"
 ]
 },
 {

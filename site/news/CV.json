@@ -1,29 +1,50 @@
 {
 "country": "Cabo Verde",
 "code": "CV",
-"updated": "2026-12-29T19:33+00:00",
+"updated": "2027-01-01T03:34+00:00",
 "local": [
 {
-"title": "Da análise política : MpD e a reinterpretao do projecto político nacional – Movimento ou Partido ? – A Nao – Jornal Independente",
-"url": "https://www.anacao.cv/noticia/2026/12/28/da-analise-politica-mpd-e-a-reinterpretacao-do-projecto-politico-nacional-movimento-ou-partido/",
+"title": "Quando o mar deixa de ser uma barreira : 500 escudos que podem aproximar Cabo Verde – A Nao – Jornal Independente",
+"url": "https://www.anacao.cv/noticia/2027/01/01/quando-o-mar-deixa-de-ser-uma-barreira-500-escudos-que-podem-aproximar-cabo-verde/",
 "source": "anacao.cv",
-"date": "2026-12-28T05:15+00:00",
+"date": "2027-01-01T02:30+00:00",
 "lang": "Portuguese"
 },
 {
-"title": "A América dos oligarcas : riqueza , poder e captura da democracia – A Nao – Jornal Independente",
-"url": "https://www.anacao.cv/noticia/2026/12/28/a-america-dos-oligarcas-riqueza-poder-e-captura-da-democracia/",
+"title": "Quando o poder se impacienta com os limites do poder ! – A Nao – Jornal Independente",
+"url": "https://www.anacao.cv/noticia/2027/01/01/quando-o-poder-se-impacienta-com-os-limites-do-poder/",
 "source": "anacao.cv",
-"date": "2026-12-28T05:15+00:00",
+"date": "2027-01-01T02:30+00:00",
+"lang": "Portuguese"
+},
+{
+"title": "Da análise política – Os morgados , a justiça e a liturgia do poder : Quem tem governado Cabo Verde ? – A Nao – Jornal Independente",
+"url": "https://www.anacao.cv/noticia/2027/01/01/da-analise-politica-os-morgados-a-justica-e-a-liturgia-do-poder-quem-tem-governado-cabo-verde/",
+"source": "anacao.cv",
+"date": "2027-01-01T02:30+00:00",
 "lang": "Portuguese"
 }
 ],
 "intl": [
 {
-"title": "2026 : A look back at the top stories in The Reporter",
-"url": "https://www.dotnews.com/2026/12/29/2026-a-look-back-at-the-top-stories-in-the-reporter/",
-"source": "dotnews.com",
-"date": "2026-12-29T18:45+00:00",
+"title": "ECOWAS STRENGTHENS CABO VERDE CAPACITY IN ARMS TRANSFER CONTROL THROUGH TRAINING ON THE EXEMPTION PROCEDURE TO THE ECOWAS CONVENTION ON SMALL ARMS",
+"url": "https://www.ecowas.int/ecowas-strengthens-cabo-verdes-capacity-in-arms-transfer-control-through-training-on-the-exemption-procedure-to-the-ecowas-convention-on-small-arms/",
+"source": "ecowas.int",
+"date": "2026-12-31T13:45+00:00",
+"lang": "English"
+},
+{
+"title": "US Arrests Venezuelan Businessman With Maduro Ties",
+"url": "https://www.theepochtimes.com/us/us-arrests-venezuelan-businessman-with-maduro-ties-6142792",
+"source": "theepochtimes.com",
+"date": "2026-12-30T21:15+00:00",
+"lang": "English"
+},
+{
+"title": "Cabo Verde Bank Chief Warns Over Board Bill",
+"url": "https://www.riotimesonline.com/cabo-verde-central-bank-governor-board-bill/",
+"source": "riotimesonline.com",
+"date": "2026-12-30T09:15+00:00",
 "lang": "English"
 }
 ]

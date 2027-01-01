@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-31T05:16+00:00",
-"count": 471,
+"updated": "2027-01-01T05:18+00:00",
+"count": 461,
 "sources": [
 {
 "name": "revolut",
@@ -51,7 +51,7 @@
 {
 "name": "who",
 "ok": true,
-"count": 59,
+"count": 55,
 "error": ""
 },
 {
@@ -82,7 +82,7 @@
 {
 "name": "eeas",
 "ok": true,
-"count": 61,
+"count": 191,
 "error": ""
 },
 {
@@ -94,7 +94,7 @@
 {
 "name": "ebrd",
 "ok": true,
-"count": 18,
+"count": 13,
 "error": ""
 },
 {
@@ -117,174 +117,6 @@
 }
 ],
 "jobs": [
-{
-"title": "Temporary Staff, DIANA (job 250739)",
-"org": "NATO",
-"url": "https://nato.taleo.net/careersection/2/jobdetail.ftl?job=250739",
-"source": "nato",
-"org_name": "North Atlantic Treaty Organization",
-"sector": "Other international organisations",
-"contract": "Temporary",
-"grade": "TEMP",
-"deadline": "2026-12-31",
-"city": "London / Tallinn / Halifax",
-"country": "United Kingdom",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "snapshot",
-"extra": {
-"deadline_zone": "Europe/London"
-}
-},
-{
-"title": "Visits and Outreach Officer - British Embassy Rome (ITA26-024327)",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27986-Visits-and-Outreach-Officer-British-Embassy-Rome-ITA26-024327/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-31T23:55+01:00",
-"city": "Rome",
-"country": "Italy",
-"first_seen": "2026-12-16T05:00+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "28048 - Housekeeper (ANT)",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28048-28048-Housekeeper-ANT/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-31T23:55+03:00",
-"city": "Antananarivo",
-"country": "",
-"first_seen": "2026-12-18T05:04+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "Security Guard, Grade - S2, New Delhi",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28045-Security-Guard-Grade-S2-New-Delhi/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-31T23:55+05:30",
-"city": "New Delhi",
-"country": "India",
-"first_seen": "2026-12-18T05:04+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "Science and Technology Policy Officer, Science and Technology Network, Washington DC",
-"org": "UK Embassies",
-"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28000-Science-and-Technology-Policy-Officer-Science-and-Technology-Network-Washington-DC/en-GB",
-"source": "fcdo_embassies",
-"org_name": "British embassies and high commissions (FCDO)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-31T23:55-05:00",
-"city": "Washington DC",
-"country": "United States",
-"first_seen": "2026-12-12T14:01+00:00",
-"source_group": "fcdo_embassies"
-},
-{
-"title": "Local Security Assistant",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605418&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-31T23:59+01:00",
-"city": "Aden",
-"country": "Yemen",
-"first_seen": "2026-12-17T05:03+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "Health Emergency Officer",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605543&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-31T23:59+01:00",
-"city": "Tripoli",
-"country": "Libya",
-"first_seen": "2026-12-16T05:00+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "Advocacy Officer",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604927&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-31T23:59+01:00",
-"city": "Brazzaville",
-"country": "Congo",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "Roster: Programme Assistant",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605402&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-31T23:59+01:00",
-"city": "Honiara",
-"country": "Solomon Islands",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "Team Lead, Platform and Infrastructure",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604247&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2026-12-31T23:59+01:00",
-"city": "Kuala Lumpur",
-"country": "Malaysia",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
 {
 "title": "Funded traineeship for young graduates at the EU Delegation to Uruguay",
 "org": "EU Delegations",
@@ -1195,21 +1027,6 @@
 "source_group": "fcdo_embassies"
 },
 {
-"title": "Health Officer - Emergency (NO-2), TA (6 months), # 00139967, Lusaka, Zambia, East and South Africa Region (ESAR)",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/health-officer-emergency-no-2-ta-6-months-00139967-lusaka-zambia-east-and-south-africa-region-esar-zambia",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2027-01-06T23:55+02:00",
-"city": "Zambia",
-"country": "East and South Africa Region",
-"first_seen": "2026-12-31T05:16+00:00",
-"source_group": "unicef"
-},
-{
 "title": "Head of Policy HEO GBE",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28063-Head-of-Policy-HEO-GBE/en-GB",
@@ -1223,21 +1040,6 @@
 "country": "",
 "first_seen": "2026-12-23T05:11+00:00",
 "source_group": "fcdo_embassies"
-},
-{
-"title": "Programme Associate (G-6), TA (6 months), #00140010, Port Sudan – Sudan (the), ESAR",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/programme-associate-g-6-ta-6-months-00140010-port-sudan-sudan-the-esar-sudan",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "G-6",
-"deadline": "2027-01-06T23:55+03:00",
-"city": "Port Sudan",
-"country": "Sudan",
-"first_seen": "2026-12-31T05:16+00:00",
-"source_group": "unicef"
 },
 {
 "title": "27954 - Deputy Estates Manager – Accommodation & Helpdesk (NR)",
@@ -1268,21 +1070,6 @@
 "country": "India",
 "first_seen": "2026-12-24T05:13+00:00",
 "source_group": "fcdo_embassies"
-},
-{
-"title": "Education Construction Consultant, 12 Months, Office Based, Port Vila, Vanuatu (Open for International Candidates Only) Req#597852",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/education-construction-consultant-12-months-office-based-port-vila-vanuatu-open-for-international-candidates-only-req-597852-fiji-pacific-island-countries-fiji",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2027-01-06T23:55+12:00",
-"city": "New York",
-"country": "United States",
-"first_seen": "2026-12-31T05:16+00:00",
-"source_group": "unicef"
 },
 {
 "title": "TW - Head of Energy, HEO",
@@ -1450,6 +1237,21 @@
 "source_group": "fcdo_embassies"
 },
 {
+"title": "Health Specialist (P-3), TA (6 months), #139908, Juba, South Sudan-ESAR",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/health-specialist-p-3-ta-6-months-139908-juba-south-sudan-esar-south-sudan",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "P-3",
+"deadline": "2027-01-07T23:55+03:00",
+"city": "Juba",
+"country": "South Sudan",
+"first_seen": "2027-01-01T05:18+00:00",
+"source_group": "unicef"
+},
+{
 "title": "DXB - Events and Administrative Officer (AO)",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28049-DXB-Events-and-Administrative-Officer-AO/en-GB",
@@ -1463,21 +1265,6 @@
 "country": "United Arab Emirates",
 "first_seen": "2026-12-25T05:15+00:00",
 "source_group": "fcdo_embassies"
-},
-{
-"title": "Programme Associate Emergency (G-6), TA (9 months), #00139936, Bogota – Colombia, LACR",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/programme-associate-emergency-g-6-ta-9-months-00139936-bogota-colombia-lacr-colombia",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "G-6",
-"deadline": "2027-01-07T23:55-05:00",
-"city": "Bogota",
-"country": "Colombia",
-"first_seen": "2026-12-31T05:16+00:00",
-"source_group": "unicef"
 },
 {
 "title": "200a - Project Officer Air",
@@ -1693,6 +1480,21 @@
 "source_group": "fcdo_embassies"
 },
 {
+"title": "Research and Policy Consultant on the Impact of Evolving Means and Methods of Warfare on Children, 7 months, New York - Remote with travel, National and International",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/research-and-policy-consultant-on-the-impact-of-evolving-means-and-methods-of-warfare-on-children-7-months-new-york-remote-with-travel-national-and-international-united-states-new-york",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-08T23:55-05:00",
+"city": "New York - Remote with travel",
+"country": "National and International",
+"first_seen": "2027-01-01T05:18+00:00",
+"source_group": "unicef"
+},
+{
 "title": "Field Security Specialist",
 "org": "WHO",
 "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605465&lang=en",
@@ -1828,6 +1630,21 @@
 "source_group": "euan"
 },
 {
+"title": "National Consultant for the Development of State MMS Costed Plans",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/national-consultant-for-the-development-of-state-mms-costed-plans-nigeria",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-10T23:55+01:00",
+"city": "New York",
+"country": "United States",
+"first_seen": "2027-01-01T05:18+00:00",
+"source_group": "unicef"
+},
+{
 "title": "Head of Communications (AUT26-026204)",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28036-Head-of-Communications-AUT26-026204/en-GB",
@@ -1888,6 +1705,21 @@
 "source_group": "fcdo_embassies"
 },
 {
+"title": "Education Officer (NO-2), FT, #139401, Kyiv, Ukraine-ECAMENA",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/education-officer-no-2-ft-139401-kyiv-ukraine-ecamena-ukraine",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-10T23:55+02:00",
+"city": "Kyiv",
+"country": "Ukraine-ECAMENA",
+"first_seen": "2027-01-01T05:18+00:00",
+"source_group": "unicef"
+},
+{
 "title": "AUH - Visits and Chancery Support Manager (EO)",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28057-AUH-Visits-and-Chancery-Support-Manager-EO/en-GB",
@@ -1918,21 +1750,6 @@
 "source_group": "fcdo_embassies"
 },
 {
-"title": "Health & Nutrition Officer (NO-1), TA (364 days), #00139935, Bogota, Colombia– LACR",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/health-nutrition-officer-no-1-ta-364-days-00139935-bogota-colombia-lacr-colombia",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2027-01-10T23:55-05:00",
-"city": "Bogota",
-"country": "Colombia",
-"first_seen": "2026-12-31T05:16+00:00",
-"source_group": "unicef"
-},
-{
 "title": "Diary Secretary to His Majesty’s Ambassador, Washington DC",
 "org": "UK Embassies",
 "url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28066-Diary-Secretary-to-His-Majesty-s-Ambassador-Washington-DC/en-GB",
@@ -1961,6 +1778,24 @@
 "country": "",
 "first_seen": "2026-12-29T06:01+00:00",
 "source_group": "fcdo_embassies"
+},
+{
+"title": "Recrutement d'un (e) Consultant (e) National (e) Chargé(e) du Suivi-Évaluation, Apprentissage et Gestion des Connaissances – Nutrition",
+"org": "WHO",
+"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605722&lang=en",
+"source": "who",
+"org_name": "World Health Organization",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-10T23:59+01:00",
+"city": "Kinshasa",
+"country": "Congo, The Democratic Republic of the",
+"first_seen": "2027-01-01T05:18+00:00",
+"extra": {
+"location_source": "who_duty_station"
+},
+"source_group": "who"
 },
 {
 "title": "Finance Associate (Roster)",
@@ -2185,6 +2020,66 @@
 "city": "Canberra",
 "country": "Australia",
 "first_seen": "2026-12-31T05:16+00:00",
+"source_group": "fcdo_embassies"
+},
+{
+"title": "Regional Procurement Assistant - Regional Procurement Hub, Grade – AO, New Delhi",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28069-Regional-Procurement-Assistant-Regional-Procurement-Hub-Grade-AO-New-Delhi/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-11T23:55+05:30",
+"city": "New Delhi",
+"country": "India",
+"first_seen": "2027-01-01T05:18+00:00",
+"source_group": "fcdo_embassies"
+},
+{
+"title": "Swimming Pool Lifeguard, Grade - S1, New Delhi",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28033-Swimming-Pool-Lifeguard-Grade-S1-New-Delhi/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-11T23:55+05:30",
+"city": "New Delhi",
+"country": "India",
+"first_seen": "2027-01-01T05:18+00:00",
+"source_group": "fcdo_embassies"
+},
+{
+"title": "TW - Science and Technology Officer, AO",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28054-TW-Science-and-Technology-Officer-AO/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-11T23:55-06:00",
+"city": "Taipei",
+"country": "",
+"first_seen": "2027-01-01T05:18+00:00",
+"source_group": "fcdo_embassies"
+},
+{
+"title": "TW - Senior Commercial Officer (Technology), EO",
+"org": "UK Embassies",
+"url": "https://fcdo.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/28043-TW-Senior-Commercial-Officer-Technology-EO/en-GB",
+"source": "fcdo_embassies",
+"org_name": "British embassies and high commissions (FCDO)",
+"sector": "Embassies and diplomatic missions",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-11T23:55-06:00",
+"city": "Taipei",
+"country": "",
+"first_seen": "2027-01-01T05:18+00:00",
 "source_group": "fcdo_embassies"
 },
 {
@@ -2434,51 +2329,6 @@
 "source_group": "euan"
 },
 {
-"title": "Senior Executive Associate (G-7), Fixed Term, PFP, Rome, Italy, #00134119 (Open to EU Citizens or Valid Italian Work Permit Holders)",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/senior-executive-associate-g-7-fixed-term-pfp-rome-italy-00134119-open-to-eu-citizens-or-valid-italian-work-permit-holders-italy",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "G-7",
-"deadline": "2027-01-13T23:55+01:00",
-"city": "New York",
-"country": "United States",
-"first_seen": "2026-12-31T05:16+00:00",
-"source_group": "unicef"
-},
-{
-"title": "Early Childhood Development Officer, NO-2, #00139921, TA, 9 months, Cairo, Egypt MENA",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/early-childhood-development-officer-no-2-00139921-ta-9-months-cairo-egypt-mena-egypt-ad-daqahliyah",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2027-01-13T23:55+02:00",
-"city": "Cairo",
-"country": "Egypt",
-"first_seen": "2026-12-31T05:16+00:00",
-"source_group": "unicef"
-},
-{
-"title": "Health Economist National Consultant - Kigali, Rwanda (office based) - 9 months #597851",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/health-economist-national-consultant-kigali-rwanda-office-based-9-months-597851-rwanda",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2027-01-13T23:55+02:00",
-"city": "New York",
-"country": "United States",
-"first_seen": "2026-12-31T05:16+00:00",
-"source_group": "unicef"
-},
-{
 "title": "Programme Officer",
 "org": "WHO",
 "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2603903&lang=en",
@@ -2497,18 +2347,93 @@
 "source_group": "who"
 },
 {
-"title": "Programme Specialist (Child Rights) (P-4), FT, #139398, Kyiv, Ukraine - ECAMENA",
+"title": "Chief WASH (P-4), FT, #00006670, Bujumbura, Burundi, East and South Africa Region (ESAR)",
 "org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/programme-specialist-child-rights-p-4-ft-139398-kyiv-ukraine-ecamena-ukraine",
+"url": "https://jobs.unicef.org/jobs/chief-wash-p-4-ft-00006670-bujumbura-burundi-east-and-south-africa-region-esar-burundi",
 "source": "unicef",
 "org_name": "UN Children's Fund",
 "sector": "UN system",
 "contract": "",
 "grade": "P-4",
 "deadline": "2027-01-14T23:55+02:00",
-"city": "Kyiv",
-"country": "Ukraine - ECAMENA",
-"first_seen": "2026-12-31T05:16+00:00",
+"city": "Burundi",
+"country": "East and South Africa Region",
+"first_seen": "2027-01-01T05:18+00:00",
+"source_group": "unicef"
+},
+{
+"title": "Chief of Communication (P-4), FT, #00093076, Juba (New), South Sudan, East and South Africa Region (ESAR)",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/chief-of-communication-p-4-ft-00093076-juba-new-south-sudan-east-and-south-africa-region-esar-south-sudan",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "P-4",
+"deadline": "2027-01-14T23:55+03:00",
+"city": "South Sudan",
+"country": "East and South Africa Region",
+"first_seen": "2027-01-01T05:18+00:00",
+"source_group": "unicef"
+},
+{
+"title": "Operations Specialist (NO-3), Temporary (364 days), #00139942, Baidoa (Baydhabo), Somalia, East and South Africa Region (ESAR)",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/operations-specialist-no-3-temporary-364-days-00139942-baidoa-baydhabo-somalia-east-and-south-africa-region-esar-somalia",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-14T23:55+03:00",
+"city": "Somalia",
+"country": "East and South Africa Region",
+"first_seen": "2027-01-01T05:18+00:00",
+"source_group": "unicef"
+},
+{
+"title": "Child Protection Officer, NO-2, TA, #140020, Aden, Yemen, MENA",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/child-protection-officer-no-2-ta-140020-aden-yemen-mena-yemen",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-14T23:55+03:00",
+"city": "Aden",
+"country": "Yemen",
+"first_seen": "2027-01-01T05:18+00:00",
+"source_group": "unicef"
+},
+{
+"title": "National only - National Child and Adolescent Mental Health Consultant, Health Section, Dhaka, Kishoreganj, Sherpur, Kurigram, Bangladesh, 12 months (Office based with trip)",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/national-only-national-child-and-adolescent-mental-health-consultant-health-section-dhaka-kishoreganj-sherpur-kurigram-bangladesh-12-months-office-based-with-trip-bangladesh",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-14T23:55+06:00",
+"city": "New York",
+"country": "United States",
+"first_seen": "2027-01-01T05:18+00:00",
+"source_group": "unicef"
+},
+{
+"title": "National Senior Health Consultant (office-based with travel for 6 months)",
+"org": "UNICEF",
+"url": "https://jobs.unicef.org/jobs/national-senior-health-consultant-office-based-with-travel-for-6-months-bangladesh",
+"source": "unicef",
+"org_name": "UN Children's Fund",
+"sector": "UN system",
+"contract": "",
+"grade": "",
+"deadline": "2027-01-14T23:55+06:00",
+"city": "New York",
+"country": "United States",
+"first_seen": "2027-01-01T05:18+00:00",
 "source_group": "unicef"
 },
 {
@@ -2882,21 +2807,6 @@
 "country": "Italy",
 "first_seen": "2026-12-29T06:01+00:00",
 "source_group": "euan"
-},
-{
-"title": "Operations Manager (ERT) (P-4), FT, #00094612, DFAM, Amman, Jordan",
-"org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/operations-manager-ert-p-4-ft-00094612-dfam-amman-jordan-jordan-amman",
-"source": "unicef",
-"org_name": "UN Children's Fund",
-"sector": "UN system",
-"contract": "",
-"grade": "P-4",
-"deadline": "2027-01-20T23:55+03:00",
-"city": "Amman",
-"country": "Jordan",
-"first_seen": "2026-12-31T05:16+00:00",
-"source_group": "unicef"
 },
 {
 "title": "CDT - 2027 - 2028 Traineeship Call",
@@ -7989,9 +7899,9 @@
 "source_group": "ebrd"
 },
 {
-"title": "Principal, Delivery Manager ITSM & ServiceNow",
+"title": "Principal, Capability Quality Lead",
 "org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Delivery-Manager-ITSM-&-ServiceNow/1443430333/",
+"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Capability-Quality-Lead/1461476333/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
 "sector": "Development banks",
@@ -8000,7 +7910,7 @@
 "deadline": null,
 "city": "Sofia",
 "country": "United Kingdom",
-"first_seen": "2026-12-15T06:03+00:00",
+"first_seen": "2026-12-23T05:11+00:00",
 "source_group": "ebrd"
 },
 {
@@ -8014,21 +7924,6 @@
 "grade": "",
 "deadline": null,
 "city": "London",
-"country": "United Kingdom",
-"first_seen": "2026-12-23T05:11+00:00",
-"source_group": "ebrd"
-},
-{
-"title": "Principal, Capability Quality Lead",
-"org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Capability-Quality-Lead/1461476333/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Sofia",
 "country": "United Kingdom",
 "first_seen": "2026-12-23T05:11+00:00",
 "source_group": "ebrd"
@@ -8061,36 +7956,6 @@
 "city": "London",
 "country": "United Kingdom",
 "first_seen": "2026-12-23T05:11+00:00",
-"source_group": "ebrd"
-},
-{
-"title": "Analyst, SLM & ITSM Data Insights",
-"org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-SLM-&-ITSM-Data-Insights/1441051633/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Sofia",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T06:03+00:00",
-"source_group": "ebrd"
-},
-{
-"title": "Analyst, Software Asset Management",
-"org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Software-Asset-Management/1450823233/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Sofia",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T06:03+00:00",
 "source_group": "ebrd"
 },
 {
@@ -8166,36 +8031,6 @@
 "city": "Sofia",
 "country": "United Kingdom",
 "first_seen": "2026-12-24T05:13+00:00",
-"source_group": "ebrd"
-},
-{
-"title": "Associate, SLM & ITSM Data Insights Manager",
-"org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Associate%2C-SLM-&-ITSM-Data-Insights-Manager/1433453433/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Sofia",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T06:03+00:00",
-"source_group": "ebrd"
-},
-{
-"title": "Analyst, Service Now Engineer",
-"org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Service-Now-Engineer/1222742001/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Sofia",
-"country": "United Kingdom",
-"first_seen": "2026-12-15T06:03+00:00",
 "source_group": "ebrd"
 },
 {
@@ -8300,8 +8135,8 @@
 "Australia",
 "BE",
 "Cabo Verde",
-"Colombia",
 "Congo",
+"Congo, The Democratic Republic of the",
 "Czechia",
 "D.C.",
 "East and South Africa Region",
@@ -8310,16 +8145,15 @@
 "Finland",
 "Hungary",
 "Israel",
-"Jordan",
 "Lao PDR",
 "Lebanon",
 "Lesotho",
 "Libya",
 "Lithuania",
-"Malaysia",
 "Malta",
 "Mexico",
 "Myanmar",
+"National and International",
 "Nepal",
 "Nigeria",
 "North Macedonia",
@@ -8333,13 +8167,13 @@
 "Solomon Islands",
 "South Africa",
 "South Korea",
+"South Sudan",
 "Spain",
 "Sri Lanka",
-"Sudan",
 "Sweden",
 "Türkiye",
 "Ukraine",
-"Ukraine - ECAMENA",
+"Ukraine-ECAMENA",
 "Uruguay",
 "Uzbekistan",
 "Yemen"

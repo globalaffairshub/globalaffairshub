@@ -1,24 +1,16 @@
 {
-"updated": "2027-01-01T19:27+00:00",
+"updated": "2027-01-01T21:16+00:00",
 "countries": {
-"IL": {
-"name": "Israel",
+"KE": {
+"name": "Kenya",
 "count": 24
 },
-"IT": {
-"name": "Italy",
+"XK": {
+"name": "Kosovo",
 "count": 24
 },
-"JP": {
-"name": "Japan",
-"count": 24
-},
-"JO": {
-"name": "Jordan",
-"count": 23
-},
-"KZ": {
-"name": "Kazakhstan",
+"KG": {
+"name": "Kyrgyzstan",
 "count": 24
 },
 "CY": {
@@ -28,10 +20,6 @@
 "MK": {
 "name": "North Macedonia",
 "count": 21
-},
-"XK": {
-"name": "Kosovo",
-"count": 24
 },
 "SI": {
 "name": "Slovenia",
@@ -77,6 +65,10 @@
 "name": "Cameroon",
 "count": 24
 },
+"JO": {
+"name": "Jordan",
+"count": 23
+},
 "DK": {
 "name": "Denmark",
 "count": 24
@@ -120,10 +112,6 @@
 "EU": {
 "name": "European Union",
 "count": 12
-},
-"KG": {
-"name": "Kyrgyzstan",
-"count": 24
 },
 "KH": {
 "name": "Cambodia",
@@ -249,6 +237,10 @@
 "name": "Mexico",
 "count": 24
 },
+"IL": {
+"name": "Israel",
+"count": 24
+},
 "GR": {
 "name": "Greece",
 "count": 24
@@ -325,6 +317,10 @@
 "name": "Poland",
 "count": 24
 },
+"KZ": {
+"name": "Kazakhstan",
+"count": 24
+},
 "SN": {
 "name": "Senegal",
 "count": 24
@@ -340,10 +336,6 @@
 "UY": {
 "name": "Uruguay",
 "count": 19
-},
-"KE": {
-"name": "Kenya",
-"count": 24
 },
 "HT": {
 "name": "Haiti",
@@ -375,6 +367,10 @@
 },
 "LB": {
 "name": "Lebanon",
+"count": 24
+},
+"JP": {
+"name": "Japan",
 "count": 24
 },
 "MA": {
@@ -479,6 +475,10 @@
 },
 "AR": {
 "name": "Argentina",
+"count": 24
+},
+"IT": {
+"name": "Italy",
 "count": 24
 }
 }

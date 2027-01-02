@@ -1,176 +1,162 @@
 {
 "country": "Slovenia",
 "code": "SI",
-"updated": "2026-12-31T09:33+00:00",
+"updated": "2027-01-02T13:29+00:00",
 "local": [
 {
-"title": "Hollywoodski titan",
-"url": "https://www.delo.si/nedelo/hollywoodski-titan",
-"source": "delo.si",
-"date": "2026-12-31T08:00+00:00",
-"lang": "Slovenian"
-},
-{
-"title": "Na razmere na RTV opozorili tudi na shodu",
-"url": "https://gorenjskiglas.si/aktualno/na-razmere-na-rtv-opozorili-tudi-na-shodu-429419/",
-"source": "gorenjskiglas.si",
-"date": "2026-12-31T08:00+00:00",
-"lang": "Slovenian"
-},
-{
-"title": "Konec mandata generalnega sekretarja ZN - a Antonia Guterresa , njegov naslednik še ni znan",
-"url": "https://www.rtvslo.si/svet/konec-mandata-generalnega-sekretarja-zn-antonia-guterresa-njegov-naslednik-se-ni-znan/804783",
+"title": "Številni novi projekti na slovenskih železnicah , jeseni poskusno obratovanje drugega tira",
+"url": "https://www.rtvslo.si/slovenija/stevilni-novi-projekti-na-slovenskih-zeleznicah-jeseni-poskusno-obratovanje-drugega-tira/804917",
 "source": "rtvslo.si",
-"date": "2026-12-31T07:30+00:00",
+"date": "2027-01-02T13:00+00:00",
 "lang": "Slovenian"
 },
 {
-"title": "Silvestrski filmski maraton na Televiziji Slovenija",
-"url": "https://www.rtvslo.si/kultura/film-in-tv/silvestrski-filmski-maraton-na-televiziji-slovenija/804722",
-"source": "rtvslo.si",
-"date": "2026-12-31T07:30+00:00",
+"title": "ZDA in Izrael znova napadla Iran",
+"url": "https://www.primorski.eu/se/zda-in-izrael-znova-napadla-iran-IN2348497",
+"source": "primorski.eu",
+"date": "2027-01-02T12:15+00:00",
 "lang": "Slovenian"
 },
 {
-"title": "Leto velikega desnosredinskega političnega preobrata",
-"url": "https://demokracija.si/komentar/leto-velikega-desnosredinskega-politicnega-preobrata/",
-"source": "demokracija.si",
-"date": "2026-12-31T07:00+00:00",
+"title": "Na avtocestah v FJK cestnina ostaja nespremenjena tudi v letu 2027",
+"url": "https://www.primorski.eu/se/na-avtocestah-v-fjk-cestnina-ostaja-nespremenjena-tudi-v-letu-2027-XN2348437",
+"source": "primorski.eu",
+"date": "2027-01-02T12:15+00:00",
 "lang": "Slovenian"
 },
 {
-"title": "V novi Demokraciji preberite : Po Jankoviću – Janković ?",
-"url": "https://demokracija.si/fokus/v-novi-demokraciji-preberite-po-jankovicu-jankovic/",
-"source": "demokracija.si",
-"date": "2026-12-31T07:00+00:00",
+"title": "Tarča napadov tudi ameriški veleposlaništvi v Iraku in Savdski Arabiji",
+"url": "https://www.zurnal24.si/svet/iran-napad-amerisko-veleposlanistvo-rijad-bagdad-470807",
+"source": "zurnal24.si",
+"date": "2027-01-02T12:00+00:00",
 "lang": "Slovenian"
 },
 {
-"title": "Časorisovo novoletno voščilo : Strpno 2027 ⎮ Časoris",
-"url": "https://casoris.si/novice/strpno-2027/",
-"source": "casoris.si",
-"date": "2026-12-31T06:30+00:00",
-"lang": "Slovenian"
-},
-{
-"title": "( POGLED V 2027 ) Kulturne infrastrukture in vsebine , ki jih bodo polnile",
-"url": "https://vecer.com/v-soboto/kultura-infrastruktura-vidali-fridl-jarc-10504251",
-"source": "vecer.com",
-"date": "2026-12-31T06:00+00:00",
-"lang": "Slovenian"
-},
-{
-"title": "Kako skrijemo neugledne roletne kasete",
-"url": "https://vecer.com/prosti-cas/rolete-notranje-oblikovanje-interier-diy-10504231",
-"source": "vecer.com",
-"date": "2026-12-31T06:00+00:00",
-"lang": "Slovenian"
-},
-{
-"title": "( ANALIZA ) Rončevićevi zavajajo , ko govorijo o širokem krogu pedagoških strokovnjakov na posvetih . Kdo vse je bil tam ?",
-"url": "https://vecer.com/slovenija/solska-reforma-roncevic-strokovnjaki-posveti-10504314",
-"source": "vecer.com",
-"date": "2026-12-31T06:00+00:00",
-"lang": "Slovenian"
-},
-{
-"title": "Volitve 2026 : kakšna je bila pravzaprav volja ljudi",
-"url": "https://reporter.si/clanek/slovenija/pregled-leta-2026-kaksna-je-bila-pravzaprav-volja-ljudi-na-volitvah-1951431",
-"source": "reporter.si",
-"date": "2026-12-31T05:45+00:00",
-"lang": "Slovenian"
-},
-{
-"title": "Univerza na Primorskem s sedmo fakulteto in več kot 6200 študenti v novo leto",
-"url": "https://primorske.si/primorska/istra/univerza-na-primorskem-s-sedmo-fakulteto-in-vec-kot-6200-studenti-v-novo-leto/",
+"title": "Na železnicah v novem letu predvidoma zaključek treh največjih projektov , tudi drugega tira Koper - Divača , in začetek novih",
+"url": "https://primorske.si/slovenija/na-zeleznicah-v-novem-letu-predvidoma-zakljucek-treh-najvecjih-projektov-tudi-drugega-tira-koper-divaca-in-zacetek-novih/",
 "source": "primorske.si",
-"date": "2026-12-31T05:30+00:00",
+"date": "2027-01-02T10:00+00:00",
+"lang": "Slovenian"
+},
+{
+"title": "ZDA in Izrael po več kot treh mesecih znova napadla Iran . Trump grozi z uničenjem , Teheran napoveduje silovit odziv",
+"url": "https://vecer.com/svet/zda-iran-izrael-napad-teheran-trump-breaking-10504411",
+"source": "vecer.com",
+"date": "2027-01-02T09:45+00:00",
+"lang": "Slovenian"
+},
+{
+"title": "( PREJELI SMO ) Podpisniki , ki naj bi spregledali svojo dolgoletno zmoto ! Ali res ?",
+"url": "https://demokracija.si/prejeli-smo/prejeli-smo-podpisniki-ki-naj-bi-spregledali-svojo-dolgoletno-zmoto-ali-res/",
+"source": "demokracija.si",
+"date": "2027-01-02T09:45+00:00",
+"lang": "Slovenian"
+},
+{
+"title": "Voščilo Vesne Leskošek , raziskovalke socialne politike : Socialni državi in zdravi pameti",
+"url": "https://vecer.com/v-soboto/voscilo-2027-vesna-leskosek-10504262",
+"source": "vecer.com",
+"date": "2027-01-02T09:45+00:00",
+"lang": "Slovenian"
+},
+{
+"title": "( POGLED V 2027 ) Četvero volitev , ki bi lahko spremenile politično podobo Evrope",
+"url": "https://vecer.com/v-soboto/volitve-evropa-desnica-2027-meloni-10504163",
+"source": "vecer.com",
+"date": "2027-01-02T09:45+00:00",
+"lang": "Slovenian"
+},
+{
+"title": "Nov napad na Iran . Je tokrat padel ajatola ?",
+"url": "https://demokracija.si/tujina/nov-napad-na-iran-je-tokrat-padel-ajatola/",
+"source": "demokracija.si",
+"date": "2027-01-02T09:45+00:00",
+"lang": "Slovenian"
+},
+{
+"title": "ZDA in Izrael znova napadli Iran . Pezeškijan : Odgovor Irana bo uničujoč .",
+"url": "https://www.rtvslo.si/svet/vojna-v-iranu/zda-in-izrael-znova-napadli-iran-pezeskijan-odgovor-irana-bo-unicujoc/804910",
+"source": "rtvslo.si",
+"date": "2027-01-02T09:00+00:00",
+"lang": "Slovenian"
+},
+{
+"title": "Kje je moje upanje ? [ KOMENTAR ] | Družina – vsak dan s teboj",
+"url": "https://www.druzina.si/clanek/kje-je-moje-upanje-komentar",
+"source": "druzina.si",
+"date": "2027-01-02T08:45+00:00",
 "lang": "Slovenian"
 }
 ],
 "intl": [
 {
-"title": "CBSE Class 10 Social Science ( History ) Chapter 1 Notes : The Rise of Nationalism in Europe",
-"url": "https://www.jagranjosh.com/articles/cbse-class-10-social-science-history-chapter-1-notes-the-rise-of-nationalism-in-europe-1800021368-1",
-"source": "jagranjosh.com",
-"date": "2026-12-31T07:15+00:00",
+"title": "Bulgaria Trails Every EU Member in Quality of Life , Democracy and Governance - Novinite . com",
+"url": "https://www.novinite.com/view_news.php?id=242246",
+"source": "novinite.com",
+"date": "2027-01-01T23:00+00:00",
 "lang": "English"
 },
 {
-"title": "Slovenian Prime Minister Slams Cuba Strike Critics Who Never Lived Under Communism",
-"url": "https://pjmedia.com/catherinesalgado/2026/12/30/slovenian-prime-minister-slams-cuba-strike-critics-who-never-lived-under-communism-n4960924",
-"source": "pjmedia.com",
-"date": "2026-12-30T19:30+00:00",
+"title": "These Are The World Most Underrated Wine Regions",
+"url": "https://www.aol.com/articles/worlds-most-underrated-wine-regions-193500000.html",
+"source": "aol.com",
+"date": "2027-01-01T22:45+00:00",
 "lang": "English"
 },
 {
-"title": "Serbia student movement wants to dismantle intelligence agency",
-"url": "https://news.az/news/serbias-student-movement-wants-to-dismantle-int-elligence-agency",
-"source": "news.az",
-"date": "2026-12-30T19:00+00:00",
+"title": "Radio Station WHMI 93 . 5 FM Livingston County Michigan News , Weather , Traffic , Sports , School Updates , and the Best Classic Hit",
+"url": "https://www.whmi.com/news/fox/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
+"source": "whmi.com",
+"date": "2027-01-01T13:15+00:00",
 "lang": "English"
 },
 {
-"title": "Man Utd stance on January move for Endrick revealed as striker search continues",
-"url": "https://metro.co.uk/2026/12/30/man-utd-stance-january-move-endrick-revealed-striker-search-continues-29867532/",
-"source": "metro.co.uk",
-"date": "2026-12-30T19:00+00:00",
+"title": "Slovenia Janša backs Trump Cuba strikes , citing communist rule past",
+"url": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
+"source": "foxnews.com",
+"date": "2027-01-01T12:30+00:00",
 "lang": "English"
 },
 {
-"title": "Serbia student movement calls for dismantling intelligence agency",
-"url": "https://aa.com.tr/en/europe/serbia-s-student-movement-calls-for-dismantling-intelligence-agency/4175924",
+"title": "Look what we won together in 2026 – and get ready to win 2027 battle of ideas",
+"url": "https://www.mirror.co.uk/news/politics/look-what-won-together-2026-38018247",
+"source": "mirror.co.uk",
+"date": "2027-01-01T10:45+00:00",
+"lang": "English"
+},
+{
+"title": "Trump vetoes southeast CO water project again ; New laws take effect tomorrow ; Shiffrin claims 111th World Cup victory in Austria",
+"url": "https://kgnu.org/trump-vetoes-southeast-co-water-project-again-new-laws-take-effect-tomorrow-shiffrin-claims-111th-world-cup-victory-in-austria/",
+"source": "kgnu.org",
+"date": "2026-12-31T20:00+00:00",
+"lang": "English"
+},
+{
+"title": "International Briefs : December 31 , 2026 – The American Israelite Newspaper",
+"url": "https://americanisraelite.com/international-briefs-december-31-2026/",
+"source": "americanisraelite.com",
+"date": "2026-12-31T18:15+00:00",
+"lang": "English"
+},
+{
+"title": "Donald Trump Touted Melania as 2026 Biggest Film Before Critics Named It Among the Year Worst",
+"url": "https://www.ibtimes.co.uk/donald-trump-touted-melania-2026s-biggest-film-before-critics-named-it-among-years-worst-1842238",
+"source": "ibtimes.co.uk",
+"date": "2026-12-31T16:00+00:00",
+"lang": "English"
+},
+{
+"title": "European countries offer condolences after deadly bus crash in Türkiye",
+"url": "https://aa.com.tr/en/turkiye/european-countries-offer-condolences-after-deadly-bus-crash-in-turkiye/4177151",
 "source": "aa.com.tr",
-"date": "2026-12-30T17:15+00:00",
+"date": "2026-12-31T16:00+00:00",
 "lang": "English"
 },
 {
-"title": "Bulgaria forecast to have third - highest inflation in the EU in 2027",
-"url": "http://www.bgnes.com/economy/bulgaria-forecast-to-have-third-highest-inflation-in-the-eu-in-2027",
-"source": "bgnes.com",
-"date": "2026-12-30T17:00+00:00",
-"lang": "English"
-},
-{
-"title": "The best places to visit in 2027",
-"url": "https://keyt.com/lifestyle/entertainment/cnn-style/2026/12/29/the-best-places-to-visit-in-2027/",
-"source": "keyt.com",
-"date": "2026-12-30T16:30+00:00",
-"lang": "English"
-},
-{
-"title": "Meta backs Myrto Uzuni : He deserves respect from every red - and - black supporter ; the problem is not his attendance at the prime minister meeting , but unkept …",
-"url": "https://albeu.com/english/meta-backs-myrto-uzuni-he-deserves-respect-from-every-red-and-black-supporter-the-problem-is-not-his-attendance-at-the-prime-ministers-meeting-but-unkept/1160144/",
-"source": "albeu.com",
-"date": "2026-12-30T15:30+00:00",
-"lang": "English"
-},
-{
-"title": "Serbia Student President Wins on 33 % Turnout , Explained",
-"url": "https://www.riotimesonline.com/serbia-student-president-saicic-explained-2026/",
-"source": "riotimesonline.com",
-"date": "2026-12-30T15:15+00:00",
-"lang": "English"
-},
-{
-"title": "Russia – Ukraine : The complexity of a conflict in need of reconciliation .",
-"url": "https://www.pressenza.com/2026/12/russia-ukraine-the-complexity-of-a-conflict-in-need-of-reconciliation/",
-"source": "pressenza.com",
-"date": "2026-12-30T13:15+00:00",
-"lang": "English"
-},
-{
-"title": "Global Geopolitical Uncertainty At The End Of 2026 : Challenges And Prospects For 2027 - OpEd",
-"url": "https://www.eurasiareview.com/30122026-global-geopolitical-uncertainty-at-the-end-of-2026-challenges-and-prospects-for-2027-analysis/",
-"source": "eurasiareview.com",
-"date": "2026-12-30T07:00+00:00",
-"lang": "English"
-},
-{
-"title": "Algeria : President Tebboune Reaffirms Algeria Continued Support for the Just Causes of Palestine and Western Sahara",
-"url": "https://allafrica.com/stories/202612300017.html",
-"source": "allafrica.com",
-"date": "2026-12-30T06:45+00:00",
+"title": "Ireland , Belgium , Netherlands face Florida pension fund restrictions",
+"url": "https://www.foxnews.com/world/florida-flexes-financial-muscle-against-european-nations-over-anti-israel-boycotts",
+"source": "foxnews.com",
+"date": "2026-12-31T15:30+00:00",
 "lang": "English"
 }
 ]

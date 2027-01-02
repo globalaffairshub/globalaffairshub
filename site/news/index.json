@@ -1,28 +1,28 @@
 {
-"updated": "2027-01-01T23:14+00:00",
+"updated": "2027-01-02T01:42+00:00",
 "countries": {
-"LV": {
-"name": "Latvia",
+"ML": {
+"name": "Mali",
+"count": 12
+},
+"MT": {
+"name": "Malta",
 "count": 24
 },
-"LB": {
-"name": "Lebanon",
+"MX": {
+"name": "Mexico",
 "count": 24
 },
-"LY": {
-"name": "Libya",
-"count": 20
-},
-"LT": {
-"name": "Lithuania",
+"MD": {
+"name": "Moldova",
 "count": 24
 },
-"LU": {
-"name": "Luxembourg",
-"count": 23
+"ME": {
+"name": "Montenegro",
+"count": 24
 },
-"MY": {
-"name": "Malaysia",
+"MA": {
+"name": "Morocco",
 "count": 24
 },
 "CY": {
@@ -105,6 +105,10 @@
 "name": "Iceland",
 "count": 21
 },
+"MY": {
+"name": "Malaysia",
+"count": 24
+},
 "FJ": {
 "name": "Fiji",
 "count": 12
@@ -145,6 +149,10 @@
 "name": "Saudi Arabia",
 "count": 24
 },
+"LV": {
+"name": "Latvia",
+"count": 24
+},
 "BA": {
 "name": "Bosnia and Herzegovina",
 "count": 3
@@ -169,10 +177,6 @@
 "name": "Australia",
 "count": 23
 },
-"ML": {
-"name": "Mali",
-"count": 4
-},
 "SO": {
 "name": "Somalia",
 "count": 24
@@ -180,10 +184,6 @@
 "UG": {
 "name": "Uganda",
 "count": 20
-},
-"MD": {
-"name": "Moldova",
-"count": 24
 },
 "CO": {
 "name": "Colombia",
@@ -233,16 +233,16 @@
 "name": "Czechia",
 "count": 19
 },
+"LT": {
+"name": "Lithuania",
+"count": 24
+},
 "ES": {
 "name": "Spain",
 "count": 24
 },
 "NO": {
 "name": "Norway",
-"count": 24
-},
-"MX": {
-"name": "Mexico",
 "count": 24
 },
 "IL": {
@@ -259,10 +259,6 @@
 },
 "AL": {
 "name": "Albania",
-"count": 24
-},
-"ME": {
-"name": "Montenegro",
 "count": 24
 },
 "SK": {
@@ -377,12 +373,12 @@
 "name": "Philippines",
 "count": 24
 },
-"JP": {
-"name": "Japan",
+"LB": {
+"name": "Lebanon",
 "count": 24
 },
-"MA": {
-"name": "Morocco",
+"JP": {
+"name": "Japan",
 "count": 24
 },
 "HR": {
@@ -449,6 +445,14 @@
 "name": "Chile",
 "count": 24
 },
+"LU": {
+"name": "Luxembourg",
+"count": 23
+},
+"LY": {
+"name": "Libya",
+"count": 20
+},
 "EC": {
 "name": "Ecuador",
 "count": 24
@@ -467,10 +471,6 @@
 },
 "DE": {
 "name": "Germany",
-"count": 24
-},
-"MT": {
-"name": "Malta",
 "count": 24
 },
 "AR": {

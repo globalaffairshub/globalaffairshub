@@ -1,34 +1,90 @@
 {
 "country": "Mali",
 "code": "ML",
-"updated": "2026-12-30T19:34+00:00",
+"updated": "2027-01-02T01:42+00:00",
 "local": [
 {
-"title": "Niger – Algérie : Tiani reçoit le Général Saïd Chanegriha",
-"url": "https://bamada.net/niger-algerie-tiani-recoit-general-said-chanegriha",
+"title": "Trump impose des droits de douane de 35 % sur les voitures et les pièces automobiles canadiennes",
+"url": "https://bamada.net/trump-impose-des-droits-de-douane-de-35-sur-les-voitures-et-les-pieces-automobiles-canadiennes",
 "source": "bamada.net",
-"date": "2026-12-28T08:00+00:00",
+"date": "2027-01-01T23:00+00:00",
 "lang": "French"
 },
 {
-"title": "Cameroun : au moins 21 morts dans une bousculade avant un concert à Yaoundé",
-"url": "https://bamada.net/cameroun-au-moins-21-morts-dans-une-bousculade-avant-un-concert-a-yaounde",
+"title": "France : un remaniement gouvernemental avant les élections",
+"url": "https://bamada.net/france-un-remaniement-gouvernemental-avant-les-elections",
 "source": "bamada.net",
-"date": "2026-12-27T22:45+00:00",
+"date": "2027-01-01T23:00+00:00",
 "lang": "French"
 },
 {
-"title": "Discours à loccasion de la cérémonie de graduation cumulée des 5e et 6e promotions de la Licence Journalisme de lESJSC , le samedi 26 décembre 2026 , à 9h30 , au CICB .",
-"url": "https://malijet.com/a_la_une_du_mali/313450-discours-a-loccasion-de-la-ceremonie-de-graduation-cumulee.html",
+"title": "Sécurité : la Police Nationale de Kayes met hors d état de nuire deux individus armés dans la zone de Sadiola",
+"url": "https://bamada.net/securite-la-police-nationale-de-kayes-met-hors-detat-de-nuire-deux-individus-armes-dans-la-zone-de-sadiola",
+"source": "bamada.net",
+"date": "2027-01-01T23:00+00:00",
+"lang": "French"
+},
+{
+"title": "Mali : l économie résiste , avec une croissance de 5 , 6 % en 2025",
+"url": "https://malijet.com/actualite_economique_du_mali/313523-mali-leconomie-resiste-avec-une-croissance-de-56-en-2.html",
 "source": "malijet.com",
-"date": "2026-12-27T14:45+00:00",
+"date": "2027-01-01T21:00+00:00",
 "lang": "French"
 },
 {
-"title": "Visite officielle du Premier ministre au Niger : le Général de Division Abdoulaye Maïga à Niamey pour le 47e Sabre National Kokowa",
-"url": "https://bamada.net/visite-officielle-du-premier-ministre-au-niger-le-general-de-division-abdoulaye-maiga-a-niamey-pour-le-47e-sabre-national-kokowa",
+"title": "MDAC : un repas de corps en hommage à quatre agents admis à la retraite",
+"url": "https://bamada.net/mdac-un-repas-de-corps-en-hommage-a-quatre-agents-admis-a-la-retraite",
 "source": "bamada.net",
-"date": "2026-12-27T10:00+00:00",
+"date": "2027-01-01T18:30+00:00",
+"lang": "French"
+},
+{
+"title": "Réveillon 2027 : Madame le Ministre au chevet des patients et à la rencontre des premiers nouveau - nés de lannée",
+"url": "https://bamada.net/reveillon-2027-madame-le-ministre-au-chevet-des-patients-et-a-la-rencontre-des-premiers-nouveau-nes-de-lannee",
+"source": "bamada.net",
+"date": "2027-01-01T14:15+00:00",
+"lang": "French"
+},
+{
+"title": "Sébénikoro : la police met la main sur deux présumés braqueurs avec une arme artisanale",
+"url": "https://bamada.net/sebenikoro-la-police-met-la-main-sur-deux-presumes-braqueurs-avec-une-arme-artisanale",
+"source": "bamada.net",
+"date": "2027-01-01T14:15+00:00",
+"lang": "French"
+},
+{
+"title": "Mali : les cas confirmés de dengue en baisse sur une semaine",
+"url": "https://malijet.com/la_sante_au_mali/313518-mali-les-cas-confirmes-de-dengue-en-baisse-sur-une-semaine.html",
+"source": "malijet.com",
+"date": "2027-01-01T14:00+00:00",
+"lang": "French"
+},
+{
+"title": "Mali : le fonds minier pourra aussi financer la santé",
+"url": "https://malijet.com/actualite_economique_du_mali/313515-mali-le-fonds-minier-pourra-aussi-financer-la-sante.html",
+"source": "malijet.com",
+"date": "2027-01-01T12:30+00:00",
+"lang": "French"
+},
+{
+"title": "Mali : lancien ambassadeur à lONU nommé secrétaire général des Affaires étrangères",
+"url": "https://bamada.net/mali-lancien-ambassadeur-a-lonu-nomme-secretaire-general-des-affaires-etrangeres",
+"source": "bamada.net",
+"date": "2027-01-01T11:15+00:00",
+"lang": "French"
+},
+{
+"title": "Mali : plus de 10 milliards de FCFA alloués à la construction de la Bibliothèque universitaire centrale",
+"url": "https://bamada.net/mali-plus-de-10-milliards-de-fcfa-alloues-a-la-construction-de-la-bibliotheque-universitaire-centrale",
+"source": "bamada.net",
+"date": "2027-01-01T10:00+00:00",
+"lang": "French"
+},
+{
+"title": "COMMUNIQUE DU CONSEIL DES MINISTRES DU JEUDI 31 DECEMBRE 2026",
+"url": "https://bamada.net/communique-du-conseil-des-ministres-du-jeudi-31-decembre-2026",
+"source": "bamada.net",
+"date": "2027-01-01T00:00+00:00",
 "lang": "French"
 }
 ],

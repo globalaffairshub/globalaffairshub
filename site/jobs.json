@@ -1,6 +1,6 @@
 {
-"updated": "2027-01-01T05:18+00:00",
-"count": 461,
+"updated": "2027-01-02T05:04+00:00",
+"count": 456,
 "sources": [
 {
 "name": "revolut",
@@ -12,7 +12,7 @@
 {
 "name": "euan",
 "ok": true,
-"count": 51,
+"count": 49,
 "error": ""
 },
 {
@@ -51,7 +51,7 @@
 {
 "name": "who",
 "ok": true,
-"count": 55,
+"count": 52,
 "error": ""
 },
 {
@@ -117,90 +117,6 @@
 }
 ],
 "jobs": [
-{
-"title": "Funded traineeship for young graduates at the EU Delegation to Uruguay",
-"org": "EU Delegations",
-"url": "https://www.eeas.europa.eu/delegations/uruguay/funded-traineeship-young-graduates-eu-delegation-uruguay_en",
-"source": "eeas",
-"org_name": "EU delegations and offices worldwide (EEAS)",
-"sector": "Embassies and diplomatic missions",
-"contract": "",
-"grade": "",
-"deadline": "2027-01-01",
-"city": "Worldwide",
-"country": "Uruguay",
-"first_seen": "2026-12-16T05:00+00:00",
-"source_group": "eeas"
-},
-{
-"title": "Head of Operations Unit - GHEDCTP3/2026/TA/06",
-"org": "GH EDCTP3",
-"url": "https://agencies-network.europa.eu/head-operations-unit-ghedctp32026ta06_en",
-"source": "euan",
-"org_name": "Global Health EDCTP3 Joint Undertaking",
-"sector": "EU agencies and bodies",
-"contract": "Temporary agent",
-"grade": "",
-"deadline": "2027-01-01T22:59+01:00",
-"city": "Brussels",
-"country": "Belgium",
-"first_seen": "2026-12-12T10:34+00:00",
-"source_group": "euan"
-},
-{
-"title": "Consultant - Implementation of WHO's air quality and health programme activities in the Western Pacific Region, Seoul ,",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605226&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2027-01-01T23:59+01:00",
-"city": "Seoul",
-"country": "South Korea",
-"first_seen": "2026-12-18T05:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "Regional Adviser",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605254&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2027-01-01T23:59+01:00",
-"city": "Cairo",
-"country": "Egypt",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
-{
-"title": "Regional Adviser",
-"org": "WHO",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605251&lang=en",
-"source": "who",
-"org_name": "World Health Organization",
-"sector": "UN system",
-"contract": "",
-"grade": "",
-"deadline": "2027-01-01T23:59+01:00",
-"city": "Cairo",
-"country": "Egypt",
-"first_seen": "2026-12-13T09:04+00:00",
-"extra": {
-"location_source": "who_duty_station"
-},
-"source_group": "who"
-},
 {
 "title": "Training Design Specialist",
 "org": "CEPOL",
@@ -2392,18 +2308,18 @@
 "source_group": "unicef"
 },
 {
-"title": "Child Protection Officer, NO-2, TA, #140020, Aden, Yemen, MENA",
+"title": "Internship - Social Policy (Evidence Generation and Analysis), Colombo Sri Lanka, 4 months",
 "org": "UNICEF",
-"url": "https://jobs.unicef.org/jobs/child-protection-officer-no-2-ta-140020-aden-yemen-mena-yemen",
+"url": "https://jobs.unicef.org/jobs/internship-social-policy-evidence-generation-and-analysis-colombo-sri-lanka-4-months-sri-lanka",
 "source": "unicef",
 "org_name": "UN Children's Fund",
 "sector": "UN system",
 "contract": "",
 "grade": "",
-"deadline": "2027-01-14T23:55+03:00",
-"city": "Aden",
-"country": "Yemen",
-"first_seen": "2027-01-01T05:18+00:00",
+"deadline": "2027-01-14T23:55+05:00",
+"city": "New York",
+"country": "United States",
+"first_seen": "2027-01-02T05:04+00:00",
 "source_group": "unicef"
 },
 {
@@ -7869,6 +7785,36 @@
 "source_group": "who"
 },
 {
+"title": "Associate, Service Architecture",
+"org": "EBRD",
+"url": "https://jobs.ebrd.com/job/Sofia-Associate%2C-Service-Architecture/1463312933/",
+"source": "ebrd",
+"org_name": "European Bank for Reconstruction and Development",
+"sector": "Development banks",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Sofia",
+"country": "United Kingdom",
+"first_seen": "2026-12-25T05:15+00:00",
+"source_group": "ebrd"
+},
+{
+"title": "Principal, Engineering, AI",
+"org": "EBRD",
+"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Engineering%2C-AI/1424667633/",
+"source": "ebrd",
+"org_name": "European Bank for Reconstruction and Development",
+"sector": "Development banks",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Sofia",
+"country": "United Kingdom",
+"first_seen": "2026-12-25T05:15+00:00",
+"source_group": "ebrd"
+},
+{
 "title": "Principal, Solution Architect - Application and Integration",
 "org": "EBRD",
 "url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Solution-Architect-Application-and-Integration/1423760133/",
@@ -7901,21 +7847,6 @@
 {
 "title": "Principal, Capability Quality Lead",
 "org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Capability-Quality-Lead/1461476333/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Sofia",
-"country": "United Kingdom",
-"first_seen": "2026-12-23T05:11+00:00",
-"source_group": "ebrd"
-},
-{
-"title": "Principal, Capability Quality Lead",
-"org": "EBRD",
 "url": "https://jobs.ebrd.com/job/London-Principal%2C-Capability-Quality-Lead/1461467533/",
 "source": "ebrd",
 "org_name": "European Bank for Reconstruction and Development",
@@ -7924,6 +7855,21 @@
 "grade": "",
 "deadline": null,
 "city": "London",
+"country": "United Kingdom",
+"first_seen": "2026-12-23T05:11+00:00",
+"source_group": "ebrd"
+},
+{
+"title": "Principal, Capability Quality Lead",
+"org": "EBRD",
+"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Capability-Quality-Lead/1461476333/",
+"source": "ebrd",
+"org_name": "European Bank for Reconstruction and Development",
+"sector": "Development banks",
+"contract": "",
+"grade": "",
+"deadline": null,
+"city": "Sofia",
 "country": "United Kingdom",
 "first_seen": "2026-12-23T05:11+00:00",
 "source_group": "ebrd"
@@ -8032,36 +7978,6 @@
 "country": "United Kingdom",
 "first_seen": "2026-12-24T05:13+00:00",
 "source_group": "ebrd"
-},
-{
-"title": "Principal, Engineering, AI",
-"org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Engineering%2C-AI/1424667633/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Sofia",
-"country": "United Kingdom",
-"first_seen": "2026-12-25T05:15+00:00",
-"source_group": "ebrd"
-},
-{
-"title": "Associate, Service Architecture",
-"org": "EBRD",
-"url": "https://jobs.ebrd.com/job/Sofia-Associate%2C-Service-Architecture/1463312933/",
-"source": "ebrd",
-"org_name": "European Bank for Reconstruction and Development",
-"sector": "Development banks",
-"contract": "",
-"grade": "",
-"deadline": null,
-"city": "Sofia",
-"country": "United Kingdom",
-"first_seen": "2026-12-25T05:15+00:00",
-"source_group": "ebrd"
 }
 ],
 "review_jobs": [
@@ -8166,7 +8082,6 @@
 "Slovenia",
 "Solomon Islands",
 "South Africa",
-"South Korea",
 "South Sudan",
 "Spain",
 "Sri Lanka",
@@ -8174,7 +8089,6 @@
 "Türkiye",
 "Ukraine",
 "Ukraine-ECAMENA",
-"Uruguay",
 "Uzbekistan",
 "Yemen"
 ]

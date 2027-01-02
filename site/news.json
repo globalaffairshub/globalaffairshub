@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T09:19+00:00",
+"updated": "2027-01-02T11:13+00:00",
 "sources": [
 {
 "name": "ec_press",
@@ -23,6 +23,16 @@
 }
 ],
 "items": [
+{
+"title": "Statement by President von der Leyen and President Costa on the escalation in the Middle East",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_27_41",
+"source": "European Commission",
+"region": "Europe",
+"date": "2027-01-02T08:54+00:00",
+"topics": [
+"Institutions & policy"
+]
+},
 {
 "title": "EU-Indonesia trade and investment agreements start applying",
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912",
@@ -119,16 +129,6 @@
 "source": "European Commission",
 "region": "Europe",
 "date": "2026-12-25T11:29+00:00",
-"topics": [
-"Institutions & policy"
-]
-},
-{
-"title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
-"source": "European Commission",
-"region": "Europe",
-"date": "2026-12-23T17:33+00:00",
 "topics": [
 "Institutions & policy"
 ]

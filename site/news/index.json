@@ -1,25 +1,21 @@
 {
-"updated": "2027-01-02T17:14+00:00",
+"updated": "2027-01-02T19:21+00:00",
 "countries": {
-"CH": {
-"name": "Switzerland",
+"TH": {
+"name": "Thailand",
 "count": 24
 },
-"SY": {
-"name": "Syria",
-"count": 20
+"TN": {
+"name": "Tunisia",
+"count": 18
 },
-"TJ": {
-"name": "Tajikistan",
-"count": 17
-},
-"AL": {
-"name": "Albania",
-"count": 24
-},
-"TZ": {
-"name": "Tanzania",
+"DZ": {
+"name": "Algeria",
 "count": 16
+},
+"AR": {
+"name": "Argentina",
+"count": 24
 },
 "CY": {
 "name": "Cyprus",
@@ -116,10 +112,6 @@
 "EG": {
 "name": "Egypt",
 "count": 24
-},
-"TN": {
-"name": "Tunisia",
-"count": 23
 },
 "EU": {
 "name": "European Union",
@@ -225,10 +217,6 @@
 "name": "Niger",
 "count": 24
 },
-"TH": {
-"name": "Thailand",
-"count": 24
-},
 "PE": {
 "name": "Peru",
 "count": 12
@@ -265,6 +253,10 @@
 "name": "Türkiye",
 "count": 14
 },
+"AL": {
+"name": "Albania",
+"count": 24
+},
 "ME": {
 "name": "Montenegro",
 "count": 24
@@ -289,9 +281,17 @@
 "name": "Nigeria",
 "count": 24
 },
+"TJ": {
+"name": "Tajikistan",
+"count": 17
+},
 "RW": {
 "name": "Rwanda",
 "count": 13
+},
+"TZ": {
+"name": "Tanzania",
+"count": 16
 },
 "YE": {
 "name": "Yemen",
@@ -332,6 +332,10 @@
 "US": {
 "name": "United States",
 "count": 24
+},
+"SY": {
+"name": "Syria",
+"count": 20
 },
 "UY": {
 "name": "Uruguay",
@@ -413,10 +417,6 @@
 "name": "Hungary",
 "count": 22
 },
-"DZ": {
-"name": "Algeria",
-"count": 24
-},
 "IQ": {
 "name": "Iraq",
 "count": 12
@@ -465,16 +465,16 @@
 "name": "India",
 "count": 24
 },
+"CH": {
+"name": "Switzerland",
+"count": 24
+},
 "DE": {
 "name": "Germany",
 "count": 24
 },
 "MT": {
 "name": "Malta",
-"count": 24
-},
-"AR": {
-"name": "Argentina",
 "count": 24
 },
 "IT": {

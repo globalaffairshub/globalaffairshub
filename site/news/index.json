@@ -1,25 +1,21 @@
 {
-"updated": "2027-01-02T05:12+00:00",
+"updated": "2027-01-02T05:25+00:00",
 "countries": {
-"NL": {
-"name": "Netherlands",
-"count": 21
-},
-"NZ": {
-"name": "New Zealand",
-"count": 24
-},
-"NE": {
-"name": "Niger",
-"count": 24
-},
-"CY": {
-"name": "Cyprus",
+"NG": {
+"name": "Nigeria",
 "count": 24
 },
 "MK": {
 "name": "North Macedonia",
 "count": 21
+},
+"NO": {
+"name": "Norway",
+"count": 24
+},
+"CY": {
+"name": "Cyprus",
+"count": 24
 },
 "XK": {
 "name": "Kosovo",
@@ -28,6 +24,10 @@
 "SI": {
 "name": "Slovenia",
 "count": 24
+},
+"NL": {
+"name": "Netherlands",
+"count": 21
 },
 "ZA": {
 "name": "South Africa",
@@ -71,6 +71,10 @@
 },
 "DK": {
 "name": "Denmark",
+"count": 24
+},
+"NZ": {
+"name": "New Zealand",
 "count": 24
 },
 "ET": {
@@ -205,6 +209,10 @@
 "name": "Ghana",
 "count": 24
 },
+"NE": {
+"name": "Niger",
+"count": 24
+},
 "TH": {
 "name": "Thailand",
 "count": 24
@@ -223,10 +231,6 @@
 },
 "ES": {
 "name": "Spain",
-"count": 24
-},
-"NO": {
-"name": "Norway",
 "count": 24
 },
 "MX": {
@@ -268,10 +272,6 @@
 "EE": {
 "name": "Estonia",
 "count": 14
-},
-"NG": {
-"name": "Nigeria",
-"count": 24
 },
 "TJ": {
 "name": "Tajikistan",
